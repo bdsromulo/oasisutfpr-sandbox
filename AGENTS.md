@@ -39,6 +39,13 @@ comandos em `REPOSITORIO.md` §7):
 Feature nova nasce em branch no sandbox. Os workflows de deploy têm guarda pelo nome do
 repositório, e `data/reviews.json` é gerado só na produção (nunca editar à mão).
 
+## Épico em andamento (TASK-69)
+
+Inclusão entre cursos, todos os câmpus, curso de Design e promoção do redesign estão
+organizados em `docs/superpowers/plans/2026-12-10-roadmap-expansao.md`. Antes de pegar uma
+das TASK-69 a TASK-84, leia o §6 dele. Ele diz como reservar a tarefa, em quais arquivos
+cada uma pode escrever e quais marcos só o dono aprova.
+
 ## Pipeline de dados
 
 - `tools/parse_matriz.py` + `tools/validate_matriz*.py` → `data/matriz-<n>.json` por

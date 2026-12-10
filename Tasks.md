@@ -411,6 +411,112 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
 
 ### Pendente
 
+#### Épico TASK-69 — Inclusão entre cursos, todos os câmpus, curso de Design e promoção do redesign
+
+> Mapa, linha do tempo, marcos de aprovação e protocolo de sessões paralelas em
+> `docs/superpowers/plans/2026-12-10-roadmap-expansao.md`. Leia o §6 dele antes de pegar
+> qualquer tarefa deste bloco. Cada tarefa declara a zona de arquivos em que pode escrever,
+> e nenhuma passa de um marco sem o aval do dono.
+
+- **TASK-69 — Épico de expansão e roadmap com marcos de aprovação:**
+  - **Registrado em 10/12/2026.** Onda 0. Termina no marco G0.
+  - **O que é.** Organiza quatro pedidos do dono numa ordem só. São eles a etapa de inclusão com matérias de outros cursos, a captação de matrizes, PPCs e turmas de todos os câmpus, o curso de Design (matriz 976) e a promoção do redesign que está no sandbox.
+  - **Entregue nesta task.** O roadmap, os blocos TASK-70 a TASK-84 e o apontamento em `CLAUDE.md`, `AGENTS.md` e `REPOSITORIO.md` §5.
+  - **Pronto quando.** O dono aprova o roadmap e as decisões D1 a D6 do §3 dele, e a data entra na tabela do §4.
+  - **Absorve.** TASK-52 (inclusão e eletivas), e liga TASK-55 e TASK-63 (captação) à TASK-74.
+
+- **TASK-70 — Promover o redesign de sobriedade e a TASK-68 à produção:**
+  - **Registrado em 10/12/2026.** Onda 1. Depende de G0. Termina no marco G1.
+  - **Situação.** A `main` do sandbox tem 16 commits que a produção não tem. São as fases 1 e 2 e parte das fases 3 e 4 da TASK-67, o guia de interface e a TASK-68.
+  - **O que fazer.** (1) Repassar com o dono o que falta da TASK-67 (arrastar para fechar, service worker, privacidade, termos, capturas em Como usar, momento de conclusão e troca da fonte) e separar o que entra antes da promoção do que vira tarefa própria. (2) Rodar o checklist do §13 de `docs/GUIA-INTERFACE.md`, `npm test -- --run`, `npm run build` e o teto de bundle. (3) Conferir o beta nas três situações do §8 do plano do redesign, que são celular real, PC de laboratório e CPU limitada a 6x. (4) Com o aval do dono, promover pelo `REPOSITORIO.md` §7, com `git merge sandbox/main` no clone da produção. (5) Mover TASK-67 e TASK-68 para Concluída e reescrever Novidades.
+  - **Zona de arquivos.** `src/ui/**` exceto `src/ui/telas/Checkin.tsx`, e `src/ui/novidades.ts`.
+  - **Pronto quando.** A produção serve o redesign e o dono aprovou no beta.
+
+- **TASK-71 — Curso de Design, matriz 976 (Câmpus Curitiba):**
+  - **Registrado em 10/12/2026.** Onda 1. Depende de G0. Termina no marco GD. Roda em paralelo com a TASK-70, porque as zonas não se cruzam.
+  - **Material.** `Material Referência Design Nova 976` no acervo. Consulta da matriz 976 (8 páginas, curso 213), Turmas Abertas 2026-2 em PDF, Grade na Hora 2026-1 e 2026-2 em JSON, um histórico, equivalências 540 para 976 e regulamentos de Atividades Complementares e TCC.
+  - **O que a fonte declara.** 2160h obrigatórias, 420h optativas, 300h de extensão, eletiva zero e `CHTOTALPPC` 2880 (tipo 1). Conjuntos 1128 Optativas Gerais (120h, períodos 2 a 8) e 1129 Optativas Específicas Projeto de Design (300h, períodos 4 a 8).
+  - **O que fazer.** (1) Perfil de colunas da 976 em `parse_matriz.py`, porque a extração já mostra texto sobreposto nas primeiras linhas. Auditar no texto cru antes de mexer no parser, como manda o `CLAUDE.md`. (2) `validate_matriz_976.py` com 0 erros e as anomalias registradas na docstring. (3) Ofertas 2026-2 pelo PDF e 2026-1 pelo JSON do Grade na Hora, para ter as duas paridades. (4) `DescricaoCurso` em `cursos.ts`, chunk `src/domain/ofertas/design.ts`, entrada em `dadosCurso.ts` e Design disponível no check-in. (5) Teste de regressão com o histórico de referência, que fica fora do Git.
+  - **Fora do escopo.** A matriz 540, até existir a Consulta dela. Os regulamentos de AC e TCC servem à TASK-23.
+  - **Zona de arquivos.** `tools/parse_matriz.py`, `tools/parse_turmas_pdf.py`, `tools/validate_matriz_976.py`, `data/design/**`, `src/domain/cursos.ts`, `src/domain/dadosCurso.ts`, `src/domain/ofertas/design.ts`, `src/ui/telas/Checkin.tsx`, `tests/*design*`.
+  - **Pronto quando.** O dono importou um histórico real de Design no beta e os números batem com o Quadro Resumo do Portal.
+
+- **TASK-72 — Pesquisa das regras de inclusão e de enriquecimento curricular:**
+  - **Registrado em 10/12/2026.** Onda 1. Depende de G0. Termina no marco G2. Só documento, sem código.
+  - **Já levantado.** RODP (Resolução COGEP 81/2019) Art. 20, 21 §2, 23, 24, 24 §4, 26 e 28. O resumo está no §2.1 do roadmap.
+  - **Perguntas a fechar.** (1) Como a tela de inclusão do Portal lista turmas de outros cursos. A wiki só tem imagens, então o caminho é o dono capturar a tela ou descrevê-la. (2) Se turma Fechada aceita aluno em enriquecimento. (3) Como uma matéria de outro curso aparece no histórico em cada caso (optativa pela marca `Matriz:NNN`, eletiva nas matrizes com carga de eletiva, enriquecimento). (4) Se as eletivas da 981, 806, 844 e 823 aceitam qualquer matéria de outro curso ou só uma lista. (5) Estado do novo REGRAD e o que ele muda. (6) Instruções de matrícula de 2027/1 de Curitiba e as datas.
+  - **Entrega.** `docs/pesquisa/inclusao-regras.md`, com cada regra ligada ao artigo ou documento de onde saiu e marcada como confirmada ou inferida.
+  - **Zona de arquivos.** `docs/pesquisa/inclusao-regras.md`.
+
+- **TASK-73 — Inventário de câmpus, cursos, matrizes e PPCs:**
+  - **Registrado em 10/12/2026.** Onda 1. Depende de G0. Termina no marco G2. Só documento e dado público.
+  - **O que levantar.** Para cada um dos 13 câmpus, os cursos de graduação, as matrizes vigentes e antigas, o link do PPC e da matriz na página da coordenação e o turno. Mapear também as 39 matrizes citadas nas ofertas de Curitiba que o Oásis não cobre (906, 957, 985, 979, 980 e outras) para o curso a que pertencem.
+  - **Entrega.** `docs/pesquisa/inventario-cursos.md` e `data/catalogo/cursos-utfpr.json`, só com dado público. Esse JSON é a semente do catálogo que o check-in vai ler depois da TASK-81.
+  - **Zona de arquivos.** `docs/pesquisa/inventario-cursos.md`, `data/catalogo/**`.
+
+- **TASK-74 — Acesso às fontes em todos os câmpus e generalidade dos parsers:**
+  - **Registrado em 10/12/2026.** Onda 1. Depende de G0. Termina no marco G2.
+  - **Perguntas a fechar.** (1) Turmas Abertas e Consulta Curso e Matriz exigem login? O login de Curitiba mostra cursos de outros câmpus? (2) O Grade na Hora cobre quais câmpus e cursos? (3) Termos de uso do Portal e condições das TASK-55 e TASK-63. (4) Quantos perfis de coluna novos os parsers precisam. Medir rodando `parse_matriz.py` e `parse_turmas_pdf.py` em amostras de dois outros câmpus, numa pasta temporária, sem commit em `tools/`.
+  - **Entrega.** `docs/pesquisa/fontes-e-acesso.md`, com o caminho de captação recomendado por fonte (PDF manual, HTML salvo, Grade na Hora ou crawler offline) e o custo estimado por curso.
+  - **Zona de arquivos.** `docs/pesquisa/fontes-e-acesso.md`.
+
+- **TASK-75 — Desenho do modelo de dados de vários câmpus:**
+  - **Registrado em 10/12/2026.** Onda 2. Depende de G2. Termina no marco G3. Só desenho.
+  - **O que decidir.** (1) Identidade do curso com câmpus e matriz, no lugar de `bsi-981` e `eng-comp`. (2) Pastas de `data/` por câmpus, curso e semestre, incluindo onde ficam ofertas de cursos sem matriz no Oásis (insumo da TASK-80). (3) Matrizes sob demanda, porque hoje as oito entram no bundle inicial e o teto é de 300 KiB. (4) Migração de `localStorage` e do savefile sem perder o planejamento de quem já usa. (5) Check-in lendo o catálogo da TASK-73 em vez das listas fixas de `Checkin.tsx`. (6) Validador genérico dirigido pela descrição do curso.
+  - **Entrega.** Spec em `docs/superpowers/specs/`, com plano de migração e de testes.
+  - **Zona de arquivos.** `docs/superpowers/specs/*-multicampus-design.md`.
+
+- **TASK-76 — Desenho da experiência da inclusão:**
+  - **Registrado em 10/12/2026.** Onda 2. Depende de G1 (base visual nova) e G2 (regras). Termina no marco G3. Só desenho e protótipo.
+  - **O que decidir.** (1) Onde a inclusão vive, por exemplo um modo do Planejamento de Matrícula que abre depois da grade montada. (2) Como o aluno acha uma turma de outro curso, com busca por nome ou código em toda a oferta do câmpus e filtro por horário livre na grade, curso ofertante, sede, reserva e vagas. (3) Os rótulos por turma, que dizem se ela conta como obrigatória, optativa, eletiva ou enriquecimento, ou se o Oásis não sabe. (4) Os avisos de carga máxima (RODP Art. 21 §2), do limite de três enriquecimentos (Art. 28), do coeficiente (Art. 20) e da prioridade menor de quem vem de outro curso (Art. 24). (5) Como fica no Modo Livre e no celular. (6) Efeito no Simulador de Formatura.
+  - **Entrega.** Spec em `docs/superpowers/specs/` e protótipo navegável para o dono reagir, seguindo `docs/GUIA-INTERFACE.md`.
+  - **Zona de arquivos.** `docs/superpowers/specs/*-inclusao-design.md`, protótipo fora de `src/`.
+
+- **TASK-77 — Classificar cada turma em relação à matriz do aluno:**
+  - **Registrado em 10/12/2026.** Onda 3. Depende de G3. Faz parte do marco G4.
+  - **O que fazer.** Módulo de domínio puro que recebe turma e matriz e devolve a categoria (obrigatória, optativa da matriz, optativa pela marca `Matriz:NNN`, eletiva, enriquecimento ou não reconhecida), com o motivo. Consome `optativa_matrizes`, que hoje é gravado e nunca lido. Tira de `listarElegiveis` o "eletiva por exclusão". As regras do RODP ficam todas aqui, para que uma mudança do REGRAD seja local.
+  - **Pode sair antes da tela.** Se a matrícula de 2027/1 apertar, os rótulos novos já melhoram Posso Cursar, Grade e Catálogo como estão.
+  - **Zona de arquivos.** `src/domain/motor/classificacaoOferta.ts` (novo), `src/domain/motor/elegiveis.ts`, `tests/classificacao-oferta*.test.ts`.
+
+- **TASK-78 — Oferta consolidada do câmpus:**
+  - **Registrado em 10/12/2026.** Onda 3. Depende de G3. Faz parte do marco G4.
+  - **O que fazer.** Juntar as ofertas de todos os cursos do câmpus num índice só, sem repetir disciplina e turma e guardando de qual relação de Turmas Abertas cada turma veio. Carregar sob demanda, no mesmo padrão de `src/domain/ofertas/`.
+  - **Zona de arquivos.** `src/domain/ofertas/**`, `src/domain/dadosCurso.ts`.
+
+- **TASK-79 — Tela da inclusão e integração com Grade e Simulador:**
+  - **Registrado em 10/12/2026.** Onda 3. Depende de TASK-77 e TASK-78. Termina no marco G4.
+  - **O que fazer.** Implementar o desenho aprovado na TASK-76. A turma incluída entra na grade com teste de choque (`motor/grade.ts`) e no Simulador com a categoria da TASK-77. Novidades explica a função nova.
+  - **Zona de arquivos.** `src/ui/telas/Inclusao*.tsx` (novos), `src/ui/App.tsx`, `src/ui/novidades.ts`, testes da tela.
+  - **Pronto quando.** O dono aprova no beta com a oferta de 2027/1 importada, e a promoção à produção acontece antes da matrícula.
+
+- **TASK-80 — Todas as Turmas Abertas do Câmpus Curitiba:**
+  - **Registrado em 10/12/2026.** Onda 3. Depende de G2 (caminho de captação) e G3 (pastas de `data/`). Faz parte do marco G4.
+  - **O que fazer.** Captar a relação de Turmas Abertas de todos os cursos de Curitiba pelo caminho escolhido na TASK-74, com o parser de turmas generalizado e `validate_turmas_estrutura.py` com 0 erros. Ofertas de cursos sem matriz no Oásis entram só como oferta. Absorve a TASK-55 se o crawler for o caminho escolhido.
+  - **Zona de arquivos.** `tools/parse_turmas_pdf.py`, `tools/validate_turmas*.py`, `data/ofertas/curitiba/**`.
+
+- **TASK-81 — Implementar o modelo de vários câmpus:**
+  - **Registrado em 10/12/2026.** Onda 4. Depende de G4. Termina no marco G5.
+  - **O que fazer.** Aplicar o desenho da TASK-75. Identidade nova de curso, matrizes sob demanda, pastas de `data/` por câmpus, check-in pelo catálogo e migração de `localStorage` e savefile.
+  - **Zona de arquivos.** `src/domain/tipos.ts`, `src/domain/cursos.ts`, `src/domain/dadosCurso.ts`, `src/domain/savefile.ts`, `src/ui/App.tsx`, `src/ui/telas/Checkin.tsx`, movimentação em `data/**`. Concentra quase todos os pontos quentes, então roda sozinha.
+  - **Pronto quando.** Os cursos atuais funcionam no beta sem regressão, com a suíte inteira verde e quem já usa o site mantendo o planejamento salvo.
+
+- **TASK-82 — Piloto de outro câmpus:**
+  - **Registrado em 10/12/2026.** Onda 4. Depende de G5. Termina no marco G6.
+  - **O que fazer.** Um câmpus escolhido pelo dono, com a oferta de todos os cursos e uma matriz completa. Mede o custo real por curso e por câmpus e alimenta a decisão de escala.
+  - **Zona de arquivos.** `data/<câmpus>/**`, `tools/**`.
+
+- **TASK-83 — Ofertas dos demais câmpus:**
+  - **Registrado em 10/12/2026.** Onda 4. Depende de G6. Tarefa contínua, em lotes por câmpus.
+  - **O que fazer.** Repetir a captação da TASK-80 câmpus a câmpus, na ordem que o dono definir. Cada lote passa pelo fluxo normal de sandbox.
+  - **Zona de arquivos.** `data/ofertas/<câmpus>/**`.
+
+- **TASK-84 — Matrizes de outros cursos por demanda:**
+  - **Registrado em 10/12/2026.** Onda 4. Depende de G6. Tarefa contínua.
+  - **Prioridade.** Pela frequência das marcas `Matriz:NNN` nas ofertas e pelos pedidos de alunos. Cada matriz segue o caminho das anteriores, com perfil de parser, validador com 0 erros e histórico de referência.
+  - **Zona de arquivos.** `data/<câmpus>/<curso>/**`, `tools/validate_matriz*.py`.
+
+#### Demais pendentes
+
 - **TASK-62 — TCC: o Oásis como artefato e caso de uso de pesquisa acadêmica:**
   - **Registrado em 2026-10-13.** Fase de **planejamento e pesquisa**, não de implementação: antes de escrever código ou texto, decidir como articular o projeto com base e bibliografia acadêmicas.
   - **O que o projeto já oferece como material:** `Estrategia.md` (Engenharia de Requisitos, Gestão da Informação com PEN, PETI e ciclo de vida, dimensões de Qualidade da Informação, heurísticas de IHC), o pipeline de dados com validadores e a arquitetura sem back-end (`REPOSITORIO.md`), o histórico de decisões e medições em `Tasks.md`, e a camada de avaliações da comunidade. O problema de origem está documentado no projeto: planejar a matrícula na UTFPR exige cruzar matriz, pré-requisitos, equivalências e oferta do semestre, e o Oásis existe para fazer esse cruzamento.
@@ -424,6 +530,7 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
 - **TASK-63 — Crawler autenticado do Portal do Aluno, para coleta automatizada e em massa:**
   - **Registrado em 2026-10-13.** Amplia a TASK-55 (oferta pública de Turmas Abertas, sem login): o objetivo agora é rodar, com credenciais do mantenedor ou de terceiros, uma coleta automatizada e em escala dos dados que o Portal da UTFPR expõe depois do login, no lugar do ciclo manual "baixar PDF do Portal e passar no parser".
   - **O que destrava:** matrizes e ofertas de cursos fora dos cinco cobertos (insumo da TASK-52), diff frequente entre revisões da oferta (TASK-51), reimportação semestral sem trabalho manual (TASK-55) e, se aprovado, um corpus para a TASK-62.
+  - **Ligada ao épico TASK-69 (10/12/2026).** A TASK-74 levanta se Turmas Abertas de outros câmpus exige login e se este crawler é necessário. As condições abaixo continuam valendo para qualquer caminho escolhido.
   - **Condições que bloqueiam o início do código:**
     1. **Credenciais de terceiros só com consentimento informado:** por escrito, específico (o que se coleta, para quê e por quanto tempo) e revogável. Sem isso, o crawler roda apenas com a credencial do próprio mantenedor sobre os próprios dados. Usar a conta de outra pessoa sem consentimento é acesso não autorizado e está fora do escopo do projeto.
     2. **Política do Portal:** ler os termos de uso e, se exigirem, obter autorização formal da UTFPR (setor de TI ou coordenação). A política define o que "em massa" pode ser. Coleta educada: intervalo entre requisições, sem paralelismo agressivo, identificação honesta (mesma disciplina da TASK-55).
@@ -493,6 +600,7 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Fluxo:** nasce em branch no sandbox e só chega à produção depois de validada (`REPOSITORIO.md` §7).
 
 - **TASK-52 — Eletivas e matérias de inclusão: mapear e adicionar dentro do aplicativo** *(promovida do backlog em 2026-10-13; renumerada de TASK-31, colisão de ID: ver nota no topo do arquivo)*:
+  - **Absorvida pelo épico TASK-69 (10/12/2026).** A inclusão segue nas TASK-72, TASK-76, TASK-77, TASK-78 e TASK-79, e o lado das eletivas na TASK-77. Este bloco fica como registro do pedido original.
   - **Objetivo original, mantido:** uma visão que consolide o conjunto de matérias de outros cursos que o aluno pode contemplar, para que ele se planeje na **fase de inclusão**, o período após a matrícula em que escolhe matérias fora da grade padrão.
   - **Hoje são dois problemas, e convém tratá-los separados:**
     1. **Inclusão:** consolidar a oferta dos cursos cobertos (`data/<curso>/turmas/`) e filtrar pelo que o aluno pode contemplar, testando choque de horário contra a grade dele (`motor/grade.ts`). Para cursos que o Oásis ainda não cobre, a fonte de dados é a TASK-63.
@@ -512,6 +620,7 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
 
 - **TASK-54 — Páginas de conceitos da formação (o vocabulário curricular explicado):**
   - **O problema:** a plataforma usa o tempo todo *estrato*, *trilha*, *optativa*, *eletiva*, *disciplina extensionista*, *projeto de extensão* e *atividade complementar* como se fossem conhecidos. Não são — e a confusão entre eles é justamente onde o aluno erra a matrícula e descobre tarde. O Como Usar explica **a plataforma**; falta explicar **o currículo**.
+  - **Ligada ao épico TASK-69 (10/12/2026).** Entra na lista o enriquecimento curricular (RODP Art. 28), porque a tela de inclusão da TASK-79 vai usar o termo e o aluno precisa saber que ele não conta para a formatura.
   - **Conceitos a cobrir:** 1º e 2º estratos; trilhas de aprofundamento/formação; disciplinas optativas; disciplinas eletivas; grupos de escolha ("Opções de…", desenho próprio da 968); Ciclo de Humanidades; disciplinas extensionistas (CHEXT embutida na disciplina); projetos/atividades de extensão (carga que o aluno busca fora da matriz); atividades complementares; estágio supervisionado; TCC; ENADE; consignação e equivalência.
   - **Três camadas por conceito, e a terceira é a que não existe em lugar nenhum hoje:**
     - `a)` **Definição formal** — o que o PPC e a UTFPR entendem por aquilo.
@@ -521,6 +630,7 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Fonte:** PPCs e matrizes oficiais já no acervo. Onde a prática divergir do documento, a divergência vai para a camada de anotações — nunca sobrescrevendo a fonte.
 
 - **TASK-55 — Crawler de Turmas Abertas direto do Portal:**
+  - **Ligada ao épico TASK-69 (10/12/2026).** A decisão sobre o caminho de captação sai da TASK-74. Se for o crawler, a execução fica na TASK-80 (Curitiba) e na TASK-83 (demais câmpus).
   - **O que resolve:** hoje toda oferta entra por PDF baixado à mão do Portal do Aluno e processado por `tools/parse_turmas_pdf.py`. São cinco cursos × cada revisão da oferta, e a reimportação de 06/08/2026 já mostrou que a UTFPR **revisa a oferta depois de publicada** (`EST70A S02/S03` saíram, `ELTA8 S11` mudou de enquadramento). O trabalho manual é o que faz essas revisões passarem despercebidas.
   - **Casa com a TASK-51:** o aviso de mudança na oferta precisa de um diff entre revisões. Coleta automática é o que torna esse diff frequente o bastante para o aviso chegar antes da matrícula, em vez de depois.
   - **Restrições inegociáveis:** o site é estático e sem backend, então o crawler é ferramenta **offline** de `tools/`, no mesmo padrão dos parsers — roda na máquina do mantenedor (ou num Action agendado, como a ingestão de avaliações), versiona o JSON derivado, e **nunca** é chamado pelo navegador do aluno em runtime. Nenhuma credencial de aluno entra no repositório.
@@ -669,6 +779,7 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - Fase 2 feita (duas levas): Resumo do Impacto em lista, paleta baixa, avisos neutros, cartões `rounded-xl`, ícones 1,5, menu de comandos Ctrl+K.
   - Fase 3 feita em parte: ofertas por curso sob demanda (JS inicial 414 para 247 KiB gzip), `content-visibility` nas listas longas, avaliação sem envio duplo. Faltam arrastar para fechar e service worker.
   - Fase 4 em parte: transição curta entre abas. Faltam privacidade, termos, capturas em "Como usar", momento de conclusão e a decisão da fonte, que dependem do dono.
+  - **Promoção à produção (10/12/2026).** Coordenada pela TASK-70, no épico TASK-69. É lá que o dono separa o que falta e entra antes da promoção do que vira tarefa própria.
 
 ### Pendente
 - **BUG-06 — Quem já integralizou o curso não recebe data de formatura, recebe um traço:**

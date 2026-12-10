@@ -283,6 +283,7 @@ ocorre em `1146..1149 → 1140`: as subáreas oferecem as disciplinas, mas a car
 - Garantir que `git status` esteja limpo e que `npm test` e `npm run build` tenham sido executados localmente com sucesso antes de concluir uma tarefa.
 - Feature nova nasce no sandbox e só chega à produção depois de validada lá (§7).
 - Toda mudança de interface segue `docs/GUIA-INTERFACE.md` (sobriedade visual, acessibilidade, desempenho e texto). O checklist de PR está no §13 dele.
+- Épico com várias sessões em paralelo segue o protocolo do plano dele. O ativo hoje é a TASK-69, com protocolo no §6 de `docs/superpowers/plans/2026-12-10-roadmap-expansao.md` (reserva por branch, zona de arquivos por tarefa, pontos quentes e marcos que só o dono aprova).
 
 ---
 
