@@ -12,6 +12,7 @@ import matriz968Json from "../../data/eng-eletronica/matriz-968.json";
 import matriz978Json from "../../data/eng-controle/matriz-978.json";
 import matriz973Json from "../../data/eng-mecatronica/matriz-973.json";
 import matriz823Json from "../../data/eng-mecatronica/matriz-823.json";
+import matriz976Json from "../../data/design/matriz-976.json";
 
 /**
  * Reúne, por curso, a matriz e as ofertas de turma que a interface consome.
@@ -54,14 +55,29 @@ export interface DadosCurso {
   semestresProjetados: string[];
 }
 
-/** Semestres com oferta versionada em `data/`, iguais para todos os cursos. */
+/** Semestres com oferta versionada em `data/` para os cursos de engenharia e BSI. */
 export const SEMESTRES_COM_OFERTA = ["2026-2", "2026-1", "2025-2"];
 
 /**
  * Grupos de oferta: matrizes do mesmo curso leem a mesma lista de Turmas
  * Abertas, então compartilham o chunk e os mesmos objetos de oferta.
  */
-type GrupoOferta = "bsi" | "eng-comp" | "eletronica" | "controle" | "mecatronica";
+type GrupoOferta = "bsi" | "eng-comp" | "eletronica" | "controle" | "mecatronica" | "design";
+
+/**
+ * Semestres de cada grupo. Design entrou depois e não tem 2025-2: o backup do
+ * Grade na Hora daquele semestre não existe para o curso 213. Sem esta lista
+ * própria, o placeholder de 2025-2 nunca seria substituído e o curso mostraria
+ * um período vazio para sempre.
+ */
+const SEMESTRES_DO_GRUPO: Record<GrupoOferta, string[]> = {
+  bsi: SEMESTRES_COM_OFERTA,
+  "eng-comp": SEMESTRES_COM_OFERTA,
+  eletronica: SEMESTRES_COM_OFERTA,
+  controle: SEMESTRES_COM_OFERTA,
+  mecatronica: SEMESTRES_COM_OFERTA,
+  design: ["2026-2", "2026-1"],
+};
 
 const NOME_DO_GRUPO: Record<GrupoOferta, string> = {
   bsi: "SISTEMAS DE INFORMAÇÃO",
@@ -69,6 +85,7 @@ const NOME_DO_GRUPO: Record<GrupoOferta, string> = {
   eletronica: "ENG ELETRÔNICA",
   controle: "ENG CONTROLE E AUTOMAÇÃO",
   mecatronica: "ENG MECATRÔNICA",
+  design: "DESIGN",
 };
 
 const CARREGADORES: Record<GrupoOferta, () => Promise<Record<string, OfertaSemestre>>> = {
@@ -77,12 +94,13 @@ const CARREGADORES: Record<GrupoOferta, () => Promise<Record<string, OfertaSemes
   eletronica: () => import("./ofertas/eletronica").then((m) => m.OFERTAS_ELETRONICA),
   controle: () => import("./ofertas/controle").then((m) => m.OFERTAS_CONTROLE),
   mecatronica: () => import("./ofertasMecatronicaHistoricas").then((m) => m.OFERTAS_MECATRONICA_HISTORICAS),
+  design: () => import("./ofertas/design").then((m) => m.OFERTAS_DESIGN),
 };
 
 /** Oferta vazia que segura o lugar de cada semestre até o chunk chegar. */
 function ofertasEmCarregamento(grupo: GrupoOferta): Record<string, OfertaSemestre> {
   return Object.fromEntries(
-    SEMESTRES_COM_OFERTA.map((semestre) => [
+    SEMESTRES_DO_GRUPO[grupo].map((semestre) => [
       semestre,
       {
         curso: NOME_DO_GRUPO[grupo],
@@ -210,6 +228,18 @@ export const ENG_MECATRONICA_823 = curso(
   "mecatronica",
 );
 
+// Design tem uma oferta própria do Portal (curso "DESIGN"), lida pela matriz 976.
+// 2026-2 vem do PDF oficial e 2026-1 do backup do Grade na Hora.
+export const DESIGN = curso(
+  {
+    id: "design-976",
+    rotulo: "Bacharelado em Design (976)",
+    rotuloCurto: "Design",
+    matriz: matriz976Json as unknown as Matriz,
+  },
+  "design",
+);
+
 function carregarGrupo(grupo: GrupoOferta): Promise<void> {
   if (prontos.has(grupo)) return Promise.resolve();
   const andamento = emAndamento.get(grupo);
@@ -267,7 +297,17 @@ export const CURSOS = [
   ENG_CONTROLE,
   ENG_MECATRONICA,
   ENG_MECATRONICA_823,
+  DESIGN,
 ];
+
+/**
+ * Semestres com oferta real declarados para o curso, antes mesmo de o chunk
+ * chegar. É a lista que o chunk precisa trazer, chave por chave.
+ */
+export function semestresComOfertaDoCurso(c: DadosCurso): string[] {
+  const grupo = grupoDoCurso.get(c.id);
+  return grupo ? SEMESTRES_DO_GRUPO[grupo] : SEMESTRES_COM_OFERTA;
+}
 
 /** Dados do curso escolhido no check-in, com a BSI como padrão. */
 export function dadosDoCurso(id: string | undefined | null): DadosCurso {

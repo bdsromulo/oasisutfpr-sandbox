@@ -180,6 +180,16 @@ python tools/validate_matriz_823.py
 python tools/parse_matriz.py "Matriz Curricular BSI 806.pdf" data/matriz-806.json
 python tools/validate_matriz_806.py
 
+# Reimportar e validar Design 976. A Consulta sai em A4 retrato e o parser usa
+# perfil próprio (ver a docstring do validador). A oferta 2026-1 vem do Grade na
+# Hora, e o curso não tem 2025-2, por isso declara os semestres no próprio grupo
+# em src/domain/dadosCurso.ts (SEMESTRES_DO_GRUPO)
+python tools/parse_matriz.py "Matriz Curricular Design 976.pdf" data/design/matriz-976.json
+python tools/parse_turmas_pdf.py "Turmas Abertas 2026-2 Design.pdf" 2026-2 data/design/turmas/2026-2.json
+python tools/validate_turmas.py "Turmas Abertas 2026-2 Design.pdf" data/design/turmas/2026-2.json
+python tools/parse_gnh.py "Grade na Hora 2026-1 Design.json" 2026-1 data/design/turmas/2026-1.json
+python tools/validate_matriz_976.py
+
 # Ingestão semanal das avaliações da comunidade (Estrategia.md §6) — roda via Action
 # no repositório de produção; local só para depurar, nunca para publicar direto
 URL_CSV_REVIEWS="<url do CSV publicado da aba Homologado>" npx tsx scripts/ingerir-reviews.ts
@@ -221,7 +231,8 @@ Ordem do trabalho:
 2. Registrar a oferta no chunk do curso: um `import` do JSON e uma chave no
    objeto exportado de `src/domain/ofertas/<curso>.ts` (Mecatrônica em
    `src/domain/ofertasMecatronicaHistoricas.ts`), e a mesma chave em
-   `SEMESTRES_COM_OFERTA`, em `src/domain/dadosCurso.ts`. As ofertas não entram
+   `SEMESTRES_COM_OFERTA`, em `src/domain/dadosCurso.ts` (Design declara a lista
+   própria em `SEMESTRES_DO_GRUPO`, porque entrou sem 2025-2). As ofertas não entram
    no bundle inicial: cada curso baixa as suas sob demanda, e até chegarem cada
    semestre de `SEMESTRES_COM_OFERTA` aponta para uma oferta vazia. Por isso as
    chaves precisam bater, senão a lista de períodos muda no meio do carregamento.

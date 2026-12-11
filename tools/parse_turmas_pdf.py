@@ -96,6 +96,9 @@ def parse():
         first_page_text = " ".join(w["text"] for w in pdf.pages[0].extract_words())
         CURSO_NOME = "SIST DE INFORMAÇÃO"
         for marca, nome in (
+            # "Disciplinas da Matriz do Curso DESIGN": a marca leva o "Curso" junto
+            # porque "DESIGN" sozinho pode aparecer no nome de uma disciplina.
+            ("Curso DESIGN", "DESIGN"),
             ("ENG MECATR", "ENG MECATRÔNICA"),
             ("ENG CONTR/AUTOMA", "ENG CONTR/AUTOMAÇÃO"),
             ("ENG DE COMPUTA", "ENG DE COMPUTAÇÃO"),
@@ -115,9 +118,12 @@ def parse():
         matriz_xs = [w["x0"] for p in pdf.pages[:8] for w in p.extract_words()
                      if w["text"].startswith("Matriz:")]
         layout_largo = bool(matriz_xs) and (sum(matriz_xs) / len(matriz_xs)) > 600
+        # Design 2026/2 tem a mesma geometria de Controle: zero de calouros em
+        # x≈242..248 e reserva a partir de x≈261. Com o perfil largo comum, 128
+        # das 129 turmas saíam sem tipo de reserva.
         COLS = (
             COLS_CONTROLE
-            if CURSO_NOME == "ENG CONTR/AUTOMAÇÃO"
+            if CURSO_NOME in ("ENG CONTR/AUTOMAÇÃO", "DESIGN")
             else COLS_ENG_COMP if layout_largo else COLS_BSI
         )
         print(f"curso={CURSO_NOME!r} layout={'largo' if layout_largo else 'estreito'} "
@@ -203,7 +209,8 @@ def parse():
                         or "Horários marcados" in line or line == "SIST DE INFORMAÇÃO"
                         or line == "ENG DE COMPUTAÇÃO"
                         or line == "ENG CONTR/AUTOMAÇÃO"
-                        or line == "ENG MECATRÔNICA"):
+                        or line == "ENG MECATRÔNICA"
+                        or line == "DESIGN"):
                     continue
                 first = ws[0]
                 # header de disciplina? começa na coluna 1 com CODIGO - ... ou continuação do header

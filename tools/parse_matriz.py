@@ -145,6 +145,36 @@ COLS_823 = [
     ("eq_grupo", 788, 842),
 ]
 
+# A matriz 976 de Design saiu do Portal em A4 retrato (595 x 841), e não em
+# paisagem como as outras. A tabela inteira encolhe para caber na largura, e as
+# fronteiras abaixo são as bordas verticais da própria tabela, idênticas nas sete
+# páginas. O encolhimento traz um segundo problema, que não é de coluna: as linhas
+# de uma célula de várias linhas ficam a ~3,6pt umas das outras, e o código e o
+# nome usam fontes de tamanho diferente na mesma linha de base. Com a tolerância
+# vertical padrão do pdfplumber (3pt) os caracteres de linhas vizinhas se fundiam
+# em palavras como "D Tu IN rm 71 a A s" (DIN71A intercalado com Turmas). Por isso
+# o perfil da 976 extrai as palavras com tolerância de 1pt.
+COLS_976 = [
+    ("periodo",   28,  56.1),
+    ("opt",       56.1, 78.3),
+    ("codigo",    78.3, 108.3),
+    ("nome",     108.3, 164.1),
+    ("modelo",   164.1, 214.2),
+    ("teoricas", 214.2, 247.3),
+    ("praticas", 247.3, 280.4),
+    ("total",    280.4, 313.4),
+    ("aps",      313.4, 333.6),
+    ("apcc",     333.6, 354.8),
+    ("ad",       354.8, 375.5),
+    ("chext",    375.5, 400.8),
+    ("chead",    400.8, 430.8),
+    ("ch",       430.8, 456.1),
+    ("prereq",   456.1, 494.8),
+    ("eq_disc",  494.8, 528.4),
+    ("eq_cht",   528.4, 545.5),
+    ("eq_grupo", 545.5, 568),
+]
+
 # Perfil de layout por matriz: âncora de calibração, colunas e a faixa onde vivem
 # os números. A calibração fina por deslocamento continua valendo DENTRO do
 # perfil: ela resolve o mesmo layout impresso com folga diferente, que é o caso
@@ -166,7 +196,31 @@ PERFIS = {
     # em 310, descartava esse valor e escorregava os nove números uma casa; a
     # carga horária total de todas as 173 disciplinas virava zero.
     "978": (95.1, COLS_978, (300, 645)),
+    # A faixa numérica vai da primeira aula teórica (x≈229) à carga total
+    # (x≈440) e para antes do pré-requisito, para não ler o CHT da equivalência.
+    "976": (79.8, COLS_976, (214, 456)),
 }
+
+# Tolerância vertical da extração de palavras, por matriz. As demais usam o
+# padrão do pdfplumber, com o qual foram validadas. Ver COLS_976.
+Y_TOLERANCIA = {"976": 1}
+
+# Matrizes em que cada disciplina é delimitada pelas bordas horizontais da
+# célula de Período, e não pelo link "Turmas". Na 976 o nome é centralizado na
+# altura da linha da tabela, enquanto código e "Turmas" ficam presos ao alto e ao
+# pé da célula. Um nome de três linhas termina abaixo do "Turmas", e um de cinco
+# começa acima do código. Fechar o bloco no "Turmas" mandava o fim do nome para a
+# disciplina seguinte ("Modelos Digitais Ergonomia" no lugar de "Ergonomia"), e
+# abrir no código fazia o inverso ("Projetos Para" saía de DIN7HU e ia para
+# DIN7HT). A borda da célula é a fronteira que o próprio documento desenha. A
+# régua é a coluna Período porque a de Código tem um traço interno entre o código
+# e o "Turmas", que partia o nome ao meio.
+REGUA_POR_CELULA = {"976"}
+
+# Palavras de cabeçalho que, na 976, ficam sozinhas numa linha depois da
+# extração fina ("Modelo de", "Pré-", "PER"). Comparadas palavra a palavra e
+# com a grafia exata, porque o conteúdo das células vem em maiúsculas.
+MARCAS_CABECALHO_EXTRAS = {"976": ("Modelo", "Pré-", "PER", "Período", "disciplina", "Total", "Aulas")}
 
 COLS = COLS_PADRAO
 FAIXA_NUM = (310, 645)
@@ -199,12 +253,12 @@ def escolher_perfil(texto_pagina1: str):
     return PERFIS.get(numero, PERFIS["padrao"]), numero
 
 
-def calibrar(paginas, x_referencia: float) -> float:
+def calibrar(paginas, x_referencia: float, opcoes_palavras=None) -> float:
     """Mede o deslocamento do documento pela posição do âncora 'Turmas'."""
     xs = [
         w["x0"]
         for pagina in paginas
-        for w in pagina.extract_words()
+        for w in pagina.extract_words(**(opcoes_palavras or {}))
         if w["text"] == "Turmas"
     ]
     if not xs:
@@ -237,6 +291,64 @@ def group_rows(words, tol=3.5):
             rows.append([w["top"], [w]])
     return [sorted(ws, key=lambda w: w["x0"]) for _, ws in rows]
 
+def faixas_por_regua(page, palavras):
+    """Agrupa as palavras pelas bordas horizontais da coluna Período.
+
+    Cada faixa é uma linha da tabela (uma disciplina, ou um cabeçalho). A
+    palavra entra na faixa que contém o seu centro vertical. Devolve a lista de
+    faixas, cada uma já agrupada em linhas.
+    """
+    import bisect
+    a, b = next((a, b) for nome, a, b in COLS if nome == "periodo")
+    a, b = a + _offset, b + _offset
+    ys = sorted(
+        e["top"] for e in page.edges
+        if e["orientation"] == "h" and e["x0"] <= a + 2 and e["x1"] >= b - 2
+    )
+    reguas = []
+    for y in ys:
+        if not reguas or y - reguas[-1] > 1.5:
+            reguas.append(y)
+    faixas = {}
+    for w in palavras:
+        meio = (w["top"] + w["bottom"]) / 2
+        faixas.setdefault(bisect.bisect(reguas, meio), []).append(w)
+    return [group_rows(faixas[i]) for i in sorted(faixas)]
+
+
+def linha_descartavel(ws, marcas_extras=()):
+    """Moldura, cabeçalho de página ou data e endereço da impressão."""
+    line = " ".join(w["text"] for w in ws)
+    if re.match(r"^\d{2}/\d{2}/\d{2}", ws[0]["text"]) or ws[0]["text"].startswith("http"):
+        return True
+    if any(m in line for m in HEADER_MARKS):
+        return True
+    return bool(marcas_extras) and any(w["text"] in marcas_extras for w in ws)
+
+
+def disciplinas_por_regua(page, palavras, blocks, marcas_extras):
+    """Modo REGUA_POR_CELULA: acrescenta a `blocks` as disciplinas da página.
+
+    Devolve só as palavras do rodapé (a partir de "CÂMPUS:"), que seguem pelo
+    caminho comum. A faixa sem código na coluna Código é cabeçalho e fica de fora.
+    """
+    linhas = group_rows(palavras)
+    corte = next(
+        (ws[0]["top"] for ws in linhas if " ".join(w["text"] for w in ws).startswith("CÂMPUS:")),
+        None,
+    )
+    corpo = [w for w in palavras if corte is None or w["top"] < corte - 0.5]
+    rodape = [w for w in palavras if corte is not None and w["top"] >= corte - 0.5]
+    for faixa in faixas_por_regua(page, corpo):
+        bloco = [ws for ws in faixa if not linha_descartavel(ws, marcas_extras)]
+        if any(
+            col_of(w["x0"]) == "codigo" and (RE_COD.match(w["text"]) or w["text"] == "ENADE")
+            for ws in bloco for w in ws
+        ):
+            blocks.append(bloco)
+    return rodape
+
+
 def parse():
     global _offset, COLS, FAIXA_NUM
     blocks, buf, footer_lines, in_footer = [], [], [], False
@@ -245,11 +357,20 @@ def parse():
         (x_referencia, COLS, FAIXA_NUM), numero_matriz = escolher_perfil(cabecalho_texto)
         if COLS is not COLS_PADRAO:
             print(f"layout: perfil de colunas próprio da matriz {numero_matriz}", file=sys.stderr)
-        _offset = calibrar(pdf.pages, x_referencia)
+        opcoes_palavras = {}
+        if numero_matriz in Y_TOLERANCIA:
+            opcoes_palavras["y_tolerance"] = Y_TOLERANCIA[numero_matriz]
+        _offset = calibrar(pdf.pages, x_referencia, opcoes_palavras)
         if abs(_offset) > 0.05:
             print(f"calibração: documento deslocado {_offset:+.1f}pt", file=sys.stderr)
+        marcas_extras = MARCAS_CABECALHO_EXTRAS.get(numero_matriz, ())
+        por_regua = numero_matriz in REGUA_POR_CELULA
         for page in pdf.pages:
-            for ws in group_rows(page.extract_words()):
+            palavras = page.extract_words(**opcoes_palavras)
+            # Depois que o rodapé começou (ele atravessa a página), tudo é rodapé.
+            if por_regua and not in_footer:
+                palavras = disciplinas_por_regua(page, palavras, blocks, marcas_extras)
+            for ws in group_rows(palavras):
                 line = " ".join(w["text"] for w in ws)
                 if re.match(r"^\d{2}/\d{2}/\d{2}", ws[0]["text"]) or ws[0]["text"].startswith("http"):
                     continue
@@ -259,6 +380,8 @@ def parse():
                     footer_lines.append(line)
                     continue
                 if any(m in line for m in HEADER_MARKS):
+                    continue
+                if por_regua:
                     continue
                 # Sobra de equivalência: quando a lista de equivalentes é mais
                 # longa que o corpo da disciplina, as últimas linhas caem DEPOIS

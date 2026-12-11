@@ -106,6 +106,23 @@ describe("docentes da turma", () => {
   it("turma sem docente algum não quebra", () => {
     expect(docentesDaTurma(turma({}))).toEqual([]);
   });
+
+  it("parte a dupla sem vírgula quando só o primeiro docente é conhecido", () => {
+    // Design 2026/2: "Juliana Lopes Da Silva Thainara Granero De Melo". A
+    // segunda docente só aparece em dupla, então nunca entra no vocabulário.
+    const vocabulario = ["Juliana Lopes Da Silva"];
+    const t = turma({ professores_raw: "Juliana Lopes Da Silva Thainara Granero De Melo" });
+    expect(docentesDaTurma(t, vocabulario)).toEqual([
+      "Juliana Lopes Da Silva",
+      "Thainara Granero De Melo",
+    ]);
+  });
+
+  it("não parte nome cujo início é um docente conhecido de só duas palavras", () => {
+    // Com o prefixo curto, um nome completo de outra pessoa seria cortado.
+    const t = turma({ professores_raw: "Ana Paula Souza Lima" });
+    expect(docentesDaTurma(t, ["Ana Paula"])).toEqual(["Ana Paula Souza Lima"]);
+  });
 });
 
 describe("slug de professor", () => {

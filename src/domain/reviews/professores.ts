@@ -102,6 +102,13 @@ function partir(raw: string, vocabulario: string[]): string[] | null {
     if (vocabulario.includes(resto)) return [nome, resto];
     const adiante = partir(resto, vocabulario);
     if (adiante) return [nome, ...adiante];
+    // A sobra pode ser um docente que nunca aparece sozinho na fonte. Em Design
+    // 2026/2, "Thainara Granero De Melo" só existe em dupla, e a turma virava
+    // uma unidade com o nome das duas. Aceitar a sobra desconhecida é o mesmo
+    // critério que `tests/reviews.test.ts` usa para acusar concatenação. A trava
+    // de três palavras no nome conhecido evita cortar o nome completo de outra
+    // pessoa que por acaso comece com um prenome composto ("Ana Paula").
+    if (nome.trim().split(/\s+/).length >= 3) return [nome, resto];
   }
   return null;
 }

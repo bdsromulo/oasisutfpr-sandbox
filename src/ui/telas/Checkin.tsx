@@ -94,6 +94,14 @@ export const MATRIZES_DO_CURSO: Record<string, OpcaoMatriz[]> = {
       disponivel: true,
     },
   ],
+  design: [
+    {
+      numero: "976",
+      rotulo: "976 (Vigente)",
+      nota: "Implementada com 2.160h obrigatórias, 120h de Optativas Gerais, 300h de Optativas de Projeto e 300h de extensão em atividades.",
+      disponivel: true,
+    },
+  ],
 };
 
 /** Relação pública exibida junto da importação, inclusive matrizes detectadas só pelo PDF. */
@@ -103,6 +111,7 @@ const CURSOS_DISPONIVEIS = [
   { nome: "Engenharia Eletrônica", matrizes: ["968"] },
   { nome: "Engenharia de Controle e Automação", matrizes: ["978"] },
   { nome: "Engenharia Mecatrônica", matrizes: ["823", "973"] },
+  { nome: "Design", matrizes: ["976"] },
 ];
 
 interface Props {
@@ -149,7 +158,7 @@ export function TelaCheckin(props: Props) {
     { id: "eng-eletronica-968", nome: "Engenharia Eletrônica", nomeCurto: "Eng. Eletrônica", disponivel: true },
     { id: "eng-controle", nome: "Engenharia de Controle e Automação", nomeCurto: "Eng. Controle", disponivel: true },
     { id: "eng-mecatronica", nome: "Engenharia Mecatrônica", nomeCurto: "Eng. Mecatrônica", disponivel: true },
-    { id: "design", nome: "Design", nomeCurto: "Design", disponivel: false },
+    { id: "design", nome: "Design", nomeCurto: "Design", disponivel: true },
     { id: "eng-soft", nome: "Engenharia de Software", nomeCurto: "Eng. Software", disponivel: false },
   ].filter((c) => c.nome.toLowerCase().includes(buscaCurso.toLowerCase()));
 

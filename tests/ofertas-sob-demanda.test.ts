@@ -44,13 +44,17 @@ describe("ofertas de turma sob demanda", () => {
     expect(m.ofertasProntas(m.ENG_COMP_962)).toBe(true);
   });
 
-  it("cada chunk traz exatamente os semestres declarados em SEMESTRES_COM_OFERTA", async () => {
+  it("cada chunk traz exatamente os semestres declarados para o curso", async () => {
     // Na virada de semestre, esquecer de declarar a chave nova faria a lista
-    // de períodos mudar quando o chunk chega (ver REPOSITORIO.md §4).
+    // de períodos mudar quando o chunk chega (ver REPOSITORIO.md §4). Design
+    // declara só 2026-2 e 2026-1, porque não há oferta de 2025-2 do curso.
     const m = await moduloNovo();
+    const antes = new Map(m.CURSOS.map((c) => [c.id, [...m.semestresComOfertaDoCurso(c)].sort()]));
+    expect(antes.get("design-976")).toEqual(["2026-1", "2026-2"]);
+    expect(antes.get("bsi-981")).toEqual([...m.SEMESTRES_COM_OFERTA].sort());
     await m.carregarTodasOfertas();
     for (const c of m.CURSOS) {
-      expect([...Object.keys(c.ofertas)].sort(), c.id).toEqual([...m.SEMESTRES_COM_OFERTA].sort());
+      expect([...Object.keys(c.ofertas)].sort(), c.id).toEqual(antes.get(c.id));
       expect(Object.values(c.ofertas).every((o) => o.disciplinas.length > 0), c.id).toBe(true);
     }
   });

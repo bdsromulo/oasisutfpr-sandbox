@@ -378,6 +378,40 @@ export const ENG_MECATRONICA_973: DescricaoCurso = {
   hierarquia: hierarquiaDe(matriz973Json.conjuntos),
 };
 
+/**
+ * Bacharelado em Design, matriz 976 (curso 213).
+ *
+ * As 420h optativas são duas exigências separadas, e não um bloco de livre
+ * escolha: 120h em 1128 Optativas Gerais e 300h em 1129 Optativas Específicas
+ * Projeto de Design. O Quadro Resumo do histórico confirma, com uma linha e um
+ * faltante para cada conjunto. Por isso os dois são `gruposOpcao`, o mesmo
+ * contrato das cinco trilhas obrigatórias da 978. Não há agregador nem trilha a
+ * validar.
+ *
+ * Extensão: as 300h vêm de componentes curriculares extensionistas (empresa
+ * júnior, eventos e projetos), não de disciplina. Nenhuma obrigatória tem CHEXT,
+ * e as 360h impressas em quatro optativas (DIN7HU, FCH7XA, SMCHAL e SMPROJ)
+ * não cumprem exigência: o Quadro Resumo de um histórico real mostra "CHEXT
+ * Disciplinas Optativas 360 / 0 / 0 / OK" e põe as 300h inteiras na linha dos
+ * componentes optativos. É o mesmo caso da 978, então `extensaoSoObrigatorias`.
+ * Na prática nenhuma disciplina credita extensão, e o Simulador trata as 300h
+ * como carga genérica a cumprir em projeto.
+ */
+export const DESIGN_976: DescricaoCurso = {
+  matriz: 976,
+  agregadorTrilhas: null,
+  trilhasExigidas: 0,
+  categorias: [],
+  estagios: [{ codigo: "DIN70A", rotulo: "Estágio Obrigatório", ch: 360 }],
+  rotuloBlocoTrilhas: "Optativas",
+  sufixoTrilha: "",
+  naoValidaveis: [],
+  trilhas: [],
+  gruposOpcao: [1128, 1129],
+  rotuloOpcoes: "Optativas",
+  extensaoSoObrigatorias: true,
+};
+
 const CURSOS: DescricaoCurso[] = [
   BSI_981,
   BSI_806,
@@ -387,6 +421,7 @@ const CURSOS: DescricaoCurso[] = [
   ENG_CONTROLE_978,
   ENG_MECATRONICA_823,
   ENG_MECATRONICA_973,
+  DESIGN_976,
 ];
 
 /** Descrição do curso correspondente à matriz, com a BSI como padrão. */
