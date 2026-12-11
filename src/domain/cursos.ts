@@ -571,6 +571,25 @@ export function rotuloDoConjunto(
   return matriz.conjuntos[String(conjunto)]?.nome ?? String(conjunto);
 }
 
+/**
+ * Componente da matriz que se cumpre fora da grade de aulas e nunca abre turma.
+ *
+ * São o ENADE, as Atividades Complementares, o Estágio e o TCC sem aula semanal.
+ * Chamá-los de "sem oferta" sugeria uma turma que um dia poderia abrir. O
+ * critério é a natureza do componente, e não só a carga semanal zerada: EST70A
+ * (962 e 973) e várias optativas da 968 também têm zero aula presencial, mas são
+ * disciplinas EaD com turma de verdade.
+ */
+export function cumpridoForaDaGrade(d: {
+  codigo: string;
+  modelo?: string;
+  aulas_semanais?: { total: number };
+}): boolean {
+  if (d.codigo.startsWith("ENADE")) return true;
+  if ((d.aulas_semanais?.total ?? 0) > 0) return false;
+  return /ativid|est[áa]gio|conclus/i.test(d.modelo ?? "");
+}
+
 /** A extensão curricular só é uma exigência quando a própria matriz a declara. */
 export function exigeExtensao(matriz: Matriz | null | undefined): boolean {
   return (matriz?.cargas.extensao ?? 0) > 0;

@@ -26,6 +26,7 @@ import {
   cargaAprovadaBlocoOptativo,
   chextCreditavel,
   contaNoBlocoOptativo,
+  cumpridoForaDaGrade,
   descricaoDoCurso,
   ehGrupoOpcao,
   ehTrilha,
@@ -62,7 +63,7 @@ import {
 
 // ---------------------------------------------------------------- sazonalidade
 
-export type Sazonalidade = "ambos" | "primeiro" | "segundo" | "sem_oferta";
+export type Sazonalidade = "ambos" | "primeiro" | "segundo" | "sem_oferta" | "fora_da_grade";
 
 export interface MapaSazonalidade {
   de(codigo: string): Sazonalidade;
@@ -114,6 +115,8 @@ export function rotuloSazonalidade(s: Sazonalidade): string {
       return "Só abriu em 2º semestre (.2)";
     case "sem_oferta":
       return "Sem oferta nos semestres conhecidos";
+    case "fora_da_grade":
+      return "Não tem turma, é cumprida fora da grade de aulas";
   }
 }
 
@@ -540,6 +543,10 @@ export function simularFormatura(
   const gradeFixada = opcoes.gradeFixada ?? null;
   const usarPrioridadeBsi = matriz.matriz === 981;
   const saz = inferirSazonalidade(ofertas, mapa);
+  // Rótulo da disciplina planejada. AC, ENADE e estágio não têm turma, e dizer
+  // "sem oferta" sugeria uma turma que um dia poderia abrir.
+  const sazonalidadeDe = (d: DisciplinaMatriz): Sazonalidade =>
+    cumpridoForaDaGrade(d) && saz.de(d.codigo) === "sem_oferta" ? "fora_da_grade" : saz.de(d.codigo);
   const cursoDesc = descricaoDoCurso(matriz);
   const trilhasExigidas = cursoDesc.trilhasExigidas;
   const avisos: string[] = [];
@@ -1234,7 +1241,7 @@ export function simularFormatura(
           nome: item.nome,
           horas,
           categoria: cat,
-          sazonalidade: dMatriz ? saz.de(dMatriz.codigo) : "ambos",
+          sazonalidade: dMatriz ? sazonalidadeDe(dMatriz) : "ambos",
           ocupaVaga: dMatriz ? ocupaVaga(dMatriz) : true,
           conjunto: dMatriz?.conjunto ?? null,
           turma: item.turma,
@@ -1420,7 +1427,7 @@ export function simularFormatura(
         nome: d.nome,
         horas: d.horas.total,
         categoria: cat,
-        sazonalidade: saz.de(d.codigo),
+        sazonalidade: sazonalidadeDe(d),
         ocupaVaga: consome,
         conjunto: d.conjunto,
         exclusaoIgnorada: violacaoDe(d) ?? violacaoDeDocente,

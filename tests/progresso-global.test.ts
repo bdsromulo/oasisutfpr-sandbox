@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import matrizJson from "../data/matriz-981.json";
+import { descricaoDoCurso } from "../src/domain/cursos";
 import { progressoGlobalDoCurso } from "../src/domain/motor/situacao";
 import type { Matriz, PerfilAluno, ResumoConjunto } from "../src/domain/tipos";
 
@@ -14,7 +15,9 @@ import type { Matriz, PerfilAluno, ResumoConjunto } from "../src/domain/tipos";
  * obrigatórias e optativas.
  *
  * Estes testes fixam a régua oficial: o Quadro Resumo do histórico sobre o
- * `ch_total_ppc` da matriz.
+ * `ch_total_ppc` da matriz. Desde 12/2026 as optativas contam por conjunto, até a
+ * carga de cada um, e a extensão que o PPC soma por fora das disciplinas entra
+ * como parcela própria (ver `progressoGlobalDoCurso`).
  */
 
 const matriz = matrizJson as unknown as Matriz;
@@ -63,26 +66,34 @@ function perfilCompleto(): PerfilAluno {
 }
 
 describe("progresso global do curso", () => {
-  it("usa o Quadro Resumo sobre o ch_total_ppc da matriz", () => {
+  it("usa o Quadro Resumo sobre o ch_total_ppc, com as optativas por conjunto", () => {
     const p = progressoGlobalDoCurso(perfilCompleto(), matriz);
-    expect(p.cumprido).toBe(1545); // 1200 obrigatórias + 285 optativas + 60 eletivas
+    // 1200 obrigatórias + 495 optativas (225 + 45 + 225, cada conjunto até a
+    // própria carga, acima das 285h validadas) + 60 eletivas + 30h de extensão
+    expect(p.cumprido).toBe(1785);
     expect(p.total).toBe(3220); // ch_total_ppc, não o cargas.soma de 3280
-    expect(p.percentual).toBe(48);
+    expect(p.percentual).toBe(55);
   });
 
-  it("não soma a extensão por fora: essas horas já estão no CHEXT das disciplinas", () => {
+  it("nunca conta as optativas abaixo do que o Portal já validou", () => {
     const perfil = perfilCompleto();
-    const comExtensao = progressoGlobalDoCurso(perfil, matriz);
-    // 1545 + 90h de extensão cursada daria 1635 — é a dupla contagem que o
-    // simulador fazia e que esta régua não pode reintroduzir
-    expect(comExtensao.cumprido).not.toBe(1635);
+    perfil.resumoGeral!.optativas.aprovada = 700;
+    expect(progressoGlobalDoCurso(perfil, matriz).cumprido).toBe(1200 + 700 + 60 + 30);
+  });
 
-    // e mexer só na extensão não pode mover o número
-    const semExtensao = progressoGlobalDoCurso(
-      { ...perfil, extensao: { chTotal: 330, chCursada: 0, chFaltante: 330 } } as PerfilAluno,
-      matriz,
-    );
-    expect(semExtensao.cumprido).toBe(comExtensao.cumprido);
+  it("soma só a extensão que o PPC declara por fora das disciplinas", () => {
+    // 981: CHTOTALPPC = SomaCHSemExt + (330 - 60). As 60h das obrigatórias já
+    // estão nas horas de disciplina, e só as 270h restantes entram como parcela.
+    const comExtensao = (chCursada: number) =>
+      progressoGlobalDoCurso(
+        { ...perfilCompleto(), extensao: { chTotal: 330, chCursada, chFaltante: 330 - chCursada } } as PerfilAluno,
+        matriz,
+      ).cumprido;
+    expect(comExtensao(0)).toBe(1755);
+    expect(comExtensao(60)).toBe(1755);
+    expect(comExtensao(90)).toBe(1785);
+    expect(comExtensao(330)).toBe(1755 + 270);
+    expect(comExtensao(500)).toBe(1755 + 270);
   });
 
   it("cai para a soma das cursadas quando o histórico não traz Quadro Resumo", () => {
@@ -113,4 +124,54 @@ describe("progresso global do curso", () => {
     expect(p.percentual).toBe(0);
     expect(p.total).toBe(3220);
   });
+});
+
+/**
+ * Com o curso inteiro cumprido, a régua fecha exatamente o `ch_total_ppc`.
+ *
+ * O perfil sintético não tem nenhum conjunto validado pelo Portal (coluna
+ * "validada" zerada), que é o caso de quem ainda não fechou um conjunto. Se a
+ * régua dependesse dessa coluna, ou ignorasse a extensão somada por fora, alguma
+ * matriz ficaria abaixo de 100%.
+ */
+describe("o curso inteiro cumprido fecha 100% em toda matriz", () => {
+  const matrizes = import.meta.glob(["../data/matriz-*.json", "../data/*/matriz-*.json"], {
+    eager: true,
+    import: "default",
+  }) as Record<string, Matriz>;
+
+  it("cobre as nove matrizes", () => {
+    expect(Object.values(matrizes).map((m) => m.matriz).sort()).toEqual(
+      [806, 823, 844, 962, 968, 973, 976, 978, 981],
+    );
+  });
+
+  for (const [arquivo, m] of Object.entries(matrizes)) {
+    it(`matriz ${m.matriz}`, () => {
+      const curso = descricaoDoCurso(m);
+      const conjuntos = [
+        ...curso.categorias.filter((c) => c.id !== "eletivas").map((c) => c.conjunto),
+        ...(curso.gruposOpcao ?? []),
+        ...(curso.agregadorTrilhas !== null ? [curso.agregadorTrilhas] : []),
+      ];
+      const perfil = {
+        ...perfilCompleto(),
+        matriz: m.matriz,
+        resumoConjuntos: conjuntos.map((c) => {
+          const ch = m.conjuntos[String(c)].ch;
+          return { conjunto: String(c), nome: "", chObrigatoria: ch, chCursadaAprovada: ch, chFaltante: 0, chValidada: 0 };
+        }),
+        eletivas: null,
+        extensao: { chTotal: m.cargas.extensao, chCursada: m.cargas.extensao, chFaltante: 0 },
+        resumoGeral: {
+          obrigatorias: { total: m.cargas.obrigatorias, aprovada: m.cargas.obrigatorias, faltante: 0 },
+          optativas: { total: m.cargas.optativas, aprovada: 0, faltante: m.cargas.optativas, aprovadaTotal: m.cargas.optativas },
+          eletivas: { total: m.cargas.eletiva, aprovada: m.cargas.eletiva, faltante: 0 },
+        },
+      } as unknown as PerfilAluno;
+      const p = progressoGlobalDoCurso(perfil, m);
+      expect(p.cumprido, arquivo).toBe(m.cargas.ch_total_ppc);
+      expect(p.percentual, arquivo).toBe(100);
+    });
+  }
 });

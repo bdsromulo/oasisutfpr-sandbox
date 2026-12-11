@@ -17,7 +17,8 @@ import {
 import { DESIGN, dadosDoCursoPorMatriz, semestresReaisDoCurso } from "../src/domain/dadosCurso";
 import { extrairLinhas } from "../src/domain/historico/extrair-linhas";
 import { parseHistorico } from "../src/domain/historico/parser";
-import { montarPainel } from "../src/domain/motor/situacao";
+import { montarPainel, progressoGlobalDoCurso } from "../src/domain/motor/situacao";
+import { perfilComPresuncao } from "../src/domain/motor/presuncao";
 import { simularFormatura } from "../src/domain/motor/simuladorFormatura";
 import { reviewsHabilitadasPara } from "../src/domain/reviews/config";
 import type { Matriz, OfertaSemestre, PerfilAluno, ResumoConjunto } from "../src/domain/tipos";
@@ -190,6 +191,49 @@ describe("descrição e motores da matriz 976", () => {
       .flatMap((s) => s.disciplinas)
       .filter((d) => matriz.disciplinas.find((m) => m.codigo === d.codigo)?.conjunto === 1129 || d.codigo.includes("1129"));
     expect(deProjeto.reduce((t, d) => t + d.horas, 0)).toBeGreaterThanOrEqual(240);
+  });
+});
+
+describe("progresso global de Design", () => {
+  it("conta o projeto em andamento e a extensão feita em atividades", () => {
+    // 1440 obrigatórias + 180 optativas (120 gerais + 60 de projeto, que o Portal
+    // ainda não validou) + 100h de extensão, parcela que o PPC soma por fora
+    const p = progressoGlobalDoCurso(perfil976(), matriz);
+    expect(p).toMatchObject({ cumprido: 1720, total: 2880 });
+  });
+
+  it("com as matérias em curso marcadas, só sobra o que de fato falta", () => {
+    // Caso do primeiro teste no beta: TCC 2 e dois projetos em curso, AC pendente
+    const perfil: PerfilAluno = {
+      ...perfil976(),
+      resumoConjuntos: [
+        resumo("1128", "Optativas Gerais", 120, 405, 120),
+        resumo("1129", "Optativas Específicas Projeto De Design", 300, 180, 0),
+      ],
+      extensao: { chTotal: 300, chCursada: 362, chFaltante: 0 },
+      resumoGeral: {
+        obrigatorias: { total: 2160, cursada: 2040, aprovada: 1980, faltante: 180, aprovadaTotal: 1980 },
+        optativas: { total: 420, cursada: 705, aprovada: 120, faltante: 300, aprovadaTotal: 585 },
+        eletivas: { total: 0, aprovada: 0, faltante: 0 },
+      },
+      obrigatoriasFaltantes: [
+        { periodo: 2, codigo: "DIN70B", nome: "Atividades Integradoras Complementartes" },
+        { periodo: 8, codigo: "DIN78A", nome: "Tcc 2" },
+      ],
+      matriculadas: ["DIN78A", "DIN7BL", "DIN7BR"].map((codigo) => ({
+        codigo,
+        nome: "",
+        turma: "S01",
+        situacao: "Cursando",
+        semestre: "2026-2",
+      })),
+    } as PerfilAluno;
+    // sem marcar: faltam AC (120h), TCC 2 (60h) e 120h de projeto
+    expect(progressoGlobalDoCurso(perfil, matriz).cumprido).toBe(2880 - 300);
+
+    const marcado = perfilComPresuncao(perfil, ["DIN78A", "DIN7BL", "DIN7BR"], matriz)!;
+    expect(progressoGlobalDoCurso(marcado, matriz).cumprido).toBe(2880 - 120);
+    expect(marcado.obrigatoriasFaltantes.map((f) => f.codigo)).toEqual(["DIN70B"]);
   });
 });
 

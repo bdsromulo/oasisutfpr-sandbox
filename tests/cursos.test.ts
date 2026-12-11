@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import matriz981 from "../data/matriz-981.json";
 import matriz844 from "../data/eng-comp/matriz-844.json";
 import {
+  cumpridoForaDaGrade,
   BSI_981,
   ENG_COMP_844,
   contaNoBlocoOptativo,
@@ -79,5 +80,43 @@ describe("descrição de curso", () => {
   it("só habilita extensão para a matriz que a exige", () => {
     expect(exigeExtensao(bsi)).toBe(true);
     expect(exigeExtensao(engComp)).toBe(false);
+  });
+});
+
+/**
+ * ENADE, Atividades Complementares e estágio não abrem turma. O Catálogo os
+ * marcava "Sem Oferta", como se uma turma pudesse abrir um dia. O critério é a
+ * natureza do componente: disciplinas EaD também têm zero aula presencial e
+ * continuam sendo disciplinas com turma.
+ */
+describe("componentes cumpridos fora da grade", () => {
+  const matrizes = import.meta.glob(["../data/matriz-*.json", "../data/*/matriz-*.json"], {
+    eager: true,
+    import: "default",
+  }) as Record<string, Matriz>;
+  const todas = Object.values(matrizes).flatMap((m) =>
+    m.disciplinas.map((d) => ({ matriz: m.matriz, d })),
+  );
+  const fora = (matriz: number) =>
+    todas.filter((x) => x.matriz === matriz && cumpridoForaDaGrade(x.d)).map((x) => x.d.codigo).sort();
+
+  it("reconhece ENADE, AC e estágio de Design", () => {
+    expect(fora(976)).toEqual(["DIN70A", "DIN70B", "ENADEC", "ENADEI"]);
+  });
+
+  it("não confunde disciplina EaD sem aula presencial com componente sem turma", () => {
+    for (const codigo of ["EST70A", "ELB21R", "ELP35R", "ICSE20R", "ELTB7", "ELTD12"]) {
+      const achadas = todas.filter((x) => x.d.codigo === codigo);
+      expect(achadas.length, codigo).toBeGreaterThan(0);
+      for (const x of achadas) expect(cumpridoForaDaGrade(x.d), `${x.matriz} ${codigo}`).toBe(false);
+    }
+  });
+
+  it("deixa de fora toda disciplina com aula semanal", () => {
+    for (const x of todas) {
+      if (x.d.aulas_semanais.total > 0 && !x.d.codigo.startsWith("ENADE")) {
+        expect(cumpridoForaDaGrade(x.d), `${x.matriz} ${x.d.codigo}`).toBe(false);
+      }
+    }
   });
 });

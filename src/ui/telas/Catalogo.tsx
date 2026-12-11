@@ -15,6 +15,7 @@ import acervoReviews from "../../../data/reviews.json";
 import {
   contaNoBlocoOptativo,
   creditaExtensao,
+  cumpridoForaDaGrade,
   descricaoDoCurso,
   categoriaSimples,
   ehTrilha,
@@ -23,6 +24,20 @@ import {
   grupoOpcaoDe,
 } from "../../domain/cursos";
 import { nomeLegivel } from "../textos";
+
+/**
+ * Selo do componente que não tem turma (ENADE, Atividades Complementares,
+ * estágio). "Sem Oferta" sugeria uma turma que um dia poderia abrir.
+ */
+function SeloForaDaGrade(props: { classe?: string }) {
+  return (
+    <span title="Não tem turma. É cumprida fora da grade de aulas.">
+      <Badge tom="neutro" classe={props.classe}>
+        Fora da grade
+      </Badge>
+    </span>
+  );
+}
 
 function normNome(nome: string): string {
   return nome
@@ -280,6 +295,8 @@ export function TelaCatalogo(props: {
         dependencia,
         cursada,
         temOferta,
+        // AC, ENADE e estágio não abrem turma: sem oferta não é a palavra certa
+        foraDaGrade: !temOferta && cumpridoForaDaGrade(dm),
         categoria: cat,
       };
     });
@@ -316,6 +333,7 @@ export function TelaCatalogo(props: {
             origem: c.origem,
           },
           temOferta: false,
+          foraDaGrade: false,
           categoria: "eletivas" as Exclude<CategoriaCatalogo, "todas">,
         };
       });
@@ -351,7 +369,7 @@ export function TelaCatalogo(props: {
       if (filtroStatus === "concluidas" && !item.concluida) return false;
       if (filtroStatus === "pendentes" && item.concluida) return false;
       if (filtroStatus === "abertas" && (item.concluida || !item.temOferta)) return false;
-      if (filtroStatus === "semoferta" && (item.concluida || item.temOferta)) return false;
+      if (filtroStatus === "semoferta" && (item.concluida || item.temOferta || item.foraDaGrade)) return false;
 
       if (termo) {
         const codNorm = item.disciplina.codigo.toLowerCase();
@@ -404,7 +422,7 @@ export function TelaCatalogo(props: {
       } else {
         pendentes++;
         if (item.temOferta) abertas++;
-        else semoferta++;
+        else if (!item.foraDaGrade) semoferta++;
       }
     }
     return { total, pendentes, concluidas, abertas, semoferta };
@@ -601,6 +619,8 @@ export function TelaCatalogo(props: {
                               <Badge tom="acento" classe="!text-[10px] !px-1.5 !py-0.5">
                                 Aberta
                               </Badge>
+                            ) : dt.foraDaGrade ? (
+                              <SeloForaDaGrade classe="!text-[10px] !px-1.5 !py-0.5" />
                             ) : (
                               <Badge tom="neutro" classe="!text-[10px] !px-1.5 !py-0.5">
                                 Sem Oferta
@@ -672,6 +692,8 @@ export function TelaCatalogo(props: {
                               <Badge tom="ok" classe="!text-[10px] !px-1.5 !py-0.5">OK</Badge>
                             ) : disciplina.temOferta ? (
                               <Badge tom="acento" classe="!text-[10px] !px-1.5 !py-0.5">Aberta</Badge>
+                            ) : disciplina.foraDaGrade ? (
+                              <SeloForaDaGrade classe="!text-[10px] !px-1.5 !py-0.5" />
                             ) : (
                               <Badge tom="neutro" classe="!text-[10px] !px-1.5 !py-0.5">Sem Oferta</Badge>
                             )}
@@ -772,7 +794,7 @@ export function TelaCatalogo(props: {
       ) : (
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {itensOrdenados.map((item) => {
-            const { disciplina: d, concluida, cursada, temOferta } = item;
+            const { disciplina: d, concluida, cursada, temOferta, foraDaGrade } = item;
             const classificacao = rotulosClassificacaoCatalogo(matriz, d, item.categoria);
 
             return (
@@ -809,6 +831,8 @@ export function TelaCatalogo(props: {
                       </Badge>
                     ) : temOferta ? (
                       <Badge tom="acento">Aberta</Badge>
+                    ) : foraDaGrade ? (
+                      <SeloForaDaGrade />
                     ) : (
                       <Badge tom="neutro">Sem Oferta</Badge>
                     )}

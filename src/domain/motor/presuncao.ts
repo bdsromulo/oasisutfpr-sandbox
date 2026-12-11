@@ -12,7 +12,7 @@
 // simulador consertaria só o simulador, e Catálogo, Posso Cursar e o painel de
 // Situação divergiriam.
 import type { DisciplinaCursada, Matriz, PerfilAluno, ResumoConjunto } from "../tipos";
-import { contaNoBlocoOptativo, descricaoDoCurso } from "../cursos";
+import { chextCreditavel, contaNoBlocoOptativo, descricaoDoCurso } from "../cursos";
 import { disciplinaCanonicaDaOferta } from "./identidade";
 
 /** Matérias em curso que ainda podem ser presumidas: as já aprovadas não contam. */
@@ -80,7 +80,9 @@ export function perfilComPresuncao(
 
     const dm = disciplinaCanonicaDaOferta(matriz, m.codigo, m.nome);
     const horas = dm?.horas?.total ?? 0;
-    const chext = dm?.horas?.chext ?? 0;
+    // Só o CHEXT que a matriz credita de fato. Em Design e na 978 as optativas
+    // imprimem CHEXT que não cumpre exigência nenhuma (ver `chextCreditavel`).
+    const chext = chextCreditavel(matriz, dm);
     const conjunto = dm?.conjunto ?? null;
     const origem: DisciplinaCursada["origem"] = conjunto === null ? "obrigatoria" : "optativa";
 
@@ -145,5 +147,22 @@ export function perfilComPresuncao(
     }
   }
 
-  return { ...perfil, aprovadas, cursadas, resumoConjuntos: conjuntos, resumoGeral, extensao };
+  // A obrigatória presumida deixa de ser pendente. Sem isto, o cartão de
+  // Obrigatórias somava o TCC 2 marcado e ainda o listava entre as pendentes.
+  const presumidasNaMatriz = new Set(
+    alvos.map((m) => disciplinaCanonicaDaOferta(matriz, m.codigo, m.nome)?.codigo ?? m.codigo),
+  );
+  const obrigatoriasFaltantes = perfil.obrigatoriasFaltantes.filter(
+    (f) => !presumidasNaMatriz.has(f.codigo),
+  );
+
+  return {
+    ...perfil,
+    aprovadas,
+    cursadas,
+    resumoConjuntos: conjuntos,
+    resumoGeral,
+    extensao,
+    obrigatoriasFaltantes,
+  };
 }

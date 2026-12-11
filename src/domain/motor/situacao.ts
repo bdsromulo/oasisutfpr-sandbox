@@ -52,26 +52,79 @@ export interface ProgressoGlobal {
 }
 
 /**
+ * Horas optativas que contam para o progresso global.
+ *
+ * O Quadro Resumo só credita um conjunto na coluna "validada" quando ele fecha.
+ * Em Design, 180h cursadas de 300h em Projeto apareciam como 0h, e na BSI as
+ * horas de 2º estrato, humanidades e trilhas em andamento sumiam da mesma forma.
+ * Aqui cada conjunto conta o que foi cursado e aprovado, até a própria carga,
+ * que é a conta do cartão "Progresso por categoria". O valor validado do Portal
+ * fica como piso, e a carga optativa total da matriz como teto.
+ */
+function optativasIntegralizadas(perfil: PerfilAluno, matriz: Matriz): number {
+  const resumo = perfil.resumoGeral!;
+  const curso = descricaoDoCurso(matriz);
+  const por = new Map(perfil.resumoConjuntos.map((r) => [r.conjunto, r]));
+  const limitado = (cod: number) => {
+    const r = por.get(String(cod));
+    if (!r) return 0;
+    const teto = r.chObrigatoria || matriz.conjuntos[String(cod)]?.ch || r.chCursadaAprovada;
+    return Math.min(r.chCursadaAprovada, teto);
+  };
+
+  let soma = 0;
+  // A pool de eletivas da 981 é declarada como conjunto, mas conta em eletivas.
+  for (const c of curso.categorias) if (c.id !== "eletivas") soma += limitado(c.conjunto);
+  for (const g of curso.gruposOpcao ?? []) soma += limitado(g);
+  if (curso.agregadorTrilhas !== null) {
+    const cod = String(curso.agregadorTrilhas);
+    const exigido = por.get(cod)?.chObrigatoria || matriz.conjuntos[cod]?.ch || 0;
+    soma += Math.min(cargaAprovadaBlocoOptativo(perfil, curso), exigido);
+  }
+
+  const teto = resumo.optativas.total || matriz.cargas.optativas;
+  return Math.min(teto, Math.max(resumo.optativas.aprovada, soma));
+}
+
+/**
+ * Extensão cumprida que o PPC soma por fora das disciplinas.
+ *
+ * O rodapé de cada matriz declara a fórmula do `ch_total_ppc`. Em 962, 968, 973
+ * e 976 ela é "SomaCHSemExt + CHEXTENSAO", e na 981 é "SomaCHSemExt + (CHEXTENSAO
+ * − CHEXT das obrigatórias)". A parcela por fora é, portanto, `ch_total_ppc −
+ * soma_sem_ext`: 270h na 981, 300h em Design, zero na 978 e nas matrizes sem
+ * extensão. O que a matriz embute nas obrigatórias (60h na 981) já está nas horas
+ * de disciplina e é descontado do cumprido antes de creditar a parcela.
+ */
+function extensaoForaDasDisciplinas(perfil: PerfilAluno, matriz: Matriz): number {
+  const { ch_total_ppc: ppc, soma_sem_ext: semExt, extensao } = matriz.cargas;
+  const parcela = Math.max(0, (ppc ?? 0) - (semExt ?? ppc ?? 0));
+  if (parcela === 0 || !perfil.extensao) return 0;
+  const exigida = perfil.extensao.chTotal || extensao;
+  const embutida = Math.max(0, exigida - parcela);
+  const cumprida = Math.min(perfil.extensao.chCursada, exigida);
+  return Math.min(parcela, Math.max(0, cumprida - embutida));
+}
+
+/**
  * Quanto do curso já foi concluído. Régua única de toda a plataforma.
  *
  * Mora aqui, e não na tela, porque duas telas respondiam a esta pergunta com
- * contas próprias e chegavam a números diferentes para o mesmo histórico — 48%
- * na Situação contra 54% no Simulador. Duas contas para uma pergunta só é sempre
- * uma delas errada, e o aluno não tem como saber qual.
+ * contas próprias e chegavam a números diferentes para o mesmo histórico (48%
+ * na Situação contra 54% no Simulador).
  *
- * A régua é a oficial: Quadro Resumo do histórico sobre o `ch_total_ppc`. Duas
- * consequências que parecem omissões e não são:
+ * O denominador é o `ch_total_ppc`, e não o `cargas.soma`, que na 981 repete as
+ * 60h de extensão das obrigatórias. O numerador tem quatro parcelas, cada uma
+ * limitada à sua carga, e com o curso inteiro cumprido elas fecham exatamente o
+ * `ch_total_ppc` em todas as matrizes cobertas.
  *
- * 1. A extensão NÃO entra como parcela. Suas horas vêm embutidas no CHEXT das
- *    disciplinas, então já estão dentro de obrigatórias e optativas. Somá-la de
- *    novo contaria as mesmas horas duas vezes.
- * 2. O denominador é o `ch_total_ppc`, e não o `cargas.soma`. A soma das
- *    categorias dá 3280h na 981 justamente porque repete essas horas de extensão;
- *    o total do PPC é 3220h.
- *
- * A soma por categoria continua valendo para dizer o que FALTA em cada bloco —
- * é o que a lista de requisitos do simulador faz. Ela só não serve de percentual
- * global.
+ * 1. Obrigatórias aprovadas, do Quadro Resumo.
+ * 2. Optativas por conjunto, até a carga de cada um (`optativasIntegralizadas`).
+ * 3. Eletivas aprovadas, do Quadro Resumo, que já aplica o teto.
+ * 4. A extensão que o PPC soma por fora das disciplinas
+ *    (`extensaoForaDasDisciplinas`). Até 12/2026 ela ficava de fora, sob a
+ *    premissa de que vinha embutida no CHEXT das disciplinas. O rodapé das
+ *    matrizes desmente isso, e 962, 968, 973 e 976 nunca chegavam a 100%.
  */
 export function progressoGlobalDoCurso(
   perfil: PerfilAluno | null,
@@ -86,15 +139,17 @@ export function progressoGlobalDoCurso(
 
   if (!perfil) return pct(0);
 
-  // O Quadro Resumo é a consolidação oficial e já aplica os tetos por categoria —
-  // eletivas, por exemplo, param no teto da matriz mesmo quando o aluno cursou
-  // mais horas. Somar as cursadas devolveria número acima do que o Portal
-  // reconhece, e por isso a soma só serve de fallback.
+  // Com Quadro Resumo, cada parcela sai dele e respeita o teto da categoria.
+  // Somar as cursadas devolveria número acima do que o Portal reconhece, e por
+  // isso a soma das cursadas só serve de fallback.
   const resumo = perfil.resumoGeral;
   if (resumo) {
-    const oficial =
-      resumo.obrigatorias.aprovada + resumo.optativas.aprovada + resumo.eletivas.aprovada;
-    return pct(Math.min(oficial, total));
+    const cumprido =
+      resumo.obrigatorias.aprovada +
+      optativasIntegralizadas(perfil, matriz) +
+      resumo.eletivas.aprovada +
+      extensaoForaDasDisciplinas(perfil, matriz);
+    return pct(Math.min(cumprido, total));
   }
 
   let soma = 0;
