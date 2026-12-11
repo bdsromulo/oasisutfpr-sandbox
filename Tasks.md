@@ -142,6 +142,11 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
 
 ### Em Revisão
 
+- **TASK-85 — Roadmap da página Sobre atualizado:**
+  - **Registrado em 11/12/2026.** O roadmap parava em 5 de agosto, com a matriz 708 como único item futuro.
+  - **Entregue.** Entram os marcos de agosto a dezembro (avaliações da comunidade, Simulador modelável, planejamento de 2027.1, redesign e Design 976) e um terceiro estado, "Em teste no beta", para o que já está no sandbox e ainda não foi ao site oficial. O futuro segue a ordem do dono, em etapas numeradas. Etapa 1 é Design e redesign no site oficial. Etapa 2 é a inclusão (turmas do câmpus, turma da matrícula ou só da inclusão, opção na Sugestão e no Simulador) e a grade com professores no Simulador. Etapa 3 são as Turmas Abertas de todo o Câmpus Curitiba e os novos cursos, incluindo as matrizes 708 e 540. Etapa 4 são os outros câmpus. Três ideias do backlog fecham a lista (TASK-64, TASK-65 e TASK-54).
+  - **Manutenção.** Quando um item "Em teste" for promovido à produção, o estado dele passa a `concluido`.
+
 > **Atualização (2026-09-07):** as TASK-45 a 50 saíram do sandbox e entraram na
 > `main` oficial pela branch `feat/port-sandbox-45-50`, por `git merge
 > sandbox/main` — merge limpo, sem conflito, verificado antes com

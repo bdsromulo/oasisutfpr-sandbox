@@ -87,7 +87,11 @@ interface Marco {
   data: string;
   titulo: string;
   descricao: string;
-  estado: "concluido" | "aberto";
+  /**
+   * concluido: no site oficial. teste: pronto e publicado no beta, aguardando
+   * validação para ir ao site oficial. aberto: planejado, na ordem da lista.
+   */
+  estado: "concluido" | "teste" | "aberto";
 }
 
 const ROADMAP: Marco[] = [
@@ -148,10 +152,115 @@ const ROADMAP: Marco[] = [
     estado: "concluido",
   },
   {
-    data: "Objetivo",
-    titulo: "Engenharia de Controle e Automação (matriz 708)",
+    data: "06 ago 2026",
+    titulo: "Avaliações da comunidade",
     descricao:
-      "Cobrir também a matriz antiga do curso, preservando suas equivalências e regras sem reaproveitar automaticamente as da 978.",
+      "Quem importou o histórico avalia as disciplinas que cursou e os professores delas. As avaliações passam por revisão e entram no site uma vez por semana.",
+    estado: "concluido",
+  },
+  {
+    data: "07 ago 2026",
+    titulo: "Simulador de Formatura que o aluno modela",
+    descricao:
+      "O aluno escolhe as trilhas, troca matérias, define o ritmo e a janela de aulas e arrasta matérias entre semestres. A sugestão de grade respeita o limite de dois períodos à frente e libera a subsequente quando a reprovação teve média 4,0 ou mais.",
+    estado: "concluido",
+  },
+  {
+    data: "08 set 2026",
+    titulo: "Planejamento de 2027.1 e matérias em curso",
+    descricao:
+      "O site abre no planejamento do semestre seguinte, com a oferta de mesma paridade como base. As matérias em curso podem contar como aprovadas no plano, e os avisos de choque passam para o canto da tela.",
+    estado: "concluido",
+  },
+  {
+    data: "19 nov 2026",
+    titulo: "Redesign de sobriedade",
+    descricao:
+      "Visual mais limpo e mais leve em PC de laboratório e no celular, com barra de abas no rodapé, menu de comandos (Ctrl+K), Desfazer nas remoções e ofertas baixadas sob demanda. No Simulador, cada matéria ganha as ações mover, tirar, excluir e trocar.",
+    estado: "teste",
+  },
+  {
+    data: "10 dez 2026",
+    titulo: "Bacharelado em Design (matriz 976)",
+    descricao:
+      "A matriz 976 entra com Optativas Gerais e de Projeto, extensão feita em atividades, ofertas de 2026.1 e 2026.2 e validação contra um histórico real. A barra de progresso passa a contar a extensão e os conjuntos em andamento em todos os cursos.",
+    estado: "teste",
+  },
+  {
+    data: "Etapa 1",
+    titulo: "Design e redesign no site oficial",
+    descricao:
+      "Conferir a matriz 976 com mais históricos de Design e levar o curso ao site oficial, junto do redesign.",
+    estado: "aberto",
+  },
+  {
+    data: "Etapa 2",
+    titulo: "Matérias de inclusão no Planejamento",
+    descricao:
+      "Um botão no Planejamento abre as turmas de todos os cursos do câmpus para a etapa de inclusão, com o aviso de que a vaga não é garantida e vai para quem pede primeiro. Cada turma diz de que curso vem e se conta como obrigatória, optativa, eletiva ou enriquecimento. Na grade, a matéria incluída aparece hachurada.",
+    estado: "aberto",
+  },
+  {
+    data: "Etapa 2",
+    titulo: "Turma da matrícula ou só da inclusão",
+    descricao:
+      "Separar, na relação de Turmas Abertas do próprio curso, as turmas que o aluno consegue pegar na matrícula das que só abrem para ele na inclusão. Destacar as turmas que já tiveram vaga sobrando em inclusões passadas.",
+    estado: "aberto",
+  },
+  {
+    data: "Etapa 2",
+    titulo: "Inclusão opcional na Sugestão de Grade e no Simulador",
+    descricao:
+      "Uma opção, desligada por padrão, para considerar matérias de inclusão na sugestão de grade e na previsão de formatura. Ao ligar, o site avisa que nenhuma vaga é garantida e que planejar a formatura com elas é arriscado.",
+    estado: "aberto",
+  },
+  {
+    data: "Etapa 2",
+    titulo: "Grade e professores no Simulador",
+    descricao:
+      "Ver a grade prevista de cada semestre projetado e o professor de cada matéria. Quando houver outro professor, escolher com quem cursar e ver o plano se reorganizar sozinho.",
+    estado: "aberto",
+  },
+  {
+    data: "Etapa 3",
+    titulo: "Todas as Turmas Abertas do Câmpus Curitiba",
+    descricao:
+      "Reunir a cada semestre as relações de Turmas Abertas de todos os cursos de Curitiba, que são a base da inclusão e dos próximos cursos.",
+    estado: "aberto",
+  },
+  {
+    data: "Etapa 3",
+    titulo: "Novos cursos do Câmpus Curitiba",
+    descricao:
+      "Adicionar as matrizes dos demais cursos de Curitiba conforme a procura e a existência de um histórico real para conferir cada uma. Entram também as matrizes antigas ainda em uso, como a 708 de Controle e Automação e a 540 de Design.",
+    estado: "aberto",
+  },
+  {
+    data: "Etapa 4",
+    titulo: "Outros câmpus da UTFPR",
+    descricao:
+      "Levar o Oásis aos demais câmpus. Primeiro um câmpus piloto, com a oferta de todos os cursos e uma matriz completa, depois os outros, conforme o acesso às fontes de cada um.",
+    estado: "aberto",
+  },
+  {
+    data: "Ideia",
+    titulo: "Componentes cumpridos fora do histórico",
+    descricao:
+      "Marcar estágio, atividades complementares, ENADE e extensão já cumpridos que ainda não aparecem no histórico, para a previsão de formatura não contar com eles como pendentes.",
+    estado: "aberto",
+  },
+  {
+    data: "Ideia",
+    titulo: "Avaliações direto no site",
+    descricao:
+      "Avaliar disciplinas e professores dentro do Oásis, com login, sem depender de formulário externo.",
+    estado: "aberto",
+  },
+  {
+    data: "Ideia",
+    titulo: "Vocabulário da formação explicado",
+    descricao:
+      "Páginas curtas sobre os termos que o aluno encontra no histórico e na matrícula, como estrato, trilha, consignação, enriquecimento e extensão.",
     estado: "aberto",
   },
 ];
@@ -513,7 +622,7 @@ export function TelaSobre(props: { onAbrirGestaoInformacao: () => void }) {
       <Secao
         numero="06"
         titulo="Roadmap"
-        descricao="De onde o projeto veio e para onde vai."
+        descricao="De onde o projeto veio e para onde vai. As etapas seguem a ordem de prioridade, e as ideias ainda não têm data."
       >
         <Card>
           <ol className="relative space-y-6 pl-7">
@@ -524,15 +633,19 @@ export function TelaSobre(props: { onAbrirGestaoInformacao: () => void }) {
             />
             {ROADMAP.map((m) => {
               const concluido = m.estado === "concluido";
+              const emTeste = m.estado === "teste";
               return (
                 <li key={m.titulo} className="relative">
                   <span
                     className={`absolute -left-7 top-1 flex h-[18px] w-[18px] items-center justify-center rounded-full border-2 ${
                       concluido
                         ? "border-utfpr-500 bg-utfpr-500"
-                        : "border-dashed border-zinc-400 bg-white dark:border-zinc-600 dark:bg-zinc-900"
+                        : emTeste
+                          ? "border-utfpr-500 bg-white dark:bg-zinc-900"
+                          : "border-dashed border-zinc-400 bg-white dark:border-zinc-600 dark:bg-zinc-900"
                     }`}
                   >
+                    {emTeste && <span className="h-1.5 w-1.5 rounded-full bg-utfpr-500" />}
                     {concluido && (
                       <svg viewBox="0 0 24 24" className="h-3 w-3 text-zinc-900" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
                         <polyline points="20 6 9 17 4 12" />
@@ -542,14 +655,15 @@ export function TelaSobre(props: { onAbrirGestaoInformacao: () => void }) {
                   <div className="flex flex-wrap items-center gap-2">
                     <span
                       className={`font-mono text-xs font-bold ${
-                        concluido
+                        concluido || emTeste
                           ? "text-utfpr-700 dark:text-utfpr-400"
                           : "text-zinc-500 dark:text-zinc-400"
                       }`}
                     >
                       {m.data}
                     </span>
-                    {!concluido && <Badge tom="neutro">Planejado</Badge>}
+                    {emTeste && <Badge tom="neutro">Em teste no beta</Badge>}
+                    {m.estado === "aberto" && m.data !== "Ideia" && <Badge tom="neutro">Planejado</Badge>}
                   </div>
                   <h4 className="mt-0.5 font-display text-sm font-bold tracking-tight text-zinc-900 dark:text-white">
                     {m.titulo}
