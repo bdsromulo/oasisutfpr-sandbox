@@ -24,56 +24,57 @@ export interface ItemNovidade {
  * Trocar isto re-dispara o modal para toda a base — `App.tsx` monta a chave do
  * `localStorage` a partir daqui, e uma chave nova nunca foi lida por ninguém.
  */
-export const VERSAO_NOVIDADES = "planejamento_2027_1_avisos_2026_09_v1";
+export const VERSAO_NOVIDADES = "redesign_design_2026_12_v1";
 
 export const NOVIDADES: ItemNovidade[] = [
   {
-    id: "planejamento-2027-1",
-    titulo: "Planeje 2027.1 antes da oferta sair",
-    icone: "calendario",
+    id: "curso-design",
+    titulo: "O Oásis agora atende Design",
+    icone: "estrela",
     destaque: true,
     resumo:
-      "O seletor de período agora abre em 2027.1. A UTFPR só publica o PDF de Turmas Abertas perto da matrícula, então até lá a lista de matérias e horários é a oferta real do último semestre de mesma paridade — 2026.1. Dá para montar a grade, ver choques e mandar tudo ao simulador.",
+      "O Bacharelado em Design entra com a matriz 976. Importe o histórico para ver sua situação, as matérias abertas e a previsão de formatura.",
     detalhes: [
-      "O site já abre em 2027.1; um aviso no topo diz de onde vieram as turmas e lembra que elas vão mudar.",
-      "2026.2 passou a semestre corrente, em laranja: a oferta dele é oficial, mas a matrícula já passou.",
-      "Os semestres anteriores ficaram em cinza, como consulta.",
+      "Optativas Gerais e de Projeto são contadas como duas exigências separadas.",
+      "Há turmas de 2026.1 e 2026.2.",
     ],
   },
   {
-    id: "aprovacao-presumida",
-    titulo: "As matérias que você está cursando contam no plano",
-    icone: "check",
+    id: "visual-novo",
+    titulo: "Visual novo, mais leve no celular e no laboratório",
+    icone: "arquivo",
     resumo:
-      "As disciplinas em curso aparecem com um marcador, no topo do Simulador de Formatura e em Minha Situação. Marcadas, o planejamento as trata como aprovadas: liberam pré-requisitos, somam carga horária e saem da projeção — que é como você realmente vai estar em 2027.1.",
+      "As telas ficaram mais limpas e o site abre mais rápido. No celular, a navegação passou para uma barra no rodapé.",
     detalhes: [
-      "Vêm todas marcadas; desmarque as que você acha que não vai passar, sem sair da projeção.",
-      "É uma suposição sua: o histórico guardado continua exatamente como o PDF o descreve.",
-      "A escolha viaja no savefile, junto das grades.",
+      "Ctrl+K abre a busca de telas e disciplinas. No Mac, Cmd+K.",
+      "Remover uma turma, limpar a grade ou excluir um cenário agora tem Desfazer.",
     ],
   },
   {
-    id: "avisos-flutuantes",
-    titulo: "Avisos e conflitos agora aparecem no canto",
+    id: "simulador-acoes",
+    titulo: "Mais controle sobre cada matéria no Simulador",
+    icone: "calendario",
+    resumo:
+      "Dá para excluir a matéria do plano, tirar só daquele semestre ou trocar por outra. As três ações têm Desfazer.",
+    detalhes: [
+      "A matéria que você pede entra mesmo com a categoria já completa, e o site avisa o excedente.",
+    ],
+  },
+  {
+    id: "materias-canceladas",
+    titulo: "Matéria cancelada não conta mais como em curso",
     icone: "aviso",
     resumo:
-      "Os alertas do Simulador de Formatura saíram do topo da página, onde empurravam a projeção para baixo. Agora chegam como pop-up no canto inferior direito, somem sozinhos e fecham no X. O registro completo continua na página, recolhido.",
+      "Se o histórico mostra o cancelamento, a matéria aparece desmarcada no quadro de matérias em curso, com o texto Matéria Cancelada.",
     detalhes: [
-      "O choque de horário ao adicionar turma deixou de ser janela bloqueante.",
-      "Passar o ponteiro sobre o aviso pausa a contagem para dar tempo de ler.",
+      "Confira o quadro em Minha Situação e desmarque o que você cancelou depois de gerar o PDF.",
     ],
   },
   {
-    id: "simulador-modelavel",
-    titulo: "Simulador modelável, com linha do tempo editável",
-    icone: "estrela",
+    id: "barra-de-progresso",
+    titulo: "Barra de progresso corrigida",
+    icone: "check",
     resumo:
-      "A projeção deixou de ser só leitura. Dá para escolher as trilhas-alvo, fixar as matérias que você quer cursar, definir o ritmo semestre a semestre, limitar a janela de aulas do dia e mover, tirar ou acrescentar disciplinas em cada semestre — arrastando, inclusive no celular.",
-    detalhes: [
-      "Quando um pedido não cabe na integralização, a plataforma explica por quê em vez de ignorá-lo.",
-      "Reprovação com média igual ou maior que 4,0 passa a liberar a disciplina seguinte, como na prática da UTFPR.",
-      "Matéria adiantada mais de dois períodos deixa de ser sugerida: a matrícula seria recusada.",
-      "A busca do Planejamento unificou filtros de turno, horário e grupo curricular.",
-    ],
+      "A barra passou a contar as optativas em andamento e a carga de extensão. O seu percentual pode mudar, e o histórico salvo continua o mesmo.",
   },
 ];

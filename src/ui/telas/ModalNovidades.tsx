@@ -60,8 +60,8 @@ export function ModalNovidades(props: {
             Novidades
           </h2>
           <p className="mt-2 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
-            O Oásis virou de semestre: já dá para planejar 2027.1, contar as matérias que você
-            está cursando e acompanhar os avisos sem perder a projeção de vista.
+            O site ganhou um visual novo e o curso de Design. Seu histórico e suas grades continuam
+            salvos neste navegador.
           </p>
         </div>
 

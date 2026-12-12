@@ -23,13 +23,20 @@ describe("conteúdo das novidades", () => {
     expect(new Set(ids).size).toBe(ids.length);
   });
 
-  it("anuncia a virada de semestre, a presunção e os avisos em pop-up", () => {
+  it("anuncia Design, o visual novo, o Simulador, as canceladas e o progresso", () => {
     const html = renderizar();
 
-    expect(html).toContain("2027.1");
-    expect(html).toContain("2026.1");
-    expect(html).toContain("aprovadas");
-    expect(html).toContain("canto inferior direito");
+    expect(html).toContain("Design");
+    expect(html).toContain("976");
+    expect(html).toContain("Desfazer");
+    expect(html).toContain("trocar");
+    expect(html).toContain("Matéria Cancelada");
+    expect(html).toContain("extensão");
+  });
+
+  it("não anuncia o que ficou de fora do lançamento", () => {
+    expect(renderizar()).not.toMatch(/inclus[ãa]o/i);
+    expect(renderizar()).not.toContain("virou de semestre");
   });
 
   it("renderiza um cartão por item, na ordem do arquivo de conteúdo", () => {

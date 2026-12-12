@@ -177,66 +177,38 @@ const ROADMAP: Marco[] = [
     titulo: "Redesign de sobriedade",
     descricao:
       "Visual mais limpo e mais leve em PC de laboratório e no celular, com barra de abas no rodapé, menu de comandos (Ctrl+K), Desfazer nas remoções e ofertas baixadas sob demanda. No Simulador, cada matéria ganha as ações mover, tirar, excluir e trocar.",
-    estado: "teste",
+    estado: "concluido",
   },
   {
     data: "10 dez 2026",
     titulo: "Bacharelado em Design (matriz 976)",
     descricao:
       "A matriz 976 entra com Optativas Gerais e de Projeto, extensão feita em atividades, ofertas de 2026.1 e 2026.2 e validação contra um histórico real. A barra de progresso passa a contar a extensão e os conjuntos em andamento em todos os cursos.",
-    estado: "teste",
+    estado: "concluido",
   },
   {
     data: "Etapa 1",
-    titulo: "Design e redesign no site oficial",
-    descricao:
-      "Conferir a matriz 976 com mais históricos de Design e levar o curso ao site oficial, junto do redesign.",
-    estado: "aberto",
-  },
-  {
-    data: "Etapa 2",
-    titulo: "Matérias de inclusão no Planejamento",
-    descricao:
-      "Um botão no Planejamento abre as turmas de todos os cursos do câmpus para a etapa de inclusão, com o aviso de que a vaga não é garantida e vai para quem pede primeiro. Cada turma diz de que curso vem e se conta como obrigatória, optativa, eletiva ou enriquecimento. Na grade, a matéria incluída aparece hachurada.",
-    estado: "aberto",
-  },
-  {
-    data: "Etapa 2",
-    titulo: "Turma da matrícula ou só da inclusão",
-    descricao:
-      "Separar, na relação de Turmas Abertas do próprio curso, as turmas que o aluno consegue pegar na matrícula das que só abrem para ele na inclusão. Destacar as turmas que já tiveram vaga sobrando em inclusões passadas.",
-    estado: "aberto",
-  },
-  {
-    data: "Etapa 2",
-    titulo: "Inclusão opcional na Sugestão de Grade e no Simulador",
-    descricao:
-      "Uma opção, desligada por padrão, para considerar matérias de inclusão na sugestão de grade e na previsão de formatura. Ao ligar, o site avisa que nenhuma vaga é garantida e que planejar a formatura com elas é arriscado.",
-    estado: "aberto",
-  },
-  {
-    data: "Etapa 2",
     titulo: "Grade e professores no Simulador",
     descricao:
       "Ver a grade prevista de cada semestre projetado e o professor de cada matéria. Quando houver outro professor, escolher com quem cursar e ver o plano se reorganizar sozinho.",
     estado: "aberto",
   },
   {
-    data: "Etapa 3",
+    data: "Etapa 2",
     titulo: "Todas as Turmas Abertas do Câmpus Curitiba",
     descricao:
-      "Reunir a cada semestre as relações de Turmas Abertas de todos os cursos de Curitiba, que são a base da inclusão e dos próximos cursos.",
+      "Reunir a cada semestre as relações de Turmas Abertas de todos os cursos de Curitiba, que são a base dos próximos cursos.",
     estado: "aberto",
   },
   {
-    data: "Etapa 3",
+    data: "Etapa 2",
     titulo: "Novos cursos do Câmpus Curitiba",
     descricao:
       "Adicionar as matrizes dos demais cursos de Curitiba conforme a procura e a existência de um histórico real para conferir cada uma. Entram também as matrizes antigas ainda em uso, como a 708 de Controle e Automação e a 540 de Design.",
     estado: "aberto",
   },
   {
-    data: "Etapa 4",
+    data: "Etapa 3",
     titulo: "Outros câmpus da UTFPR",
     descricao:
       "Levar o Oásis aos demais câmpus. Primeiro um câmpus piloto, com a oferta de todos os cursos e uma matriz completa, depois os outros, conforme o acesso às fontes de cada um.",
