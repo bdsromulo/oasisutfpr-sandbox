@@ -142,6 +142,11 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
 
 ### Em Revisão
 
+- **TASK-86 — Matéria cancelada no semestre em curso:**
+  - **Registrado em 12/12/2026.** O Portal mantém a matéria cancelada em "Disciplinas Matriculadas", com a situação "Cancelado" no lugar de "Cursando". O Oásis ignorava a situação, presumia a aprovação e tirava a matéria da grade do semestre seguinte. O formato foi confirmado em um histórico real, que fica fora do repositório.
+  - **Entregue.** A regra fica em `src/domain/motor/matriculas.ts` e vale para a aprovação presumida, a elegibilidade, o Catálogo e o progresso da grade. Como é aplicada na hora de usar o dado, vale para históricos já importados. O quadro Matérias em curso mostra a cancelada em vermelho, desmarcada, com o texto "Matéria Cancelada", e pede para desmarcar o que foi cancelado depois da emissão do PDF. A leitura das cursadas passou a aceitar "Cancelada". Testes em `tests/materia-cancelada.test.ts`.
+  - **Pendência.** Promover à produção.
+
 - **TASK-85 — Roadmap da página Sobre atualizado:**
   - **Registrado em 11/12/2026.** O roadmap parava em 5 de agosto, com a matriz 708 como único item futuro.
   - **Entregue.** Entram os marcos de agosto a dezembro (avaliações da comunidade, Simulador modelável, planejamento de 2027.1, redesign e Design 976) e um terceiro estado, "Em teste no beta", para o que já está no sandbox e ainda não foi ao site oficial. O futuro segue a ordem do dono, em etapas numeradas. Etapa 1 é Design e redesign no site oficial. Etapa 2 é a inclusão (turmas do câmpus, turma da matrícula ou só da inclusão, opção na Sugestão e no Simulador) e a grade com professores no Simulador. Etapa 3 são as Turmas Abertas de todo o Câmpus Curitiba e os novos cursos, incluindo as matrizes 708 e 540. Etapa 4 são os outros câmpus. Três ideias do backlog fecham a lista (TASK-64, TASK-65 e TASK-54).

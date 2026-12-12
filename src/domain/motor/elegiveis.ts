@@ -4,6 +4,7 @@ import type { DisciplinaMatriz, DisciplinaOfertada, Matriz, OfertaSemestre, Perf
 import { ADIANTAMENTO_MAXIMO_PERIODOS, foraDaJanelaDePeriodo, rotuloDoConjunto } from "../cursos";
 import { criarMapaIdentidade, type MapaIdentidade } from "./identidade";
 import { liberadoPorDesempenho } from "./prerequisitos";
+import { matriculasAtivas } from "./matriculas";
 
 export interface Elegivel {
   disciplina: DisciplinaMatriz;
@@ -117,7 +118,7 @@ export function listarElegiveis(
 ): Elegivel[] {
   const mapa = criarMapaIdentidade(matriz);
   const ofertadas = new Map(oferta.disciplinas.map((d) => [d.codigo, d]));
-  const matriculadas = new Set(perfil?.matriculadas.map((m) => m.codigo) ?? []);
+  const matriculadas = new Set(matriculasAtivas(perfil).map((m) => m.codigo));
   const out: Elegivel[] = [];
   const codigosAdicionados = new Set<string>();
 

@@ -71,7 +71,7 @@ function acharSituacao(linhas: string[]): Situacao | null {
   const txt = linhas.filter((l) => !/enade/i.test(l)).join(" ");
   if (/Reprovado/i.test(txt)) return "reprovado";
   if (/Consigna|Crédito Consignado/i.test(txt)) return "consignado";
-  if (/Cancelado/i.test(txt)) return "cancelado";
+  if (/Cancelad[oa]/i.test(txt)) return "cancelado";
   if (/Dispensa/i.test(txt)) return "dispensado";
   if (/Aprovado/i.test(txt)) return "aprovado";
   if (/Matriculado|Cursando/i.test(txt)) return "cursando";

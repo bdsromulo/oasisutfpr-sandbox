@@ -14,11 +14,12 @@
 import type { DisciplinaCursada, Matriz, PerfilAluno, ResumoConjunto } from "../tipos";
 import { chextCreditavel, contaNoBlocoOptativo, descricaoDoCurso } from "../cursos";
 import { disciplinaCanonicaDaOferta } from "./identidade";
+import { matriculasAtivas } from "./matriculas";
 
 /** Matérias em curso que ainda podem ser presumidas: as já aprovadas não contam. */
 export function matriculadasPresumiveis(perfil: PerfilAluno | null): PerfilAluno["matriculadas"] {
   if (!perfil) return [];
-  return perfil.matriculadas.filter((m) => !perfil.aprovadas.has(m.codigo));
+  return matriculasAtivas(perfil).filter((m) => !perfil.aprovadas.has(m.codigo));
 }
 
 /**
@@ -37,7 +38,7 @@ export function perfilComPresuncao(
   // Código já aprovado no PDF não entra: `parser.ts` promove a matriculada com
   // situação "Aprovado" para `aprovadas`, e presumir de novo somaria a carga
   // horária dela duas vezes.
-  const alvos = perfil.matriculadas.filter(
+  const alvos = matriculasAtivas(perfil).filter(
     (m) => presumidas.includes(m.codigo) && !perfil.aprovadas.has(m.codigo),
   );
   if (alvos.length === 0) return perfil;

@@ -1,5 +1,6 @@
 import type { DisciplinaMatriz, Matriz, PerfilAluno } from "../tipos";
 import { criarMapaIdentidade, disciplinaCanonicaDaOferta, normNome } from "./identidade";
+import { matriculasAtivas } from "./matriculas";
 import type { ItemGrade } from "./grade";
 import {
   cargaAprovadaBlocoOptativo,
@@ -97,7 +98,7 @@ export function calcularProgressoMateria(
 
   const emCursoNoHistorico = Boolean(
     !jaConcluidaNoHistorico &&
-      perfil?.matriculadas?.some(
+      matriculasAtivas(perfil).some(
         (m) =>
           m.codigo === codigoDisciplina ||
           m.codigo === codigoCanonico ||

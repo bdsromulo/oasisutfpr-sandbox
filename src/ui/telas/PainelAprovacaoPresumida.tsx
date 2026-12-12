@@ -1,5 +1,6 @@
 import type { Matriz, PerfilAluno } from "../../domain/tipos";
 import { matriculadasPresumiveis } from "../../domain/motor/presuncao";
+import { matriculasCanceladas } from "../../domain/motor/matriculas";
 import { disciplinaCanonicaDaOferta } from "../../domain/motor/identidade";
 import {
   formatarSemestre,
@@ -17,12 +18,17 @@ import { IconCheck, IconWarning } from "../icons";
  * a escolha é por matéria, porque quem já sabe que vai reprovar numa delas
  * precisa ver a projeção honesta — e é justamente essa pessoa que mais precisa
  * do simulador.
+ *
+ * A matéria que o Portal marca como cancelada aparece na lista, em vermelho e
+ * sem poder ser marcada: sumir com ela deixaria a pessoa sem saber se o Oásis
+ * leu o cancelamento.
  */
 
 function ListaDeMaterias(props: {
   perfil: PerfilAluno;
   matriz: Matriz;
   candidatas: PerfilAluno["matriculadas"];
+  canceladas: PerfilAluno["matriculadas"];
   presumidas: string[];
   onAlternar: (codigo: string) => void;
 }) {
@@ -71,6 +77,43 @@ function ListaDeMaterias(props: {
           </li>
         );
       })}
+      {props.canceladas.map((m) => {
+        const dm = disciplinaCanonicaDaOferta(props.matriz, m.codigo, m.nome);
+        const horas = dm?.horas?.total ?? null;
+        return (
+          <li key={`${m.codigo}-${m.turma}`}>
+            <div className="flex min-h-11 items-center gap-3 rounded-xl border border-red-300 bg-red-50/70 p-2.5 text-xs dark:border-red-800/70 dark:bg-red-950/40">
+              <input
+                type="checkbox"
+                checked={false}
+                disabled
+                readOnly
+                aria-label={`${dm?.nome ?? m.nome}: matéria cancelada`}
+                className="h-4 w-4 shrink-0"
+              />
+              <span className="font-mono text-[11px] font-bold text-zinc-500 dark:text-zinc-400">
+                {m.codigo}
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block truncate font-semibold text-zinc-500 line-through">
+                  {dm?.nome ?? m.nome}
+                </span>
+                <span className="block font-semibold text-red-700 dark:text-red-400">
+                  Matéria Cancelada
+                </span>
+              </span>
+              {horas !== null && (
+                <span className="shrink-0 font-mono text-[11px] text-zinc-400 dark:text-zinc-500">
+                  {horas}h
+                </span>
+              )}
+              <span className="shrink-0 font-mono text-[11px] text-zinc-400 dark:text-zinc-500">
+                {m.turma}
+              </span>
+            </div>
+          </li>
+        );
+      })}
     </ul>
   );
 }
@@ -84,12 +127,14 @@ export function PainelAprovacaoPresumida(props: {
   compacto?: boolean;
 }) {
   const candidatas = matriculadasPresumiveis(props.perfil);
-  if (candidatas.length === 0) return null;
+  const canceladas = matriculasCanceladas(props.perfil);
+  if (candidatas.length === 0 && canceladas.length === 0) return null;
 
   // O semestre vem do cabeçalho da tabela do PDF. Quando ele não é o corrente,
   // o histórico foi emitido em outro período e presumir sobre ele seria contar
   // como futuro algo que já tem nota lançada em algum lugar.
-  const semestreDoPdf = candidatas.find((m) => m.semestre)?.semestre ?? null;
+  const semestreDoPdf =
+    [...candidatas, ...canceladas].find((m) => m.semestre)?.semestre ?? null;
   const desatualizado = semestreDoPdf !== null && semestreDoPdf !== SEMESTRE_CORRENTE;
   const marcadas = candidatas.filter((m) => props.presumidas.includes(m.codigo));
 
@@ -101,9 +146,12 @@ export function PainelAprovacaoPresumida(props: {
     );
   }
 
-  const resumo = `${marcadas.length} de ${candidatas.length} ${
-    candidatas.length === 1 ? "matéria conta" : "matérias contam"
-  } como aprovadas`;
+  const resumo =
+    candidatas.length === 0
+      ? "Nenhuma matéria conta como aprovada"
+      : `${marcadas.length} de ${candidatas.length} ${
+          candidatas.length === 1 ? "matéria conta" : "matérias contam"
+        } como aprovadas`;
 
   const aviso = desatualizado && (
     <div className="flex items-start gap-2.5 rounded-xl border border-zinc-200 bg-white p-3 text-xs font-medium text-zinc-700 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300">
@@ -144,13 +192,14 @@ export function PainelAprovacaoPresumida(props: {
           <p className="text-xs leading-relaxed text-emerald-900/80 dark:text-emerald-200/80">
             Você está cursando estas matérias agora. Marcadas, a projeção assume que você passa
             nelas e parte de {formatarSemestre(SEMESTRE_PLANEJAMENTO)} já com elas cumpridas.
-            Desmarque as que você acha que não vai passar.
+            Desmarque as que você cancelou e ainda aparecem marcadas, ou acha que não vai passar.
           </p>
           {aviso}
           <ListaDeMaterias
             perfil={props.perfil}
             matriz={props.matriz}
             candidatas={candidatas}
+            canceladas={canceladas}
             presumidas={props.presumidas}
             onAlternar={alternar}
           />
@@ -171,12 +220,14 @@ export function PainelAprovacaoPresumida(props: {
           <p className="mt-1 text-xs leading-relaxed text-zinc-600 dark:text-zinc-400">
             Elas ainda não têm nota. Marcadas, entram no planejamento como aprovadas. Liberam
             pré-requisitos, somam carga horária e saem da projeção de formatura. Desmarque as que
-            você acha que não vai passar.
+            você cancelou e ainda aparecem marcadas, ou acha que não vai passar.
           </p>
         </div>
-        <Badge tom={marcadas.length > 0 ? "ok" : "neutro"}>
-          {marcadas.length}/{candidatas.length}
-        </Badge>
+        {candidatas.length > 0 && (
+          <Badge tom={marcadas.length > 0 ? "ok" : "neutro"}>
+            {marcadas.length}/{candidatas.length}
+          </Badge>
+        )}
       </div>
 
       {desatualizado && <div className="mt-3">{aviso}</div>}
@@ -186,6 +237,7 @@ export function PainelAprovacaoPresumida(props: {
           perfil={props.perfil}
           matriz={props.matriz}
           candidatas={candidatas}
+          canceladas={canceladas}
           presumidas={props.presumidas}
           onAlternar={alternar}
         />

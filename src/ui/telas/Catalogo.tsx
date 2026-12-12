@@ -11,6 +11,7 @@ import { criarConsulta } from "../../domain/reviews/acervo";
 import { criarMapaIdentidade } from "../../domain/motor/identidade";
 import { reviewsHabilitadasPara } from "../../domain/reviews/config";
 import type { AcervoReviews } from "../../domain/reviews/tipos";
+import { matriculasAtivas } from "../../domain/motor/matriculas";
 import acervoReviews from "../../../data/reviews.json";
 import {
   contaNoBlocoOptativo,
@@ -212,7 +213,7 @@ export function TelaCatalogo(props: {
   // Mesma fonte que `progressoGrade` e `listarElegiveis` consultam para saber
   // o que está em curso: a lista de matriculadas do próprio histórico.
   const codigosEmCurso = useMemo(
-    () => new Set(perfil?.matriculadas.map((m) => m.codigo) ?? []),
+    () => new Set(matriculasAtivas(perfil).map((m) => m.codigo)),
     [perfil],
   );
 
