@@ -152,7 +152,36 @@ arquivos.
   frequência em 26 e situação em 24. É o erro mais perigoso, porque a disciplina
   aparece com nota ou situação trocada sem nenhum aviso.
 
-### 5.4 Microsoft contra `tesseract.js`
+### 5.4 Teste com um PDF real do Microsoft Print to PDF
+
+Em 15/12/2026 o dono gerou pelo Microsoft Print to PDF um histórico da matriz 981 e
+passou o arquivo para teste. Ele não entrou no repositório. Como o BUG-01, o PDF não
+tem camada de texto. As 5 páginas A3 trazem só os dois logotipos como imagem, e o
+resto é desenho vetorial (de 2.196 a 5.810 desenhos por página).
+
+O OCR leu nome, matriz, período e coeficiente, e o nome lido bate com o do histórico
+`981-4` do acervo. É o mesmo documento, então a versão textual do `981-4` serviu de
+gabarito (opção `--gabarito` da bancada).
+
+| Resolução | Disciplinas achadas | Exatas | Tempo (render + OCR) |
+|---|---|---|---|
+| 300 DPI | 33 de 44 | 29 (65,9%) | 33 s |
+| 400 DPI | 28 de 44 | 23 (52,3%) | 41 s |
+| 450 DPI | 22 de 44 | 19 (43,2%) | 46 s |
+
+O resultado a 300 DPI é idêntico ao que a bancada tinha previsto para o `981-4`
+renderizando a versão textual (29 de 44). Isso valida o método da seção 4. O PDF
+rasterizado a partir da camada de texto se comporta como o PDF real do Microsoft
+Print to PDF.
+
+Os erros desse arquivo se concentram na coluna "Situação/Professores". A célula tem
+duas ou três linhas (situação, docente, observação) a só 4pt uma da outra. O motor
+junta as linhas numa palavra só ("Aprovado" com 12,7pt de altura, ocupando duas
+linhas), e a situação cai no bloco da disciplina vizinha. Foram 4 situações trocadas,
+como aprovado lido como consignado, e 11 disciplinas perdidas. Aumentar a resolução
+não resolveu, como mostra a tabela.
+
+### 5.5 Microsoft contra `tesseract.js`
 
 O OCR do Windows é quase três vezes mais rápido (2,4 s por página contra 6,5 s) e lê
 bem o cabeçalho. Na tabela, porém, ele perde a maior parte das linhas. A causa não foi
@@ -211,11 +240,14 @@ rodar dois ou mais workers em paralelo, ao custo de uns 100 MB de memória cada.
 
 ## 9. Como subir a precisão antes de ligar
 
-1. **Conferência pelo próprio histórico.** O Portal imprime o cálculo do coeficiente
-   na forma "CR = soma de NF x CH / ( 10 x soma de CH )", com os dois totais. Recalcular as duas
-   somas a partir das disciplinas lidas diz se o OCR leu tudo certo. Quando bater, o
-   perfil pode ser aceito com confiança. Quando não bater, o Oásis sabe que errou e
-   pode pedir revisão. O mesmo vale para as tabelas-resumo de optativas e eletivas.
+1. **Conferência pelo próprio histórico.** A ideia era recalcular a soma de nota
+   vezes carga horária que o Portal imprime no cálculo do coeficiente. Testada em
+   15/12/2026, não serve como está. Só 2 dos 20 históricos imprimem essa linha, e nem
+   na camada de texto a soma recalculada fecha com a regra da observação do histórico.
+   Ficam como candidatas as tabelas-resumo (Quadro Resumo, Resumo Optativas e
+   Eletivas), que o parser já lê e que sobrevivem bem ao OCR. Comparar o total de
+   horas por conjunto com a soma das disciplinas lidas pode apontar linha perdida.
+   Precisa ser medido antes de ser adotado.
 2. **OCR por célula.** O preparo já localiza a grade antes de apagá-la. Com ela dá
    para recortar cada célula e ler número com lista de caracteres permitidos
    (`tessedit_char_whitelist`). Isso ataca direto os 110 campos errados.
@@ -233,10 +265,13 @@ na nuvem pelo `tesseract.js` local. No espécime do BUG-01, que hoje é recusado
 leu o cabeçalho inteiro e 35 disciplinas.
 
 Ainda não está pronto para o aluno. Seis em cada dez disciplinas saem exatas, e uma
-em cada cinco sai com algum campo errado sem aviso. Antes de ligar, a conferência pelo
-coeficiente do item 9.1 é obrigatória. Ela transforma o erro silencioso em erro
+em cada cinco sai com algum campo errado sem aviso. O teste com um PDF real do
+Microsoft Print to PDF confirmou a medição (29 de 44 exatas, o mesmo número previsto).
+Antes de ligar, falta uma conferência que transforme o erro silencioso em erro
 detectado, o mesmo princípio de "erro alto vale mais que erro silencioso" que rege os
-parsers. A sugestão é tratar o OCR como caminho de exceção, com aviso e revisão do
+parsers. A soma do coeficiente não serve para isso (item 9.1), e as tabelas-resumo
+são a próxima candidata. Também falta separar as linhas da célula de situação, que é
+onde o PDF real mais errou. A sugestão é tratar o OCR como caminho de exceção, com aviso e revisão do
 aluno, mantendo o PDF textual como caminho principal.
 
 ## 11. Dados pessoais

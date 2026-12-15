@@ -19,6 +19,7 @@
  *   OASIS_MATERIAL="J:/Meu Drive/Oásis UTFPR" npx tsx scripts/bancada-ocr.ts \
  *     [--dpi 200] [--modelo best_int|padrao] [--so 978-2,981-2] [--paginas 2] \
  *     [--motor tesseract|windows] [--despejo <pasta fora do repo>]
+ *   npx tsx scripts/bancada-ocr.ts --arquivo <PDF avulso> --despejo <pasta fora do repo>
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
@@ -44,7 +45,7 @@ function arg(nome: string, padrao?: string): string | undefined {
 }
 
 const RAIZ = process.env.OASIS_MATERIAL;
-if (!RAIZ) throw new Error("Defina OASIS_MATERIAL com a raiz do acervo.");
+if (!RAIZ && !process.argv.includes("--arquivo")) throw new Error("Defina OASIS_MATERIAL ou passe --arquivo.");
 const DPI = Number(arg("dpi", "200"));
 const MODELO = arg("modelo", "best_int") === "padrao" ? "4.0.0" : "4.0.0_best_int";
 const SO = arg("so")?.split(",");
@@ -212,7 +213,11 @@ const CODIGOS = codigosConhecidos();
 
 async function main() {
   console.log(`${CODIGOS.size} códigos de disciplina conhecidos em data/`);
-  const casos = acervo().filter((c) => !SO || SO.includes(c.apelido));
+  // `--arquivo` lê um PDF avulso, fora do acervo, sob o apelido "avulso"
+  const avulso = arg("arquivo");
+  const casos = avulso
+    ? [{ apelido: "avulso", caminho: avulso }]
+    : acervo().filter((c) => !SO || SO.includes(c.apelido));
   let worker: Worker | null = null;
   if (MOTOR === "tesseract") {
     const t0 = performance.now();
@@ -234,8 +239,15 @@ async function main() {
     const bytes = readFileSync(caso.caminho);
     const t0 = performance.now();
     const linhasTexto = await extrairLinhas(new Uint8Array(bytes).buffer);
-    const ref = parseHistorico(linhasTexto.map((l) => l.texto));
+    let ref = parseHistorico(linhasTexto.map((l) => l.texto));
     const tTexto = performance.now() - t0;
+    // `--gabarito` dá a versão textual do mesmo histórico quando o PDF lido não
+    // tem camada de texto (ex.: o mesmo documento salvo pelo Microsoft Print to PDF)
+    const gabarito = arg("gabarito");
+    if (gabarito) {
+      const linhasGab = await extrairLinhas(new Uint8Array(readFileSync(gabarito)).buffer);
+      ref = parseHistorico(linhasGab.map((l) => l.texto));
+    }
 
     // Cache das palavras reconhecidas: o OCR é a parte cara, e o reparo e o
     // agrupamento mudam muito mais vezes que ele durante a pesquisa.
@@ -277,6 +289,7 @@ async function main() {
       mkdirSync(DESPEJO, { recursive: true });
       writeFileSync(join(DESPEJO, `${caso.apelido}-texto.txt`), linhasTexto.map((l) => `[${l.pagina}] ${l.texto}`).join("\n"));
       writeFileSync(join(DESPEJO, `${caso.apelido}-ocr.txt`), linhasOcr.map((l) => `[${l.pagina}] ${l.texto}`).join("\n"));
+      writeFileSync(join(DESPEJO, `${caso.apelido}-perfil.json`), JSON.stringify(ocr.cursadas, null, 1));
     }
 
     const parcial = paginas.length < total ? ` (${paginas.length} de ${total} págs)` : "";
