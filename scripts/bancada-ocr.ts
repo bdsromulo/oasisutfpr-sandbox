@@ -20,6 +20,7 @@
  *     [--dpi 200] [--modelo best_int|padrao] [--so 978-2,981-2] [--paginas 2] \
  *     [--motor tesseract|windows] [--despejo <pasta fora do repo>]
  *   npx tsx scripts/bancada-ocr.ts --arquivo <PDF avulso> --despejo <pasta fora do repo>
+ *     [--gabarito <versão textual do mesmo histórico>] [--sem-coluna: sem a segunda leitura]
  */
 import { existsSync, mkdirSync, readFileSync, readdirSync, statSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
@@ -32,7 +33,16 @@ import { createCanvas } from "@napi-rs/canvas";
 import * as pdfjs from "pdfjs-dist/legacy/build/pdf.mjs";
 import { createWorker, OEM, PSM } from "tesseract.js";
 import { extrairLinhas, type LinhaPdf } from "../src/domain/historico/extrair-linhas";
-import { linhasDePaginasOcr, precisaDeOcr, type PaginaOcr, type PalavraOcr } from "../src/domain/historico/ocr";
+import {
+  linhasDePaginasOcr,
+  precisaDeOcr,
+  mesclarReleitura,
+  regioesParaReler,
+  substituirRegiao,
+  type PaginaOcr,
+  type PalavraOcr,
+  type Retangulo,
+} from "../src/domain/historico/ocr";
 import { prepararImagemParaOcr } from "../src/domain/historico/ocr-imagem";
 import { parseHistorico } from "../src/domain/historico/parser";
 import type { DisciplinaCursada, PerfilAluno } from "../src/domain/tipos";
@@ -53,6 +63,8 @@ const MAX_PAGINAS = Number(arg("paginas", "99"));
 const MOTOR = arg("motor", "tesseract");
 const DESPEJO = arg("despejo");
 const PREPARO = !process.argv.includes("--sem-preparo");
+// Segunda passada: relê a coluna "Situação/Professores" recortada (ver `regioesParaReler`)
+const SEGUNDA_PASSADA = MOTOR === "tesseract" && !process.argv.includes("--sem-coluna");
 
 /** Mesma regra da triagem: pastas `Material Referência ... <matriz>`, arquivos com "hist". */
 function acervo(): { apelido: string; caminho: string }[] {
@@ -77,6 +89,8 @@ interface PaginaRenderizada {
   pagina: number;
   alturaPt: number;
   png: Buffer;
+  largura: number;
+  altura: number;
 }
 
 async function renderizar(dados: Uint8Array): Promise<{ paginas: PaginaRenderizada[]; total: number }> {
@@ -97,7 +111,7 @@ async function renderizar(dados: Uint8Array): Promise<{ paginas: PaginaRenderiza
       prepararImagemParaOcr(img.data, canvas.width, canvas.height, { dpi: DPI });
       ctx.putImageData(img, 0, 0);
     }
-    paginas.push({ pagina: p, alturaPt: page.getViewport({ scale: 1 }).height, png: canvas.toBuffer("image/png") });
+    paginas.push({ pagina: p, alturaPt: page.getViewport({ scale: 1 }).height, png: canvas.toBuffer("image/png"), largura: canvas.width, altura: canvas.height });
   }
   const total = doc.numPages;
   await doc.destroy();
@@ -106,8 +120,8 @@ async function renderizar(dados: Uint8Array): Promise<{ paginas: PaginaRenderiza
 
 type Worker = Awaited<ReturnType<typeof createWorker>>;
 
-async function ocrTesseract(worker: Worker, r: PaginaRenderizada): Promise<PaginaOcr> {
-  const { data } = await worker.recognize(r.png, {}, { blocks: true, text: false });
+async function palavrasTesseract(worker: Worker, png: Buffer, rectangle?: Retangulo): Promise<PalavraOcr[]> {
+  const { data } = await worker.recognize(png, rectangle ? { rectangle } : {}, { blocks: true, text: false });
   const palavras: PalavraOcr[] = [];
   for (const bloco of data.blocks ?? []) {
     for (const par of bloco.paragraphs) {
@@ -128,7 +142,32 @@ async function ocrTesseract(worker: Worker, r: PaginaRenderizada): Promise<Pagin
       }
     }
   }
-  return { pagina: r.pagina, alturaPt: r.alturaPt, escala: DPI / 72, palavras };
+  return palavras;
+}
+
+/**
+ * Página inteira e, com a segunda passada ligada, uma releitura de cada região
+ * que `regioesParaReler` aponta (a coluna "Situação/Professores").
+ */
+async function ocrTesseract(worker: Worker, r: PaginaRenderizada): Promise<{ pagina: PaginaOcr; regioes: number }> {
+  let pagina: PaginaOcr = {
+    pagina: r.pagina,
+    alturaPt: r.alturaPt,
+    escala: DPI / 72,
+    palavras: await palavrasTesseract(worker, r.png),
+  };
+  if (!SEGUNDA_PASSADA) return { pagina, regioes: 0 };
+  const regioes = regioesParaReler(pagina, r.largura, r.altura);
+  for (const { retangulo, modo, lista, minimo } of regioes) {
+    if (lista) await worker.setParameters({ tessedit_char_whitelist: lista });
+    let novas = await palavrasTesseract(worker, r.png, retangulo);
+    if (lista) {
+      await worker.setParameters({ tessedit_char_whitelist: "" });
+      if (minimo !== undefined && novas.length < 0.8 * minimo) novas = await palavrasTesseract(worker, r.png, retangulo);
+    }
+    pagina = modo === "mesclar" ? mesclarReleitura(pagina, retangulo, novas) : substituirRegiao(pagina, retangulo, novas);
+  }
+  return { pagina, regioes: regioes.length };
 }
 
 /** OCR nativo do Windows (Windows.Media.Ocr), via PowerShell. Só para comparação. */
@@ -252,15 +291,17 @@ async function main() {
     // Cache das palavras reconhecidas: o OCR é a parte cara, e o reparo e o
     // agrupamento mudam muito mais vezes que ele durante a pesquisa.
     const sufixo =
-      (MOTOR === "windows" ? "windows" : `${MODELO}-psm${arg("psm", "6")}`) + (PREPARO ? "-preparo" : "");
+      (MOTOR === "windows" ? "windows" : `${MODELO}-psm${arg("psm", "6")}`) + (PREPARO ? "-preparo" : "") + (SEGUNDA_PASSADA ? "-coluna" : "");
     const arqCache = DESPEJO ? join(DESPEJO, `${caso.apelido}-${DPI}dpi-${sufixo}.json`) : null;
     let ocrPaginas: PaginaOcr[] = [];
     let total: number;
     let tRender = 0;
     let tOcr = 0;
+    let relidas: number[] = [];
     if (arqCache && existsSync(arqCache)) {
       const c = JSON.parse(readFileSync(arqCache, "utf8"));
       ({ paginas: ocrPaginas, total, tRender, tOcr } = c);
+      relidas = c.relidas ?? [];
     } else {
       const t1 = performance.now();
       const r = await renderizar(new Uint8Array(bytes));
@@ -270,12 +311,17 @@ async function main() {
       const pastaTmp = join(DESPEJO ?? process.env.TEMP ?? ".", `tmp-${caso.apelido}`);
       if (MOTOR === "windows") mkdirSync(pastaTmp, { recursive: true });
       for (const pg of r.paginas) {
-        ocrPaginas.push(MOTOR === "windows" ? ocrWindows(pg, pastaTmp) : await ocrTesseract(worker!, pg));
+        if (MOTOR === "windows") ocrPaginas.push(ocrWindows(pg, pastaTmp));
+        else {
+          const { pagina, regioes } = await ocrTesseract(worker!, pg);
+          ocrPaginas.push(pagina);
+          relidas.push(regioes);
+        }
       }
       tOcr = performance.now() - t2;
       if (arqCache) {
         mkdirSync(DESPEJO!, { recursive: true });
-        writeFileSync(arqCache, JSON.stringify({ paginas: ocrPaginas, total, tRender, tOcr }));
+        writeFileSync(arqCache, JSON.stringify({ paginas: ocrPaginas, total, tRender, tOcr, relidas }));
       }
     }
     const paginas = ocrPaginas;
@@ -296,7 +342,8 @@ async function main() {
     const detector = precisaDeOcr(linhasTexto, total) ? "OCR" : "texto";
     console.log(
       `${caso.apelido}: ${total} págs, detector=${detector}, texto ${(tTexto / 1000).toFixed(2)}s, ` +
-        `render ${(tRender / 1000).toFixed(1)}s, OCR ${(tOcr / 1000).toFixed(1)}s${parcial}`,
+        `render ${(tRender / 1000).toFixed(1)}s, OCR ${(tOcr / 1000).toFixed(1)}s${parcial}` +
+        (SEGUNDA_PASSADA ? `, regiões relidas por página [${relidas.join(" ")}]` : ""),
     );
     console.log(
       `   cabeçalho: matriz ${ref.matriz}→${ocr.matriz}, período ${ref.periodo}→${ocr.periodo}, ` +

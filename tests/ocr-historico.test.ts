@@ -2,8 +2,11 @@ import { describe, expect, it } from "vitest";
 import {
   corretorDeCodigos,
   linhasDePaginasOcr,
+  mesclarReleitura,
   precisaDeOcr,
+  regioesParaReler,
   repararLinhaOcr,
+  substituirRegiao,
   trechosDaPaginaOcr,
   type PaginaOcr,
   type PalavraOcr,
@@ -80,6 +83,15 @@ describe("reparo de linha lida por OCR", () => {
     );
   });
 
+  it("troca por zero o 'jo' e o '(o' que a borda da célula gruda no zero", () => {
+    expect(repararLinhaOcr("4 ICSA30 Projeto E Análise De Algoritmos R 3 45 jo 4,3 75,0 1 2025")).toBe(
+      "4 ICSA30 Projeto E Análise De Algoritmos R 3 45 0 4,3 75,0 1 2025",
+    );
+    expect(repararLinhaOcr("4 ICSB56 Banco De Dados R 4 60 (o 9,2 93,3 1 2026")).toBe(
+      "4 ICSB56 Banco De Dados R 4 60 0 9,2 93,3 1 2026",
+    );
+  });
+
   it("propaga o zero na linha do ENADE, que tem quatro seguidos", () => {
     expect(repararLinhaOcr("1 ENADE Enade Ingressante o o o o 2 2023")).toBe(
       "1 ENADE Enade Ingressante 0 0 0 0 2 2023",
@@ -148,5 +160,101 @@ describe("detector de camada de texto ausente", () => {
       texto: `1 ICSD20 Introdução À Lógica Para Computação S73 R 3 45 0 10,0 100,0 1 2024 ${i}`,
     }));
     expect(precisaDeOcr(linhas, 2)).toBe(false);
+  });
+});
+
+describe("segunda leitura da tabela de cursadas", () => {
+  // Tabela sintética: cabeçalho em 700pt, três disciplinas e um título de seção.
+  const linhasDaTabela = [680, 670, 660];
+  const cabecalho = [
+    palavra("Cód.", 40, 700),
+    palavra("Disciplina", 80, 700),
+    palavra("Turma", 200, 700),
+    palavra("(R)", 230, 700),
+    palavra("CHS", 260, 700),
+    palavra("CHT", 290, 700),
+    palavra("Média", 330, 700),
+    palavra("Ano", 400, 700),
+    palavra("Situação/Professores", 430, 700),
+  ];
+  const corpo = linhasDaTabela.flatMap((y, i) => [
+    palavra(`ICSX${i}0`, 40, y),
+    palavra("Algoritmos", 80, y),
+    palavra("S73", 200, y),
+    palavra("R", 230, y),
+    palavra("4", 260, y),
+    palavra("60", 290, y),
+    palavra("8,5", 330, y),
+    palavra("2024", 400, y),
+    palavra("Aprovado", 430, y),
+  ]);
+  const titulo = palavra("Disciplinas", 40, 600);
+  const larguraPx = 600 * ESCALA;
+  const alturaPx = 800 * ESCALA;
+
+  it("aponta a coluna de situação, a de código e cada coluna numérica", () => {
+    const regioes = regioesParaReler(pagina([...cabecalho, ...corpo, titulo]), larguraPx, alturaPx);
+    const situacao = regioes.filter((r) => r.modo === "substituir");
+    const codigo = regioes.filter((r) => r.lista?.includes("A"));
+    const numeros = regioes.filter((r) => r.lista === "0123456789,");
+    expect(situacao).toHaveLength(1);
+    expect(situacao[0].retangulo.left).toBeLessThan(430 * ESCALA);
+    expect(situacao[0].retangulo.left + situacao[0].retangulo.width).toBe(larguraPx);
+    expect(codigo).toHaveLength(1);
+    expect(codigo[0].retangulo.left + codigo[0].retangulo.width).toBeLessThan(80 * ESCALA);
+    // CHS, CHT, Média e Ano. A turma e a coluna "R" ficam fora.
+    expect(numeros).toHaveLength(4);
+    for (const x of [260, 290, 330, 400]) {
+      expect(numeros.some((r) => r.retangulo.left < x * ESCALA && x * ESCALA < r.retangulo.left + r.retangulo.width)).toBe(true);
+    }
+    expect(numeros.some((r) => r.retangulo.left < 230 * ESCALA)).toBe(false);
+    expect(numeros.every((r) => r.minimo === 3)).toBe(true);
+    // a região termina antes do título da seção seguinte
+    for (const r of regioes) expect(r.retangulo.top + r.retangulo.height).toBeLessThan((800 - 606) * ESCALA);
+  });
+
+  it("deixa de fora a tabela de eletivas, cujo cabeçalho só diz Situação", () => {
+    const eletivas = cabecalho.map((p) => (p.texto === "Situação/Professores" ? { ...p, texto: "Situação" } : p));
+    expect(regioesParaReler(pagina([...eletivas, ...corpo]), larguraPx, alturaPx)).toEqual([]);
+  });
+
+  it("na mescla, troca só a palavra coberta e mantém a antiga sem par", () => {
+    const antigas = [palavra("4", 260, 680), palavra("jo", 290, 680), palavra("o", 290, 670)];
+    const regiao = { left: 250 * ESCALA, top: 0, width: 100 * ESCALA, height: alturaPx };
+    const nova = palavra("0", 290, 680);
+    const r = mesclarReleitura(pagina(antigas), regiao, [nova]);
+    expect(r.palavras.map((p) => p.texto).sort()).toEqual(["0", "4", "o"]);
+  });
+
+  it("na mescla, palavra nova de confiança baixa não apaga a antiga", () => {
+    const antiga = palavra("GEE7A1", 40, 680);
+    const regiao = { left: 30 * ESCALA, top: 0, width: 40 * ESCALA, height: alturaPx };
+    const r = mesclarReleitura(pagina([antiga]), regiao, [{ ...antiga, texto: "GEE7A1F", confianca: 10 }]);
+    expect(r.palavras.map((p) => p.texto)).toEqual(["GEE7A1"]);
+  });
+
+  it("na mescla, o pedaço lido na borda não apaga a palavra inteira", () => {
+    const antiga = palavra("ICSD20", 38, 680); // começa antes da borda
+    const regiao = { left: 40 * ESCALA, top: 0, width: 40 * ESCALA, height: alturaPx };
+    const pedaco = { ...palavra("CSD20", 40, 680) };
+    const r = mesclarReleitura(pagina([antiga]), regiao, [pedaco]);
+    expect(r.palavras.map((p) => p.texto)).toEqual(["ICSD20"]);
+  });
+
+  it("ajusta a borda da região para não cortar palavra da primeira leitura", () => {
+    // código mais largo que o cabeçalho e começando antes dele
+    const corpoLargo = corpo.map((p) => (/^ICSX/.test(p.texto) ? { ...p, x0: 34 * ESCALA } : p));
+    const regioes = regioesParaReler(pagina([...cabecalho, ...corpoLargo, titulo]), larguraPx, alturaPx);
+    const codigo = regioes.find((r) => r.lista?.includes("A"))!;
+    expect(codigo.retangulo.left).toBeLessThan(34 * ESCALA);
+    // e a borda direita não entra no nome da disciplina
+    expect(codigo.retangulo.left + codigo.retangulo.width).toBeLessThanOrEqual(80 * ESCALA);
+  });
+
+  it("na substituição, troca tudo o que havia dentro da região", () => {
+    const fundidas = [palavra("Aprovadoarco", 430, 680), palavra("ICSX10", 40, 680)];
+    const regiao = { left: 420 * ESCALA, top: 0, width: 180 * ESCALA, height: alturaPx };
+    const r = substituirRegiao(pagina(fundidas), regiao, [palavra("Aprovado", 430, 682), palavra("Fulano", 430, 678)]);
+    expect(r.palavras.map((p) => p.texto).sort()).toEqual(["Aprovado", "Fulano", "ICSX10"]);
   });
 });
