@@ -16,7 +16,9 @@ Estrutura da página (uma disciplina por bloco):
 
 Limitações herdadas do GNH, além das já listadas em parse_gnh.py:
   - não há vagas, reserva nem prioridade de curso: o HTML não exibe esses campos;
-  - o marcador de aula presencial vem de um ícone (title="Possui aulas presenciais").
+  - a modalidade não vem em texto, e sim em dois ícones antes do nome da turma
+    (title="Possui aulas remotas" e "Possui aulas presenciais"). Os dois juntos
+    indicam turma híbrida.
 
 Uso: python tools/parse_gnh_html.py <pagina.html> <semestre ex: 2025-2> [saida.json]
 Depois de gerar, confira com tools/validate_turmas.py.
@@ -96,6 +98,14 @@ def limpar_tags(trecho: str) -> str:
     return re.sub(r"\s+", " ", texto).strip()
 
 
+def enquadramento_pelos_icones(trecho: str) -> str:
+    """Modalidade da turma a partir dos ícones que antecedem o <label> dela."""
+    remota = "Possui aulas remotas" in trecho
+    if remota and "Possui aulas presenciais" in trecho:
+        return "Híbrida"
+    return "EaD" if remota else "Presencial"
+
+
 def parse_horario(token: str) -> dict | None:
     m = RE_HORARIO.match(token.strip())
     if not m:
@@ -141,7 +151,10 @@ def parse(caminho: str, semestre: str) -> dict:
         bloco = pagina[marca.end() : fim]
 
         turmas = []
+        fim_anterior = 0
         for label in RE_LABEL.finditer(bloco):
+            icones = bloco[fim_anterior : label.start()]
+            fim_anterior = label.end()
             # Trabalha sobre o texto já sem marcação. Tentar recortar o <span> dos
             # horários no HTML cru não funciona: quando a sala é de outra sede ele
             # traz um <span class="eco"> aninhado, e o fechamento não-guloso casa
@@ -166,7 +179,7 @@ def parse(caminho: str, semestre: str) -> dict:
             turmas.append(
                 {
                     "codigo": cod_turma,
-                    "enquadramento": "Presencial",
+                    "enquadramento": enquadramento_pelos_icones(icones),
                     # o HTML do GNH não expõe estes campos
                     "vagas_total": None,
                     "vagas_calouros": None,

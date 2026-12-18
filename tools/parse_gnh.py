@@ -6,7 +6,9 @@ Este leitor existe para (a) semestres dos quais só resta o backup do GNH (ex.: 
 e (b) contingência caso o PDF mude de layout no meio do caminho.
 
 Limitações conhecidas do GNH em relação ao PDF oficial:
-  - não distingue aulas presenciais x assíncronas (só "creditos"/aulas por semana);
+  - a modalidade vem por turma em "enquadramento" (Presencial, EaD ou o texto da
+    turma híbrida); a divisão de aulas em "creditos_assincronos" quase sempre
+    chega vazia;
   - não traz horas extensionistas da disciplina;
   - snapshot do início do semestre (pode divergir do estado final).
 
@@ -27,10 +29,11 @@ SEDES = {"": "Centro", "*": "Ecoville", "**": "Neoville"}
 RE_HOR = re.compile(r"^([2-7])([MTN])(\d)$")
 
 def load(src):
+    # os arquivos do GNH começam com BOM, daí o utf-8-sig
     if src.startswith("http"):
         with urllib.request.urlopen(src) as r:
-            return json.loads(r.read().decode("utf-8"))
-    return json.load(open(src, encoding="utf-8"))
+            return json.loads(r.read().decode("utf-8-sig"))
+    return json.load(open(src, encoding="utf-8-sig"))
 
 def conv_horario(h):
     m = RE_HOR.match(h.get("horario", ""))
@@ -67,8 +70,9 @@ def convert(g):
         disciplinas.append({
             "codigo": d["codigo"],
             "nome": d["nome"],
-            "aulas_semanais_presenciais": d.get("creditos"),  # GNH não separa presencial/assíncrona
-            "aulas_semanais_assincronas": None,
+            "aulas_semanais_presenciais": d.get("creditos"),
+            # só vem preenchido quando o GNH publica a parte assíncrona
+            "aulas_semanais_assincronas": d.get("creditos_assincronos"),
             "horas_semestrais_extensionistas": None,
             "turmas": turmas,
         })
