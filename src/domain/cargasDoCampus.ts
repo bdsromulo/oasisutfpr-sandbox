@@ -6,6 +6,7 @@
 //
 // Cada índice tem cerca de 21 KB comprimido e vira um chunk próprio. Ele só é
 // baixado quando o histórico tem matéria de fora da matriz.
+import { CAMPUS_PADRAO } from "./catalogo";
 import type { Matriz, PerfilAluno } from "./tipos";
 import { disciplinaCanonicaDaOferta } from "./motor/identidade";
 import { matriculasAtivas } from "./motor/matriculas";
@@ -17,15 +18,21 @@ interface IndiceDoCampus {
   disciplinas: { codigo: string; carga_horaria: number | null }[];
 }
 
-// O glob acha sozinho o semestre novo que entrar em `data/ofertas/curitiba/`.
+// O glob acha sozinho o câmpus e o semestre novo que entrar em `data/ofertas/`.
 const CARREGADORES = new Map(
   Object.entries(
-    import.meta.glob<IndiceDoCampus>("../../data/ofertas/curitiba/*/indice.json", { import: "default" }),
-  ).map(([caminho, carregar]) => [caminho.split("/").at(-2)!, carregar]),
+    import.meta.glob<IndiceDoCampus>("../../data/ofertas/*/*/indice.json", { import: "default" }),
+  ).map(([caminho, carregar]) => [caminho.split("/").slice(-3, -1).join("/"), carregar]),
 );
 
-/** Semestres com índice publicado, do mais novo para o mais antigo. */
-export const SEMESTRES_DO_CAMPUS = [...CARREGADORES.keys()].sort().reverse();
+/** Semestres com índice publicado no câmpus, do mais novo para o mais antigo. */
+export function semestresDoCampus(campus: string): string[] {
+  return [...CARREGADORES.keys()]
+    .filter((chave) => chave.startsWith(`${campus}/`))
+    .map((chave) => chave.split("/")[1])
+    .sort()
+    .reverse();
+}
 
 /** Códigos em curso que a matriz não conhece, nem por equivalência nem por nome. */
 export function codigosForaDaMatriz(perfil: PerfilAluno | null, matriz: Matriz): string[] {
@@ -43,12 +50,13 @@ export function codigosForaDaMatriz(perfil: PerfilAluno | null, matriz: Matriz):
 export async function carregarCargasDoCampus(
   codigos: string[],
   semestre?: string | null,
+  campus: string = CAMPUS_PADRAO,
 ): Promise<CargasDoCampus> {
   const cargas = new Map<string, number | null>(codigos.map((c) => [c, null]));
-  const ordem = [...SEMESTRES_DO_CAMPUS].sort((a, b) => Number(b === semestre) - Number(a === semestre));
+  const ordem = semestresDoCampus(campus).sort((a, b) => Number(b === semestre) - Number(a === semestre));
   for (const s of ordem) {
     if (![...cargas.values()].includes(null)) break;
-    const indice = await CARREGADORES.get(s)!();
+    const indice = await CARREGADORES.get(`${campus}/${s}`)!();
     for (const d of indice.disciplinas) {
       if (cargas.get(d.codigo) === null) cargas.set(d.codigo, d.carga_horaria);
     }

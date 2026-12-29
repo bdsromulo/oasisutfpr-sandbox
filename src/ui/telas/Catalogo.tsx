@@ -1,7 +1,7 @@
 import { useState, useMemo } from "react";
 import type { DisciplinaMatriz, Matriz, OfertaSemestre, PerfilAluno } from "../../domain/tipos";
 import { POOL_ELETIVAS } from "../../domain/eletivas";
-import { montarPainel } from "../../domain/motor/situacao";
+import { montarPainel, progressoGlobalDoCurso } from "../../domain/motor/situacao";
 import { Badge, Barra, Card, MenuOrdenacao } from "../componentes";
 import { SeloAguardandoRegistro } from "./PainelRegistrosPendentes";
 import { IconCheck, IconSearch } from "../icons";
@@ -163,23 +163,9 @@ export function TelaCatalogo(props: {
       return { titulo: "Extensão Universitária", cumprido: painel.extensao.cumprido, exigido: painel.extensao.exigido };
     }
     if (categoria === "todas") {
-      const exigido = matriz.cargas.ch_total_ppc || 3200;
-      // mesma regra do Painel: o Quadro Resumo é a fonte, porque já aplica os tetos
-      // por categoria (a soma das cursadas pode ultrapassar o oficial nas eletivas)
-      const resumo = props.perfil?.resumoGeral;
-      let soma = 0;
-      if (resumo) {
-        soma = resumo.obrigatorias.aprovada + resumo.optativas.aprovada + resumo.eletivas.aprovada;
-      } else {
-        for (const c of props.perfil?.cursadas ?? []) {
-          if (c.situacao === "aprovado" || c.situacao === "consignado" || c.situacao === "dispensado") soma += c.cht || 0;
-        }
-      }
-      return {
-        titulo: "Progresso Geral do Curso",
-        cumprido: Math.min(soma, exigido),
-        exigido,
-      };
+      // a mesma conta do Painel geral e do Simulador, para as três telas darem o mesmo número
+      const global = progressoGlobalDoCurso(props.perfil ?? null, matriz);
+      return { titulo: "Progresso Geral do Curso", cumprido: global.cumprido, exigido: global.total };
     }
     return null;
   }, [categoria, painel, props.perfil, matriz, curso]);

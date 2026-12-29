@@ -20,6 +20,17 @@ import type { DisciplinaCursada, PerfilAluno, ResumoConjunto, Situacao } from ".
 // aprovada por suficiência desaparecer do sistema sem aviso.
 export const RE_NUCLEO =
   /(?:^|\s)(\d{1,3})\s+(\d{1,3})\s+(\d{1,3})(?:\s+(\d{1,3}))?\s+([\d,.]+|\*)\s+([\d,.]+|\*)\s+([12])\s*(20\d{2})/;
+// O TCC sem horário sai aprovado só por nota, com a frequência vazia:
+// "7 LQM37G NQ7A S 4 60 0 9,0 2 2026 Aprovado Por Nota". Os grupos seguem os do
+// RE_NUCLEO, com a frequência vazia no lugar dela. A média precisa da vírgula, para
+// CHEXT e créditos não passarem por nota.
+const RE_NUCLEO_SEM_FREQUENCIA =
+  /(?:^|\s)(\d{1,3})\s+(\d{1,3})\s+(\d{1,3})(?:\s+(\d{1,3}))?\s+(\d{1,2}[,.]\d{1,2})()\s+([12])\s*(20\d{2})\s+Aprovado Por Nota(?!\s*\/)/i;
+
+function casarNucleo(texto: string): RegExpMatchArray | null {
+  return texto.match(RE_NUCLEO) ?? texto.match(RE_NUCLEO_SEM_FREQUENCIA);
+}
+
 /**
  * CHT da linha-núcleo. Com quatro números antes da média há duas leituras possíveis. Ou a
  * última é a coluna de créditos, ou a primeira é o fim do nome ("Estruturas De Dados 1 3 45 0").
@@ -35,7 +46,7 @@ function cargaDoNucleo(m: RegExpMatchArray): number {
 // caracteres alfanuméricos de sufixo. O limite anterior de 4 letras rejeitava 44
 // códigos reais — a família ICSHX*/ICSIX*/ICSXG* da 981 e toda a ELT** da Eng.
 // Eletrônica — e exigir sufixo derrubava as ELXB1/ELTA1 de 5 caracteres. Como
-// `acharCodigo` só chega aqui via `ehCodigo`, que já limita a 5–7 caracteres,
+// `acharCodigo` só chega aqui via `ehCodigo`, que já limita a 5–8 caracteres,
 // exige ao menos um dígito e descarta turmas, afrouxar aqui não abre a porta para
 // tokens de texto corrido. É a mesma forma que RE_CODIGO_ELETIVA já usava.
 const RE_CODIGO = /^[A-Z]{2,5}[0-9][A-Z0-9]{0,3}$/;
@@ -59,7 +70,7 @@ const RE_CODIGO_ELETIVA = /\b([A-Z]{2,5}[0-9][A-Z0-9]{0,3})\s*-(?:\s|$)/;
 function ehCodigo(tok: string): boolean {
   return (
     tok.length >= 5 &&
-    tok.length <= 7 &&
+    tok.length <= 8 &&
     /^[A-Z][A-Z0-9]+$/.test(tok) &&
     /\d/.test(tok) &&
     !RE_TURMA.test(tok) &&
@@ -167,7 +178,7 @@ function acharProfessores(
 }
 
 function num(s: string): number | null {
-  if (s === "*" || s === undefined) return null;
+  if (!s || s === "*") return null;
   // com vírgula, o ponto é separador de milhar ("1.234,5"); sem ela, só é milhar
   // se agrupar de três em três ("2.005" = 2005), senão é decimal mesmo ("10.0",
   // como sai a nota nas linhas de Exame de Suficiência)
@@ -359,19 +370,19 @@ export function parseHistorico(linhasIn: string[]): PerfilAluno {
       case "faltantes": {
         // Engenharia de Computação chega ao 10º período. O padrão antigo de um
         // único dígito descartava silenciosamente as faltantes desse período.
-        const m = l.match(/^(\d{1,2})\s+([A-Z0-9]{4,7})\s+(.+)$/);
+        const m = l.match(/^(\d{1,2})\s+([A-Z0-9]{4,8})\s+(.+)$/);
         if (m && ehCodigo(m[2])) {
           perfil.obrigatoriasFaltantes.push({ periodo: parseInt(m[1]), codigo: m[2], nome: m[3].trim() });
         }
         break;
       }
       case "dependencias": {
-        const m = l.match(/^([A-Z0-9]{4,7})\s+(.+)$/);
+        const m = l.match(/^([A-Z0-9]{4,8})\s+(.+)$/);
         if (m && ehCodigo(m[1])) perfil.dependencias.push({ codigo: m[1], nome: m[2].trim() });
         break;
       }
       case "matriculadas": {
-        const m = l.match(/^([A-Z0-9]{4,7})\s+(.+?)\s+([A-Z]\d{2})\s*(.*)$/);
+        const m = l.match(/^([A-Z0-9]{4,8})\s+(.+?)\s+([A-Z]\d{2})\s*(.*)$/);
         if (m && ehCodigo(m[1])) {
           perfil.matriculadas.push({
             codigo: m[1],
@@ -416,7 +427,7 @@ export function parseHistorico(linhasIn: string[]): PerfilAluno {
   // ---------- cursadas: segmentação por linha-núcleo ----------
   const nucleos: number[] = [];
   cursadasLinhas.forEach((cl, i) => {
-    if (RE_NUCLEO.test(cl.texto)) nucleos.push(i);
+    if (casarNucleo(cl.texto)) nucleos.push(i);
   });
   nucleos.forEach((idx, k) => {
     const ini = k === 0 ? 0 : nucleos[k - 1] + 1;
@@ -424,7 +435,7 @@ export function parseHistorico(linhasIn: string[]): PerfilAluno {
     const antes = cursadasLinhas.slice(ini, idx).map((c) => c.texto);
     const depois = cursadasLinhas.slice(idx + 1, fim).map((c) => c.texto);
     const linhaNucleo = cursadasLinhas[idx].texto;
-    const m = linhaNucleo.match(RE_NUCLEO)!;
+    const m = casarNucleo(linhaNucleo)!;
 
     const codigo = acharCodigo([linhaNucleo, ...antes, ...depois]);
     const situacao =

@@ -1,10 +1,11 @@
 # Oásis UTFPR
 
-Plataforma para estudantes da UTFPR Câmpus Curitiba acompanharem sua situação
+Plataforma para estudantes da UTFPR acompanharem sua situação
 curricular, o que podem cursar e a grade do semestre. Hoje cobre **Sistemas de
 Informação (matrizes 981 e 806)**, **Engenharia de Computação (844 e 962)**,
 **Engenharia Eletrônica (968)**, **Engenharia de Controle e Automação (978)**,
-**Engenharia Mecatrônica (823 e 973)**, **Design (976)** e **Tecnologia em Design Gráfico (970)**,
+**Engenharia Mecatrônica (823 e 973)**, **Design (976)**, **Tecnologia em Design Gráfico (970)**,
+**Engenharia Mecânica (985)** e, em Campo Mourão, **Engenharia Química (89)** e **Licenciatura em Química (76)**,
 preservando as exigências próprias de cada matriz.
 
 Princípios:
@@ -76,6 +77,9 @@ Camada de dados (M1) pronta:
 | `data/design/matriz-976.json` | Matriz de Design, com Optativas Gerais e de Projeto e extensão feita em atividades | Consulta Curso e Matriz Curricular (Portal do Aluno) |
 | `data/design/turmas/*.json` | Ofertas de Design de 2026.1 e 2026.2 | Turmas Abertas e Grade na Hora |
 | `data/design-grafico/matriz-970.json` | Matriz de Design Gráfico. As ofertas vêm de `data/ofertas/curitiba/*/217.json` | Consulta Curso e Matriz Curricular (Portal do Aluno) |
+| `data/eng-mecanica/matriz-985.json` | Matriz de Engenharia Mecânica. As ofertas vêm de `data/ofertas/curitiba/*/253.json` | Consulta Curso e Matriz Curricular (Portal do Aluno) |
+| `data/campo-mourao-eng-quimica/matriz-89.json` | Matriz de Engenharia Química de Campo Mourão. As ofertas vêm de `data/ofertas/campo-mourao/*/54.json` | Consulta Curso e Matriz Curricular (Portal do Aluno) |
+| `data/campo-mourao-lic-quimica/matriz-76.json` | Matriz de 2018 da Licenciatura em Química de Campo Mourão. As ofertas vêm de `data/ofertas/campo-mourao/*/34.json` | Consulta Curso e Matriz Curricular (Portal do Aluno) |
 | `data/reviews.json` | Avaliações de disciplinas e professores da comunidade, únicas e globais entre cursos | Google Forms → ingestão diária (`scripts/ingerir-reviews.ts`) |
 
 ## Pipeline de dados (1× por semestre)
@@ -99,6 +103,10 @@ python tools/validate_matriz_978.py
 python tools/validate_matriz_976.py
 # Validador específico da matriz 970 (Design Gráfico)
 python tools/validate_matriz_970.py
+# Validadores das matrizes 985 (Mecânica), 89 e 76 (Campo Mourão)
+python tools/validate_matriz_985.py
+python tools/validate_matriz_89.py
+python tools/validate_matriz_76.py
 ```
 
 Leitor secundário (contingência): `tools/parse_gnh.py` converte o backup do

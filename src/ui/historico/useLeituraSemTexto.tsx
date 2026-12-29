@@ -62,7 +62,7 @@ export function useLeituraSemTexto(validar: (textos: string[]) => Promise<Perfil
       const leitura = await lerSemTexto(atual.dados.slice(0), { aoProgredir, sinal: controle.signal });
       const perfil = await validar(leitura.linhas);
       const conhecidos = await codigosConhecidos();
-      const matriz = dadosDoCursoPorMatriz(perfil.matriz)?.matriz.disciplinas ?? [];
+      const matriz = dadosDoCursoPorMatriz(perfil.matriz, perfil.curso)?.matriz.disciplinas ?? [];
       const ajustes = ajustarCodigos(perfil, matriz, conhecidos);
       const conferencia: Conferencia = conferirLeitura(perfil, conhecidos, leitura, ajustes);
       descartarQuadroIncompleto(perfil);

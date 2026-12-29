@@ -61,6 +61,12 @@ function mapaDa(matriz: Matriz): MapaIdentidade {
   return mapa;
 }
 
+/**
+ * Teto da lista de códigos no Apps Script (`listaDeTextos` em `nucleo.js`). O Projeto Integrador 3
+ * da matriz 89 exige 58 matérias, e o reporte dele seria recusado inteiro.
+ */
+const MAXIMO_DE_CODIGOS = 50;
+
 export function resumoDaMateria(
   curso: DadosCurso,
   codigo: string,
@@ -76,8 +82,8 @@ export function resumoDaMateria(
       categoria: rotuloDoConjunto(curso.matriz, daMatriz.conjunto),
       periodo: daMatriz.periodo,
       cargaHoraria: daMatriz.horas.total,
-      prerequisitos: [...daMatriz.prerequisitos],
-      equivalentes: daMatriz.equivalentes.map((e) => e.codigo),
+      prerequisitos: daMatriz.prerequisitos.slice(0, MAXIMO_DE_CODIGOS),
+      equivalentes: daMatriz.equivalentes.map((e) => e.codigo).slice(0, MAXIMO_DE_CODIGOS),
     };
   }
   const daOferta =

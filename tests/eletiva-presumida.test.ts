@@ -3,7 +3,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
 import matriz981 from "../data/matriz-981.json";
 import matriz844 from "../data/eng-comp/matriz-844.json";
-import { carregarCargasDoCampus, codigosForaDaMatriz, SEMESTRES_DO_CAMPUS } from "../src/domain/cargasDoCampus";
+import { carregarCargasDoCampus, codigosForaDaMatriz, semestresDoCampus } from "../src/domain/cargasDoCampus";
 import { perfilComPresuncao } from "../src/domain/motor/presuncao";
 import { montarPainel, progressoGlobalDoCurso } from "../src/domain/motor/situacao";
 import { simularFormatura } from "../src/domain/motor/simuladorFormatura";
@@ -84,7 +84,7 @@ describe("carga das matérias de fora da matriz", () => {
   });
 
   it("conhece os semestres publicados, do mais novo para o mais antigo", () => {
-    expect(SEMESTRES_DO_CAMPUS.slice(-4)).toEqual(["2026-2", "2026-1", "2025-2", "2025-1"]);
+    expect(semestresDoCampus("curitiba").slice(-4)).toEqual(["2026-2", "2026-1", "2025-2", "2025-1"]);
   });
 });
 

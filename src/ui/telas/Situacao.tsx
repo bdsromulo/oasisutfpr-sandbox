@@ -34,7 +34,8 @@ import { criarMapaIdentidade } from "../../domain/motor/identidade";
 import { SeloAguardandoRegistro } from "./PainelRegistrosPendentes";
 
 export function renderizarTextoComCodigos(texto: string, matriz: Matriz) {
-  const partes = texto.split(/([A-Z]{2,5}\d{1,4}[A-Z]?)/g);
+  // Mesma forma de código do leitor de histórico. Cobre MAT7C2, FIS7F1 e LICOM7AB.
+  const partes = texto.split(/([A-Z]{2,5}\d[A-Z0-9]{0,4})/g);
   return partes.map((parte, idx) => {
     const d = matriz.disciplinas.find((dm) => dm.codigo === parte);
     if (d) {
@@ -550,7 +551,9 @@ export function TelaSituacao(props: {
                 )}
               </span>
             ) : (
-              estagios.map((e) => `${e.rotulo} (${e.ch}h)`).join(" e ") + ", obrigatórios para concluir o curso"
+              `${new Intl.ListFormat("pt-BR").format(estagios.map((e) => `${e.rotulo} (${e.ch}h)`))}, ${
+                estagios.length === 1 ? "obrigatório" : "obrigatórios"
+              } para concluir o curso`
             )
           }
           valor={

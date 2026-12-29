@@ -181,8 +181,10 @@ export function ModalSugestaoGrade({
 
   if (!aberto) return null;
 
+  // Centro, Ecoville e Neoville são sedes de Curitiba. Nos outros câmpus a oferta vem sem sede.
+  const temSedes = oferta.disciplinas.some((d) => d.turmas.some((t) => t.horarios.some((h) => h.sede)));
   const bloqueiaConfirmacaoTurno = naoManha && naoTarde && naoNoite;
-  const bloqueiaConfirmacaoSede = !sedeCentro && !sedeEcoville && !sedeNeoville;
+  const bloqueiaConfirmacaoSede = temSedes && !sedeCentro && !sedeEcoville && !sedeNeoville;
 
   // Duas formas de a janela inviabilizar a busca: invertida, ou sobrando apenas
   // slots de turnos que o aluno recusou. Nos dois casos vale avisar antes de
@@ -526,7 +528,7 @@ export function ModalSugestaoGrade({
           </div>
 
           {/* Filtro de Sedes */}
-          <div className="space-y-2">
+          {temSedes && <div className="space-y-2">
             <label className="block font-display text-xs font-medium text-zinc-500 dark:text-zinc-400">
               Sedes Permitidas
             </label>
@@ -580,7 +582,7 @@ export function ModalSugestaoGrade({
             <p className="text-[11px] text-zinc-400 dark:text-zinc-500">
               Dica: turmas no Centro vêm habilitadas por padrão. Marque Ecoville ou Neoville caso aceite se deslocar para essas sedes.
             </p>
-          </div>
+          </div>}
 
           {/* Toggle de Definições Avançadas */}
           <div className="border-t border-zinc-100 pt-4 dark:border-zinc-800">

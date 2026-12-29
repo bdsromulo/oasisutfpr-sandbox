@@ -169,6 +169,17 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
 
 ### Em Revisão
 
+- **TASK-114 — Três cursos enviados por alunos, matrizes 985, 89 e 76:**
+  - **Pedido do dono (29/12/2026).** Analisar os quatro cursos que chegaram pelo formulário do site, incluir os que vieram completos e pedir de novo o que faltou.
+  - **Feito.** Engenharia Mecânica de Curitiba (985), Engenharia Química de Campo Mourão (89) e Licenciatura em Química de Campo Mourão (76). São os primeiros cursos de fora de Curitiba com matriz. Cada um tem matriz, validador, turmas da coleta do câmpus e entrada pelo histórico.
+  - **Matriz 76.** É a antiga, de 2018. Só abre pelo histórico, e o catálogo de Campo Mourão continua com a visão por turmas nesse curso.
+  - **Matriz com número repetido.** Câmpus diferentes podem usar o mesmo número, então `dadosDoCursoPorMatriz` confere também o código do curso impresso no histórico.
+  - **Reporte de pré-requisito.** A lista de códigos do contexto para em 50, que é o limite do Apps Script. A EQM9004 tem 58 pré-requisitos e o reporte dela era recusado.
+  - **Falta.** Engenharia de Controle e Automação de Cornélio Procópio (88). O PDF veio em A4 e cortou a coluna de equivalentes. Só entra com a matriz em A3.
+  - **Avaliações.** Ligadas nos três cursos por decisão do dono em 29/12/2026.
+  - **Fontes oficiais (pedido do dono, 29/12/2026).** Todo curso novo passa pelo `docs/PROTOCOLO-CURSO-NOVO.md`. `tools/fontes_curso.py` lista as fontes, e o resultado dos quatro cursos está em `docs/FONTES-CURSOS.md`. Nenhum dado das três matrizes precisou mudar.
+  - **Testado.** Validadores com 0 erros, suíte, build e telas no Chrome com perfis fictícios, no computador e no celular, nos temas claro e escuro.
+
 - **TASK-113 — Tela para o histórico de curso não mapeado:**
   - **Pedido do dono (29/12/2026).** Quem sobe o histórico de um curso sem matriz não pode bater num erro e largar o site. A tela explica, convida a mapear o curso para si e para os colegas e traz o formulário logo abaixo. Quem não quiser enviar monta só a grade.
   - **Feito.** `src/ui/telas/TelaCursoNaoMapeado.tsx` abre no lugar do erro, com o curso identificado em `src/domain/historico/cursoNaoMapeado.ts` e o histórico já na conferência do formulário da TASK-106. Vale na página inicial, nas Configurações e no PDF sem texto. Matriz antiga de curso mapeado leva à grade e ao e-mail.
@@ -1097,6 +1108,25 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - Publicado em `main` (merge de `fix/mobile-gating-pre-checkin`).
 
 ### Em Revisão
+- **BUG-21 — Matéria aprovada por nota sem frequência sumia do histórico:**
+  - **Sintoma (29/12/2026).** O TCC 2 aprovado por nota não aparecia nas cursadas quando o Portal deixava a frequência em branco.
+  - **Causa.** O leitor exigia a frequência em toda linha de matéria.
+  - **Correção.** `src/domain/historico/parser.ts` aceita a linha sem frequência nesse caso, para todos os cursos. O teste está em `tests/historico-sintetico.test.ts`.
+
+- **BUG-24 — Progresso geral diferente entre o Catálogo e o painel:**
+  - **Sintoma (29/12/2026).** Com histórico real da 985, o Catálogo mostrava 855 de 4200h e o painel 1095 de 4200h.
+  - **Causa.** O Catálogo tinha uma conta própria, que deixava de fora a optativa ainda não validada e a extensão somada à parte.
+  - **Correção.** O Catálogo usa `progressoGlobalDoCurso`, a mesma função do painel e do Simulador. Vale para todos os cursos.
+
+- **BUG-23 — Código de matéria sem destaque no painel e nos pré-requisitos:**
+  - **Sintoma (29/12/2026).** Códigos como MAT7C2 e LICOM7AB apareciam como texto comum ao lado de outros destacados.
+  - **Correção.** `renderizarTextoComCodigos` usa a mesma forma de código do leitor de histórico. Vale para todos os cursos. No mesmo ajuste, a linha de estágio passou a usar o singular quando há um só e vírgulas quando há vários.
+
+- **BUG-22 — A matriz 968 estava sem a optativa LICOM7AB:**
+  - **Sintoma (29/12/2026).** "Comunicação, Sociedade e Eventos" (105h de extensão, Ciências Sociais e Aplicadas) consta no PDF oficial e faltava no site.
+  - **Causa.** O leitor de matrizes e o de histórico só aceitavam código de até sete caracteres.
+  - **Correção.** Os dois aceitam oito. No de matrizes, o código de oito precisa ter um dígito. As outras matrizes lidas do PDF não mudaram com o leitor novo.
+
 - **BUG-06 — Quem já integralizou o curso não recebe data de formatura, recebe um traço:**
   - **Medido (2026-08-16)** com histórico real da matriz 844, 10º período, 68 disciplinas cursadas. O Quadro Resumo do Portal confirma que **nada falta**: obrigatórias 3460/3460 `faltante: 0`, optativas 270/270, eletivas 90/90.
   - **O que o motor devolve:** `semestreFormatura: null`, `semestres: []`, `horasRestantes: 0`, e **todos os requisitos com `atendido: true`**. Ou seja, o motor sabe que está tudo cumprido — ele só não tem um semestre projetado para chamar de formatura, porque não há nada a projetar.

@@ -31,6 +31,8 @@ Anomalias da fonte já auditadas no texto cru do PDF — não são erro de leitu
       `data/eng-eletronica/conjuntos-968-complemento.json`, com procedência.
   A3. `1186 Optativas` e `1185 Eletivas` são subáreas de `1180`, e não trilhas de
       aprofundamento: somam para as 300h do bloco sem nunca valer como trilha.
+  A4. `LICOM7AB` tem oito caracteres, o único código assim na coluna de códigos das
+      matrizes já lidas. O parser aceitava até sete e a linha sumia sem aviso.
 
 Uso: python tools/validate_matriz_968.py [matriz.json] [turmas.json]
 """
@@ -154,6 +156,9 @@ fatos = [
      "Estágio Curricular Obrigatório é obrigatório"),
     ("ELTF01", lambda d: str(d["conjunto"]) == "1227",
      "Introdução e Fundamentos de Internet pertence a 1227 Fundamentos"),
+    ("LICOM7AB", lambda d: str(d["conjunto"]) == "1213" and d["periodo"] == 2
+     and d["horas"]["total"] == 105 and d["horas"]["chext"] == 105,
+     "Comunicação, Sociedade e Eventos: 105h, todas de extensão, em 1213"),
     ("ELF66", lambda d: str(d["conjunto"]) == "1205",
      "Sistemas Operacionais está em Opções De Idioma: Sistemas Operacionais"),
 ]

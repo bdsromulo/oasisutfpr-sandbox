@@ -217,6 +217,16 @@ npx tsx tools/palavras_sem_texto.ts "Matriz Curricular Design Gráfico 970.pdf" 
 python tools/parse_matriz.py "Matriz Curricular Design Gráfico 970.pdf" data/design-grafico/matriz-970.json data/design-grafico/complemento-970.json --palavras=palavras-970.json
 python tools/validate_matriz_970.py
 
+# Reimportar e validar Mecânica 985 e os dois cursos de Campo Mourão (89 e 76). Cada
+# PDF tem largura própria e perfil de coluna próprio no parser. Curso de fora de
+# Curitiba declara `codigoPortal` e entra em GRUPOS_DE_OUTRO_CAMPUS (dadosCurso.ts)
+python tools/parse_matriz.py "Matriz Curricular Eng. Mecânica 985.pdf" data/eng-mecanica/matriz-985.json
+python tools/validate_matriz_985.py
+python tools/parse_matriz.py "Matriz Curricular Eng. Química 89.pdf" data/campo-mourao-eng-quimica/matriz-89.json
+python tools/validate_matriz_89.py
+python tools/parse_matriz.py "Matriz Curricular Lic. Química 76.pdf" data/campo-mourao-lic-quimica/matriz-76.json
+python tools/validate_matriz_76.py
+
 # Ingestão diária das avaliações da comunidade (Estrategia.md §6) — roda via Action
 # no repositório de produção; local só para depurar, nunca para publicar direto
 # As avaliações antigas do Forms vêm de data/reviews-forms.json, e só as novas vêm da planilha
@@ -390,6 +400,7 @@ ocorre em `1146..1149 → 1140`: as subáreas oferecem as disciplinas, mas a car
 - Garantir que `git status` esteja limpo e que `npm test` e `npm run build` tenham sido executados localmente com sucesso antes de concluir uma tarefa.
 - Feature nova nasce no sandbox e só chega à produção depois de validada lá (§7).
 - Toda mudança de interface segue `docs/GUIA-INTERFACE.md` (sobriedade visual, acessibilidade, desempenho e texto). O checklist de PR está no §13 dele.
+- Curso ou matriz novos seguem `docs/PROTOCOLO-CURSO-NOVO.md`, obrigatório para qualquer agente. Ele pede busca do PPC e das outras fontes oficiais, validação da matriz contra elas e registro de coordenação e departamentos em `docs/FONTES-CURSOS.md`.
 - Épico com várias sessões em paralelo segue o protocolo do plano dele. O ativo hoje é a TASK-69, com protocolo no §6 de `docs/superpowers/plans/2026-12-10-roadmap-expansao.md` (reserva por branch, zona de arquivos por tarefa, pontos quentes e marcos que só o dono aprova).
 
 ---

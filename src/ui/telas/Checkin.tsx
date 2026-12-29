@@ -98,6 +98,22 @@ export const MATRIZES_DO_CURSO: Record<string, OpcaoMatriz[]> = {
       disponivel: true,
     },
   ],
+  "eng-mecanica": [
+    {
+      numero: "985",
+      rotulo: "985 (Vigente)",
+      nota: "Implementada com 3.420h obrigatórias, 240h de Optativas Profissionalizantes, 120h de Humanidades e 420h de extensão. O estágio curricular de 360h está nas obrigatórias.",
+      disponivel: true,
+    },
+  ],
+  "campo-mourao-eng-quimica": [
+    {
+      numero: "89",
+      rotulo: "89 (Vigente)",
+      nota: "Implementada com 3.480h obrigatórias, 180h de optativas e 405h de extensão, sendo 120h em disciplinas obrigatórias. O estágio curricular tem 360h.",
+      disponivel: true,
+    },
+  ],
   design: [
     {
       numero: "976",
@@ -117,6 +133,9 @@ const CURSOS_DISPONIVEIS = [
   { nome: "Engenharia Mecatrônica", matrizes: ["823", "973"] },
   { nome: "Design", matrizes: ["976"] },
   { nome: "Design Gráfico", matrizes: ["970"] },
+  { nome: "Engenharia Mecânica", matrizes: ["985"] },
+  { nome: "Engenharia Química (Campo Mourão)", matrizes: ["89"] },
+  { nome: "Licenciatura em Química (Campo Mourão)", matrizes: ["76"] },
 ];
 
 /** O que o check-in guarda para entrar sem histórico num curso do catálogo. Nulo se ele não existe. */
@@ -247,7 +266,8 @@ export function TelaCheckin(props: Props) {
             <div className="border-t border-zinc-200 pt-4 dark:border-zinc-800">
               <h3 className={ROTULO}>Cursos e matrizes disponíveis</h3>
               <p className="mt-1 text-xs text-zinc-600 dark:text-zinc-400">
-                O histórico funciona para estes cursos de Curitiba. Se o seu não está aqui,{" "}
+                O histórico funciona para estes cursos. Os de fora de Curitiba trazem o nome do câmpus. Se o
+                seu não está aqui,{" "}
                 <a href={linkDeEnvio()} className="underline underline-offset-2">envie o seu curso</a>.
               </p>
               <ul className="mt-2 space-y-1">

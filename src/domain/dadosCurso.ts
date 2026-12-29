@@ -5,7 +5,7 @@ import {
   SEMESTRE_PLANEJAMENTO,
 } from "./semestres";
 import { corrigirOferta } from "./motor/aulasOferta";
-import { carregarSoOferta, cursoSoOferta, ofertasSoOfertaProntas } from "./cursosSoOferta";
+import { ajustarForaDeCuritiba, carregarSoOferta, cursoSoOferta, ofertasSoOfertaProntas } from "./cursosSoOferta";
 
 /**
  * Reúne, por curso, a matriz e as ofertas de turma que a interface consome.
@@ -33,6 +33,11 @@ export interface DadosCurso {
    * tela não desenha nada que dependa dela.
    */
   soOferta?: boolean;
+  /**
+   * Código do curso no Portal, conferido com o do histórico. Câmpus menores numeram
+   * a matriz com dois dígitos, e o mesmo número pode ser de outro curso.
+   */
+  codigoPortal?: string;
   matriz: Matriz;
   /** ofertas por semestre, da mais recente para a mais antiga */
   ofertas: Record<string, OfertaSemestre>;
@@ -64,7 +69,11 @@ export const SEMESTRES_COM_OFERTA = ["2026-2", "2026-1", "2025-2"];
  * Grupos de oferta: matrizes do mesmo curso leem a mesma lista de Turmas
  * Abertas, então compartilham o chunk e os mesmos objetos de oferta.
  */
-type GrupoOferta = "bsi" | "eng-comp" | "eletronica" | "controle" | "mecatronica" | "design" | "design-grafico";
+type GrupoOferta = "bsi" | "eng-comp" | "eletronica" | "controle" | "mecatronica" | "design" | "design-grafico"
+  | "mecanica" | "quimica-cm" | "lic-quimica-cm";
+
+/** Grupos de fora de Curitiba, onde não há sedes e uma aula sai em várias salas. */
+const GRUPOS_DE_OUTRO_CAMPUS = new Set<GrupoOferta>(["quimica-cm", "lic-quimica-cm"]);
 
 /**
  * Semestres de cada grupo. Design entrou depois e não tem 2025-2: o backup do
@@ -80,6 +89,9 @@ const SEMESTRES_DO_GRUPO: Record<GrupoOferta, string[]> = {
   mecatronica: SEMESTRES_COM_OFERTA,
   design: ["2026-2", "2026-1"],
   "design-grafico": SEMESTRES_COM_OFERTA,
+  mecanica: SEMESTRES_COM_OFERTA,
+  "quimica-cm": SEMESTRES_COM_OFERTA,
+  "lic-quimica-cm": SEMESTRES_COM_OFERTA,
 };
 
 const NOME_DO_GRUPO: Record<GrupoOferta, string> = {
@@ -90,6 +102,9 @@ const NOME_DO_GRUPO: Record<GrupoOferta, string> = {
   mecatronica: "ENG MECATRÔNICA",
   design: "DESIGN",
   "design-grafico": "TECN DESIGN GRÁFICO",
+  mecanica: "ENG MECÂNICA",
+  "quimica-cm": "ENGENHARIA QUÍMICA",
+  "lic-quimica-cm": "LIC QUÍMICA",
 };
 
 const CARREGADORES: Record<GrupoOferta, () => Promise<Record<string, OfertaSemestre>>> = {
@@ -100,6 +115,9 @@ const CARREGADORES: Record<GrupoOferta, () => Promise<Record<string, OfertaSemes
   mecatronica: () => import("./ofertasMecatronicaHistoricas").then((m) => m.OFERTAS_MECATRONICA_HISTORICAS),
   design: () => import("./ofertas/design").then((m) => m.OFERTAS_DESIGN),
   "design-grafico": () => import("./ofertas/designGrafico").then((m) => m.OFERTAS_DESIGN_GRAFICO),
+  mecanica: () => import("./ofertas/mecanica").then((m) => m.OFERTAS_MECANICA),
+  "quimica-cm": () => import("./ofertas/quimicaCampoMourao").then((m) => m.OFERTAS_QUIMICA_CM),
+  "lic-quimica-cm": () => import("./ofertas/licQuimicaCampoMourao").then((m) => m.OFERTAS_LIC_QUIMICA_CM),
 };
 
 /** Oferta vazia que segura o lugar de cada semestre até o chunk chegar. */
@@ -132,6 +150,9 @@ const CARREGADORES_MATRIZ: Record<string, () => Promise<unknown>> = {
   "eng-mecatronica-823": () => import("../../data/eng-mecatronica/matriz-823.json"),
   "design-976": () => import("../../data/design/matriz-976.json"),
   "design-grafico-970": () => import("../../data/design-grafico/matriz-970.json"),
+  "eng-mecanica-985": () => import("../../data/eng-mecanica/matriz-985.json"),
+  "campo-mourao-eng-quimica-89": () => import("../../data/campo-mourao-eng-quimica/matriz-89.json"),
+  "campo-mourao-lic-quimica-76": () => import("../../data/campo-mourao-lic-quimica/matriz-76.json"),
 };
 
 /**
@@ -374,6 +395,45 @@ export const DESIGN_GRAFICO = curso(
   "design-grafico",
 );
 
+// Engenharia Mecânica (curso 253), com as turmas da coleta do Câmpus Curitiba.
+export const ENG_MECANICA = curso(
+  {
+    id: "eng-mecanica-985",
+    rotulo: "Engenharia Mecânica (985)",
+    rotuloCurto: "Eng. Mecânica",
+    codigoPortal: "253",
+    matriz: matrizVazia(985),
+  },
+  "mecanica",
+);
+
+// Primeiro curso com matriz fora de Curitiba (curso 54 de Campo Mourão).
+export const ENG_QUIMICA_CM = curso(
+  {
+    id: "campo-mourao-eng-quimica-89",
+    rotulo: "Engenharia Química (89)",
+    rotuloCurto: "Eng. Química",
+    codigoPortal: "54",
+    matriz: matrizVazia(89),
+  },
+  "quimica-cm",
+);
+
+// Matriz de 2018 da Licenciatura em Química de Campo Mourão (curso 34). As turmas de
+// hoje já saem com os códigos de uma matriz mais nova, que o Oásis não tem. Por isso o
+// curso só abre pelo histórico, e fica fora de `CURSOS_MAPEADOS`. Quem escolhesse o
+// curso à mão cairia na matriz antiga sem saber.
+export const LIC_QUIMICA_CM = curso(
+  {
+    id: "campo-mourao-lic-quimica-76",
+    rotulo: "Licenciatura em Química (76)",
+    rotuloCurto: "Lic. Química",
+    codigoPortal: "34",
+    matriz: matrizVazia(76),
+  },
+  "lic-quimica-cm",
+);
+
 function carregarGrupo(grupo: GrupoOferta): Promise<void> {
   if (prontos.has(grupo)) return Promise.resolve();
   const andamento = emAndamento.get(grupo);
@@ -381,7 +441,10 @@ function carregarGrupo(grupo: GrupoOferta): Promise<void> {
   const promessa = CARREGADORES[grupo]()
     .then((ofertas) => {
       // A fonte desconta as aulas assíncronas em dobro em várias disciplinas (R8).
-      for (const oferta of Object.values(ofertas)) corrigirOferta(oferta);
+      for (const oferta of Object.values(ofertas)) {
+        corrigirOferta(oferta);
+        if (GRUPOS_DE_OUTRO_CAMPUS.has(grupo)) ajustarForaDeCuritiba(oferta);
+      }
       // Muta o objeto que os cursos já têm, em vez de trocar a referência:
       // quem guardou `curso.ofertas` passa a ver os dados reais.
       for (const c of CURSOS) {
@@ -437,6 +500,9 @@ export const CURSOS = [
   ENG_MECATRONICA_823,
   DESIGN,
   DESIGN_GRAFICO,
+  ENG_MECANICA,
+  ENG_QUIMICA_CM,
+  LIC_QUIMICA_CM,
 ];
 
 /**
@@ -456,10 +522,20 @@ export function dadosDoCurso(id: string | undefined | null): DadosCurso {
   return CURSOS.find((c) => c.id === id) ?? cursoSoOferta(id) ?? BSI;
 }
 
-/** Curso coberto correspondente à matriz detectada no histórico. */
-export function dadosDoCursoPorMatriz(matriz: number | null | undefined): DadosCurso | null {
+/**
+ * Curso coberto correspondente à matriz detectada no histórico. `cursoLido` é o curso
+ * como o histórico escreve ("54 - Engenharia Química"). Com ele, a matriz 89 de outro
+ * curso não entra como a de Engenharia Química.
+ */
+export function dadosDoCursoPorMatriz(
+  matriz: number | null | undefined,
+  cursoLido?: string | null,
+): DadosCurso | null {
   if (matriz === null || matriz === undefined) return null;
-  return CURSOS.find((c) => c.matriz.matriz === matriz) ?? null;
+  const codigo = /^\s*(\d+)\s*-/.exec(cursoLido ?? "")?.[1];
+  return (
+    CURSOS.find((c) => c.matriz.matriz === matriz && (!codigo || !c.codigoPortal || c.codigoPortal === codigo)) ?? null
+  );
 }
 
 /**
