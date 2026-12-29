@@ -4,6 +4,8 @@
 > Leia-o antes da primeira alteração. Este arquivo é o resumo.
 > Qualquer mudança de interface (tela, componente, estilo ou texto visível): leia também
 > **`docs/GUIA-INTERFACE.md`** antes de escrever código. É obrigatório e vale para todo agente.
+> **Curso ou matriz novos**: siga **`docs/PROTOCOLO-CURSO-NOVO.md`**. Antes de publicar, busque
+> o PPC e as outras fontes oficiais, valide a matriz contra elas e registre os contatos.
 
 ## Regras invioláveis
 
@@ -68,6 +70,9 @@ cada uma pode escrever e quais marcos só o dono aprova.
 - `scripts/ingerir-reviews.ts` → `data/reviews.json`, avaliações da comunidade
   (Estrategia.md §6). Roda às 10h e às 22h via `.github/workflows/ingerir-reviews.yml`, só
   no repositório de produção — nunca editar `data/reviews.json` à mão.
+
+Curso novo passa antes pelo `docs/PROTOCOLO-CURSO-NOVO.md`. `tools/fontes_curso.py` lista o
+que a UTFPR publica sobre ele, e o resultado fica em `docs/FONTES-CURSOS.md`.
 
 Toda importação exige suíte de validação com 0 erros. Os parsers leem por posição
 de palavras (coordenadas x fixas por coluna); as anomalias conhecidas da fonte estão
