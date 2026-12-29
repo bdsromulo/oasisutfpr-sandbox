@@ -35,6 +35,8 @@ export const CURSOS_MAPEADOS: Record<string, string> = {
   "curitiba-341": "eng-mecatronica",
   "curitiba-213": "design",
   "curitiba-217": "design-grafico",
+  "curitiba-253": "eng-mecanica",
+  "campo-mourao-54": "campo-mourao-eng-quimica",
 };
 
 export function idDoCurso(campus: string, codigo: string): string {

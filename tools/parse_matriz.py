@@ -206,6 +206,75 @@ COLS_970 = [
     ("eq_disc",  540.0,  575.0),
 ]
 
+# A matriz 985 de Engenharia Mecânica saiu em A2 retrato (1191 x 1684), com a
+# tabela no dobro do tamanho das outras. As fronteiras são as bordas da tabela.
+COLS_985 = [
+    ("periodo",     0,    61.5),
+    ("opt",        61.5, 110.0),
+    ("codigo",    110.0, 172.0),
+    ("nome",      172.0, 311.1),
+    ("modelo",    311.1, 408.3),
+    ("teoricas",  408.3, 481.7),
+    ("praticas",  481.7, 555.1),
+    ("total",     555.1, 628.4),
+    ("aps",       628.4, 672.2),
+    ("apcc",      672.2, 716.1),
+    ("ad",        716.1, 761.8),
+    ("chext",     761.8, 815.2),
+    ("chead",     815.2, 883.8),
+    ("ch",        883.8, 941.0),
+    ("prereq",    941.0, 1032.5),
+    ("eq_disc",  1032.5, 1107.7),
+    ("eq_cht",   1107.7, 1142.0),
+    ("eq_grupo", 1142.0, 1191.5),
+]
+
+# A matriz 89 de Engenharia Química (Campo Mourão) saiu em A3 retrato, com
+# larguras próprias. As fronteiras são as bordas da tabela.
+COLS_89 = [
+    ("periodo",   28,    68.6),
+    ("opt",       68.6,  98.6),
+    ("codigo",    98.6, 140.0),
+    ("nome",     140.0, 211.7),
+    ("modelo",   211.7, 285.9),
+    ("teoricas", 285.9, 335.4),
+    ("praticas", 335.4, 384.8),
+    ("total",    384.8, 434.3),
+    ("aps",      434.3, 465.0),
+    ("apcc",     465.0, 497.2),
+    ("ad",       497.2, 528.7),
+    ("chext",    528.7, 566.9),
+    ("chead",    566.9, 613.4),
+    ("ch",       613.4, 650.9),
+    ("prereq",   650.9, 707.8),
+    ("eq_disc",  707.8, 756.5),
+    ("eq_cht",   756.5, 780.5),
+    ("eq_grupo", 780.5, 813),
+]
+
+# A matriz 76 de Licenciatura em Química (Campo Mourão) saiu no mesmo A4 retrato
+# da 976, só que com o código encostado na borda da coluna [OPT].
+COLS_76 = [
+    ("periodo",   28,   55.6),
+    ("opt",       55.6, 76.1),
+    ("codigo",    76.1, 107.5),
+    ("nome",     107.5, 162.2),
+    ("modelo",   162.2, 212.2),
+    ("teoricas", 212.2, 245.2),
+    ("praticas", 245.2, 278.2),
+    ("total",    278.2, 311.2),
+    ("aps",      311.2, 330.9),
+    ("apcc",     330.9, 352.0),
+    ("ad",       352.0, 372.6),
+    ("chext",    372.6, 397.4),
+    ("chead",    397.4, 427.8),
+    ("ch",       427.8, 452.4),
+    ("prereq",   452.4, 490.7),
+    ("eq_disc",  490.7, 528.8),
+    ("eq_cht",   528.8, 545.8),
+    ("eq_grupo", 545.8, 568),
+]
+
 X_TURMAS_970 = 88.1
 
 # Perfil de layout por matriz: âncora de calibração, colunas e a faixa onde vivem
@@ -233,11 +302,14 @@ PERFIS = {
     # (x≈440) e para antes do pré-requisito, para não ler o CHT da equivalência.
     "976": (79.8, COLS_976, (214, 456)),
     "970": (X_TURMAS_970, COLS_970, (212, 492)),
+    "985": (113.0, COLS_985, (408, 941)),
+    "89": (100.8, COLS_89, (285, 651)),
+    "76": (77.6, COLS_76, (212, 452.4)),
 }
 
 # Tolerância vertical da extração de palavras, por matriz. As demais usam o
 # padrão do pdfplumber, com o qual foram validadas. Ver COLS_976.
-Y_TOLERANCIA = {"976": 1}
+Y_TOLERANCIA = {"976": 1, "985": 1, "89": 1, "76": 1}
 
 # Matrizes em que cada disciplina é delimitada pelas bordas horizontais da
 # célula de Período, e não pelo link "Turmas". Na 976 o nome é centralizado na
@@ -249,18 +321,23 @@ Y_TOLERANCIA = {"976": 1}
 # DIN7HT). A borda da célula é a fronteira que o próprio documento desenha. A
 # régua é a coluna Período porque a de Código tem um traço interno entre o código
 # e o "Turmas", que partia o nome ao meio.
-REGUA_POR_CELULA = {"976", "970"}
+REGUA_POR_CELULA = {"976", "970", "985", "89", "76"}
 
 # Palavras de cabeçalho que, na 976, ficam sozinhas numa linha depois da
 # extração fina ("Modelo de", "Pré-", "PER"). Comparadas palavra a palavra e
 # com a grafia exata, porque o conteúdo das células vem em maiúsculas.
 _CABECALHO_RETRATO = ("Modelo", "Pré-", "PER", "Período", "disciplina", "Total", "Aulas")
-MARCAS_CABECALHO_EXTRAS = {"976": _CABECALHO_RETRATO, "970": _CABECALHO_RETRATO}
+MARCAS_CABECALHO_EXTRAS = {m: _CABECALHO_RETRATO for m in REGUA_POR_CELULA}
 
 COLS = COLS_PADRAO
 FAIXA_NUM = (310, 645)
 NUM_COLS = ("teoricas", "praticas", "total", "aps", "apcc", "ad", "chext", "chead", "ch")
-RE_COD = re.compile(r"^[A-Z0-9]{4,7}$")
+# Com oito caracteres o código precisa ter um dígito, como LICOM7AB na 968. Sem
+# essa exigência, uma palavra do nome que caísse na coluna passaria por código.
+PADRAO_COD = r"(?:[A-Z0-9]{4,7}|(?=[A-Z]*\d)[A-Z0-9]{8})"
+RE_COD = re.compile(rf"^{PADRAO_COD}$")
+# O equivalente pode ter oito caracteres, como CALC3XN2 na matriz 76.
+RE_COD_EQUIV = re.compile(r"^[A-Z0-9]{4,8}$")
 
 # palavras que só ocorrem nas linhas de cabeçalho/moldura da página
 HEADER_MARKS = ("teóricas", "práticas", "requisito(s)", "Equivalentes", "APCC",
@@ -469,7 +546,7 @@ def parse():
         # Separar aqui preserva simultaneamente o conjunto e o código; sem isso
         # todas as 143 optativas/extensionistas desapareciam da matriz.
         for token in cells.get("opt", []):
-            combinado = re.fullmatch(r"\[(\d{3,4})\]([A-Z0-9]{4,7})", token)
+            combinado = re.fullmatch(rf"\[(\d{{3,4}})\]({PADRAO_COD})", token)
             if combinado:
                 raw_cod_toks.insert(0, combinado.group(2))
                 break
@@ -493,7 +570,8 @@ def parse():
             elif cod_toks == ["ENADE"] and re.fullmatch(r"[IC]ENADE", t):
                 cod_toks.append(t[0])
             # Nos tecnólogos o código vem como "ENADE I-T" e "ENADE C-T".
-            elif cod_toks == ["ENADE"] and re.fullmatch(r"[IC]-T", t):
+            # Na licenciatura 76 vem como "ENADE IL" e "ENADE CL".
+            elif cod_toks == ["ENADE"] and re.fullmatch(r"[IC](-T|L)", t):
                 cod_toks.append(t[0])
             else:
                 nome_extra.append(t)
@@ -541,7 +619,7 @@ def parse():
                    if RE_COD.match(t) or re.match(r"^Período:\d$", t)]
         equivalentes = []
         for el in eq_lines:
-            codes = [t for t in el.get("eq_disc", []) if RE_COD.match(t)]
+            codes = [t for t in el.get("eq_disc", []) if RE_COD_EQUIV.match(t)]
             chts  = [t for t in el.get("eq_cht", []) if re.match(r"^\d+$", t)]
             grupo = " ".join(el.get("eq_grupo", [])) or None
             for i, c in enumerate(codes):

@@ -238,6 +238,20 @@ const ROADMAP: Marco[] = [
     estado: "concluido",
   },
   {
+    data: "29 dez 2026",
+    titulo: "Engenharia Mecânica (matriz 985)",
+    descricao:
+      "A matriz 985 entra com Optativas Profissionalizantes, Humanidades, extensão de 420h, estágio de 360h e as turmas de 2025.2 a 2026.2, conferida contra um histórico real.",
+    estado: "concluido",
+  },
+  {
+    data: "29 dez 2026",
+    titulo: "Engenharia Química e Licenciatura em Química de Campo Mourão",
+    descricao:
+      "São os primeiros cursos de fora de Curitiba com a visão completa, nas matrizes 89 e 76. As duas foram enviadas por alunos e conferidas contra históricos reais.",
+    estado: "concluido",
+  },
+  {
     data: "Etapa 1",
     titulo: "Escolher o professor no Simulador",
     descricao:
@@ -255,7 +269,7 @@ const ROADMAP: Marco[] = [
     data: "Etapa 3",
     titulo: "Visão completa nos outros câmpus",
     descricao:
-      "Começar por um câmpus piloto, com uma matriz completa, e seguir para os outros conforme os envios dos alunos.",
+      "Campo Mourão foi o primeiro. Os outros câmpus entram conforme os alunos enviarem a matriz e o histórico.",
     estado: "aberto",
   },
   {

@@ -11,6 +11,7 @@ import { parseHistorico } from "../domain/historico/parser";
 import { HistoricoNaoMapeado, identificarNaoMapeado, type CursoNaoMapeado } from "../domain/historico/cursoNaoMapeado";
 import { motivoDaRecusa } from "../domain/historico/recusa";
 import { carregarCargasDoCampus, codigosForaDaMatriz, type CargasDoCampus } from "../domain/cargasDoCampus";
+import { campusDoCurso } from "../domain/ofertas/turmasDoCampus";
 import { semAproveitamentoDuplicado } from "../domain/motor/aproveitamento";
 import { matriculadasPresumiveis, perfilComPresuncao, perfilComRegistros } from "../domain/motor/presuncao";
 import { perfilComEquivalenciasAutomaticas } from "../domain/motor/equivalenciaAutomatica";
@@ -379,7 +380,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
   // Com histórico carregado, a matriz detectada no próprio PDF é a fonte de
   // verdade do curso. Isso também corrige sessões antigas salvas como BSI por
   // padrão apesar de conterem um histórico da matriz 844.
-  const cursoDoPerfil = dadosDoCursoPorMatriz(perfilDoHistorico?.matriz);
+  const cursoDoPerfil = dadosDoCursoPorMatriz(perfilDoHistorico?.matriz, perfilDoHistorico?.curso);
   const cursoAtivo = cursoDoPerfil?.id ?? preferencias.curso ?? "bsi-981";
   const dadosCurso = useMemo(() => dadosDoCurso(cursoAtivo), [cursoAtivo]);
   // A matriz do curso chega por chunk próprio (TASK-102). Até ela chegar, a tela
@@ -534,7 +535,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
     const codigos = codigosForaDaMatriz(perfil, matriz);
     if (codigos.length === 0) return;
     const semestre = perfil?.matriculadas.find((m) => m.semestre)?.semestre;
-    carregarCargasDoCampus(codigos, semestre)
+    carregarCargasDoCampus(codigos, semestre, campusDoCurso(matriz.campus) ?? undefined)
       .catch(() => new Map(codigos.map((c) => [c, null])))
       .then((cargas) => ativo && setCargasDoCampus(cargas));
     return () => {
@@ -945,7 +946,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
     const p = parseHistorico(textos);
     const recusa = motivoDaRecusa(textos, p);
     if (recusa) throw new Error(recusa);
-    const cursoDoHistorico = dadosDoCursoPorMatriz(p.matriz);
+    const cursoDoHistorico = dadosDoCursoPorMatriz(p.matriz, p.curso);
     if (!cursoDoHistorico) {
       // Sem isto o histórico entrava como Sistemas de Informação, com todas as contas erradas.
       const caso = identificarNaoMapeado(textos, p.matriz, incerto);
@@ -984,7 +985,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
   }
 
   function confirmarNovoPerfil(p: PerfilAluno) {
-    const cursoDetectado = dadosDoCursoPorMatriz(p.matriz);
+    const cursoDetectado = dadosDoCursoPorMatriz(p.matriz, p.curso);
     if (cursoDetectado) {
       setPreferencias((prefs) => ({
         ...prefs,

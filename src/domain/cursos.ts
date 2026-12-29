@@ -442,6 +442,74 @@ export const DESIGN_GRAFICO_970: DescricaoCurso = {
   extensaoSoObrigatorias: true,
 };
 
+/**
+ * Engenharia Mecânica, matriz 985 (curso 253, Curitiba).
+ *
+ * As 360h optativas são duas exigências, 240h em 1178 Profissionalizantes e 120h
+ * em 1179 Humanidades. O Quadro Resumo de um histórico real mostra uma linha e um
+ * faltante para cada uma. É o mesmo desenho da 973, com a pool 1234 de Unidades
+ * Curriculares Extensionistas sem exigência própria. As horas dela alimentam as
+ * 420h de extensão, que o Quadro Resumo põe nos componentes optativos.
+ */
+export const ENG_MECANICA_985: DescricaoCurso = {
+  matriz: 985,
+  agregadorTrilhas: null,
+  trilhasExigidas: 0,
+  categorias: [
+    { id: "humanidades", conjunto: 1179, rotulo: "humanidades", rotuloLongo: "Ciclo de Humanidades" },
+  ],
+  estagios: [{ codigo: "MEC70E", rotulo: "Estágio Curricular Obrigatório", ch: 360 }],
+  rotuloBlocoTrilhas: "Optativas",
+  sufixoTrilha: "",
+  naoValidaveis: [],
+  trilhas: [],
+  gruposOpcao: [1178],
+  rotuloOpcoes: "Optativas Profissionalizantes",
+};
+
+/**
+ * Engenharia Química de Campo Mourão, matriz 89 (curso 54).
+ *
+ * As 180h optativas são um conjunto só, o 671. Das 405h de extensão, 120h vêm de
+ * três obrigatórias (EQM6007, EQM8004 e EQM9004) e 285h de atividades. Nenhuma
+ * optativa credita extensão.
+ */
+export const ENG_QUIMICA_CM_89: DescricaoCurso = {
+  matriz: 89,
+  agregadorTrilhas: null,
+  trilhasExigidas: 0,
+  categorias: [],
+  estagios: [{ codigo: "EQM7007", rotulo: "Estágio Curricular Obrigatório", ch: 360 }],
+  rotuloBlocoTrilhas: "Optativas",
+  sufixoTrilha: "",
+  naoValidaveis: [],
+  trilhas: [],
+  gruposOpcao: [671],
+  rotuloOpcoes: "Optativas",
+  extensaoSoObrigatorias: true,
+};
+
+/**
+ * Licenciatura em Química de Campo Mourão, matriz 76 (curso 34), a anterior à atual.
+ *
+ * As 120h optativas são o conjunto 646 e não há extensão. Os quatro estágios
+ * (LQM35G, LQM36E, LQM37F e LQM38D) têm aula semanal e turma com horário, então
+ * seguem como disciplina comum e ficam fora de `estagios`.
+ */
+export const LIC_QUIMICA_CM_76: DescricaoCurso = {
+  matriz: 76,
+  agregadorTrilhas: null,
+  trilhasExigidas: 0,
+  categorias: [],
+  estagios: [],
+  rotuloBlocoTrilhas: "Optativas",
+  sufixoTrilha: "",
+  naoValidaveis: [],
+  trilhas: [],
+  gruposOpcao: [646],
+  rotuloOpcoes: "Optativas",
+};
+
 const CURSOS: DescricaoCurso[] = [
   BSI_981,
   BSI_806,
@@ -453,6 +521,9 @@ const CURSOS: DescricaoCurso[] = [
   ENG_MECATRONICA_973,
   DESIGN_976,
   DESIGN_GRAFICO_970,
+  ENG_MECANICA_985,
+  ENG_QUIMICA_CM_89,
+  LIC_QUIMICA_CM_76,
 ];
 
 /** Descrição do curso correspondente à matriz, com a BSI como padrão. */

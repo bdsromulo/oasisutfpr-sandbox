@@ -317,6 +317,28 @@ describe("TCC sem média nem frequência acima de outra disciplina", () => {
   });
 });
 
+describe("TCC aprovado só por nota, sem frequência", () => {
+  const perfil = parseHistorico([
+    "Aluno: 9999999 - ALUNO FICTICIO DA SILVA Identidade-UF: 000000000-PR",
+    "Curso: 34 - Lic Química Período: 8",
+    "Turno: Noturno (N) Matriz: 76 - Licenciatura Em Química - 2018/2 Situação: Regular",
+    "Disciplinas Obrigatórias Cursadas",
+    "7 LQM37F Estágio Curricular NQ7A R 7 105 0 9,0 100,0 1 2026 Aprovado Por Nota/Frequência",
+    "Docente Exemplo - Doutorado",
+    "Trabalho De Conclusão De",
+    "7 LQM37G NQ7A S 4 60 0 8,5 2 2026 Aprovado Por Nota",
+    "Curso 2",
+    "8 LQM38A Química Do Estado Sólido NQ8A R 3 45 0 7,0 90,0 1 2025 Aprovado Por Nota/Frequência",
+    "(0) Período da disciplina na matriz (1) Tipo Turma: R - Regular",
+  ]);
+
+  it("entra como cursada, com a nota e sem frequência", () => {
+    expect(perfil.cursadas.map((c) => c.codigo)).toEqual(["LQM37F", "LQM37G", "LQM38A"]);
+    expect(perfil.cursadas[1]).toMatchObject({ situacao: "aprovado", cht: 60, media: 8.5, frequencia: null, ano: 2026, semestre: 2 });
+    expect(perfil.aprovadas.has("LQM37G")).toBe(true);
+  });
+});
+
 describe("conjunto optativo sem nome na linha", () => {
   // Na 973 o nome da subárea ("Ciências Humanas") sai na linha de cima.
   it("lê as horas nas colunas certas", () => {
@@ -332,5 +354,25 @@ describe("conjunto optativo sem nome na linha", () => {
       { conjunto: "1135", nome: "", chObrigatoria: 30, chCursadaAprovada: 0, chFaltante: 30, chValidada: 0 },
       { conjunto: "1136", nome: "", chObrigatoria: 60, chCursadaAprovada: 15, chFaltante: "faltantes", chValidada: 0 },
     ]);
+  });
+});
+
+describe("código de oito caracteres, como LICOM7AB", () => {
+  const perfil = parseHistorico([
+    "Aluno: 9999999 - ALUNO FICTICIO DA SILVA Identidade-UF: 000000000-PR",
+    "Curso: 236 - Engenharia Eletrônica Período: 3",
+    "Turno: Integral (T/N) Matriz: 968 - Matriz 3 De Engenharia Eletrônica Situação: Regular",
+    "Disciplinas Optativas",
+    "Disciplinas Optativas Cursadas",
+    "2 LICOM7AB Comunicação, Sociedade S73 R 7 105 105 8,0 90,0 1 2026 Aprovado Por Nota/Frequência",
+    "E Eventos Docente Exemplo - Doutorado",
+    "(0) Período da disciplina na matriz (1) Tipo Turma: R - Regular",
+    "Disciplinas Matriculadas - 2026/2",
+    "LICOM7AB Comunicação, Sociedade E Eventos S73 Matriculado",
+  ]);
+
+  it("entra nas cursadas e nas matriculadas", () => {
+    expect(perfil.cursadas.map((c) => [c.codigo, c.cht])).toEqual([["LICOM7AB", 105]]);
+    expect(perfil.matriculadas.map((m) => m.codigo)).toEqual(["LICOM7AB"]);
   });
 });

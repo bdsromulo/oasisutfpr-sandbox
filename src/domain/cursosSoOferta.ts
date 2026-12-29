@@ -2,7 +2,7 @@
 //
 // Eles usam o mesmo `DadosCurso` dos cursos mapeados, com a matriz vazia e `soOferta`
 // ligado. Quem desenha a tela consulta `soOferta` e não mostra o que depende de matriz.
-import { cursoDoCatalogo, idDoCurso } from "./catalogo";
+import { CAMPUS_PADRAO, cursoDoCatalogo, idDoCurso } from "./catalogo";
 import type { DadosCurso } from "./dadosCurso";
 import { corrigirOferta } from "./motor/aulasOferta";
 import { SEMESTRE_PLANEJAMENTO } from "./semestres";
@@ -102,6 +102,12 @@ export function unirSalasDoMesmoHorario(oferta: OfertaSemestre): void {
   }
 }
 
+/** O que a oferta de outro câmpus precisa antes de ir para a tela. */
+export function ajustarForaDeCuritiba(oferta: OfertaSemestre): void {
+  umaSede(oferta);
+  unirSalasDoMesmoHorario(oferta);
+}
+
 export function carregarSoOferta(curso: DadosCurso): Promise<void> {
   if (prontos.has(curso.id)) return Promise.resolve();
   const andamento = emAndamento.get(curso.id);
@@ -112,10 +118,7 @@ export function carregarSoOferta(curso: DadosCurso): Promise<void> {
     .then((ofertas) => {
       for (const oferta of Object.values(ofertas)) {
         corrigirOferta(oferta);
-        if (campus.id !== "curitiba") {
-          umaSede(oferta);
-          unirSalasDoMesmoHorario(oferta);
-        }
+        if (campus.id !== CAMPUS_PADRAO) ajustarForaDeCuritiba(oferta);
       }
       Object.assign(curso.ofertas, ofertas);
       prontos.add(curso.id);

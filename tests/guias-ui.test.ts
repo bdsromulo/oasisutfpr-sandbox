@@ -600,14 +600,14 @@ describe("o mesmo aluno na Minha Situação, no painel e no guia", () => {
     expect(telas(perfilFicticio(m981), "estagio").guia).not.toContain("em curso");
     const feito = perfilFicticio(m981, { aprovadas: new Set(["ICSX51"]), matriculadas: real.matriculadas });
     expect(telas(feito, "estagio").guia).not.toContain("em curso");
-    expect(linha(telas(feito, "estagio").situacao, "Estágio Curricular")).toContain("obrigatórios para concluir");
+    expect(linha(telas(feito, "estagio").situacao, "Estágio Curricular")).toMatch(/obrigatórios? para concluir/);
   });
 
   it("curso sem guia mantém o rodapé do estágio", () => {
     const estagio = m968.disciplinas.find((d) => /est[áa]gio/i.test(d.nome) && d.conjunto === null)!;
     const real = perfilFicticio(m968, { matriculadas: [emCurso(estagio.codigo, estagio.nome)] });
     const html = situacao(m968, perfilComPresuncao(real, [estagio.codigo], m968)!, real);
-    expect(linha(html, "Estágio Curricular")).toContain("obrigatórios para concluir o curso");
+    expect(linha(html, "Estágio Curricular")).toMatch(/obrigatórios? para concluir o curso/);
     expect(linha(html, "Estágio Curricular")).not.toContain("em curso");
   });
 });

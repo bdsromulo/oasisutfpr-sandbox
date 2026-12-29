@@ -580,3 +580,10 @@ describe.skipIf(!existsSync(HISTORICO_REAL))("histórico real da 968", () => {
     expect(perfil.dependencias.map((d) => d.codigo)).toEqual(["ELS03"]);
   });
 });
+
+// O leitor de matrizes só aceitava código de até sete caracteres e perdia esta linha.
+it("a matriz traz a optativa extensionista LICOM7AB", () => {
+  const licom = matriz968Json.disciplinas.find((d) => d.codigo === "LICOM7AB");
+  expect(licom).toMatchObject({ nome: "Comunicação, Sociedade E Eventos", periodo: 2, conjunto: 1213 });
+  expect(licom?.horas).toMatchObject({ total: 105, chext: 105 });
+});

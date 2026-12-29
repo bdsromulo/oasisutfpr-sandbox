@@ -180,9 +180,9 @@ function Progresso({ progresso }: { progresso: ProgressoDaLeitura | null }) {
 
 function ListaLida({ perfil, conferencia }: { perfil: PerfilAluno; conferencia: Conferencia }) {
   const nomes = useMemo(() => {
-    const curso = dadosDoCursoPorMatriz(perfil.matriz);
+    const curso = dadosDoCursoPorMatriz(perfil.matriz, perfil.curso);
     return new Map((curso?.matriz.disciplinas ?? []).map((d) => [d.codigo, d.nome]));
-  }, [perfil.matriz]);
+  }, [perfil.matriz, perfil.curso]);
   const { avisos, suspeitas } = conferencia;
   return (
     <div className="space-y-4">
