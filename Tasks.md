@@ -1132,6 +1132,12 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - Publicado em `main` (merge de `fix/mobile-gating-pre-checkin`).
 
 ### Em Revisão
+- **BUG-29 — Histórico novo apagava a grade guardada de outro semestre:**
+  - **Sintoma (30/12/2026).** Quem subia um histórico de outro curso e era levado a outro semestre perdia a grade guardada nele. A grade que estava aberta ficava gravada por cima.
+  - **Causa.** O `App.tsx` gravava a seleção aberta no semestre novo antes de abrir a grade que já existia ali.
+  - **Correção.** `src/ui/gradeDoSemestre.ts` decide qual grade abre quando só o semestre muda. A troca pelo seletor de semestre usa a mesma função. Teste em `tests/grade-do-semestre.test.ts`.
+  - **Testado.** No Chrome em 390px, com histórico fictício, o site anterior perdeu a grade e o corrigido manteve as duas.
+
 - **BUG-25 — Matérias em curso sumiam no histórico de outros câmpus:**
   - **Sintoma (30/12/2026).** O histórico de Campo Mourão (89 e 76) abria sem nenhuma matrícula do semestre.
   - **Causa.** O leitor só aceitava turma no formato de Curitiba, como S73. Os câmpus usam EM41, 5G e DPCOM1A.

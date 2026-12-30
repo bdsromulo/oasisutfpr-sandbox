@@ -1,10 +1,11 @@
-import { lazy, Suspense, use, useCallback, useEffect, useMemo, useState } from "react";
+import { lazy, Suspense, use, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useCamadaHistorico } from "./hooks/useCamadaHistorico";
 import { useCamadaModal } from "./hooks/useCamadaModal";
 import { LeituraCancelada, semTextoIndexavel } from "../domain/historico/semTexto";
 import { useLeituraSemTexto } from "./historico/useLeituraSemTexto";
 import { pilhaDeCamadas } from "./hooks/pilhaCamadas";
 import { useContarJanela } from "./hooks/useContarJanela";
+import { gradeAposMudanca, gradeDoSemestre, type GradeAberta } from "./gradeDoSemestre";
 import { caminhoDaTela, medidasDeEntrada, telemetria } from "./telemetria";
 import type { OfertaSemestre, PerfilAluno } from "../domain/tipos";
 import { parseHistorico } from "../domain/historico/parser";
@@ -709,12 +710,20 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
     });
   }
 
+  const gradeGravada = useRef({ semestre: semestreAtivo, selecao });
   useEffect(() => {
-    localStorage.setItem(CHAVE_GRADE, JSON.stringify(selecao));
+    const aberta = gradeAposMudanca(
+      gradeGravada.current,
+      { semestre: semestreAtivo, grade: gradeAtiva, selecao },
+      todasCestasPorSemestre,
+    );
+    gradeGravada.current = { semestre: semestreAtivo, selecao: aberta.selecao };
+    if (aberta.selecao !== selecao) abrirGrade(aberta);
+    localStorage.setItem(CHAVE_GRADE, JSON.stringify(aberta.selecao));
     setTodasCestasPorSemestre((prev) => {
       const cestaAtual = prev[semestreAtivo] || { A: [] };
-      if (cestaAtual[gradeAtiva] === selecao) return prev;
-      const novaCesta = { ...cestaAtual, [gradeAtiva]: selecao };
+      if (cestaAtual[aberta.grade] === aberta.selecao) return prev;
+      const novaCesta = { ...cestaAtual, [aberta.grade]: aberta.selecao };
       const novoTodas = { ...prev, [semestreAtivo]: novaCesta };
       localStorage.setItem(CHAVE_CESTAS_POR_SEMESTRE, JSON.stringify(novoTodas));
       // espelho legado: só o semestre da cesta v1 alimenta a chave antiga
@@ -723,6 +732,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
       }
       return novoTodas;
     });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [selecao, gradeAtiva, semestreAtivo]);
 
   // Migra o histórico entre localStorage e sessionStorage ao alternar o modo privado.
@@ -730,6 +740,12 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
     if (perfilDoHistorico) salvarPerfil(perfilDoHistorico, preferencias.privado);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [preferencias.privado]);
+
+  function abrirGrade({ grade, selecao: turmas }: GradeAberta) {
+    setGradeAtiva(grade);
+    localStorage.setItem(CHAVE_GRADE_ATIVA, grade);
+    setSelecao(turmas);
+  }
 
   function handleMudarGradeAtiva(g: string) {
     setGradeAtiva(g);
@@ -1122,12 +1138,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
   // no progresso nem no coeficiente — esses vêm do PDF e são sempre o presente real.
   function mudarSemestre(novoSem: string) {
     setPreferencias({ ...preferencias, semestreAtivo: novoSem });
-    const novaCesta = todasCestasPorSemestre[novoSem] || { A: [] };
-    const chaves = Object.keys(novaCesta);
-    const abaDestino = chaves.includes(gradeAtiva) ? gradeAtiva : chaves[0] || "A";
-    setGradeAtiva(abaDestino);
-    localStorage.setItem(CHAVE_GRADE_ATIVA, abaDestino);
-    setSelecao(novaCesta[abaDestino] || []);
+    abrirGrade(gradeDoSemestre(todasCestasPorSemestre, novoSem, gradeAtiva));
   }
 
   function handleImportarGradeDoSimulador(semestreDestino: string, gradeDestino: string, novaSelecao: SelecaoTurma[]) {
