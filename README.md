@@ -1,21 +1,21 @@
 # Oásis UTFPR
 
 Plataforma para estudantes da UTFPR acompanharem sua situação
-curricular, o que podem cursar e a grade do semestre. Hoje cobre 50
-matrizes de 46 cursos em 12 câmpus, preservando as exigências próprias de cada uma.
+curricular, o que podem cursar e a grade do semestre. Hoje cobre 52
+matrizes de 47 cursos em 12 câmpus, preservando as exigências próprias de cada uma.
 
 | Câmpus | Cursos e matrizes |
 | --- | --- |
 | Apucarana | Engenharia Civil (35), Engenharia de Computação (32), Engenharia Química (36) |
 | Campo Mourão | Ciência da Computação (84), Engenharia Eletrônica (88), Engenharia Química (89), Licenciatura em Química (76) |
-| Cornélio Procópio | Engenharia de Controle e Automação (179), Engenharia de Software (175), Engenharia Elétrica (178), Engenharia Eletrônica (172), Engenharia Mecânica (130), Licenciatura em Matemática (189) |
+| Cornélio Procópio | Engenharia de Controle e Automação (179 e 88), Engenharia de Software (175), Engenharia Elétrica (178), Engenharia Eletrônica (172), Engenharia Mecânica (130), Licenciatura em Matemática (189) |
 | Curitiba | Administração (967), Arquitetura e Urbanismo (867), Design (976), Design Gráfico (970), Engenharia Ambiental e Sanitária (980), Engenharia Civil (960), Engenharia de Computação (962 e 844), Engenharia de Controle e Automação (978), Engenharia Elétrica (979), Engenharia Eletrônica (968), Engenharia Mecânica (985), Engenharia Mecatrônica (973 e 823), Licenciatura em Letras Inglês (963), Licenciatura em Matemática (959), Química (972), Sistemas de Informação (981 e 806), Tecnologia em Radiologia (920) |
 | Dois Vizinhos | Engenharia de Software (56) |
 | Francisco Beltrão | Engenharia Química (37) |
 | Guarapuava | Engenharia Mecatrônica (19) |
 | Londrina | Engenharia Ambiental e Sanitária (60), Engenharia Mecânica (63), Engenharia Química (73 e 62) |
 | Medianeira | Ciência da Computação (654), Engenharia Elétrica (656) |
-| Pato Branco | Engenharia Civil (636), Engenharia Mecânica (642) |
+| Pato Branco | Engenharia Civil (636), Engenharia Mecânica (642), Tecnologia em Análise e Desenvolvimento de Sistemas (638) |
 | Ponta Grossa | Ciência da Computação (826), Engenharia de Bioprocessos e Biotecnologia (827), Engenharia de Produção (819), Engenharia Elétrica (820), Engenharia Mecânica (822) |
 | Toledo | Engenharia de Computação (55) |
 

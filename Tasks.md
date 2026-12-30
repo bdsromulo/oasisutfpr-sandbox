@@ -181,18 +181,19 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Testado.** Suíte, `tools/tests`, build e Chrome sem interface em 390 e 1366 pixels, claro e escuro, no BSI 981 e na Engenharia Mecatrônica de Ponta Grossa, com semestre sem turmas, curso extinto, rede fora e teclado.
   - **Falta.** Validação do dono no sandbox, promoção à produção e item em Novidades.
 
-- **TASK-116 — Lote de 37 matrizes enviadas pelo formulário:**
+- **TASK-116 — Lote de 39 matrizes enviadas pelos alunos:**
   - **Pedido do dono (30/12/2026).** Pôr no sandbox todo curso cuja matriz chegou completa.
-  - **Feito.** 37 matrizes de 12 câmpus. Com as 13 anteriores, o Oásis atende 50 matrizes de 46 cursos. Santa Helena é o câmpus que ainda não tem nenhuma.
+  - **Feito.** 39 matrizes de 12 câmpus. Com as 13 anteriores, o Oásis atende 52 matrizes de 47 cursos. A 638 de Pato Branco e a 88 de Cornélio Procópio chegaram por e-mail. Santa Helena é o câmpus que ainda não tem nenhuma.
   - **Registro.** Curso novo é um JSON em `data/matrizes/<câmpus>/` e uma linha em `src/domain/cursosDosCampus.ts`. O passo a passo está no §0 do `docs/PROTOCOLO-CURSO-NOVO.md`.
   - **Leitor.** `tools/parse_matriz_tabela.py` lê pelas bordas da tabela. Nas matrizes 985, 89, 76, 976 e 978 a saída é idêntica à publicada. A 819 veio sem texto e foi lida pelo contorno das letras, com `--palavras=`.
   - **Validação.** `tools/validate_matrizes_campus.py` com 0 erros. As 24 anomalias que vêm do próprio Portal estão listadas no script, cada uma com o motivo. A coluna Optativa das turmas dos câmpus (751 marcas) bate com as matrizes nos dois sentidos.
   - **Conferência com históricos.** Nos 14 históricos com texto do lote, as horas de obrigatórias e optativas aprovadas são as mesmas do Quadro Resumo.
+  - **Número repetido.** A 88 existe em Campo Mourão e em Cornélio Procópio. `descricaoDoCurso` e a escolha do check-in desempatam pelo código do Portal.
   - **Matrizes antigas.** A 867 de Arquitetura e a 130 de Mecânica de Cornélio Procópio só abrem pelo histórico. O catálogo segue com a visão por turmas.
   - **Fontes oficiais.** Estão em `docs/FONTES-CURSOS.md`. Nenhuma pediu mudança no registro. Na 826 o PPC fala em 3255h e o Portal soma 3585h, com a extensão. O app segue o Portal.
   - **Mudam em 2027/1.** A 84 de Campo Mourão ganha pré-requisitos (Resolução 835/2026) e a 19 de Guarapuava passa a 3715h (Resolução 859/2026). É preciso pedir a matriz de novo quando o Portal mudar.
-  - **Avaliações.** Desligadas nos 36 cursos novos, à espera de decisão do dono.
-  - **Faltam 12 matrizes.** Os envios vieram cortados ou no documento errado. A lista está com o dono, fora do repositório.
+  - **Avaliações.** Desligadas nos cursos novos, à espera de decisão do dono.
+  - **Faltam 13 matrizes.** Os envios vieram cortados ou no documento errado. Entre elas a 961, atual de Arquitetura de Curitiba, e a 639, de Agronomia de Pato Branco. A lista está com o dono, fora do repositório.
   - **Limite.** O leitor de histórico em imagem (TASK-107) ainda procura códigos no formato de Curitiba. Histórico com texto, que é o que o Portal gera, não tem esse limite.
 
 - **TASK-114 — Três cursos enviados por alunos, matrizes 985, 89 e 76:**
@@ -201,7 +202,7 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Matriz 76.** É a antiga, de 2018. Só abre pelo histórico, e o catálogo de Campo Mourão continua com a visão por turmas nesse curso.
   - **Matriz com número repetido.** Câmpus diferentes podem usar o mesmo número, então `dadosDoCursoPorMatriz` confere também o código do curso impresso no histórico.
   - **Reporte de pré-requisito.** A lista de códigos do contexto para em 50, que é o limite do Apps Script. A EQM9004 tem 58 pré-requisitos e o reporte dela era recusado.
-  - **Falta.** Engenharia de Controle e Automação de Cornélio Procópio (88). O PDF veio em A4 e cortou a coluna de equivalentes. Só entra com a matriz em A3.
+  - **Controle e Automação de Cornélio Procópio (88).** O PDF veio em A4 e cortou os equivalentes. A versão inteira chegou por e-mail e entrou na TASK-116.
   - **Avaliações.** Ligadas nos três cursos por decisão do dono em 29/12/2026.
   - **Fontes oficiais (pedido do dono, 29/12/2026).** Todo curso novo passa pelo `docs/PROTOCOLO-CURSO-NOVO.md`. `tools/fontes_curso.py` lista as fontes, e o resultado dos quatro cursos está em `docs/FONTES-CURSOS.md`. Nenhum dado das três matrizes precisou mudar.
   - **Testado.** Validadores com 0 erros, suíte, build e telas no Chrome com perfis fictícios, no computador e no celular, nos temas claro e escuro.

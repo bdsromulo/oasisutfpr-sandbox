@@ -71,7 +71,8 @@ describe("matrizes sob demanda", () => {
   it("cada carregador traz a matriz do próprio curso", async () => {
     const m = await moduloNovo();
     await m.carregarTodasMatrizes();
-    const numeros = m.CURSOS.map((c) => c.matriz.matriz);
+    // O número se repete entre câmpus, então vale o par com o código do curso.
+    const numeros = m.CURSOS.map((c) => `${c.matriz.matriz} ${c.matriz.curso}`);
     expect(new Set(numeros).size).toBe(numeros.length);
     for (const c of m.CURSOS) expect(c.matriz.disciplinas.length, c.id).toBeGreaterThan(0);
   });
@@ -87,11 +88,11 @@ describe("matrizes sob demanda", () => {
     // cursos.ts traz o mapa já escrito para não importar a matriz. Se a matriz
     // mudar a legenda, este teste avisa.
     // Só os cursos que declaram hierarquia. Os outros nunca usaram o mapa.
-    const declarados = CURSOS.filter((c) => descricaoDoCurso(c.matriz.matriz).hierarquia);
+    const declarados = CURSOS.filter((c) => descricaoDoCurso(c.matriz).hierarquia);
     const doRegistro = new Set(CURSOS_DOS_CAMPUS.map((c) => c.matriz));
     expect(declarados.map((c) => c.matriz.matriz).filter((m) => !doRegistro.has(m)).sort()).toEqual([823, 968, 973, 978]);
     for (const c of declarados) {
-      const escrita = descricaoDoCurso(c.matriz.matriz).hierarquia;
+      const escrita = descricaoDoCurso(c.matriz).hierarquia;
       expect(escrita, c.id).toEqual(hierarquiaDe(c.matriz.conjuntos));
     }
   });

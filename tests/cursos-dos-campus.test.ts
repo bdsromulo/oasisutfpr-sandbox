@@ -4,7 +4,7 @@ import "./comOfertas";
 import { CAMPI, CURSOS_MAPEADOS } from "../src/domain/catalogo";
 import { cumpridoForaDaGrade, descricaoDoCurso, ehEnade, hierarquiaDe, linhagem } from "../src/domain/cursos";
 import { chaveNoCatalogo, CURSOS_DOS_CAMPUS, idDoRegistro } from "../src/domain/cursosDosCampus";
-import { CURSOS, dadosDoCurso, dadosDoCursoPorMatriz, semestresReaisDoCurso } from "../src/domain/dadosCurso";
+import { CURSOS, dadosDaEscolha, dadosDoCurso, dadosDoCursoPorMatriz, semestresReaisDoCurso } from "../src/domain/dadosCurso";
 import { listarElegiveis } from "../src/domain/motor/elegiveis";
 import type { PerfilAluno } from "../src/domain/tipos";
 
@@ -28,14 +28,14 @@ describe("registro contra a matriz", () => {
   it.each(linhas)("%s traz as horas, as subáreas e a extensão da matriz", (_n, c) => {
     const { cargas, conjuntos } = dados(c).matriz;
     expect(c.horas).toEqual([cargas.obrigatorias, cargas.optativas, cargas.extensao, cargas.eletiva]);
-    expect(descricaoDoCurso(c.matriz).hierarquia ?? {}).toEqual(hierarquiaDe(conjuntos));
+    expect(descricaoDoCurso(dados(c).matriz).hierarquia ?? {}).toEqual(hierarquiaDe(conjuntos));
     const daExtensao = cargas.chext_disc_obrigatorias ?? 0;
     expect(!!c.extensaoSoObrigatorias).toBe(cargas.extensao > 0 && daExtensao >= cargas.extensao);
   });
 
   it.each(linhas)("%s cobra cada optativa em algum conjunto, com matéria dentro", (_n, c) => {
     const m = dados(c).matriz;
-    const curso = descricaoDoCurso(c.matriz);
+    const curso = descricaoDoCurso(dados(c).matriz);
     const cobrados = [...(c.humanidades ? [c.humanidades] : []), ...c.grupos];
     for (const g of cobrados) {
       expect(m.conjuntos[String(g)]?.ch, String(g)).toBeGreaterThan(0);
@@ -93,7 +93,9 @@ describe("registro contra as turmas", () => {
       (d) => d.conjunto === null && !ehEnade(d.codigo) && !cumpridoForaDaGrade(d),
     );
     const sem = obrigatorias.filter((d) => !comTurma.has(d.codigo)).map((d) => d.codigo);
-    expect(sem.length / obrigatorias.length, sem.join(" ")).toBeLessThan(0.15);
+    // A matriz anterior do curso já não tem turma própria e vive das equivalências.
+    const anterior = CURSOS_DOS_CAMPUS.find((x) => chaveNoCatalogo(x) === chaveNoCatalogo(c)) !== c;
+    expect(sem.length / obrigatorias.length, sem.join(" ")).toBeLessThan(anterior ? 0.2 : 0.15);
   });
 });
 
@@ -103,6 +105,17 @@ describe("entrada no curso", () => {
     expect(dadosDoCursoPorMatriz(c.matriz, "9999 - Outro Curso")).toBeNull();
     expect(CURSOS_MAPEADOS[chaveNoCatalogo(c)]).toBe(c.antiga ? undefined : chaveNoCatalogo(c));
     expect(dadosDoCurso(idDoRegistro(c)).matriz.matriz).toBe(c.matriz);
+  });
+
+  it("separa as duas matrizes 88 pelo código do curso", () => {
+    const [campoMourao, cornelio] = ["campo-mourao-31", "cornelio-procopio-49"].map((id) => dadosDaEscolha(id, "88")!);
+    expect(campoMourao.matriz.campus).toBe("Campo Mourão");
+    expect(cornelio.matriz.campus).toBe("Cornélio Procópio");
+    expect(descricaoDoCurso(campoMourao.matriz).estagios[0].codigo).toBe("EEL7003");
+    expect(descricaoDoCurso(cornelio.matriz).estagios[0].codigo).toBe("ET61X");
+    // Número e código do Portal juntos não podem se repetir, senão o desempate falha.
+    const chaves = CURSOS_DOS_CAMPUS.map((c) => `${c.matriz}-${c.portal}`);
+    expect(new Set(chaves).size).toBe(chaves.length);
   });
 
   it("libera no 10º período o que a matriz só abre no 10º", () => {

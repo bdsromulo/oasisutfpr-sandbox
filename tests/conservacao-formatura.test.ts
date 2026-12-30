@@ -81,8 +81,12 @@ function simular(curso: DadosCurso, perfil: PerfilAluno) {
  * Na 88 de Campo Mourão o rodapé declara 330h de optativas, e os conjuntos somam 420h. As
  * 90h a mais são o conjunto 670, "Optativas De Extensão", que o Portal conta nas 360h de
  * extensão. O Quadro Resumo cobra o conjunto mesmo assim, com linha e faltante próprios.
+ * A 638 de Pato Branco é igual, com as 75h do conjunto 776, "Optativas Extensionistas".
  */
-const OPTATIVAS_FORA_DO_RODAPE: Record<number, number> = { 88: 90 };
+const OPTATIVAS_FORA_DO_RODAPE: Record<string, number> = {
+  "campo-mourao-31-m88": 90,
+  "pato-branco-186-m638": 75,
+};
 
 describe("conservação da exigência de formatura", () => {
   for (const curso of CURSOS) {
@@ -112,7 +116,7 @@ describe("conservação da exigência de formatura", () => {
         expect(
           soma,
           `soma de ${CATEGORIAS_OPTATIVAS.join("+")} deve reconstruir cargas.optativas`,
-        ).toBe(cargas.optativas + (OPTATIVAS_FORA_DO_RODAPE[matriz.matriz] ?? 0));
+        ).toBe(cargas.optativas + (OPTATIVAS_FORA_DO_RODAPE[curso.id] ?? 0));
       });
 
       it("cobra eletivas e extensão quando, e só quando, a matriz as exige", () => {

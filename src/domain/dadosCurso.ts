@@ -595,6 +595,14 @@ export function dadosDoCursoPorMatriz(
 }
 
 /**
+ * Curso escolhido à mão no check-in. A escolha já diz o câmpus e o curso, então ela vale
+ * mais que o número, que se repete entre câmpus.
+ */
+export function dadosDaEscolha(curso: string, matriz: string): DadosCurso | null {
+  return CURSOS.find((c) => c.id === `${curso}-m${matriz}`) ?? dadosDoCursoPorMatriz(Number(matriz));
+}
+
+/**
  * Semestres navegáveis, do mais recente para o mais antigo: os projetados vêm
  * junto dos que têm oferta própria, porque para quem planeja os dois são
  * períodos possíveis. "2027-1" ordena naturalmente acima de "2026-2".

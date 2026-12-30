@@ -253,7 +253,7 @@ const ROADMAP: Marco[] = [
   },
   {
     data: "30 dez 2026",
-    titulo: "Mais 37 matrizes, em 12 câmpus",
+    titulo: "Mais 39 matrizes, em 12 câmpus",
     descricao:
       "Entram as matrizes completas que os alunos enviaram pelo site. As optativas de cada uma foram conferidas com a coluna Optativa das turmas do Portal.",
     estado: "concluido",

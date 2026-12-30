@@ -28,22 +28,24 @@ from collections import Counter
 
 RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 
-# matriz -> {regra e alvo: motivo}
+# matriz -> {regra e alvo: motivo}. Número repetido entre câmpus leva o par (câmpus, matriz).
 DEZESSETE = "conta 17h por aula semanal, e não 14,17h como o resto da matriz"
 AUDITADAS = {
     19: {"M2 XMT12F": "optativa chamada Erro, com 0h, sobra de cadastro que o app tira da lista"},
     37: {"M2 QUI086": "TCC 1 com 4 aulas teóricas e total 0"},
-    88: {
+    ("campo-mourao", 88): {
         "M2 EEL5005": "1h a distância impressa, onde as vizinhas trazem 15h",
         "M2 EEL5006": "1h a distância impressa, onde as vizinhas trazem 15h",
         "M4 optativas": "o conjunto 670, de 90h de extensão, fica fora das 330h do rodapé",
     },
+    ("cornelio-procopio", 88): {"M2 OP81A": "2 aulas teóricas e total 0"},
     130: {
         "M2 OP81A": "2 aulas teóricas e total 0",
         **{f"M2 {c}": DEZESSETE for c in ("EM31B", *(f"MO39{x}" for x in "ABCDEFGHI"))},
     },
     189: {"M2 LM17B": "TCC 1 de 60h com 2 aulas", "M2 LM18B": "TCC 2 de 60h com 2 aulas"},
     642: {"M2 ES46MC": "0h com 4 aulas. O app usa 15h por aula"},
+    638: {"M4 optativas": "o conjunto 776, de 75h de extensão, fica fora das 90h do rodapé"},
     654: {"M3 HLA1004": "equivalente TG57B com carga 0"},
     656: {"M3 HLA1004": "equivalente TG57B com carga 0"},
     826: {"M2 CC60L": "0h com 4 aulas. O app usa 15h por aula"},
@@ -164,7 +166,7 @@ def main():
         portal = re.search(r"\((\d+)\)$", m["curso"])[1]
         with open(os.path.join(RAIZ, "ofertas", campus, "2026-2", f"{portal}.json"), encoding="utf-8") as f:
             nomes = {d["codigo"]: d["nome"] for d in json.load(f)["disciplinas"]}
-        esperadas = AUDITADAS.get(m["matriz"], {})
+        esperadas = AUDITADAS.get((campus, m["matriz"])) or AUDITADAS.get(m["matriz"], {})
         achados = conferir(m, nomes) + conferir_optativas(m, campus)
         novos = [(c, t) for c, t in achados if c not in esperadas]
         velhas = [c for c in esperadas if c not in {c for c, _ in achados}]

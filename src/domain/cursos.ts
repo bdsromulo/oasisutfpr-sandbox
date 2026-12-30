@@ -62,6 +62,8 @@ export interface CategoriaSimples {
 
 export interface DescricaoCurso {
   matriz: number;
+  /** código do curso no Portal, para separar matrizes de mesmo número em câmpus diferentes */
+  portal?: string;
   /**
    * Conjunto que agrega as trilhas e carrega a carga total do bloco. Não é uma
    * trilha: não entra na lista nem é validável.
@@ -519,6 +521,7 @@ export function descricaoDoRegistro(c: CursoDoCampus): DescricaoCurso {
   const hierarquia = hierarquiaDoRegistro(c);
   return {
     matriz: c.matriz,
+    portal: c.portal,
     agregadorTrilhas: null,
     trilhasExigidas: 0,
     categorias: c.humanidades
@@ -559,8 +562,12 @@ const CURSOS: DescricaoCurso[] = [
 
 /** Descrição do curso correspondente à matriz, com a BSI como padrão. */
 export function descricaoDoCurso(matriz: Matriz | number): DescricaoCurso {
-  const numero = typeof matriz === "number" ? matriz : matriz.matriz;
-  return CURSOS.find((c) => c.matriz === numero) ?? BSI_981;
+  if (typeof matriz === "number") return CURSOS.find((c) => c.matriz === matriz) ?? BSI_981;
+  // O número se repete entre câmpus (a 88 é de Campo Mourão e de Cornélio Procópio). O
+  // código do Portal, impresso no nome do curso, desempata.
+  const iguais = CURSOS.filter((c) => c.matriz === matriz.matriz);
+  const portal = /\((\d+)\)/.exec(matriz.curso)?.[1];
+  return iguais.find((c) => c.portal === portal) ?? iguais[0] ?? BSI_981;
 }
 
 /**

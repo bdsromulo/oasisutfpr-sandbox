@@ -1,0 +1,1921 @@
+{
+ "matriz": 638,
+ "curso": "TEC ANALISE DES SIST (186)",
+ "campus": "Pato Branco",
+ "fonte": "Consulta Curso e Matriz Curricular - Portal do Aluno UTFPR",
+ "cargas": {
+  "obrigatorias": 2190,
+  "optativas": 90,
+  "extensao": 240,
+  "eletiva": 0,
+  "soma": 2520,
+  "soma_sem_ext": 2280,
+  "chext_disc_obrigatorias": 120,
+  "chext_disc_optativas": 225,
+  "ch_total_ppc": 2400
+ },
+ "conjuntos": {
+  "776": {
+   "nome": "Optativas Extensionistas",
+   "pai": null,
+   "periodo_inicial": 3,
+   "periodo_final": 6,
+   "ch": 75,
+   "ch_semanal": null
+  },
+  "777": {
+   "nome": "Optativas De Humanidades",
+   "pai": null,
+   "periodo_inicial": 6,
+   "periodo_final": 6,
+   "ch": 30,
+   "ch_semanal": null
+  },
+  "778": {
+   "nome": "Optativas Profissionalizantes Especifica",
+   "pai": null,
+   "periodo_inicial": 6,
+   "periodo_final": 6,
+   "ch": 60,
+   "ch_semanal": null
+  }
+ },
+ "eletiva": null,
+ "disciplinas": [
+  {
+   "codigo": "ENADEI",
+   "nome": "Enade Ingressantes",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Enade Ingressante",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "FP41S",
+   "nome": "Fundamentos De Programação",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 4,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FP21NB",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "FP21S",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "FP31S",
+     "cht": 96,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "II41S",
+   "nome": "Introdução À Informática",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "II21S",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "IS36S",
+     "cht": 32,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "IS41S",
+   "nome": "Informática E Sociedade",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "IS21S",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LP41S",
+   "nome": "Leitura E Produção De Gêneros Acadêmicos",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CE31B",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "CL21NB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CL21S",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CL22NB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CL31AE",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CL31S",
+     "cht": 32,
+     "grupo": null
+    },
+    {
+     "codigo": "CO31M",
+     "cht": 48,
+     "grupo": null
+    },
+    {
+     "codigo": "CO31QB",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MD41S",
+   "nome": "Introdução À Matemática Discreta",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "LT21S",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BD42S",
+   "nome": "Fundamentos De Banco De Dados",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BD21S",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "BD26CP",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "BD34S",
+     "cht": 80,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ED42S",
+   "nome": "Estruturas De Dados 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FP41S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AE22CP",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "ED22S",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "ED32S",
+     "cht": 128,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ES42S",
+   "nome": "Engenharia De Software",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ES22S",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ES26CP",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES34S",
+     "cht": 64,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FE42S",
+   "nome": "Fundamentos De Estatística 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AD34S",
+     "cht": 64,
+     "grupo": null
+    },
+    {
+     "codigo": "ES31QB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ES32M",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES34M",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FE22S",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OO42S",
+   "nome": "Fundamentos De Orientação A Objetos",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FP41S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "OO22S",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PO24CP",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PO33S",
+     "cht": 112,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "RC42S",
+   "nome": "Redes De Computadores",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FP41S",
+    "II41S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "RC22S",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "RC27CP",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "RC33S",
+     "cht": 64,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AP43S",
+   "nome": "Análise E Projeto De Sistemas",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ES42S",
+    "OO42S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AP23S",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "AP25CP",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "AP44CP",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BD43S",
+   "nome": "Banco De Dados",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "BD42S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BD22S",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "BD27CP",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ED43S",
+   "nome": "Estruturas De Dados 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ED42S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AE23CP",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ED22S",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ES43S",
+   "nome": "Estágio Curricular Obrigatório",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Estágio",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 360
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "FE43S",
+   "nome": "Fundamentos De Estatística 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FE42S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AD34S",
+     "cht": 64,
+     "grupo": null
+    },
+    {
+     "codigo": "FE22S",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LA43S",
+   "nome": "Linguagens De Apresentação E Estruturação De Conteúdo",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "OO42S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "LA24S",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OO43S",
+   "nome": "Programação Orientada A Objetos",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "OO42S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "OO23S",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OE43S",
+   "nome": "Oficina De Projetos Em Engenharia De Software",
+   "periodo": 3,
+   "conjunto": 776,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 3,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 75,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OI43S",
+   "nome": "Oficina De Projetos Em Informática E Pensamento Computacional",
+   "periodo": 3,
+   "conjunto": 776,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 3,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 75,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OP43S",
+   "nome": "Oficina De Projetos Em Banco De Dados",
+   "periodo": 3,
+   "conjunto": 776,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 3,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 75,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AD44S",
+   "nome": "Aplicações Distribuidas E Concorrentes",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "OO43S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AD23S",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS44S",
+   "nome": "Automação De Software E Infraestrutura",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 3,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "ES42S",
+    "RC42S"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "IS44S",
+   "nome": "Interação Ser Humano Computador",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "IH24S",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "IH34S",
+     "cht": 64,
+     "grupo": null
+    },
+    {
+     "codigo": "IS29CP",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "IS45CP",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MP44S",
+   "nome": "Metodologia Da Pesquisa",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MP21G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MP22NB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MP24S",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MP42NB",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PW44S",
+   "nome": "Programação Para Web",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 3,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "LA43S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PW25S",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TS44S",
+   "nome": "Teste De Software",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "ES42S",
+    "OO43S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "TS25S",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE45S",
+   "nome": "Empreendedorismo",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EE25S",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EE27CP",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EE29EL",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EE43G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EE45MC",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EE46M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EE47CA",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EE47EL",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EE48CP",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EE48NB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EM29MC",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EM31E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EM35M",
+     "cht": 32,
+     "grupo": null
+    },
+    {
+     "codigo": "EP22B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GP45S",
+   "nome": "Gestão De Projetos De Software",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ES42S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "GP26S",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "GP27CP",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PM45S",
+   "nome": "Programação Para Dispositivos Móveis",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "OO43S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CM27CP",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PM25S",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PW45S",
+   "nome": "Tópicos Avançados Em Programação Para Web",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 3,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "PW44S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PW26S",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SA45S",
+   "nome": "Segurança Em Aplicações",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "SA25S",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TC45S",
+   "nome": "Proposta De Trabalho De Conclusão De Curso",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:5"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "TC25S",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENADEC",
+   "nome": "Enade Concluintes",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Enade Concluinte",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "GE46S",
+   "nome": "Gestão Empresarial",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FG21B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GE45G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GE49EL",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GO36M",
+     "cht": 64,
+     "grupo": null
+    },
+    {
+     "codigo": "GO48CA",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "IA27G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "OI29EL",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OD46S",
+   "nome": "Oficina De Projeto E Desenvolvimento",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 4,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 120,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [
+    "GP45S"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PM46S",
+   "nome": "Tópicos Avançados Em Programação Para Dispositivos Móveis",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "PM45S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PM26S",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TC46S",
+   "nome": "Trabalho De Conclusão De Curso",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Trabalho De Conclusão",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TC45S"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EC42NB",
+   "nome": "Esportes Coletivos",
+   "periodo": 6,
+   "conjunto": 777,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EC22NB",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FC42NB",
+   "nome": "Filosofia Da Técnica E Da Tecnologia",
+   "periodo": 6,
+   "conjunto": 777,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FC22HM",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FC23G",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HC42NB",
+   "nome": "História E Cultura Afro-Brasileira",
+   "periodo": 6,
+   "conjunto": 777,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HC22HM",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HT42NB",
+   "nome": "História Da Técnica E Da Tecnologia",
+   "periodo": 6,
+   "conjunto": 777,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HT22HM",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LI42NB",
+   "nome": "Libras 1",
+   "periodo": 6,
+   "conjunto": 777,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "IL42L",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "IL42NB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB22HM",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB23A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB24B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB25M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB51LT",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI27G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI37QL",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LR42NB",
+   "nome": "Libras 2",
+   "periodo": 6,
+   "conjunto": 777,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "LB26M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB27G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB42NB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB43L",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB52LT",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI22HM",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI24B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LR23A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MA42NB",
+   "nome": "Meio Ambiente E Sociedade",
+   "periodo": 6,
+   "conjunto": 777,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MA37QB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MS22HM",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PA42NB",
+   "nome": "Psicologia Aplicada Ao Trabalho",
+   "periodo": 6,
+   "conjunto": 777,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PS22HM",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QV42NB",
+   "nome": "Qualidade De Vida",
+   "periodo": 6,
+   "conjunto": 777,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "QV22HM",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QV23A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "RL42NB",
+   "nome": "Relações Humanas E Liderança",
+   "periodo": 6,
+   "conjunto": 777,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HL22HM",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "RH22HM",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AM46S",
+   "nome": "Aprendizado De Máquina E Reconhecimento De Padrões",
+   "periodo": 6,
+   "conjunto": 778,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BD46S",
+   "nome": "Banco De Dados Avançado",
+   "periodo": 6,
+   "conjunto": 778,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BD23S",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CG46S",
+   "nome": "Computação Gráfica",
+   "periodo": 6,
+   "conjunto": 778,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "DJ46S",
+   "nome": "Desenvolvimento De Jogos E Simuladores",
+   "periodo": 6,
+   "conjunto": 778,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TD46S",
+   "nome": "Tópicos Em Desenvolvimento De Sistemas",
+   "periodo": 6,
+   "conjunto": 778,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TE46S",
+   "nome": "Tópicos Em Engenharia De Software",
+   "periodo": 6,
+   "conjunto": 778,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  }
+ ]
+}

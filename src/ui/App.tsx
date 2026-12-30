@@ -29,6 +29,7 @@ import { ID_MENU_AVALIACAO, MenuAvaliacaoSemestre } from "./feedback/MenuAvaliac
 import { VERSAO_NOVIDADES } from "./novidades";
 import {
   dadosDoCurso,
+  dadosDaEscolha,
   dadosDoCursoPorMatriz,
   carregarMatrizDoCurso,
   carregarOfertasDoCurso,
@@ -1197,7 +1198,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
     // O check-in escolhe curso e matriz separadamente ("eng-comp" + "962"), mas
     // cada matriz é um curso próprio aqui dentro: sem resolver pela matriz, a
     // 962 cairia nos dados da 844.
-    const cursoDaMatriz = dadosDoCursoPorMatriz(Number(dados.matriz))?.id ?? dados.curso;
+    const cursoDaMatriz = dadosDaEscolha(dados.curso, dados.matriz)?.id ?? dados.curso;
     setPreferencias((p) => ({
       ...p,
       campus: dados.campus,

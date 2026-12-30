@@ -35,7 +35,7 @@ export const VERSAO_NOVIDADES = "mais_cursos_e_arquivados_2026_12_v1";
 export const NOVIDADES: ItemNovidade[] = [
   {
     id: "mais-cursos",
-    titulo: "Visão completa em mais 36 cursos",
+    titulo: "Visão completa em mais 37 cursos",
     icone: "estrela",
     destaque: true,
     resumo:
