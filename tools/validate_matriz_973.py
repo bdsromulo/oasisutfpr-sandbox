@@ -43,9 +43,10 @@ for campo, valor in esperado.items():
     if matriz["cargas"].get(campo) != valor:
         erros.append(f"K1 carga {campo} = {matriz['cargas'].get(campo)} != {valor}")
 
-# K2 — o PDF contém 208 unidades, incluindo ENADE ingressante e concluinte.
-if len(disciplinas) != 208:
-    erros.append(f"K2 {len(disciplinas)} disciplinas != 208 da fonte oficial")
+# K2 — o PDF contém 210 unidades, incluindo ENADE ingressante e concluinte. Até 30/12/2026
+# a regra cobrava 208, porque o leitor antigo pulava os códigos de oito caracteres (TASK-117).
+if len(disciplinas) != 210:
+    erros.append(f"K2 {len(disciplinas)} disciplinas != 210 da fonte oficial")
 duplicados = [
     codigo
     for codigo, quantidade in Counter(d["codigo"] for d in disciplinas).items()
@@ -65,7 +66,7 @@ if soma_obrigatorias != 3435:
     erros.append(f"K2 soma obrigatórias {soma_obrigatorias}h != 3435h")
 
 contagens = Counter(str(d["conjunto"]) for d in disciplinas if d["conjunto"] is not None)
-esperado_por_conjunto = {"1120": 30, "1121": 21, "1135": 25, "1222": 25, "1224": 44}
+esperado_por_conjunto = {"1120": 30, "1121": 21, "1135": 25, "1222": 25, "1224": 46}
 if dict(contagens) != esperado_por_conjunto:
     erros.append(f"K2 contagem por conjunto inesperada: {dict(contagens)}")
 
@@ -111,6 +112,8 @@ fatos = {
     "ARQ7DH": (2, 90, 1224),
     "SMCHAL": (2, 120, 1224),
     "SMPROJ": (2, 120, 1224),
+    "LICOM7AA": (2, 90, 1224),
+    "LICOM7AB": (2, 105, 1224),
 }
 for codigo, (periodo, carga, conjunto) in fatos.items():
     disciplina = por_codigo.get(codigo)
@@ -123,9 +126,8 @@ for codigo, (periodo, carga, conjunto) in fatos.items():
     ):
         erros.append(f"K5 {codigo} diverge do fato de referência")
 
-for removido in ("LICOM7AA", "LICOM7AB"):
-    if removido in por_codigo:
-        erros.append(f"K5 {removido} não consta na consulta oficial de 04/08/2026")
+# A regra antiga recusava LICOM7AA e LICOM7AB como ausentes da consulta de 04/08/2026. As duas
+# estão na página 2 do PDF, conferidas na imagem da página em 30/12/2026.
 
 # K6 — anomalia textual preservada: o próprio rodapé imprime 4155 no campo
 # CHEXT_DISCOPTATIVAS, embora a exigência de extensão seja 420h. O campo não é

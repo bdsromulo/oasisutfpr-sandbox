@@ -1347,7 +1347,7 @@
   },
   {
    "codigo": "CAART02",
-   "nome": "Prática Musical E Interações Humanas: Aprendizado Coletivo De Violino, Viola Erudita, Violoncelo",
+   "nome": "Prática Musical E Interações Humanas: Aprendizado Coletivo De Violino, Viola Erudita, Violoncelo E Contrabaixo Acústico 1",
    "periodo": 2,
    "conjunto": 1215,
    "modelo": "Formação Humanistica",
@@ -1369,7 +1369,7 @@
   },
   {
    "codigo": "CAART03",
-   "nome": "E Contrabaixo Acústico 1 Prática Musical E Interações Humanas: Aprendizado Coletivo De Violino, Viola Erudita, Violoncelo",
+   "nome": "Prática Musical E Interações Humanas: Aprendizado Coletivo De Violino, Viola Erudita, Violoncelo E Contrabaixo Acústico 2",
    "periodo": 2,
    "conjunto": 1215,
    "modelo": "Formação Humanistica",
@@ -1391,7 +1391,7 @@
   },
   {
    "codigo": "CAART04",
-   "nome": "E Contrabaixo Acústico 2 Prática Artística Musical: Grupos Instrumentais 1",
+   "nome": "Prática Artística Musical: Grupos Instrumentais 1",
    "periodo": 2,
    "conjunto": 1215,
    "modelo": "Formação Humanistica",
@@ -2169,10 +2169,10 @@
   },
   {
    "codigo": "ELP35R",
-   "nome": "Estudos De Estruturas De Dados Algoritmos",
+   "nome": "Estudos De Estruturas De Dados E Algoritmos",
    "periodo": 3,
    "conjunto": 1195,
-   "modelo": "E Formação Profissional",
+   "modelo": "Formação Profissional",
    "aulas_semanais": {
     "teoricas": 0,
     "praticas": 0,
@@ -3644,7 +3644,8 @@
    "prerequisitos": [
     "ELB31",
     "ELB66",
-    "ELF73"
+    "ELF73",
+    "ELP66"
    ],
    "equivalentes": []
   },
@@ -3668,7 +3669,6 @@
     "total": 60
    },
    "prerequisitos": [
-    "ELP66",
     "ELP64",
     "ELP66"
    ],
@@ -3696,7 +3696,8 @@
    "prerequisitos": [
     "ELB66",
     "ELP64",
-    "ELP66"
+    "ELP66",
+    "ELP71"
    ],
    "equivalentes": []
   },
@@ -3720,7 +3721,6 @@
     "total": 60
    },
    "prerequisitos": [
-    "ELP71",
     "ELP66"
    ],
    "equivalentes": []
