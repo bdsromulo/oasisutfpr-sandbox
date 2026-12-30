@@ -1169,6 +1169,13 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Causa.** A expressão aceitava um dígito só. Nenhuma matriz atual tem esse caso.
   - **Correção.** `src/domain/motor/elegiveis.ts`, com teste.
 
+- **BUG-33 — Plano misturava trilhas que o PPC manda seguir inteiras:**
+  - **Como foi achado.** Leitura dos PPCs da 979 e da 88 de Campo Mourão em 30/12/2026. O motor só olhava as horas do grupo de cima.
+  - **Sintoma.** Na 979 a Trilha de Formação Complementar juntava matérias de áreas diferentes e trocava a área que o aluno já tinha começado. Na 88 o aluno que misturasse trilhas no 7º período travava no 8º, por pré-requisito.
+  - **Correção.** `umaSoArea` na descrição do curso, com a escolha em `src/domain/motor/umaSoArea.ts`. Simulador e sugestão de grade seguem a área já começada, depois a das matérias pedidas, depois a de maior oferta.
+  - **Teste.** `tests/uma-so-area.test.ts`.
+  - **Em aberto.** A 978 tem o mesmo desenho no conjunto 1140, mas o PPC dela não está publicado. Fica sem a regra até haver confirmação.
+
 - **BUG-32 — IF69D aprovada não valia como ICSV30 nem como eletiva:**
   - **Causa.** Depois da nota, o Portal mostra a IF69D aprovada na tabela de matriculadas e nas eletivas com Validado "Não", e só mais tarde lança a ICSV30. O leitor descartava a linha não validada, e a regra da TASK-110 só olhava eletiva validada. As 60h sumiam dos dois lados.
   - **Correção.** O leitor guarda em `eletivasNaoValidadas` a eletiva não validada que foi aprovada, com nota 6 ou mais. `equivalenciaAutomatica.ts` soma as horas na ICSV30 e não tira nada das eletivas. Quando o histórico já traz a ICSV30, ou o crédito foi para outra matéria, nada muda. Vale na 981 e na 962.

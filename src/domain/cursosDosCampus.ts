@@ -29,6 +29,8 @@ export interface CursoDoCampus {
   grupos: number[];
   /** conjunto pai e os conjuntos dentro dele, como na legenda da matriz */
   subareas?: Record<number, number[]>;
+  /** áreas entre as quais o aluno segue uma só, com os conjuntos de cada uma */
+  umaSoArea?: number[][];
   /** estágio sem aula semanal, com a carga. O que tem turma segue como disciplina comum */
   estagios: [codigo: string, horas: number][];
   /**
@@ -51,7 +53,7 @@ export const CURSOS_DOS_CAMPUS: CursoDoCampus[] = [
   { campus: "apucarana", portal: "16", matriz: 36, nome: "Engenharia Química", curto: "Eng. Química", horas: [3675, 105, 420, 0], humanidades: 844, grupos: [849], estagios: [["ECEQ7A", 360]] },
   { campus: "apucarana", portal: "18", matriz: 35, nome: "Engenharia Civil", curto: "Eng. Civil", horas: [3615, 270, 435, 0], humanidades: 840, grupos: [846, 850], subareas: { 854: [846, 850] }, estagios: [["ECEC8A", 360]] },
   { campus: "apucarana", portal: "22", matriz: 32, nome: "Engenharia de Computação", curto: "Eng. de Computação", horas: [3595, 330, 420, 0], humanidades: 834, grupos: [835], estagios: [["EACO7A", 360]] },
-  { campus: "campo-mourao", portal: "31", matriz: 88, nome: "Engenharia Eletrônica", curto: "Eng. Eletrônica", horas: [3180, 330, 360, 0], humanidades: 669, grupos: [665, 670], subareas: { 665: [666, 667, 668, 674, 675, 676] }, estagios: [["EEL7003", 360]] },
+  { campus: "campo-mourao", portal: "31", matriz: 88, nome: "Engenharia Eletrônica", curto: "Eng. Eletrônica", horas: [3180, 330, 360, 0], humanidades: 669, grupos: [665, 670], subareas: { 665: [666, 667, 668, 674, 675, 676] }, umaSoArea: [[666, 674], [667, 675], [668, 676]], estagios: [["EEL7003", 360]] },
   { campus: "campo-mourao", portal: "35", matriz: 84, nome: "Ciência da Computação", curto: "Ciência da Computação", horas: [2265, 630, 330, 0], humanidades: 657, grupos: [658], estagios: [["BCC4006", 360]] },
   { campus: "cornelio-procopio", portal: "42", matriz: 178, nome: "Engenharia Elétrica", curto: "Eng. Elétrica", horas: [3240, 300, 390, 0], grupos: [1032, 1033, 1034], subareas: { 1031: [1032, 1033], 1034: [1035, 1036, 1037] }, estagios: [["E10ECS", 360]] },
   { campus: "cornelio-procopio", portal: "43", matriz: 130, nome: "Engenharia Mecânica", curto: "Eng. Mecânica", horas: [3671, 311, 0, 0], humanidades: 986, grupos: [987], estagios: [["EM38H", 400]], antiga: true },
@@ -63,7 +65,7 @@ export const CURSOS_DOS_CAMPUS: CursoDoCampus[] = [
   { campus: "curitiba", portal: "39", matriz: 920, nome: "Tecnologia em Radiologia", curto: "Radiologia", horas: [2565, 60, 300, 0], grupos: [1099], estagios: [["FIS80A", 600]] },
   { campus: "curitiba", portal: "227", matriz: 972, nome: "Bacharelado em Química", curto: "Química", horas: [2880, 240, 360, 0], humanidades: 1118, grupos: [1119], estagios: [["QBI7BQ", 360]] },
   { campus: "curitiba", portal: "239", matriz: 867, nome: "Bacharelado em Arquitetura e Urbanismo", curto: "Arquitetura e Urbanismo", horas: [3975, 300, 0, 0], humanidades: 980, grupos: [979, 1001], estagios: [["AU60V", 360]], antiga: true },
-  { campus: "curitiba", portal: "251", matriz: 979, nome: "Engenharia Elétrica", curto: "Eng. Elétrica", horas: [3525, 675, 420, 0], grupos: [1141, 1142, 1143, 1144, 1145], subareas: { 1145: [1150, 1151, 1152, 1153] }, estagios: [["ELT78D", 360]], extensaoSoObrigatorias: true },
+  { campus: "curitiba", portal: "251", matriz: 979, nome: "Engenharia Elétrica", curto: "Eng. Elétrica", horas: [3525, 675, 420, 0], grupos: [1141, 1142, 1143, 1144, 1145], subareas: { 1145: [1150, 1151, 1152, 1153] }, umaSoArea: [[1150], [1151], [1152], [1153]], estagios: [["ELT78D", 360]], extensaoSoObrigatorias: true },
   { campus: "curitiba", portal: "254", matriz: 960, nome: "Engenharia Civil", curto: "Eng. Civil", horas: [3840, 210, 450, 0], humanidades: 1097, grupos: [1098], estagios: [["COC70A", 360]] },
   { campus: "curitiba", portal: "265", matriz: 959, nome: "Licenciatura em Matemática", curto: "Lic. Matemática", horas: [2685, 285, 330, 0], grupos: [1075, 1076, 1077], estagios: [] },
   { campus: "curitiba", portal: "274", matriz: 967, nome: "Bacharelado em Administração", curto: "Administração", horas: [2865, 120, 315, 90], grupos: [1113, 1114, 1115, 1116], subareas: { 1112: [1113, 1114, 1115, 1116] }, estagios: [["GEE70A", 360]], extensaoSoObrigatorias: true },

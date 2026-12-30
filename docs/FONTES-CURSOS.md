@@ -137,6 +137,8 @@ atuais dos cursos ainda precisam ser lidas.
 
 **Fontes**
 
+- [PPC da 979](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/curitiba/ct-engenharia-eletrica/documentos/documentos-do-curso-de-engenharia-eletrica/ppc_eletrica_cogep_20231017_final_homologada.pdf), de 2023, com 4200h
+- [Ajuste do PPC da 979](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/curitiba/ct-engenharia-eletrica/documentos/documentos-do-curso-de-engenharia-eletrica/ppc_eletrica_cogep_20250523_ajuste_homologado.pdf), de 2025, aprovado pela Resolução COGEP 695/2025
 - [Resolução COGEP 444/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4153960&id_orgao_publicacao=0), que aprovou o curso com 4200h a partir de 2024/1
 - [Resolução COGEP 816/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6357900&id_orgao_publicacao=0), que incluiu 16 optativas a partir de 2026/2
 - [Instrução Normativa 1/2026 da coordenação](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6324702&id_orgao_publicacao=0), sobre TCC, que chama a 979 de currículo novo e a 709 de antigo
@@ -148,9 +150,9 @@ atuais dos cursos ainda precisam ser lidas.
 - As 16 optativas da resolução de 2026 estão na matriz, com carga, conjunto e pré-requisito iguais.
 - Metodologia Aplicada ao TCC no 8º período e TCC a partir do 9º, como na norma de 2026.
 
-**As cinco trilhas são todas exigidas?** Pela conta, sim. Cada trilha pede 135h, e as 4200h da resolução só fecham com as cinco, que somam 675h. Dentro da Trilha de Formação Complementar (1145), as 135h cabem em um só dos quatro grupos (1150 a 1153), porque os quatro juntos passariam do total. Nenhum documento lido escreve essa regra por extenso.
+**As cinco trilhas são exigidas, com 135h cada.** O PPC confirma na página 41. Na Trilha de Formação Complementar (1145) o aluno escolhe três matérias "dentro de uma das seguintes trilhas adicionais", que são os conjuntos 1150 a 1153. O Oásis não mistura as quatro no plano (BUG-33).
 
-**Não encontrado:** o PPC de 2023, que está no SEI com o número 3783858. O do portal antigo é de 2011. O texto da [Resolução COGEP 695/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5495765&id_orgao_publicacao=0) também não diz o que mudou, só aponta para o documento 4984572.
+**Cargas conferidas:** 89 linhas do ajuste de 2025 têm a mesma carga do Portal, e nenhuma difere. No PPC de 2023, Política, Instituições e Cidadania (FCH7SF) e Controle Multivariável (ELT7EE) têm 45h, e no Portal têm 60h. Vale o Portal.
 
 **Contatos**
 
@@ -440,7 +442,7 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 **Fontes**
 
-- [PPC de 2023](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/campo-mourao/cm-engenharia-eletronica/documentos/ppc_eletronica_cm_2023_18-04-2023-1.pdf), da própria 88. A cópia que o servidor entregou veio cortada. Só as páginas 1 a 69 têm texto, e faltam os quadros de carga das páginas 90 a 98
+- [PPC de 2023](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/campo-mourao/cm-engenharia-eletronica/documentos/ppc_eletronica_cm_2023_18-04-2023-1.pdf), da própria 88. A cópia completa, de 265 páginas, foi baixada em 30/12/2026
 - [Resolução COGEP 367/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3896328&id_orgao_publicacao=0), que aprovou o PPC com 3600h e turno noturno, no lugar da 206/2022
 - [Resolução COGEP 758/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5920649&id_orgao_publicacao=0), que alterou unidades da matriz 88 a partir de 2026/1
 
@@ -450,13 +452,13 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 - O PPC pede três optativas de Humanidades, que somam 90h, como o conjunto 669.
 - A extensão de 360h fecha com 270h em obrigatórias e 90h do conjunto 670.
 
-**Trilhas de aprofundamento (conjunto 665):** no 7º período o aluno pode misturar as áreas. No 8º ele segue uma só. A página 36 do PPC diz "O discente elege 02 disciplinas das trilhas oferecidas no 7º período, cursando um total de 120 horas. No 8º período, o discente dará continuidade somente na trilha elegida, cursando 120 horas."
+**Trilhas de aprofundamento (conjunto 665):** no 7º período o aluno pode misturar as áreas. No 8º ele segue uma só. A página 36 do PPC diz "O discente elege 02 disciplinas das trilhas oferecidas no 7º período, cursando um total de 120 horas. No 8º período, o discente dará continuidade somente na trilha elegida, cursando 120 horas." As duas matérias de cada trilha no 8º pedem as duas do 7º da mesma trilha, com exceção de Processamento Digital de Sinais 2. Por isso o Oásis planeja uma trilha inteira (BUG-33).
 
 **Conjunto 670:** as 90h contam como extensão. A página 42 do PPC diz que a extensão é feita "por disciplinas extensionistas (obrigatórias e optativas)", e o documento tem um quadro só de optativas de extensão. O PPC também aceita projeto de extensão para validar essas optativas.
 
 **Divergência:** a 758/2025 põe Controle Inteligente (OPT036) no 8º período e no grupo 667. O Portal do Aluno traz a matéria no 8º período e no conjunto 675, que é o da mesma área no 8º.
 
-**Não encontrado:** os quadros de carga do PPC de 2023, que estão na parte cortada do arquivo.
+**Cargas conferidas:** 82 matérias têm no PPC a mesma carga do Portal, e nenhuma difere.
 
 **Contatos**
 
@@ -491,6 +493,7 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 **Fontes**
 
+- [PPC da 178](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/cornelio-procopio/cp-engenharia-eletrica/documentos/documentos-do-curso-de-engenharia-eletrica/projeto-pedagogico-do-curso). O link baixa um ZIP com o PPC, a Resolução COGEP 280/2023 e os anexos 333/2023, 407/2023 e 801/2026
 - [Resolução COGEP 280/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3567558&id_orgao_publicacao=0), que aprovou o PPC com 3934h a partir de 2023/1
 - [Resolução COGEP 801/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6331537&id_orgao_publicacao=0), que incluiu as optativas Extensão 1 a 4 na 178 a partir de 2026/2
 
@@ -500,9 +503,9 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 **Divergência:** a resolução fala em 3934h e o Portal do Aluno em 3930h.
 
-**Humanidades:** o Portal traz um conjunto de 120h com dois subconjuntos de 60h, 1032 e 1033. Nenhum documento público da 178 diz se são 60h em cada um ou 120h livres. O PPC da 179, do mesmo câmpus e com os mesmos subconjuntos, exige 60h em cada um. É um indício forte, mas o PPC da 178 ainda precisa confirmar.
+**Humanidades:** são 60h em cada área. O PPC diz na página 36 que as 120h se dividem em 60h de ciências humanas, linguística, artes e saúde e 60h de ciências sociais aplicadas. É como o Oásis já cobra.
 
-**Não encontrado:** o PPC de 2023, que está no SEI com o número 3186951 e não foi publicado. O portal antigo só tem documentos da matriz anterior.
+**Anexos do PPC:** Centrais Hidrelétricas (333/2023) e Introdução ao Aprendizado por Reforço (407/2023) estão na matriz.
 
 **Contatos**
 
@@ -629,6 +632,7 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 **Fontes**
 
+- [PPC de 2022](https://web.archive.org/web/2024/https://coens.dv.utfpr.edu.br/site/wp-content/uploads/2023/03/PPC_COENS_2022.pdf), da própria 56. O site da coordenação está fora do ar, e a cópia veio do Internet Archive
 - [Resolução COGEP 224/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3514626&id_orgao_publicacao=0), que aprovou o PPC com 3200h a partir de 2023/1
 - [PPC de 2022](https://coens.dv.utfpr.edu.br/site/wp-content/uploads/2023/03/PPC_COENS_2022.pdf), no site da coordenação, que estava fora do ar na consulta
 
@@ -637,7 +641,7 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 - Total de 3200h igual ao da resolução.
 - A 374/2023 mexe só na matriz 29.
 
-**Não encontrado:** a leitura do PPC de 2022. A divisão entre optativas, estágio e extensão ficou sem conferência.
+**Conferido no PPC:** 3200h no total, 225h de optativas, 330h de extensão e pelo menos 60h de optativas de Humanidades. O texto fala em 180h para as demais optativas, mas 60h e 180h passam das 225h. O Portal traz 165h, que fecha a conta.
 
 **Contatos**
 
@@ -670,6 +674,8 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 **Fontes**
 
+- [PPC da 19](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/guarapuava/gp-engenharia-mecatronica/ppc.pdf), com 3795h
+- [PPC novo](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/guarapuava/gp-engenharia-mecatronica/documentos/ppcmecatronica), publicado em setembro de 2026, que não é o da 19 de hoje
 - [Resolução COGEP 235/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3516886&id_orgao_publicacao=0), que aprovou a abertura do curso com 3795h e turno integral
 - Resoluções [453/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4290702&id_orgao_publicacao=0), [551/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4764386&id_orgao_publicacao=0) e [653/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5223453&id_orgao_publicacao=0), que alteraram a 19
 - [Resolução COGEP 859/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6672635&id_orgao_publicacao=0), que muda o curso para 3715h e turno noturno a partir de 2027/1
@@ -681,7 +687,7 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 **Mudança em 2027/1:** a 859/2026 revoga a carga e o turno antigos. Ela não diz se a 19 será ajustada ou se haverá matriz nova. Vale ler o Portal outra vez quando 2027/1 abrir.
 
-**Não encontrado:** o projeto do curso, que está no SEI com o número 3204869, e o texto da alteração de 2027, com o número 6092583. As resoluções 453/2023 e 653/2025 não detalham o que mudou.
+**Conferido no PPC:** 3795h no total, 120h de optativas de Humanidades e 180h de profissionalizantes, iguais aos conjuntos 334 e 335.
 
 **Contatos**
 
@@ -787,6 +793,7 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 **Fontes**
 
+- [PPC da 654](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/medianeira/md-ciencia-da-computacao/documentos/sei_utfpr-1472108-grad-_-edital-prograd.pdf). O nome do arquivo fala em edital, mas o conteúdo é o PPC
 - [Resolução COGEP 294/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3572733&id_orgao_publicacao=0), que aprovou o PPC com 3300h a partir de 2023/1
 - [Resolução COGEP 377/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3915728&id_orgao_publicacao=0), que alterou a 654 a partir de 2023/2
 
@@ -795,7 +802,7 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 - Total de 3300h igual ao da resolução.
 - As unidades citadas na 377/2023 estão na matriz.
 
-**Não encontrado:** o PPC de 2023. O portal antigo só tem o de 2013, de outra matriz.
+**Conferido no PPC:** 3300h no total, todas as matérias da matriz e a mesma carga nas 58 que aparecem em quadro legível.
 
 **Contatos**
 
@@ -852,6 +859,7 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 **Fontes**
 
+- [PPC de 27/12/2022](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/pato-branco/pb-engenharia-mecanica/documentos/ppc___engenharia_mecanica_cogep___27_12_22_rev-05.pdf), com 4185h
 - [Resolução COGEP 254/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3518400&id_orgao_publicacao=0), que aprovou o PPC com 4185h a partir de 2023/1
 - Resoluções [474/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4293181&id_orgao_publicacao=0) e [530/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4668844&id_orgao_publicacao=0), que alteraram o PPC
 - [Matriz gráfica da 642](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/pato-branco/pb-engenharia-mecanica/documentos/consulta-as-matrizes-curriculares-642.pdf), que não abriu na consulta
@@ -860,7 +868,7 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 - Total de 4185h igual ao da resolução.
 
-**Não encontrado:** o PPC de 2023. O que está no portal antigo é da matriz anterior. A 530/2024 não detalha o que mudou.
+**Conferido no PPC:** 4185h no total, 270h de optativas, sendo 30h de Humanidades, e 420h de extensão. A 530/2024 não detalha o que mudou.
 
 **Contatos**
 
@@ -905,6 +913,7 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 **Fontes**
 
+- [PPC de 2022](https://nuvem.utfpr.edu.br/index.php/s/H0ihXOm2KUSyR6G), da própria 822, na nuvem da UTFPR
 - [Resolução COGEP 229/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3515548&id_orgao_publicacao=0), que aprovou o PPC com 4065h a partir de 2023/1
 - Resoluções [359/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3875865&id_orgao_publicacao=0), [561/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4785387&id_orgao_publicacao=0), [613/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5080260&id_orgao_publicacao=0), [638/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5212898&id_orgao_publicacao=0), [660/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5254523&id_orgao_publicacao=0), [675/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5416458&id_orgao_publicacao=0), [761/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5934505&id_orgao_publicacao=0) e [805/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6331614&id_orgao_publicacao=0), que alteraram a 822
 
@@ -913,7 +922,7 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 - Total de 4065h igual ao da resolução.
 - As optativas criadas pelas resoluções estão na matriz. MEC01O, PG0177 e MEC02F têm só o nome escrito de outro jeito.
 
-**Não encontrado:** o PPC de 2023 e a página de documentos do curso. As resoluções 359/2023 e 805/2026 não detalham o que mudou.
+**Conferido no PPC:** 4065h no total, 60h de optativas de Humanidades e 180h de profissionalizantes a partir do 5º período. As resoluções 359/2023 e 805/2026 não detalham o que mudou.
 
 **Contatos**
 
@@ -948,6 +957,7 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 **Fontes**
 
+- [PPC da 827](https://nuvem.utfpr.edu.br/index.php/s/RhbMjM5n5JUS7m7), em Word, na nuvem da UTFPR
 - [Resolução COGEP 209/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3488168&id_orgao_publicacao=0), que aprovou o PPC com 3630h a partir de 2023/1
 - Resoluções [548/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4753960&id_orgao_publicacao=0), [711/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5550582&id_orgao_publicacao=0) e [804/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6331606&id_orgao_publicacao=0), que alteraram a 827
 
@@ -956,7 +966,7 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 - Total de 3630h igual ao da resolução.
 - As unidades das três resoluções estão na matriz.
 
-**Não encontrado:** o PPC de 2023. O que está publicado é de 2020, da matriz anterior.
+**Conferido no PPC:** 3630h no total, 90h de optativas de Humanidades, 180h de profissionalizantes e 375h de extensão. Todas as obrigatórias da matriz estão nele.
 
 **Contatos**
 

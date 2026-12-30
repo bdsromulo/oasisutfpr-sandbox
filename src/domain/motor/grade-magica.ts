@@ -1,6 +1,7 @@
 import { cargaPelasAulas } from "./aulasOferta";
 import type { Matriz, OfertaSemestre, PerfilAluno, SelecaoTurma, Turma } from "../tipos";
-import { listarElegiveis } from "./elegiveis";
+import { cumpre, listarElegiveis } from "./elegiveis";
+import { filtroDeArea } from "./umaSoArea";
 import { haveriaConflito, itensDaSelecao } from "./grade";
 import { criarMapaIdentidade } from "./identidade";
 import { horarioOnline } from "./modalidade";
@@ -436,6 +437,13 @@ export function gerarSugestaoGrade(
       return true;
     });
 
+  const cabeNaArea = filtroDeArea(
+    curso,
+    perfil ? matriz.disciplinas.filter((d) => cumpre(d.codigo, perfil, mapaIdentidade)) : [],
+    selecaoFinal.map(disciplinaDaSelecao).filter((d) => d !== undefined),
+    elegiveis.map((e) => e.disciplina),
+  );
+
   // Mapear carga horária de turmas elegíveis e disponíveis no semestre por trilha
   const chDisponivelPorTrilha = new Map<string, number>();
   for (const e of elegiveis) {
@@ -595,6 +603,7 @@ export function gerarSugestaoGrade(
     if (ehHumanidades(c) && chAlocadaHumanidades >= chFaltanteHumanidades) continue;
     if (ehSegundoEstrato(c) && chAlocadaEstrato2 >= chFaltanteEstrato2) continue;
     if (grupoDoItem !== null && faltaNoGrupo(grupoDoItem) <= 0) continue;
+    if (!cabeNaArea(c)) continue;
     if (
       contaNoBlocoOptativo(curso, c) &&
       chAlocadaTrilhas >= chFaltanteBlocoOptativo &&

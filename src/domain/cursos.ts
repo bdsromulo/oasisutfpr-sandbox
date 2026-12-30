@@ -139,6 +139,11 @@ export interface DescricaoCurso {
    * humanidades por ninguém.
    */
   hierarquia?: Record<number, number>;
+  /**
+   * Áreas de um mesmo grupo entre as quais o aluno segue uma só (TASK-116). Cada item da
+   * lista é uma área, com os conjuntos que a formam. Só entra aqui o que o PPC escreve.
+   */
+  umaSoArea?: number[][];
 }
 
 /** filho -> pai, a partir do campo `pai` que o parser da matriz grava. */
@@ -540,6 +545,7 @@ export function descricaoDoRegistro(c: CursoDoCampus): DescricaoCurso {
     rotuloOpcoes: "Optativas",
     ...(c.extensaoSoObrigatorias ? { extensaoSoObrigatorias: true } : {}),
     ...(hierarquia ? { hierarquia } : {}),
+    ...(c.umaSoArea ? { umaSoArea: c.umaSoArea } : {}),
   };
 }
 

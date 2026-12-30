@@ -41,6 +41,7 @@ import { buscarOfertaParaPlanejamento, cumpre } from "./elegiveis";
 import { estagiosDaMatriz } from "./componentesRegistro";
 import { obterCargaHoraria } from "./progressoGrade";
 import { desempatarPorExtensao } from "./desempateExtensao";
+import { filtroDeArea } from "./umaSoArea";
 import { liberadoPorDesempenho } from "./prerequisitos";
 import { turmaViolaJanela } from "./grade-magica";
 import { haveriaConflito, itensDaSelecao, type ItemGrade } from "./grade";
@@ -990,6 +991,27 @@ export function simularFormatura(
     );
   }
 
+  const ehObrigatoria = new Set(
+    matriz.disciplinas.filter((d) => d.conjunto === null).map((d) => d.codigo),
+  );
+  const alcancavel = (d: DisciplinaMatriz) =>
+    d.prerequisitos.every((p) => {
+      if (periodoExigido(p) !== null) return true;
+      return (
+        cumpre(p, perfil, mapa) ||
+        liberadoPorDesempenho(p, perfil, mapa) ||
+        ehObrigatoria.has(p)
+      );
+    });
+
+  const naGradeFixada = new Set((gradeFixada?.itens ?? []).map((i) => i.codigoMatriz));
+  const cabeNaArea = filtroDeArea(
+    cursoDesc,
+    perfil ? matriz.disciplinas.filter((d) => cumpre(d.codigo, perfil, mapa)) : [],
+    matriz.disciplinas.filter((d) => fixadasPeloAluno.has(d.codigo) || naGradeFixada.has(d.codigo)),
+    candidatas.filter((d) => saz.de(d.codigo) !== "sem_oferta" && alcancavel(d)),
+  );
+
   /**
    * Escolhe, ANTES de montar os semestres, em quais trilhas o aluno vai investir.
    *
@@ -1009,19 +1031,6 @@ export function simularFormatura(
     // inclui — caso de quem depende de Gestão da Informação, do 2º estrato, que
     // não entra quando o estrato já fecha sem ela — deixa a trilha inalcançável,
     // e escolhê-la como alvo faz a projeção nunca fechar.
-    const ehObrigatoria = new Set(
-      matriz.disciplinas.filter((d) => d.conjunto === null).map((d) => d.codigo),
-    );
-    const alcancavel = (d: DisciplinaMatriz) =>
-      d.prerequisitos.every((p) => {
-        if (periodoExigido(p) !== null) return true;
-        return (
-          cumpre(p, perfil, mapa) ||
-          liberadoPorDesempenho(p, perfil, mapa) ||
-          ehObrigatoria.has(p)
-        );
-      });
-
     const disponiveisPorTrilha = new Map<number, number>();
     for (const d of candidatas) {
       if (categoriaDe(d, matriz) !== "trilhas" || !alcancavel(d)) continue;
@@ -1299,6 +1308,7 @@ export function simularFormatura(
         } else if (cat === "opcoes") {
           const grupo = grupoOpcaoDe(cursoDesc, d.conjunto);
           if (grupo === null || (faltaNoGrupo(grupo) === 0 && !pedida)) return false;
+          if (!pedida && !cabeNaArea(d.conjunto)) return false;
         } else if (cat !== "obrigatorias" && faltaSemPedidas(cat) === 0 && !pedida) {
           return false;
         }
