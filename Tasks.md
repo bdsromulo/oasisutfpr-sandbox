@@ -189,6 +189,8 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Validação.** `tools/validate_matrizes_campus.py` com 0 erros. As 24 anomalias que vêm do próprio Portal estão listadas no script, cada uma com o motivo. A coluna Optativa das turmas dos câmpus (751 marcas) bate com as matrizes nos dois sentidos.
   - **Conferência com históricos.** Nos 14 históricos com texto do lote, as horas de obrigatórias e optativas aprovadas são as mesmas do Quadro Resumo.
   - **Matrizes antigas.** A 867 de Arquitetura e a 130 de Mecânica de Cornélio Procópio só abrem pelo histórico. O catálogo segue com a visão por turmas.
+  - **Fontes oficiais.** Estão em `docs/FONTES-CURSOS.md`. Nenhuma pediu mudança no registro. Na 826 o PPC fala em 3255h e o Portal soma 3585h, com a extensão. O app segue o Portal.
+  - **Mudam em 2027/1.** A 84 de Campo Mourão ganha pré-requisitos (Resolução 835/2026) e a 19 de Guarapuava passa a 3715h (Resolução 859/2026). É preciso pedir a matriz de novo quando o Portal mudar.
   - **Avaliações.** Desligadas nos 36 cursos novos, à espera de decisão do dono.
   - **Faltam 12 matrizes.** Os envios vieram cortados ou no documento errado. A lista está com o dono, fora do repositório.
   - **Limite.** O leitor de histórico em imagem (TASK-107) ainda procura códigos no formato de Curitiba. Histórico com texto, que é o que o Portal gera, não tem esse limite.
