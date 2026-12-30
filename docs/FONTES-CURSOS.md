@@ -72,15 +72,22 @@ incluídos antes dessa data ainda não têm seção aqui.
 - Departamento de Educação: deped-cm@utfpr.edu.br
 - DIRGRAD: dirgrad-cm@utfpr.edu.br
 
-## Engenharia de Controle e Automação, Cornélio Procópio (88, ainda fora do site)
+## Engenharia de Controle e Automação, Cornélio Procópio (88)
 
 **Fontes**
 
-- [PPC válido até 2022](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/cornelio-procopio/cp-engenharia-de-controle-e-automacao/documentos/atualizacao_ppc_eca-cp-segundo-ajuste-final.pdf), com 4495h
+- [PPC válido até 2022](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/cornelio-procopio/cp-engenharia-de-controle-e-automacao/documentos/atualizacao_ppc_eca-cp-segundo-ajuste-final.pdf), de 2015, com 4495h
 - [PPC a partir de 2023](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/cornelio-procopio/cp-engenharia-de-controle-e-automacao/documentos/anexo-3-ppc_eca-versao-final.pdf), da matriz seguinte, aprovado com 3700h pela Resolução COGEP 368/2023
-- [Resoluções 93 e 94/2017](https://antigo.utfpr.edu.br/documentos/conselhos/cogep/resolucoes/resolucoes-2017/reso-093-e-94-17-eng-controle-e-automacao-cp.pdf), que alteram optativas da matriz 88
+- [Resoluções 93 e 94/2017](https://antigo.utfpr.edu.br/documentos/conselhos/cogep/resolucoes/resolucoes-2017/reso-093-e-94-17-eng-controle-e-automacao-cp.pdf), de 23/11/2017. A 93 inclui optativas na matriz 88 e a 94 reduz a carga do curso
 
-**Situação:** não achamos nesses documentos a tabela de equivalentes, que é a coluna cortada no PDF recebido. O pedido da matriz em A3 continua necessário. O PPC antigo ajudará a conferir matérias, períodos e pré-requisitos.
+**Conferido**
+
+- Total de 4375h igual ao da Resolução 94/2017. Ela reduziu as optativas de aprofundamento "de 480h para 360h" e levou o curso "de 4495h para 4375h". O PPC publicado é de 2015 e ainda traz o número antigo.
+- As 360h do conjunto 989 são seis matérias de 60h, de qualquer uma das quatro áreas de aprofundamento.
+- O PPC pede três optativas de Gestão e três de Humanidades, de 30h cada, como os conjuntos 122 e 132.
+- As obrigatórias do PPC estão na matriz, nos mesmos períodos e com a mesma soma de 3255h, fora estágio de 400h e atividades complementares de 180h.
+
+**Situação:** a 88 é a matriz anterior à 179, que vale desde 2023/2. As ofertas mostram a saída dela. Em 2026/2 só o 9º período abriu completo. A matriz completa, com os equivalentes, chegou em 30/12/2026 e substituiu o PDF cortado. A tabela de equivalentes vem só do Portal do Aluno, porque nenhum desses documentos a traz.
 
 **Contatos**
 
@@ -91,7 +98,7 @@ incluídos antes dessa data ainda não têm seção aqui.
 
 # Lote de 30/12/2026, cursos fora de Curitiba
 
-As 28 seções abaixo foram consultadas em 30/12/2026. As observações a seguir valem para todas.
+As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir valem para todas.
 
 - O portal `www.utfpr.edu.br` ficou fora do ar em quase toda a consulta. A maior parte dos documentos veio do portal antigo, dos sites das coordenações e do SEI. Um PPC dado como não encontrado pode estar no portal novo.
 - Os contatos foram lidos no portal antigo, em páginas modificadas entre 2019 e 2024. Confira no portal novo antes de escrever para alguém.
@@ -231,7 +238,7 @@ As 28 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 **Divergência:** a resolução fala em 3934h e o Portal do Aluno em 3930h.
 
-**Humanidades:** o Portal traz um conjunto de 120h com dois subconjuntos de 60h, 1032 e 1033. Nenhum documento público que encontramos diz se são 60h em cada um ou 120h livres. A dúvida continua aberta.
+**Humanidades:** o Portal traz um conjunto de 120h com dois subconjuntos de 60h, 1032 e 1033. Nenhum documento público da 178 diz se são 60h em cada um ou 120h livres. O PPC da 179, do mesmo câmpus e com os mesmos subconjuntos, exige 60h em cada um. É um indício forte, mas o PPC da 178 ainda precisa confirmar.
 
 **Não encontrado:** o PPC de 2023, que está no SEI com o número 3186951 e não foi publicado. O portal antigo só tem documentos da matriz anterior.
 
@@ -293,18 +300,18 @@ As 28 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 - [Resolução COGEP 368/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3900569&id_orgao_publicacao=0), que aprovou o PPC com 3700h a partir de 2023/2
 - [Resolução COGEP 800/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6330013&id_orgao_publicacao=0), que alterou a 179 a partir de 2026/2
-- [PPC a partir de 2023](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/cornelio-procopio/cp-engenharia-de-controle-e-automacao/documentos/anexo-3-ppc_eca-versao-final.pdf), que não abriu na consulta
+- [PPC a partir de 2023](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/cornelio-procopio/cp-engenharia-de-controle-e-automacao/documentos/anexo-3-ppc_eca-versao-final.pdf), da própria 179
 
 **Conferido**
 
 - As três certificadoras excluídas pela 800/2026 já não estão na matriz.
+- O PPC pede 2550h de obrigatórias, 240h de optativas específicas, 120h de optativas de Humanidades, 360h de estágio, 30h de atividades complementares e 370h de extensão.
+- O TCC tinha 30h no PPC e passou a 120h com a 800/2026, no lugar das certificadoras. O total não mudou, e o Portal já está assim.
 - A 179 é a matriz seguinte à 88 do mesmo curso.
 
-**Divergência:** a resolução fala em 3700h e o Portal do Aluno em 3705h.
+**Divergência:** a resolução e o PPC falam em 3700h, com 370h de extensão. O Portal do Aluno informa 3705h, com 375h de extensão.
 
-**Humanidades:** o Portal traz um conjunto de 120h com dois subconjuntos de 60h, 1039 e 1040. Nenhum documento que conseguimos abrir diz se são 60h em cada um ou 120h livres. O PPC deve responder, e precisa ser lido quando o portal voltar.
-
-**Não encontrado:** a leitura do PPC de 2023, porque o portal estava fora do ar.
+**Humanidades:** o Portal traz um conjunto de 120h com dois subconjuntos de 60h, 1039 e 1040. O PPC separa as áreas. São 60h em ciências humanas (Humanidades 1 e 2) e 60h em ciências sociais aplicadas (CSA 1 e 2), então cada subconjunto precisa das suas 60h.
 
 **Contatos**
 
@@ -597,6 +604,39 @@ As 28 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 - Coordenação: coeme-pb@utfpr.edu.br, (46) 3220-2584
 - Departamento de Mecânica (DAMEC): damec-pb@utfpr.edu.br
+- DIRGRAD: dirgrad-pb@utfpr.edu.br
+
+## Tecnologia em Análise e Desenvolvimento de Sistemas, Pato Branco (638)
+
+**Fontes**
+
+- [PPC de 2022](https://antigo.utfpr.edu.br/cursos/coordenacoes/graduacao/pato-branco/pb-tecnologia-em-analise-e-desenvolvimento-de-sistemas/documentos/projeto-pedagogico-e-matrizes-curriculares/ppc-ads.pdf), da própria 638. O arquivo é só imagem, sem texto pesquisável
+- [Resolução COGEP 228/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3514630&id_orgao_publicacao=0), que aprovou o PPC com 2400h e turno noturno a partir de 2023/1
+- Resoluções [490/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4323136&id_orgao_publicacao=0) e [531/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4668891&id_orgao_publicacao=0), que alteraram a 638
+
+**Conferido**
+
+- Total de 2400h igual ao da resolução e ao do PPC.
+- O PPC pede 1770h em unidades obrigatórias, 60h de TCC e 360h de estágio. A soma é 2190h, como no Portal.
+- As optativas somam 165h no PPC, com 75h extensionistas, 60h profissionalizantes e 30h de Humanidades.
+- Os pré-requisitos criados pela 531/2024 estão na matriz.
+- A matriz abre turmas do 1º ao 6º período desde 2025/1. A 386/2023 mexe só na matriz 564, que tem os códigos antigos.
+
+**Extensão:** as 240h se dividem em três partes, segundo as páginas 48, 96 e 117 do PPC.
+
+- 120h na obrigatória Oficina de Projeto e Desenvolvimento (OD46S).
+- 75h numa optativa extensionista, que é o conjunto 776.
+- 45h num componente eletivo, em atividades de extensão à escolha do aluno. Podem ser projetos do curso, do departamento, de outros cursos da UTFPR ou de outra instituição. O professor responsável pela extensão valida os comprovantes e registra no histórico.
+
+**Como o rodapé fecha:** 2190h de obrigatórias, 90h de optativas e 240h de extensão somam 2520h. As 120h da OD46S aparecem duas vezes, nas obrigatórias e na extensão. Descontada a repetição, o total é 2400h. O conjunto 776 já está dentro das 240h, por isso fica fora das 90h.
+
+**Diferenças para a matriz do PPC:** Engenharia de Software passou de 60h para 45h e Redes de Computadores de 75h para 60h. Entrou Teste de Software, de 30h, e o total não mudou. Fundamentos de Estatística 1 e 2 foram do 3º e 4º período para o 2º e 3º. A 490/2024 alterou a matriz sem detalhar, e as mudanças podem vir dela.
+
+**Contatos**
+
+- Coordenação: coads-pb@utfpr.edu.br, (46) 3220-2590
+- Responsável pela extensão do curso: praext-coads-pb@utfpr.edu.br, (46) 3220-2692
+- Departamento de Informática (DAINF): dainf-pb@utfpr.edu.br
 - DIRGRAD: dirgrad-pb@utfpr.edu.br
 
 ## Engenharia Mecânica, Ponta Grossa (822)
