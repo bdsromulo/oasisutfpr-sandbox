@@ -144,7 +144,7 @@ const simularLivre = (m: Matriz) =>
 const invertida = (m: Matriz): Matriz => ({ ...m, disciplinas: [...m.disciplinas].reverse() });
 
 describe("968: conjunto 1215 com a oferta real", () => {
-  it("fecha as humanidades com CAART02 no lugar de ELH05, sem mudar a formatura", () => {
+  it("fecha as humanidades com matéria que credita extensão, sem mudar a formatura", () => {
     const c = curso(968);
     const ofertas = semestresDoCurso(c)
       .map((s) => c.ofertas[s])
@@ -156,10 +156,11 @@ describe("968: conjunto 1215 com a oferta real", () => {
     });
     const cods = codigos(sim);
     // as duas têm 60h, período 2 e nenhum pré-requisito. CAART02 embute 60h de
-    // extensão, ELH05 nenhuma. Antes do desempate entrava ELH05 e faltavam 315h.
-    expect(cods.has("CAART02")).toBe(true);
+    // extensão, ELH05 nenhuma. Antes do desempate entrava ELH05 e faltavam 315h. Desde que
+    // os grupos de escolha entram na época deles, o plano fecha com CAART03, 04 e 05.
     expect(cods.has("ELH05")).toBe(false);
-    expect(extensaoQueFalta(sim)).toBe(255);
+    expect(cods.has("CAART05")).toBe(true);
+    expect(extensaoQueFalta(sim)).toBe(225);
     expect(sim.semestres).toHaveLength(17);
     expect(sim.requisitos.find((r) => r.id === "humanidades")?.exigido).toBe(210);
   });

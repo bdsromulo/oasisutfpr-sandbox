@@ -1,7 +1,8 @@
 import { cargaPelasAulas } from "./aulasOferta";
 import type { Matriz, OfertaSemestre, PerfilAluno, SelecaoTurma, Turma } from "../tipos";
 import { cumpre, listarElegiveis } from "./elegiveis";
-import { filtroDeArea } from "./umaSoArea";
+import { tccAnterior } from "./tcc";
+import { filtroDeArea, horasForaDaArea } from "./umaSoArea";
 import { haveriaConflito, itensDaSelecao } from "./grade";
 import { criarMapaIdentidade } from "./identidade";
 import { horarioOnline } from "./modalidade";
@@ -376,6 +377,17 @@ export function gerarSugestaoGrade(
   let chAlocadaEletivas = 0;
   const chAlocadaPorGrupo = new Map<string, number>();
 
+  // Grupo em que vale uma área só: hora feita ou já escolhida em outra área não o fecha.
+  const feitas = perfil ? matriz.disciplinas.filter((d) => cumpre(d.codigo, perfil, mapaIdentidade)) : [];
+  const jaSelecionadas = selecaoFinal.map(disciplinaDaSelecao).filter((d) => d !== undefined);
+  const areaEmCurso = filtroDeArea(curso, feitas, jaSelecionadas, []);
+  for (const [g, horas] of horasForaDaArea(curso, feitas, areaEmCurso)) {
+    const cod = String(g);
+    const exigida = matriz.conjuntos[cod]?.ch ?? 0;
+    const cursada = perfil?.resumoConjuntos.find((x) => x.conjunto === cod)?.chCursadaAprovada ?? 0;
+    chFaltantePorGrupo.set(cod, Math.max(0, exigida - Math.max(0, cursada - horas)));
+  }
+
   for (const s of selecaoFinal) {
     const dm = disciplinaDaSelecao(s);
     const dOf = oferta.disciplinas.find((x) => x.codigo === s.codDisciplina);
@@ -386,6 +398,7 @@ export function gerarSugestaoGrade(
     if (ehHumanidades(c)) chAlocadaHumanidades += h;
     else if (ehSegundoEstrato(c)) chAlocadaEstrato2 += h;
     else if ((cjEletivas !== null && c === cjEletivas) || (!dm && dOf)) chAlocadaEletivas += h;
+    else if (grupo !== null && !areaEmCurso(c)) continue;
     else if (grupo !== null) chAlocadaPorGrupo.set(grupo, (chAlocadaPorGrupo.get(grupo) ?? 0) + h);
     else if (contaNoBlocoOptativo(curso, c)) chAlocadaTrilhas += h;
   }
@@ -405,6 +418,7 @@ export function gerarSugestaoGrade(
   // Turma sem horário fica fora da sugestão (TASK-91). `listarElegiveis` passou
   // a trazê-la para o aluno escolher à mão, mas aqui ela entraria sempre, por
   // nunca chocar, e a janela de aulas pedida deixaria de ter efeito.
+  const tccAntes = tccAnterior(matriz);
   const elegiveis = listarElegiveis(perfil, matriz, oferta)
     .map((e) =>
       e.oferta
@@ -413,6 +427,8 @@ export function gerarSugestaoGrade(
     )
     .filter((e) => {
       if (e.motivoBloqueio || !e.oferta || e.oferta.turmas.length === 0) return false;
+      const tcc1 = tccAntes.get(e.disciplina.codigo);
+      if (perfil && tcc1 && !cumpre(tcc1, perfil, mapaIdentidade)) return false;
       if (selecaoFinal.some((s) => s.codDisciplina === e.disciplina.codigo)) return false;
       if (disciplinaEstaExcluida(e.disciplina, opcoes.disciplinasExcluidas)) return false;
       if (canonicosExcluidos.has(canonicoDe(e.disciplina.codigo)) || canonicosExcluidos.has(canonicoDe(e.oferta.codigo))) return false;
@@ -439,8 +455,8 @@ export function gerarSugestaoGrade(
 
   const cabeNaArea = filtroDeArea(
     curso,
-    perfil ? matriz.disciplinas.filter((d) => cumpre(d.codigo, perfil, mapaIdentidade)) : [],
-    selecaoFinal.map(disciplinaDaSelecao).filter((d) => d !== undefined),
+    feitas,
+    jaSelecionadas,
     elegiveis.map((e) => e.disciplina),
   );
 
