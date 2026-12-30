@@ -6,6 +6,7 @@ import {
 } from "./semestres";
 import { corrigirOferta } from "./motor/aulasOferta";
 import { CAMPUS_PADRAO } from "./catalogo";
+import { ehEnade } from "./cursos";
 import { chaveNoCatalogo, CURSOS_DOS_CAMPUS, idDoRegistro } from "./cursosDosCampus";
 import { ajustarForaDeCuritiba, carregarSoOferta, cursoSoOferta, ofertasSoOfertaProntas } from "./cursosSoOferta";
 
@@ -240,6 +241,21 @@ export function matrizPronta(c: DadosCurso): boolean {
 }
 
 /**
+ * Carga que o Portal publica zerada. O JSON guarda o publicado e a leitura corrige.
+ *
+ * - Na 968, ELTD12 e ELTD13 saem com CHEAD 60 e total 0. A carga real é a CHEAD.
+ * - ES46MC (642) e CC60L (826) têm quatro aulas semanais e total 0. Uma aula vale 15h.
+ * - A 19 traz uma optativa chamada "Erro" (XMT12F), sem aula e sem hora. É sobra de cadastro
+ *   no Portal e sai da lista.
+ */
+function corrigirCargasZeradas(matriz: Matriz): void {
+  for (const d of matriz.disciplinas) {
+    if (!d.horas.total && !ehEnade(d.codigo)) d.horas.total = d.horas.chead || d.aulas_semanais.total * 15;
+  }
+  matriz.disciplinas = matriz.disciplinas.filter((d) => d.horas.total || !/^erro$/i.test(d.nome.trim()));
+}
+
+/**
  * Baixa a matriz do curso e preenche o objeto que ele já tem, sem trocar a
  * referência. Pedidos repetidos recebem a mesma promessa. Uma falha também fica
  * guardada até `esquecerFalhasDeMatriz`, porque o React pede a promessa de novo a
@@ -259,12 +275,7 @@ export function carregarMatrizDoCurso(c: DadosCurso): Promise<void> {
         if (matriz.matriz !== c.matriz.matriz) {
           throw new Error(`O chunk da matriz ${c.matriz.matriz} trouxe a matriz ${matriz.matriz}.`);
         }
-        // Anomalia A1 da 968: ELTD12 e ELTD13 saem no PDF com CHEAD 60 e total 0.
-        // A carga real é a CHEAD. O JSON guarda o publicado e a leitura corrige.
-        for (const d of matriz.disciplinas) if (!d.horas.total && d.horas.chead) d.horas.total = d.horas.chead;
-        // A 19 de Guarapuava publica uma optativa chamada "Erro", com 0h (XMT12F). É sobra de
-        // cadastro no Portal, e o JSON a guarda como veio.
-        matriz.disciplinas = matriz.disciplinas.filter((d) => d.horas.total || !/^erro$/i.test(d.nome.trim()));
+        corrigirCargasZeradas(matriz);
         Object.assign(c.matriz, matriz);
         matrizesProntas.add(c.id);
       })

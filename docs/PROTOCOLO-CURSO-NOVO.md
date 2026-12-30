@@ -7,6 +7,20 @@ foi lido, tirar dúvidas e saber com quem falar.
 
 O resultado de cada curso fica registrado em `docs/FONTES-CURSOS.md`.
 
+## 0. Pôr o curso no código
+
+Curso novo não precisa de pasta, validador nem perfil de coluna próprios.
+
+1. Gere a matriz com `tools/parse_matriz_tabela.py` em `data/matrizes/<câmpus>/matriz-<n>.json`.
+   O PDF precisa ser o A3 com texto. Leitura recusada quase sempre quer dizer página cortada.
+2. Acrescente a linha do curso em `src/domain/cursosDosCampus.ts`.
+3. Rode `tools/validate_matrizes_campus.py`. O que a fonte publicar fora da regra entra em
+   `AUDITADAS` com o motivo, depois de conferido na célula do PDF.
+4. Rode `npx vitest run`. `tests/cursos-dos-campus.test.ts` compara a linha com a matriz.
+5. Rode `node scripts/gerar-codigos-conhecidos.mjs`, que alimenta o leitor de histórico.
+
+Avaliação da comunidade no curso novo depende de decisão do dono (`MATRIZES_COM_REVIEWS`).
+
 ## 1. Buscar as fontes
 
 Comece pela ferramenta, que lista os documentos do curso, os e-mails da DIRGRAD do câmpus e as

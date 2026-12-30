@@ -169,6 +169,18 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
 
 ### Em Revisão
 
+- **TASK-116 — Lote de 36 matrizes enviadas pelo formulário:**
+  - **Pedido do dono (30/12/2026).** Pôr no sandbox todo curso cuja matriz chegou completa.
+  - **Feito.** 36 matrizes de 12 câmpus. Com as 13 anteriores, o Oásis atende 49 matrizes de 45 cursos. Santa Helena é o câmpus que ainda não tem nenhuma.
+  - **Registro.** Curso novo é um JSON em `data/matrizes/<câmpus>/` e uma linha em `src/domain/cursosDosCampus.ts`. O passo a passo está no §0 do `docs/PROTOCOLO-CURSO-NOVO.md`.
+  - **Leitor.** `tools/parse_matriz_tabela.py` lê pelas bordas da tabela. Nas matrizes 985, 89, 76, 976 e 978 a saída é idêntica à publicada.
+  - **Validação.** `tools/validate_matrizes_campus.py` com 0 erros. As 24 anomalias que vêm do próprio Portal estão listadas no script, cada uma com o motivo.
+  - **Conferência com históricos.** Nos 14 históricos com texto do lote, as horas de obrigatórias e optativas aprovadas são as mesmas do Quadro Resumo.
+  - **Matrizes antigas.** A 867 de Arquitetura e a 130 de Mecânica de Cornélio Procópio só abrem pelo histórico. O catálogo segue com a visão por turmas.
+  - **Avaliações.** Desligadas nos 36 cursos, à espera de decisão do dono.
+  - **Faltam 13 envios.** Vieram cortados ou no documento errado. A lista está com o dono, fora do repositório.
+  - **Limite.** O leitor de histórico em imagem (TASK-107) ainda procura códigos no formato de Curitiba. Histórico com texto, que é o que o Portal gera, não tem esse limite.
+
 - **TASK-114 — Três cursos enviados por alunos, matrizes 985, 89 e 76:**
   - **Pedido do dono (29/12/2026).** Analisar os quatro cursos que chegaram pelo formulário do site, incluir os que vieram completos e pedir de novo o que faltou.
   - **Feito.** Engenharia Mecânica de Curitiba (985), Engenharia Química de Campo Mourão (89) e Licenciatura em Química de Campo Mourão (76). São os primeiros cursos de fora de Curitiba com matriz. Cada um tem matriz, validador, turmas da coleta do câmpus e entrada pelo histórico.
@@ -1108,6 +1120,24 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - Publicado em `main` (merge de `fix/mobile-gating-pre-checkin`).
 
 ### Em Revisão
+- **BUG-25 — Matérias em curso sumiam no histórico de outros câmpus:**
+  - **Sintoma (30/12/2026).** O histórico de Campo Mourão (89 e 76) abria sem nenhuma matrícula do semestre.
+  - **Causa.** O leitor só aceitava turma no formato de Curitiba, como S73. Os câmpus usam EM41, 5G e DPCOM1A.
+  - **Correção.** `src/domain/historico/parser.ts` lê código e turma pela posição na linha. Teste em `tests/historico-de-outros-campus.test.ts`.
+
+- **BUG-26 — Código de três letras ou longo não era lido no histórico:**
+  - **Sintoma (30/12/2026).** Na 172 de Cornélio Procópio, 60h de 2100h aprovadas eram reconhecidas.
+  - **Causa.** O leitor exigia letras seguidas de número. Há códigos como COE, E8OPET2 e PROJETOS00H.
+  - **Correção.** Mesmo arquivo e mesmo teste do BUG-25. O destaque de código nas telas também passou a aceitar esses formatos.
+
+- **BUG-27 — Enade da prática contava como matéria:**
+  - **Causa.** O código APENADE, da licenciatura 76, não era tratado como Enade.
+  - **Correção.** `ehEnade` em `src/domain/cursos.ts`, usado pelo motor e pelas telas.
+
+- **BUG-28 — Pré-requisito "Período:10" lido como código de matéria:**
+  - **Causa.** A expressão aceitava um dígito só. Nenhuma matriz atual tem esse caso.
+  - **Correção.** `src/domain/motor/elegiveis.ts`, com teste.
+
 - **BUG-21 — Matéria aprovada por nota sem frequência sumia do histórico:**
   - **Sintoma (29/12/2026).** O TCC 2 aprovado por nota não aparecia nas cursadas quando o Portal deixava a frequência em branco.
   - **Causa.** O leitor exigia a frequência em toda linha de matéria.
