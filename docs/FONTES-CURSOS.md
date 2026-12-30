@@ -29,13 +29,14 @@ atuais dos cursos ainda precisam ser lidas.
 - Departamento de Mecânica (DAMEC): chefia de Laercio Javarez Junior, damec-ct@utfpr.edu.br, (41) 3279-6460
 - DIRGRAD: dirgrad-ct@utfpr.edu.br
 
-## Resumo dos nove cursos de Curitiba da TASK-116
+## Resumo dos cursos de Curitiba da TASK-116
 
 | Curso | Matriz | Total no Oásis | Total na resolução | Matriz anterior ou atual | PPC da matriz |
 | --- | --- | --- | --- | --- | --- |
 | Tecnologia em Radiologia | 920 | 2925h | 2925h | anterior 843 | encontrado |
 | Bacharelado em Química | 972 | 3480h | 3480h | anterior sem número achado | encontrado |
-| Arquitetura e Urbanismo | 867 | 4275h | não achada | **atual 961**, com 4545h | não encontrado |
+| Arquitetura e Urbanismo | 961 | **4575h** | **4545h** | anterior 867 | não encontrado |
+| Arquitetura e Urbanismo | 867 | 4275h | não achada | atual 961 | não encontrado |
 | Engenharia Elétrica | 979 | 4200h | 4200h | anterior 709 | não encontrado |
 | Engenharia Civil | 960 | 4440h | 4440h | anterior 679 | encontrado |
 | Licenciatura em Matemática | 959 | 3300h | 3300h | anterior 845 | encontrado |
@@ -119,8 +120,6 @@ atuais dos cursos ainda precisam ser lidas.
 - Todas as obrigatórias estão na consulta oficial.
 - A matriz tem 22 optativas a mais que a consulta de 2024. As 22 estão nas quatro resoluções citadas acima, com carga e conjunto iguais.
 
-**A 961, para quando ela entrar:** a consulta oficial mostra 3945h de obrigatórias e 270h de optativas. As optativas são 150h em trilha (1100), 75h livres (1104) e 45h de humanidades (1105). As 4545h da resolução fecham com 330h de extensão, que a consulta de 2024 ainda mostrava zeradas. As resoluções [526/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4668744&id_orgao_publicacao=0), 734/2025, 763/2025 e 812/2026 mudam a 961 depois dessa consulta, por isso o PDF novo do Portal é necessário.
-
 **Equivalentes da 961:** a consulta de 2024 não traz nenhum, só o título da coluna. A [tabela do departamento](https://utfpr-ct-static-content.s3.amazonaws.com/utfpr.curitiba.br/wp-content/uploads/sites/11/2024/09/Tabelas-de-Equivalencias-de-Matrizes-4.pdf) liga as matérias da 608 (códigos CC) e da 867 (códigos AU) às da 961, período por período. Ela chama as duas primeiras de descontinuadas e a 961 de vigente. Algumas linhas dizem "equivalência manual", outras dizem que a matéria foi extinta ou não tem equivalente. A tabela serve para conferir o PDF novo do Portal e não o substitui.
 
 **Divergência:** a resolução 763/2025 dá 45h de extensão à ARQ7EH, e a 867 traz zero. Como a 867 não exige extensão, a conta do aluno não muda.
@@ -132,6 +131,28 @@ atuais dos cursos ainda precisam ser lidas.
 - Coordenação: coarq-ct@utfpr.edu.br. O nome de quem coordena hoje não foi confirmado
 - Departamento de Arquitetura e Urbanismo (DEAAU): deaau-ct@utfpr.edu.br, (41) 3279-6550
 - DIRGRAD: dirgrad-ct@utfpr.edu.br
+
+## Arquitetura e Urbanismo, Curitiba (961)
+
+**Fontes**
+
+- [Resolução COGEP 221/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3514619&id_orgao_publicacao=0), que aprovou a matriz com 4545h a partir de 2023/1
+- [Página de matrizes do departamento](https://utfpr.curitiba.br/deaau/matrizes-curriculares/)
+- Resoluções que mexeram nela, [469/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4293127&id_orgao_publicacao=0), [526/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4668744&id_orgao_publicacao=0), [579/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4816291&id_orgao_publicacao=0), [734/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5948888&id_orgao_publicacao=0), [763/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5934507&id_orgao_publicacao=0) e [812/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6350650&id_orgao_publicacao=0)
+
+**Conferido**
+
+- Extensão de 420h, humanidades de 45h, optativas livres de 75h, trilha de 150h, estágio de 360h, TFG de 120h e atividades complementares de 75h, iguais aos do site do departamento.
+- As matérias das seis resoluções estão na matriz, e os pré-requisitos da 526/2024 também.
+- Todas as obrigatórias têm turma em 2025 ou 2026.
+
+**Divergência:** o Portal do Aluno soma 4575h, 30h acima da resolução. A consulta que o departamento publicou em 2024 mostra 3945h de obrigatórias, e a de dezembro de 2026 mostra 3885h. Fica o dado do Portal.
+
+**Em aberto:** nenhum documento diz se as 150h de trilha precisam sair de uma trilha só. O Oásis soma as horas de todas. O conjunto 1106, "Trilha do Estudante", vem na matriz sem nenhuma matéria.
+
+**Não encontrado:** o PPC.
+
+**Contatos:** os mesmos da 867.
 
 ## Engenharia Elétrica, Curitiba (979)
 
@@ -488,6 +509,29 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 - Coordenação: cocic-cm@utfpr.edu.br, (44) 3518-1448
 - Departamento de Computação (DACOM): dacom-cm@utfpr.edu.br, (44) 3518-1535
 - DIRGRAD: dirgrad-cm@utfpr.edu.br
+
+## Engenharia de Computação, Cornélio Procópio (173)
+
+**Fontes**
+
+- [Resolução COGEP 261/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3550133&id_orgao_publicacao=0), que aprovou o curso com 3600h e 4 anos a partir de 2023/1
+- [PPC da 173](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/cornelio-procopio/cp-engenharia-de-computacao/documentos/projeto-pedagogico-do-curso-de-engenharia-de-computacao.pdf)
+- Resoluções [571/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4786554&id_orgao_publicacao=0) e [614/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5080574&id_orgao_publicacao=0), que mexeram na matriz
+
+**Conferido**
+
+- Total de 3600h igual ao da resolução e ao do PPC.
+- Humanidades de 120h e ciclo profissional de 120h, como no PPC.
+- Todas as obrigatórias estão no PPC, e as matérias das duas resoluções estão na matriz.
+
+**Em aberto:** o conjunto 1056, "Presenciais", tem 0h e repete matérias da matriz com um B no final do código, como EC42OB para EC42O. Quase toda turma aberta é da versão B. O PPC diz que matéria a distância pode ser oferecida em aula presencial, mas nenhum documento diz que uma versão vale pela outra. O Oásis mostra as duas, e o simulador reserva parte das Humanidades sem dizer a matéria.
+
+**Outra matriz:** o curso tem também a 191, no portal 96. A anterior é a 143.
+
+**Contatos**
+
+- Coordenação: coenc-cp@utfpr.edu.br
+- DIRGRAD: dirgrad-cp@utfpr.edu.br
 
 ## Engenharia Elétrica, Cornélio Procópio (178)
 
@@ -855,6 +899,30 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 - Departamento de Construção Civil (DACOC): dacoc-pb@utfpr.edu.br
 - DIRGRAD: dirgrad-pb@utfpr.edu.br
 
+## Engenharia de Computação, Pato Branco (640)
+
+**Fontes**
+
+- [Resolução COGEP 276/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3565610&id_orgao_publicacao=0), que aprovou o curso com 4385h
+- [PPC](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/pato-branco/pb-engenharia-de-computacao/documentos/ppc-eng-computacao.pdf) e [consulta oficial da 640](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/pato-branco/pb-engenharia-de-computacao/documentos/640-matrizes-curriculares.pdf)
+- [Resolução COGEP 634/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5205075&id_orgao_publicacao=0), que mudou um nome e dois pré-requisitos
+
+**Conferido**
+
+- Total de 4385h igual ao da resolução.
+- Optativas de 360h, humanidades de 60h e extensão de 440h, como no PPC.
+- Todas as obrigatórias estão no PPC, e a matriz já traz as mudanças de 2025.
+
+**Trilhas:** o PPC deixa o aluno cumprir as 360h seguindo uma trilha ou não. Quem faz 180h na mesma trilha recebe certificado.
+
+**Outra matriz:** as resoluções 139/2019, 78/2021, 119/2021 e 283/2023 são da 535, a anterior.
+
+**Contatos**
+
+- Coordenação: coenc-pb@utfpr.edu.br
+- Departamento de Informática (DAINF): dainf-pb@utfpr.edu.br
+- DIRGRAD: dirgrad-pb@utfpr.edu.br
+
 ## Engenharia Mecânica, Pato Branco (642)
 
 **Fontes**
@@ -973,6 +1041,27 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 - Coordenação: coebb-pg@utfpr.edu.br, (42) 3220-4858
 - DIRGRAD: dirgrad-pg@utfpr.edu.br
 
+## Engenharia de Bioprocessos e Biotecnologia, Ponta Grossa (802)
+
+É a matriz anterior à 827, sem extensão.
+
+**Fontes**
+
+- Resoluções [136/2019](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=1362049&id_orgao_publicacao=0), [80/2021](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=2283418&id_orgao_publicacao=0) e [472/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4293165&id_orgao_publicacao=0), que mexeram na matriz
+
+**Conferido**
+
+- As matérias das três resoluções estão na matriz.
+- A soma do Portal do Aluno é de 3758h.
+- O curso vive das equivalências com a 827. Quatro obrigatórias não têm turma em 2025 nem em 2026, BP31H, BP32A, BP33A e BP35F.
+
+**Não encontrado:** o PPC da 802 e a resolução com o total de horas.
+
+**Contatos**
+
+- Coordenação: coebb-pg@utfpr.edu.br, (42) 3220-4858
+- DIRGRAD: dirgrad-pg@utfpr.edu.br
+
 ## Engenharia Elétrica, Ponta Grossa (820)
 
 **Fontes**
@@ -1052,4 +1141,29 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 **Contatos**
 
 - Coordenação: coenc-td@utfpr.edu.br, (45) 3379-6837
+- DIRGRAD: dirgrad-td@utfpr.edu.br
+
+## Engenharia Eletrônica, Toledo (52)
+
+**Fontes**
+
+- [Resolução COGEP 222/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3514621&id_orgao_publicacao=0), que aprovou o curso com 3885h a partir de 2023/1
+- [PPC da 52](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/toledo/td-engenharia-eletronica/documentos/main.pdf) e [matriz gráfica](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/toledo/td-engenharia-eletronica/documentos/Matriz_52.pdf)
+- Resoluções que mexeram nela, [399/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3942608&id_orgao_publicacao=0), [505/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4554019&id_orgao_publicacao=0), [585/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4817146&id_orgao_publicacao=0) e [639/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5214019&id_orgao_publicacao=0)
+
+**Conferido**
+
+- Optativas de 435h, extensão de 390h, estágio de 360h e TCC de 120h, como no PPC.
+- O ciclo de humanidades pede 90h de linguística e letras e 135h das demais áreas. O Oásis cobra as duas partes.
+- Todas as obrigatórias estão no PPC, e as matérias das quatro resoluções estão na matriz.
+
+**Divergência:** o rodapé do Portal do Aluno dá 3825h, e a resolução e o PPC dizem 3885h. A origem das 60h não foi achada. Fica o dado do Portal.
+
+**Extensão:** 345h vêm das obrigatórias e 45h são apostiladas à parte.
+
+**Outra matriz:** as resoluções 174/2022, 175/2022 e 381/2023 são da 44, a anterior.
+
+**Contatos**
+
+- Coordenação: coele-td@utfpr.edu.br
 - DIRGRAD: dirgrad-td@utfpr.edu.br

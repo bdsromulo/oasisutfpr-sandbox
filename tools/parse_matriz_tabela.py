@@ -134,6 +134,56 @@ class TabelaComPalavras:
         return "\n".join(texto for _, texto in linhas_de_texto(dentro))
 
 
+def sem_margens(palavras, altura):
+    """Tira o cabeçalho e o rodapé que o navegador imprime na borda da folha.
+
+    O Firefox em A4 encosta a tabela na borda, e a data do rodapé ("12/30/26, 09:00") cai na
+    altura da última linha. Só sai a linha de texto que tem data, a 3% da borda da folha.
+    """
+    datas = [
+        p["top"] for p in palavras
+        if re.fullmatch(r"\d{1,2}/\d{1,2}/\d{2,4},", p["text"])
+        and not 0.03 * altura < p["top"] < 0.97 * altura
+    ]
+    return [p for p in palavras if all(abs(p["top"] - topo) > 1.5 for topo in datas)]
+
+
+def corta_texto(alturas, palavras):
+    """Quantas palavras o começo ou o fim de uma linha da tabela corta ao meio."""
+    return sum(p["top"] + 1 < y < p["bottom"] - 1 for p in palavras for y in {y for par in alturas for y in par})
+
+
+def alturas_das_linhas(tabela, celulas, pagina, palavras):
+    """Topo e base de cada linha da tabela, pelas células da coluna Período.
+
+    O Firefox pode gravar o recorte de cada célula, um retângulo que invade a linha de baixo.
+    Com ele valendo como borda, o último equivalente de uma matéria cai na seguinte (matriz 173).
+    Nesses arquivos a borda de verdade é um traço fino da largura da tabela.
+    """
+    alturas = [(c[1], c[3]) for c in celulas]
+    if isinstance(pagina, PaginaComPalavras) or not corta_texto(alturas, palavras):
+        return alturas
+    x0, _, x1, _ = tabela.bbox
+    tracos = {
+        round(o["top"], 1) for o in pagina.rects + pagina.lines
+        if o["height"] < 1.5 and o["width"] > 0.9 * (x1 - x0)
+        and alturas[0][0] < o["top"] <= alturas[-1][1] + 1
+    }
+    if len(tracos) < len(alturas) / 2:
+        return alturas
+    # Embaixo do cabeçalho o traço vem em pedaços. Ali vale o topo da primeira célula.
+    blocos = {a for i, (a, _) in enumerate(alturas) if i == 0 or a - alturas[i - 1][1] > 3}
+    bordas = sorted(tracos | blocos | {alturas[-1][1]})
+    refeitas = [
+        (a, b) for a, b in zip(bordas, bordas[1:])
+        if b - a > 3 and any(t <= (a + b) / 2 < f for t, f in alturas)
+    ]
+    cortes = corta_texto(refeitas, [p for p in palavras if x0 <= p["x0"] < x1])
+    if cortes:
+        raise MatrizIlegivel(f"página {pagina.page_number}: borda da tabela corta {cortes} palavras")
+    return refeitas
+
+
 def faixas_da_pagina(pagina, limites_anteriores):
     """Faixas (uma por linha da coluna Período) da página, cada uma como {coluna: linhas}.
 
@@ -141,6 +191,7 @@ def faixas_da_pagina(pagina, limites_anteriores):
     repetir o cabeçalho. Linha vazia e pedaço de cabeçalho ficam de fora.
     """
     palavras = pagina.extract_words(y_tolerance=1, x_tolerance=1.5, keep_blank_chars=False)
+    palavras = sem_margens(palavras, float(getattr(pagina, "pagina", pagina).height))
     limites, faixas = limites_anteriores, []
     for tabela in pagina.find_tables():
         textos = tabela.extract(y_tolerance=1)
@@ -151,15 +202,11 @@ def faixas_da_pagina(pagina, limites_anteriores):
             continue
         do_cabecalho = {i + d for i, _ in cabecalhos for d in (0, 1)}
         a, b = limites[0]
-        for i, linha in enumerate(tabela.rows):
-            if i in do_cabecalho:
-                continue
-            celula = next(
-                (c for c in linha.cells if c and abs(c[0] - a) <= 3 and abs(c[2] - b) <= 3), None
-            )
-            if not celula:
-                continue
-            topo, base = celula[1], celula[3]
+        celulas = [
+            next((c for c in linha.cells if c and abs(c[0] - a) <= 3 and abs(c[2] - b) <= 3), None)
+            for i, linha in enumerate(tabela.rows) if i not in do_cabecalho
+        ]
+        for topo, base in alturas_das_linhas(tabela, [c for c in celulas if c], pagina, palavras):
             dentro = [p for p in palavras if topo <= (p["top"] + p["bottom"]) / 2 < base]
             faixa = {}
             for nome, (x0, x1) in zip(COLUNAS, limites):

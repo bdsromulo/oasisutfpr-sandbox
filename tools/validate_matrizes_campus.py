@@ -48,10 +48,19 @@ AUDITADAS = {
     638: {"M4 optativas": "o conjunto 776, de 75h de extensão, fica fora das 90h do rodapé"},
     654: {"M3 HLA1004": "equivalente TG57B com carga 0"},
     656: {"M3 HLA1004": "equivalente TG57B com carga 0"},
+    802: {
+        **{f"M2 {c}": "a maior parte da carga está nas APS, que a matriz soma ao total"
+           for c in ("BP36C", "BP37A", "BP38A", "BP38B", "BP39A", "BP30A")},
+        "M2 ENG01C": "70h a distância e 3 aulas semanais somam 115h, e a fonte imprime 120h",
+    },
     826: {"M2 CC60L": "0h com 4 aulas. O app usa 15h por aula"},
     867: {
         "M2 ARQ7DI": "90h, todas de extensão, com 2 aulas",
         "M2 DI6AK": "3 teóricas e 1 prática com total 5",
+    },
+    961: {
+        "M2 ARQ7DI": "as 90h são de extensão, e a fonte imprime 2 aulas semanais",
+        "M4 1106": "Trilha do Estudante vem na legenda sem matéria nenhuma",
     },
 }
 
