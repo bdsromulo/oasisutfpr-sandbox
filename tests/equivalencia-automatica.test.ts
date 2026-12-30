@@ -63,6 +63,43 @@ describe("quando não há o que mudar", () => {
   });
 });
 
+// Nota lançada, crédito ainda não. O histórico real passa por essas etapas: a IF69D
+// aprovada nas matriculadas, depois nas eletivas com Validado "Não", e só então a ICSV30.
+describe("IF69D aprovada que o Portal ainda não pôs em categoria nenhuma", () => {
+  const eletivas = { chTotal: 105, chCursadaAprovada: 0, chFaltante: 105, chValidada: 0 };
+  const base = { cursadas: [], eletivas, aprovadas: new Set<string>() };
+  const naoValidada = { codigo: "IF69D", cht: 60, media: 6.7, ano: 2026, semestre: 2 };
+  const matriculada = { codigo: "IF69D", nome: "Processamento Digital De Imagens", turma: "S11", situacao: "Aprovado Por Nota", semestre: "2026/2" };
+  const casos: [string, PerfilAluno][] = [
+    ["só nas matriculadas", perfilBsi({ ...base, matriculadas: [matriculada], aprovadas: new Set(["IF69D"]) })],
+    ["só nas eletivas não validadas", perfilBsi({ ...base, eletivasNaoValidadas: [naoValidada] })],
+    ["nas duas", perfilBsi({ ...base, matriculadas: [matriculada], aprovadas: new Set(["IF69D"]), eletivasNaoValidadas: [naoValidada] })],
+  ];
+
+  it.each(casos)("%s: vale como ICSV30 no 2º estrato, sem mexer nas eletivas", (_, perfil) => {
+    const depois = perfilComEquivalenciasAutomaticas(perfil, bsi)!;
+    expect(depois.aprovadas.has("ICSV30")).toBe(true);
+    expect(doConjunto(depois, "1159")).toMatchObject({ chCursadaAprovada: 180, chFaltante: 180 });
+    expect(depois.eletivas).toEqual(eletivas);
+    expect(depois.cursadas).toEqual([
+      expect.objectContaining({ codigo: "ICSV30", codigoOriginal: "IF69D", origem: "optativa", situacao: "aprovado", cht: 60 }),
+    ]);
+    expect(perfilComEquivalenciasAutomaticas(depois, bsi)).toBe(depois);
+  });
+
+  it("não soma de novo quando a ICSV30 já foi lançada", () => {
+    const icsv30: DisciplinaCursada = { ...if69d, codigo: "ICSV30", codigoOriginal: "IF69D", situacao: "consignado", origem: "optativa" };
+    const perfil = perfilBsi({ ...base, cursadas: [icsv30], aprovadas: new Set(["ICSV30", "IF69D"]), eletivasNaoValidadas: [naoValidada] });
+    expect(perfilComEquivalenciasAutomaticas(perfil, bsi)).toBe(perfil);
+  });
+
+  it("não soma quando o crédito dela foi para outra matéria", () => {
+    const outra: DisciplinaCursada = { ...if69d, codigo: "ICSX30", codigoOriginal: "IF69D", situacao: "consignado", origem: "optativa" };
+    const perfil = perfilBsi({ ...base, cursadas: [outra], aprovadas: new Set(["ICSX30", "IF69D"]) });
+    expect(perfilComEquivalenciasAutomaticas(perfil, bsi)).toBe(perfil);
+  });
+});
+
 describe("Engenharia de Computação 962", () => {
   it("conta na trilha de Processamento Gráfico", () => {
     const perfil = perfilBsi({ matriz: 962, resumoConjuntos: [] });

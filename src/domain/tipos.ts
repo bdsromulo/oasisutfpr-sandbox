@@ -170,6 +170,11 @@ export interface ResumoConjunto {
   chValidada: number;
 }
 
+export type EletivaNaoValidada = Pick<
+  DisciplinaCursada,
+  "codigo" | "cht" | "media" | "ano" | "semestre"
+>;
+
 export interface PerfilAluno {
   nome: string;
   matricula: string | null;
@@ -195,6 +200,12 @@ export interface PerfilAluno {
      */
     semestre?: string | null;
   }[];
+  /**
+   * Eletivas aprovadas com Validado "Não". O Portal não conta as horas delas como
+   * eletiva, porque o crédito foi ou vai para uma matéria da matriz. Só a equivalência
+   * automática lê esta lista. Falta no perfil salvo antes de ela existir.
+   */
+  eletivasNaoValidadas?: EletivaNaoValidada[];
   obrigatoriasFaltantes: { periodo: number; codigo: string; nome: string }[];
   dependencias: { codigo: string; nome: string }[];
   resumoConjuntos: ResumoConjunto[];

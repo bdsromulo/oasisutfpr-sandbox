@@ -24,7 +24,9 @@ export interface Elegivel {
 /** aluno cumpre `codigo`? (aprovação direta ou por equivalente declarada na matriz) */
 export function cumpre(codigo: string, perfil: PerfilAluno | null, mapa: MapaIdentidade): boolean {
   if (!perfil) return false;
-  
+  // A eletiva de fora da matriz não está no mapa, que só conhece os códigos dela.
+  if (perfil.aprovadas.has(codigo)) return true;
+
   const canonico = mapa.resolver(codigo);
   
   for (const aprovada of perfil.aprovadas) {
@@ -43,7 +45,7 @@ export function cumpre(codigo: string, perfil: PerfilAluno | null, mapa: MapaIde
 /** Como uma matéria já cumprida aparece na lista. */
 function conclusaoDe(codigo: string, perfil: PerfilAluno | null, mapa: MapaIdentidade): "concluida" | "presumida" {
   const canonico = mapa.resolver(codigo);
-  return perfil?.cursadas.some((c) => c.presumida && mapa.mesmaExigencia(canonico, c.codigo))
+  return perfil?.cursadas.some((c) => c.presumida && (c.codigo === codigo || mapa.mesmaExigencia(canonico, c.codigo)))
     ? "presumida"
     : "concluida";
 }

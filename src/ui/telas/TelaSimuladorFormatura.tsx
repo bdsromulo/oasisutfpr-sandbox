@@ -993,7 +993,9 @@ export function TelaSimuladorFormatura(props: {
                 Filtros de exclusão
               </span>
               <span className="text-xs font-medium text-zinc-500 dark:text-zinc-400">
-                Matérias, professores e trilhas que você prefere não cursar
+                {resultado.trilhasExigidas > 0
+                  ? "Matérias, professores e trilhas que você prefere não cursar"
+                  : "Matérias e professores que você prefere evitar"}
               </span>
             </span>
           </span>
@@ -1587,7 +1589,7 @@ export function TelaSimuladorFormatura(props: {
 
       <p className="pb-4 text-center text-xs leading-relaxed text-zinc-400 dark:text-zinc-500">
         Projeção baseada na matriz {matriz.matriz} e na oferta observada em{" "}
-        {ofertas.map((o) => formatarSemestre(o.semestre)).join(" e ")}. Cada semestre futuro herda
+        {new Intl.ListFormat("pt-BR").format(ofertas.map((o) => formatarSemestre(o.semestre)))}. Cada semestre futuro herda
         os horários da oferta real mais recente de mesma paridade (2027.1 espelha 2026.1, 2027.2
         espelha 2026.2), e o motor só agenda uma disciplina se houver turma sem choque com as que
         já entraram no mesmo semestre. Disciplinas de trilha sem oferta registrada ficam fora do

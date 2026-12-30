@@ -503,9 +503,9 @@ export function parseHistorico(linhasIn: string[]): PerfilAluno {
   });
 
   // ---------- eletivas: tabela própria ----------
-  // Guarda só as validadas: uma eletiva com Validado="Não" ou é reprovação ou teve o
-  // crédito convalidado numa obrigatória (o caso real observado), e nos dois casos a
-  // carga já está contabilizada em outro lugar. A CH de eletivas do aluno continua
+  // Só as validadas contam como cursadas. Uma eletiva com Validado="Não" foi reprovada,
+  // cancelada, ou teve o crédito levado para uma matéria da matriz. A aprovada fica em
+  // `eletivasNaoValidadas`, porque o Portal pode demorar a lançar esse crédito. A CH de eletivas do aluno continua
   // vindo exclusivamente do "Resumo Eletiva" — a soma desta lista pode ultrapassar o
   // teto do curso e não serve como carga.
   const nucleosEletiva: number[] = [];
@@ -542,13 +542,27 @@ export function parseHistorico(linhasIn: string[]): PerfilAluno {
       avisos.push(`eletivas: linha sem código identificável: "${linhaNucleo.slice(0, 80)}"`);
       return;
     }
-    if (!/Sim\s*$/.test(linhaNucleo)) return;
+    const situacao = acharSituacao([linhaNucleo, ...antes, ...depois]);
+    if (!/Sim\s*$/.test(linhaNucleo)) {
+      const media = num(m[3]);
+      // A nota confirma a situação, que pode ter vazado da linha vizinha.
+      if (situacao === "aprovado" && media !== null && media >= 6) {
+        (perfil.eletivasNaoValidadas ??= []).push({
+          codigo,
+          cht: parseInt(m[1]),
+          media,
+          ano: parseInt(m[6]),
+          semestre: parseInt(m[5]),
+        });
+      }
+      return;
+    }
 
     perfil.cursadas.push({
       codigo,
       // igual às demais cursadas: o nome sai do código (matriz ou pool de eletivas)
       nome: "",
-      situacao: acharSituacao([linhaNucleo, ...antes, ...depois]) ?? "aprovado",
+      situacao: situacao ?? "aprovado",
       origem: "eletiva",
       validado: true,
       media: num(m[3]),

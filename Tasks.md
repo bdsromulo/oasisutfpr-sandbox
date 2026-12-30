@@ -236,7 +236,7 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Decisão do dono (22/12/2026).** A IF69D é equivalente da ICSV30 por curadoria e conta na categoria dela, sem aviso e sem pedido. A turma continua só na inclusão.
   - **Feito.** Marca `automatica` na equivalência das matrizes 981 (2º estrato) e 962 (trilha de Processamento Gráfico), e `motor/equivalenciaAutomatica.ts`, que move as horas de eletivas quando o histórico ainda não traz a ICSV30. Vão junto a correção BUG-17 e o módulo `motor/horasDoQuadro.ts`, feito na TASK-109.
   - **Onde.** Na `main` do sandbox desde 22/12/2026. Falta promover à produção.
-  - **Não coberto.** A linha da IF69D nas eletivas com Validado "Não" e sem a ICSV30 é descartada pelo leitor. Só foi vista junto da ICSV30.
+  - **Lacuna fechada em 30/12/2026.** Entre a nota e o lançamento da ICSV30 a matéria não contava em lugar nenhum. Ver BUG-32.
 
 - **TASK-108 — Conferir o arquivo do envio de curso pelo cabeçalho:**
   - **Pedido do dono (22/12/2026).** O leitor de PDF sem texto serve, no envio de curso, para ver se o histórico e a matriz são os documentos certos. Se o curso do arquivo for outro, a tela pergunta "Você escolheu tal curso. Quis dizer tal outro?". A pessoa continua livre para enviar, e o dono corrige depois. A matriz é a lista de matérias gerada no Portal da própria pessoa, e não o diagrama.
@@ -1168,6 +1168,17 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
 - **BUG-28 — Pré-requisito "Período:10" lido como código de matéria:**
   - **Causa.** A expressão aceitava um dígito só. Nenhuma matriz atual tem esse caso.
   - **Correção.** `src/domain/motor/elegiveis.ts`, com teste.
+
+- **BUG-32 — IF69D aprovada não valia como ICSV30 nem como eletiva:**
+  - **Causa.** Depois da nota, o Portal mostra a IF69D aprovada na tabela de matriculadas e nas eletivas com Validado "Não", e só mais tarde lança a ICSV30. O leitor descartava a linha não validada, e a regra da TASK-110 só olhava eletiva validada. As 60h sumiam dos dois lados.
+  - **Correção.** O leitor guarda em `eletivasNaoValidadas` a eletiva não validada que foi aprovada, com nota 6 ou mais. `equivalenciaAutomatica.ts` soma as horas na ICSV30 e não tira nada das eletivas. Quando o histórico já traz a ICSV30, ou o crédito foi para outra matéria, nada muda. Vale na 981 e na 962.
+  - **Testes.** `tests/equivalencia-automatica.test.ts` e `tests/historico-sintetico.test.ts`. Conferido com o histórico real que tem a IF69D, com e sem a linha da ICSV30.
+
+- **BUG-31 — Eletiva de fora da matriz já aprovada continuava liberada:**
+  - **Como foi achado.** Varredura de 30/12/2026 com históricos reais da 844, da 867 e da 967. Atingia todos os cursos.
+  - **Causa.** `cumpre` compara pelo mapa de identidade, que só conhece os códigos da matriz.
+  - **Correção.** O código aprovado é comparado direto antes do mapa. Com as cursadas à mostra, a matéria aparece como concluída.
+  - **Teste.** `tests/eletiva-ja-aprovada.test.ts`.
 
 - **BUG-30 — Optativas zeradas no painel de Toledo:**
   - **Sintoma (30/12/2026).** O histórico da matriz 55 tinha 135h de optativas aprovadas e o painel mostrava 0h.

@@ -99,6 +99,24 @@ describe("histórico sintético", () => {
     expect(perfil.coefAbsoluto).toBeCloseTo(0.8);
   });
 
+  it("eletiva não validada só fica guardada à parte quando foi aprovada", () => {
+    const linha = (codigo: string, nota: string, situacao: string) => [
+      `Universidade Tecnológica ${codigo} - Processamento Digital`,
+      `7 BR Curitiba S11 60 ${nota} 70,6 2 2026 ${situacao} Não`,
+      "Federal do Paraná (UTFPR) De Imagens",
+    ];
+    const i = LINHAS.indexOf("(0) Período da disciplina na matriz (1) Carga Horária Total - (2) Frequência - % - (3) Período");
+    const lido = parseHistorico([
+      ...LINHAS.slice(0, i),
+      ...linha("IF69D", "6,7", "Aprovado Por Nota"),
+      ...linha("AA11A", "3,0", "Reprovado Por Nota"),
+      ...linha("BB22B", "0,0", "Cancelado"),
+      ...LINHAS.slice(i),
+    ]);
+    expect(lido.eletivasNaoValidadas).toEqual([{ codigo: "IF69D", cht: 60, media: 6.7, ano: 2026, semestre: 2 }]);
+    expect(lido.cursadas.some((c) => c.codigo === "IF69D")).toBe(false);
+  });
+
   it("eletivas: só as validadas entram, com a CH da coluna certa", () => {
     const eletivas = perfil.cursadas.filter((c) => c.origem === "eletiva");
     expect(eletivas.map((c) => c.codigo)).toEqual(["XXA11", "YY72B"]);
