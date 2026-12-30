@@ -179,15 +179,22 @@ npm run indice-global
 python tools/validate_matriz.py
 python tools/validate_matriz_equivalencias.py data/eng-comp/matriz-844.json "matrizengcomp.pdf"
 
+# As matrizes 806, 823, 844, 962, 968 e 973 saem do leitor por bordas (TASK-117). O
+# parse_matriz.py embaralhava nomes e perdia pré-requisitos nelas, então não o use aqui.
+python tools/parse_matriz_tabela.py "matrizengcomp.pdf" data/eng-comp/matriz-844.json
+
 # Reimportar a matriz 981: o parse do PDF passa pela camada de anotação antes de
 # virar o arquivo servido à aplicação (a 844 não tem anotação, é só o parse)
 python tools/parse_matriz.py "Lista de Matérias Matriz Curricular.pdf" /tmp/base-981.json
 python tools/aplicar_anotacoes.py /tmp/base-981.json data/anotacoes-981.json data/matriz-981.json
-# A 962 segue o mesmo caminho, com data/anotacoes-962.json sobre data/eng-comp/matriz-962.json
+# A 962 usa o leitor por bordas e a anotação dela
+python tools/parse_matriz_tabela.py "Matriz Curricular Eng Comp 962.pdf" /tmp/base-962.json
+python tools/aplicar_anotacoes.py /tmp/base-962.json data/anotacoes-962.json data/eng-comp/matriz-962.json
 
-# Reimportar a matriz de Engenharia Eletrônica (o 3º argumento traz os conjuntos
-# que a legenda da matriz não declara — ver o cabeçalho do complemento)
-python tools/parse_matriz.py "materiais-referencia/Eng-Eletronica-968/Matriz Curricular Eng. Eletrônica 968.pdf" data/eng-eletronica/matriz-968.json data/eng-eletronica/conjuntos-968-complemento.json
+# Reimportar a matriz de Engenharia Eletrônica. O complemento traz os conjuntos que a
+# legenda da matriz não declara, e entra pela mesma etapa das anotações
+python tools/parse_matriz_tabela.py "Matriz Curricular Eng. Eletrônica 968.pdf" /tmp/base-968.json
+python tools/aplicar_anotacoes.py /tmp/base-968.json data/eng-eletronica/conjuntos-968-complemento.json data/eng-eletronica/matriz-968.json
 python tools/validate_matriz_968.py
 
 # Reimportar e validar a matriz 978 de Controle e Automação. O perfil de colunas
@@ -197,13 +204,13 @@ python tools/validate_matriz_978.py
 
 # Reimportar e validar as matrizes de Engenharia Mecatrônica (973 atual e 823 antiga,
 # com 264 equivalências para a nomenclatura vigente)
-python tools/parse_matriz.py "Matriz Curricular Eng. Mecatrônica 973.pdf" data/eng-mecatronica/matriz-973.json
+python tools/parse_matriz_tabela.py "Matriz Curricular Eng. Mecatrônica 973.pdf" data/eng-mecatronica/matriz-973.json
 python tools/validate_matriz_973.py
-python tools/parse_matriz.py "Matriz Curricular Eng. Mecatrônica 823.pdf" data/eng-mecatronica/matriz-823.json
+python tools/parse_matriz_tabela.py "Matriz Curricular Eng. Mecatrônica 823.pdf" data/eng-mecatronica/matriz-823.json
 python tools/validate_matriz_823.py
 
 # Reimportar e validar a matriz 806 de BSI (matriz antiga)
-python tools/parse_matriz.py "Matriz Curricular BSI 806.pdf" data/matriz-806.json
+python tools/parse_matriz_tabela.py "Matriz Curricular BSI 806.pdf" data/matriz-806.json
 python tools/validate_matriz_806.py
 
 # Reimportar e validar Design 976. A Consulta sai em A4 retrato e o parser usa

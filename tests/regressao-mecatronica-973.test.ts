@@ -30,7 +30,7 @@ const ofertas = [oferta20262Json, oferta20261Json, oferta20252Json] as unknown a
 describe("matriz 973 — integridade da fonte oficial", () => {
   it("preserva identidade, quantidades e cargas declaradas", () => {
     expect(matriz).toMatchObject({ matriz: 973, campus: "Curitiba" });
-    expect(matriz.disciplinas).toHaveLength(208);
+    expect(matriz.disciplinas).toHaveLength(210);
     expect(matriz.cargas).toMatchObject({
       obrigatorias: 3435,
       optativas: 300,

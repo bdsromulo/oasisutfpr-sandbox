@@ -31,6 +31,9 @@ Anomalias da fonte já auditadas no texto cru do PDF — não são erro de leitu
       `data/eng-eletronica/conjuntos-968-complemento.json`, com procedência.
   A3. `1186 Optativas` e `1185 Eletivas` são subáreas de `1180`, e não trilhas de
       aprofundamento: somam para as 300h do bloco sem nunca valer como trilha.
+  A5. Na trilha 1181 a lista de pré-requisitos é mais alta que a linha da matéria. O leitor
+      antigo passava o último código para a vizinha. ELTB3 perdia ELP66 e ELTB5 perdia
+      ELP71. O M6 cobra as quatro linhas (TASK-117).
   A4. `LICOM7AB` tem oito caracteres, o único código assim na coluna de códigos das
       matrizes já lidas. O parser aceitava até sete e a linha sumia sem aviso.
 
@@ -159,6 +162,14 @@ fatos = [
     ("LICOM7AB", lambda d: str(d["conjunto"]) == "1213" and d["periodo"] == 2
      and d["horas"]["total"] == 105 and d["horas"]["chext"] == 105,
      "Comunicação, Sociedade e Eventos: 105h, todas de extensão, em 1213"),
+    ("ELTB3", lambda d: d["prerequisitos"] == ["ELB31", "ELB66", "ELF73", "ELP66"],
+     "Comunicações Sem Fio: quatro pré-requisitos"),
+    ("ELTB4", lambda d: d["prerequisitos"] == ["ELP64", "ELP66"],
+     "Comunicações Ópticas: dois pré-requisitos"),
+    ("ELTB5", lambda d: d["prerequisitos"] == ["ELB66", "ELP64", "ELP66", "ELP71"],
+     "Eletromagnetismo Aplicado: quatro pré-requisitos"),
+    ("ELTB6", lambda d: d["prerequisitos"] == ["ELP66"],
+     "Tópicos Avançados em Comunicações: só ELP66"),
     ("ELF66", lambda d: str(d["conjunto"]) == "1205",
      "Sistemas Operacionais está em Opções De Idioma: Sistemas Operacionais"),
 ]

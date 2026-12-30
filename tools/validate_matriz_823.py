@@ -121,6 +121,24 @@ for codigo, (periodo, carga, conjunto) in fatos.items():
     ):
         erros.append(f"K5 {codigo} diverge do fato de referência")
 
+# Pré-requisitos conferidos na célula do PDF em 30/12/2026 (TASK-117). O leitor antigo perdia
+# a coluna inteira nesta matriz, e nenhuma regra cobrava isso.
+requisitos = {
+    "EL72E": ["EL71E"],
+    "EL70B": ["Período:7"],
+    "EL77F": ["EL76B", "EL76F"],
+    "ME73E": ["FI71M", "MA71B"],
+    "ME78F": ["EL77F"],
+    "EL70D": ["EL79D"],
+}
+for codigo, esperados in requisitos.items():
+    lidos = por_codigo.get(codigo, {}).get("prerequisitos")
+    if lidos != esperados:
+        erros.append(f"K5 {codigo}: pré-requisitos {lidos} != {esperados} da fonte")
+com_requisito = sum(1 for d in disciplinas if d["prerequisitos"])
+if com_requisito != 48:
+    erros.append(f"K5 {com_requisito} disciplinas com pré-requisito != 48 da fonte")
+
 if sum(len(d["equivalentes"]) for d in disciplinas) != 264:
     erros.append("K5 total de equivalências diferente de 264")
 

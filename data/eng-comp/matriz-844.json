@@ -405,10 +405,10 @@
   },
   {
    "codigo": "CSX53",
-   "nome": "Atividades Complementares Complementares",
+   "nome": "Atividades Complementares",
    "periodo": 2,
    "conjunto": null,
-   "modelo": "Atividades",
+   "modelo": "Atividades Complementares",
    "aulas_semanais": {
     "teoricas": 0,
     "praticas": 0,
@@ -427,7 +427,7 @@
   },
   {
    "codigo": "EEX11",
-   "nome": "Introdução À Práticas De Laboratório Em",
+   "nome": "Introdução À Práticas De Laboratório Em Eletricidade E Eletrônica",
    "periodo": 2,
    "conjunto": null,
    "modelo": "Formação Profissional",
@@ -460,7 +460,7 @@
   },
   {
    "codigo": "FI72N",
-   "nome": "Eletricidade E Eletrônica Física Experimental 1",
+   "nome": "Física Experimental 1",
    "periodo": 2,
    "conjunto": null,
    "modelo": "Formação Profissional",
@@ -3565,7 +3565,7 @@
   },
   {
    "codigo": "CSR48",
-   "nome": "Simulação E Análise De Desempenho De Redes De",
+   "nome": "Simulação E Análise De Desempenho De Redes De Computadores",
    "periodo": 8,
    "conjunto": 964,
    "modelo": "Formação Profissional",
@@ -3595,7 +3595,7 @@
   },
   {
    "codigo": "CSR53",
-   "nome": "Computadores Comunicações Sem Fio",
+   "nome": "Comunicações Sem Fio",
    "periodo": 8,
    "conjunto": 964,
    "modelo": "Formação Profissional",
@@ -3775,7 +3775,7 @@
   },
   {
    "codigo": "CSE42",
-   "nome": "Metodologias Ágeis Para O Desenvolvimento De",
+   "nome": "Metodologias Ágeis Para O Desenvolvimento De Software",
    "periodo": 8,
    "conjunto": 965,
    "modelo": "Formação Profissional",
@@ -3810,7 +3810,7 @@
   },
   {
    "codigo": "CSE43",
-   "nome": "Software Testes, Verificação E Validação De Sistemas",
+   "nome": "Testes, Verificação E Validação De Sistemas",
    "periodo": 8,
    "conjunto": 965,
    "modelo": "Formação Profissional",
@@ -5518,7 +5518,7 @@
   },
   {
    "codigo": "CSW46",
-   "nome": "Engenharia De Sistemas Aplicada A Sistemas",
+   "nome": "Engenharia De Sistemas Aplicada A Sistemas Ciberfísicos",
    "periodo": 8,
    "conjunto": 971,
    "modelo": "Formação Profissional",
@@ -5548,7 +5548,7 @@
   },
   {
    "codigo": "CSW47",
-   "nome": "Ciberfísicos Sistemas De Tempo Real",
+   "nome": "Sistemas De Tempo Real",
    "periodo": 8,
    "conjunto": 971,
    "modelo": "Formação Profissional",
@@ -6960,7 +6960,7 @@
   },
   {
    "codigo": "ES70J",
-   "nome": "A Presença Africana No Brasil: Tecnologia E",
+   "nome": "A Presença Africana No Brasil: Tecnologia E Trabalho",
    "periodo": 8,
    "conjunto": 973,
    "modelo": "Formação Humanistica",
@@ -6998,7 +6998,7 @@
   },
   {
    "codigo": "ES70N",
-   "nome": "Trabalho História Da Técnica E Da Tecnologia",
+   "nome": "História Da Técnica E Da Tecnologia",
    "periodo": 8,
    "conjunto": 973,
    "modelo": "Formação Humanistica",
@@ -7063,7 +7063,7 @@
   },
   {
    "codigo": "FCH7GA",
-   "nome": "Metropolização Contemporânea: Tecnologia E",
+   "nome": "Metropolização Contemporânea: Tecnologia E Território",
    "periodo": 8,
    "conjunto": 973,
    "modelo": "Formação Humanistica",
@@ -7085,7 +7085,7 @@
   },
   {
    "codigo": "FCH7HB",
-   "nome": "Território História Geral Da Economia",
+   "nome": "História Geral Da Economia",
    "periodo": 8,
    "conjunto": 973,
    "modelo": "Formação Humanistica",
@@ -7252,7 +7252,7 @@
   },
   {
    "codigo": "IF6CJ",
-   "nome": "Bigdata - Processamento E Análise De Dados Em",
+   "nome": "Bigdata - Processamento E Análise De Dados Em Grande Escala",
    "periodo": 8,
    "conjunto": 973,
    "modelo": "Formação Profissional",
@@ -7283,7 +7283,7 @@
   },
   {
    "codigo": "IF6CK",
-   "nome": "Grande Escala Servidores E Aplicações Para Linux",
+   "nome": "Servidores E Aplicações Para Linux",
    "periodo": 8,
    "conjunto": 973,
    "modelo": "Formação Profissional",

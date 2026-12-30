@@ -206,10 +206,10 @@
   },
   {
    "codigo": "ENADEI",
-   "nome": "Enade Ingressante Enade",
+   "nome": "Enade Ingressante",
    "periodo": 1,
    "conjunto": null,
-   "modelo": "Ingressante",
+   "modelo": "Enade Ingressante",
    "aulas_semanais": {
     "teoricas": 0,
     "praticas": 0,

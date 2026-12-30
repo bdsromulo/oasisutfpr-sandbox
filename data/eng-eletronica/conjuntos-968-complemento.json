@@ -9,7 +9,8 @@
    "periodo_inicial": 9,
    "periodo_final": 10,
    "ch": 45,
-   "ch_semanal": 3
+   "ch_semanal": 3,
+   "fonte": "Histórico Escolar - Portal do Aluno UTFPR (Detalhamento do Conjunto De Optativas)"
   },
   "1228": {
    "nome": "Unidades Curriculares Formadoras",
@@ -17,7 +18,8 @@
    "periodo_inicial": 9,
    "periodo_final": 10,
    "ch": 180,
-   "ch_semanal": 12
+   "ch_semanal": 12,
+   "fonte": "Histórico Escolar - Portal do Aluno UTFPR (Detalhamento do Conjunto De Optativas)"
   },
   "1229": {
    "nome": "Aplicações",
@@ -25,7 +27,8 @@
    "periodo_inicial": 9,
    "periodo_final": 10,
    "ch": 45,
-   "ch_semanal": 3
+   "ch_semanal": 3,
+   "fonte": "Histórico Escolar - Portal do Aluno UTFPR (Detalhamento do Conjunto De Optativas)"
   },
   "1230": {
    "nome": "Programação",
@@ -33,7 +36,8 @@
    "periodo_inicial": 9,
    "periodo_final": 10,
    "ch": 90,
-   "ch_semanal": 6
+   "ch_semanal": 6,
+   "fonte": "Histórico Escolar - Portal do Aluno UTFPR (Detalhamento do Conjunto De Optativas)"
   },
   "1231": {
    "nome": "Armazenamento",
@@ -41,7 +45,8 @@
    "periodo_inicial": 9,
    "periodo_final": 10,
    "ch": 90,
-   "ch_semanal": 6
+   "ch_semanal": 6,
+   "fonte": "Histórico Escolar - Portal do Aluno UTFPR (Detalhamento do Conjunto De Optativas)"
   },
   "1232": {
    "nome": "Hardware",
@@ -49,7 +54,8 @@
    "periodo_inicial": 9,
    "periodo_final": 10,
    "ch": 135,
-   "ch_semanal": 9
+   "ch_semanal": 9,
+   "fonte": "Histórico Escolar - Portal do Aluno UTFPR (Detalhamento do Conjunto De Optativas)"
   },
   "1233": {
    "nome": "Conexão",
@@ -57,7 +63,8 @@
    "periodo_inicial": 9,
    "periodo_final": 10,
    "ch": 90,
-   "ch_semanal": 6
+   "ch_semanal": 6,
+   "fonte": "Histórico Escolar - Portal do Aluno UTFPR (Detalhamento do Conjunto De Optativas)"
   }
  }
 }

@@ -164,7 +164,7 @@
  "disciplinas": [
   {
    "codigo": "ELEX10",
-   "nome": "Introdução Em A Práticas De Laboratório Eletricidade E Eletrônica",
+   "nome": "Introdução A Práticas De Laboratório Em Eletricidade E Eletrônica",
    "periodo": 1,
    "conjunto": null,
    "modelo": "Formação Básica E Científica",
@@ -553,7 +553,7 @@
   },
   {
    "codigo": "CAART01",
-   "nome": "Tópicos História Em Música E Tecnologia: Do Jazz",
+   "nome": "Tópicos Em Música E Tecnologia: História Do Jazz",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -575,7 +575,7 @@
   },
   {
    "codigo": "CAART02",
-   "nome": "Prática Aprendizado Erudita, Musical E Interações Humanas: Coletivo De Violino, Viola Violoncelo E Contrabaixo",
+   "nome": "Prática Musical E Interações Humanas: Aprendizado Coletivo De Violino, Viola Erudita, Violoncelo E Contrabaixo Acústico 1",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -597,7 +597,7 @@
   },
   {
    "codigo": "CAART03",
-   "nome": "Acústico Prática Aprendizado Erudita, 1 Musical E Interações Humanas: Coletivo De Violino, Viola Violoncelo E Contrabaixo",
+   "nome": "Prática Musical E Interações Humanas: Aprendizado Coletivo De Violino, Viola Erudita, Violoncelo E Contrabaixo Acústico 2",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -619,7 +619,7 @@
   },
   {
    "codigo": "CAART04",
-   "nome": "Acústico Prática Instrumentais 2 Artística Musical: Grupos 1",
+   "nome": "Prática Artística Musical: Grupos Instrumentais 1",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -641,7 +641,7 @@
   },
   {
    "codigo": "CAART05",
-   "nome": "Prática Instrumentais Artística Musial: Grupos 2",
+   "nome": "Prática Artística Musial: Grupos Instrumentais 2",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -663,7 +663,7 @@
   },
   {
    "codigo": "CAART06",
-   "nome": "Prática Instrumentais Artística Musical: Grupos 3",
+   "nome": "Prática Artística Musical: Grupos Instrumentais 3",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -685,7 +685,7 @@
   },
   {
    "codigo": "CAART07",
-   "nome": "Prática Instrumentais Artística Musical: Grupos 4",
+   "nome": "Prática Artística Musical: Grupos Instrumentais 4",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -707,7 +707,7 @@
   },
   {
    "codigo": "CAART08",
-   "nome": "Introdução E Na Prática De Canto, Teoria Solfejo Musical 1",
+   "nome": "Introdução Na Prática De Canto, Teoria E Solfejo Musical 1",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -729,7 +729,7 @@
   },
   {
    "codigo": "CAART09",
-   "nome": "Introcução E Na Prática De Canto, Teoria Solfejo Musical 2",
+   "nome": "Introcução Na Prática De Canto, Teoria E Solfejo Musical 2",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -927,10 +927,10 @@
   },
   {
    "codigo": "CAART21",
-   "nome": "Tópicos Música Em Pensamento Computacional",
+   "nome": "Tópicos Em Pensamento Computacional E Música",
    "periodo": 2,
    "conjunto": 1080,
-   "modelo": "E Formação Humanistica",
+   "modelo": "Formação Humanistica",
    "aulas_semanais": {
     "teoricas": 2,
     "praticas": 6,
@@ -993,7 +993,7 @@
   },
   {
    "codigo": "CAART24",
-   "nome": "Tecnologia Comunicação Da Informação E Na Educação",
+   "nome": "Tecnologia Da Informação E Comunicação Na Educação",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -1015,7 +1015,7 @@
   },
   {
    "codigo": "CAART25",
-   "nome": "Projetos Engineering, Steam (Science, Technology, Arts, Mathematics)",
+   "nome": "Projetos Steam (Science, Technology, Engineering, Arts, Mathematics)",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -1103,7 +1103,7 @@
   },
   {
    "codigo": "ELH02",
-   "nome": "Prática Com De Grupo E Interações Humanas A Música",
+   "nome": "Prática De Grupo E Interações Humanas Com A Música",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -1169,7 +1169,7 @@
   },
   {
    "codigo": "ELH06",
-   "nome": "Metodologias Em Ativas Para A Educação Engenharia",
+   "nome": "Metodologias Ativas Para A Educação Em Engenharia",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -1337,7 +1337,7 @@
   },
   {
    "codigo": "FCH7GA",
-   "nome": "Metropolização Tecnologia Contemporânea: E Território",
+   "nome": "Metropolização Contemporânea: Tecnologia E Território",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -1403,7 +1403,7 @@
   },
   {
    "codigo": "FCH7HC",
-   "nome": "Capitalismo Política Contemporâneo E Economia",
+   "nome": "Capitalismo Contemporâneo E Economia Política",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -1579,7 +1579,7 @@
   },
   {
    "codigo": "FCH7SF",
-   "nome": "Política, Paraná Instituições E Cidadania No",
+   "nome": "Política, Instituições E Cidadania No Paraná",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -1623,7 +1623,7 @@
   },
   {
    "codigo": "FCH7XB",
-   "nome": "Presença Tecnologia, Africana No Brasil: Trabalho E Cultura",
+   "nome": "Presença Africana No Brasil: Tecnologia, Trabalho E Cultura",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -1667,7 +1667,7 @@
   },
   {
    "codigo": "FCH7XD",
-   "nome": "Direitos Diversidade Humanos, Segurança E",
+   "nome": "Direitos Humanos, Segurança E Diversidade",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -1733,7 +1733,7 @@
   },
   {
    "codigo": "FCH7XG",
-   "nome": "Tecnopolíticas Contemporânea Da Sociedade",
+   "nome": "Tecnopolíticas Da Sociedade Contemporânea",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -1777,7 +1777,7 @@
   },
   {
    "codigo": "GEE7E5",
-   "nome": "Fundamentos E De Engenharia Econômica Análise De Viabilidade",
+   "nome": "Fundamentos De Engenharia Econômica E Análise De Viabilidade",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -2153,7 +2153,7 @@
   },
   {
    "codigo": "LEM7F6",
-   "nome": "Práticas Acadêmicos Escritas Em Francês Para Fins",
+   "nome": "Práticas Escritas Em Francês Para Fins Acadêmicos",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -2177,7 +2177,7 @@
   },
   {
    "codigo": "LEM7F7",
-   "nome": "Práticas Acadêmicos Orais Em Francês Para Fins",
+   "nome": "Práticas Orais Em Francês Para Fins Acadêmicos",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -2201,10 +2201,10 @@
   },
   {
    "codigo": "LEM7PF",
-   "nome": "Pensadores Da Franceses Da Tecnologia Educação",
+   "nome": "Pensadores Franceses Da Tecnologia E Da Educação",
    "periodo": 2,
    "conjunto": 1080,
-   "modelo": "E Formação Humanistica",
+   "modelo": "Formação Humanistica",
    "aulas_semanais": {
     "teoricas": 2,
     "praticas": 0,
@@ -2223,7 +2223,7 @@
   },
   {
    "codigo": "LEM7SM",
-   "nome": "Sustentabilidade Estudo E Meio Ambiente: De Narrativas Ambientais",
+   "nome": "Sustentabilidade E Meio Ambiente: Estudo De Narrativas Ambientais",
    "periodo": 2,
    "conjunto": 1080,
    "modelo": "Formação Humanistica",
@@ -2736,7 +2736,7 @@
   },
   {
    "codigo": "ELEW30",
-   "nome": "Arquitetura Computadores E Organização De",
+   "nome": "Arquitetura E Organização De Computadores",
    "periodo": 5,
    "conjunto": null,
    "modelo": "Formação Profissional",
@@ -3390,10 +3390,10 @@
   },
   {
    "codigo": "ICSA42",
-   "nome": "Programação Interinstitucionalidade Trabalho Competitiva, E Mercado",
+   "nome": "Programação Competitiva, Interinstitucionalidade E Mercado De Trabalho",
    "periodo": 8,
    "conjunto": 1082,
-   "modelo": "Formação De Profissional",
+   "modelo": "Formação Profissional",
    "aulas_semanais": {
     "teoricas": 2,
     "praticas": 1,
@@ -3582,7 +3582,7 @@
   },
   {
    "codigo": "ICSB51",
-   "nome": "Recuperação Informações Inteligente De",
+   "nome": "Recuperação Inteligente De Informações",
    "periodo": 8,
    "conjunto": 1083,
    "modelo": "Formação Profissional",
@@ -3684,7 +3684,7 @@
   },
   {
    "codigo": "ICSB55",
-   "nome": "Ciência Multidisciplinaridade De Dados E",
+   "nome": "Ciência De Dados E Multidisciplinaridade",
    "periodo": 8,
    "conjunto": 1083,
    "modelo": "Formação Profissional",
@@ -3785,7 +3785,7 @@
   },
   {
    "codigo": "ICSD42",
-   "nome": "Simulação Sociais De Sistemas Biológicos E",
+   "nome": "Simulação De Sistemas Biológicos E Sociais",
    "periodo": 8,
    "conjunto": 1084,
    "modelo": "Formação Profissional",
@@ -4026,7 +4026,7 @@
   },
   {
    "codigo": "ICSE42",
-   "nome": "Metodologias Desenvolvimento Ágeis Para O De Software",
+   "nome": "Metodologias Ágeis Para O Desenvolvimento De Software",
    "periodo": 8,
    "conjunto": 1085,
    "modelo": "Formação Profissional",
@@ -4050,7 +4050,7 @@
   },
   {
    "codigo": "ICSE43",
-   "nome": "Testes, Sistemas Verificação E Validação De",
+   "nome": "Testes, Verificação E Validação De Sistemas",
    "periodo": 8,
    "conjunto": 1085,
    "modelo": "Formação Profissional",
@@ -4194,7 +4194,7 @@
   },
   {
    "codigo": "ICSH31",
-   "nome": "Introdução Computador À Interação Humano-",
+   "nome": "Introdução À Interação Humano- Computador",
    "periodo": 8,
    "conjunto": 1086,
    "modelo": "Formação Profissional",
@@ -4218,7 +4218,7 @@
   },
   {
    "codigo": "ICSH41",
-   "nome": "Avaliação Computador Em Interação Humano-",
+   "nome": "Avaliação Em Interação Humano- Computador",
    "periodo": 8,
    "conjunto": 1086,
    "modelo": "Formação Profissional",
@@ -4242,7 +4242,7 @@
   },
   {
    "codigo": "ICSH43",
-   "nome": "Trabalho Computador Cooperativo Apoiado Por",
+   "nome": "Trabalho Cooperativo Apoiado Por Computador",
    "periodo": 8,
    "conjunto": 1086,
    "modelo": "Formação Profissional",
@@ -4701,7 +4701,7 @@
   },
   {
    "codigo": "ICSM42",
-   "nome": "Infraestrutura Informação Para Tecnologia De",
+   "nome": "Infraestrutura Para Tecnologia De Informação",
    "periodo": 8,
    "conjunto": 1088,
    "modelo": "Formação Profissional",
@@ -4749,7 +4749,7 @@
   },
   {
    "codigo": "ICSM46",
-   "nome": "Programação E Para Dispositivos Móveis Sem Fio",
+   "nome": "Programação Para Dispositivos Móveis E Sem Fio",
    "periodo": 8,
    "conjunto": 1088,
    "modelo": "Formação Profissional",
@@ -4773,7 +4773,7 @@
   },
   {
    "codigo": "ICSM47",
-   "nome": "Desenvolvimento Front-End De Aplicações Web-",
+   "nome": "Desenvolvimento De Aplicações Web- Front-End",
    "periodo": 8,
    "conjunto": 1088,
    "modelo": "Formação Profissional",
@@ -4798,7 +4798,7 @@
   },
   {
    "codigo": "ICSM48",
-   "nome": "Desenvolvimento Back-End De Aplicações Web-",
+   "nome": "Desenvolvimento De Aplicações Web- Back-End",
    "periodo": 8,
    "conjunto": 1088,
    "modelo": "Formação Profissional",
@@ -4845,7 +4845,7 @@
   },
   {
    "codigo": "ELER50",
-   "nome": "Simulações Comunicações De Sistemas De",
+   "nome": "Simulações De Sistemas De Comunicações",
    "periodo": 8,
    "conjunto": 1089,
    "modelo": "Formação Profissional",
@@ -4894,7 +4894,7 @@
   },
   {
    "codigo": "ICSR40",
-   "nome": "Redes Móveis E Sistemas De Comunicações",
+   "nome": "Redes E Sistemas De Comunicações Móveis",
    "periodo": 8,
    "conjunto": 1089,
    "modelo": "Formação Profissional",
@@ -5086,10 +5086,10 @@
   },
   {
    "codigo": "ICSR48",
-   "nome": "Simulação Redes E Análise De Desempenho De Computadores",
+   "nome": "Simulação E Análise De Desempenho De Redes De Computadores",
    "periodo": 8,
    "conjunto": 1089,
-   "modelo": "De Formação Profissional",
+   "modelo": "Formação Profissional",
    "aulas_semanais": {
     "teoricas": 1,
     "praticas": 2,
@@ -5110,7 +5110,7 @@
   },
   {
    "codigo": "ICSR49",
-   "nome": "Tópicos Computadores Avançados Em Redes De",
+   "nome": "Tópicos Avançados Em Redes De Computadores",
    "periodo": 8,
    "conjunto": 1089,
    "modelo": "Formação Profissional",
@@ -5318,7 +5318,7 @@
   },
   {
    "codigo": "ICSW46",
-   "nome": "Engenharia Sistemas De Sistemas Aplicada A Ciberfísicos",
+   "nome": "Engenharia De Sistemas Aplicada A Sistemas Ciberfísicos",
    "periodo": 8,
    "conjunto": 1091,
    "modelo": "Formação Profissional",
@@ -5366,7 +5366,7 @@
   },
   {
    "codigo": "ICSW4A",
-   "nome": "Arquitetura Sistemas De Computadores Para Embarcados",
+   "nome": "Arquitetura De Computadores Para Sistemas Embarcados",
    "periodo": 8,
    "conjunto": 1091,
    "modelo": "Formação Profissional",
@@ -5390,7 +5390,7 @@
   },
   {
    "codigo": "ICSL40",
-   "nome": "Estrutura Programação De Linguagens De",
+   "nome": "Estrutura De Linguagens De Programação",
    "periodo": 8,
    "conjunto": 1092,
    "modelo": "Formação Profissional",
@@ -5761,7 +5761,7 @@
   },
   {
    "codigo": "ELTA5",
-   "nome": "Fisiologia Engenharia Quantitativa Para",
+   "nome": "Fisiologia Quantitativa Para Engenharia",
    "periodo": 8,
    "conjunto": 1095,
    "modelo": "Formação Profissional",
@@ -5783,7 +5783,7 @@
   },
   {
    "codigo": "ELTA6",
-   "nome": "Instrumentação Biomédica E Transdução I",
+   "nome": "Instrumentação E Transdução Biomédica I",
    "periodo": 8,
    "conjunto": 1095,
    "modelo": "Formação Profissional",
@@ -5805,7 +5805,7 @@
   },
   {
    "codigo": "ELTA7",
-   "nome": "Instrumentação Biomédica E Transdução Ii",
+   "nome": "Instrumentação E Transdução Biomédica Ii",
    "periodo": 8,
    "conjunto": 1095,
    "modelo": "Formação Profissional",
@@ -5827,10 +5827,10 @@
   },
   {
    "codigo": "ELB52",
-   "nome": "Eletromagnetismo Magnetostática 1: Eletrostática",
+   "nome": "Eletromagnetismo 1: Eletrostática E Magnetostática",
    "periodo": 8,
    "conjunto": 1096,
-   "modelo": "E Formação Profissional",
+   "modelo": "Formação Profissional",
    "aulas_semanais": {
     "teoricas": 4,
     "praticas": 0,
@@ -5857,7 +5857,7 @@
   },
   {
    "codigo": "ELH03",
-   "nome": "Design De Thinking Para Desenvolvimento Novos Produtos",
+   "nome": "Design Thinking Para Desenvolvimento De Novos Produtos",
    "periodo": 8,
    "conjunto": 1096,
    "modelo": "Formação Humanistica",
@@ -6000,7 +6000,7 @@
   },
   {
    "codigo": "ELTE5",
-   "nome": "Projeto Impressos Eletrônicos De Placas De Circuitos E Simulação De Circuitos",
+   "nome": "Projeto De Placas De Circuitos Impressos E Simulação De Circuitos Eletrônicos",
    "periodo": 8,
    "conjunto": 1096,
    "modelo": "Formação Profissional",
@@ -6048,10 +6048,10 @@
   },
   {
    "codigo": "ICSG41",
-   "nome": "Tecnologias Gestão Da Informação Aplicada",
+   "nome": "Tecnologias Da Informação Aplicada À Gestão",
    "periodo": 8,
    "conjunto": 1096,
-   "modelo": "À Formação Profissional",
+   "modelo": "Formação Profissional",
    "aulas_semanais": {
     "teoricas": 1,
     "praticas": 2,
@@ -6138,7 +6138,7 @@
   },
   {
    "codigo": "ICSG47",
-   "nome": "Inteligência Eletrônicas Coletiva E Redes Sociais",
+   "nome": "Inteligência Coletiva E Redes Sociais Eletrônicas",
    "periodo": 8,
    "conjunto": 1096,
    "modelo": "Formação Profissional",
@@ -6210,7 +6210,7 @@
   },
   {
    "codigo": "ICSU40",
-   "nome": "Desenvolvimento Aprendizagem De Objetos De",
+   "nome": "Desenvolvimento De Objetos De Aprendizagem",
    "periodo": 8,
    "conjunto": 1096,
    "modelo": "Formação Profissional",

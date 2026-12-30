@@ -62,7 +62,11 @@ for k, c in M["conjuntos"].items():
 
 # M6: fatos conhecidos dos históricos e da consulta (verificados manualmente na fonte)
 fatos = [
-    # TODO: Add eng comp specific spot-checks
+    # O leitor antigo misturava as linhas dos nomes compridos (TASK-117).
+    ("ICSA42", lambda d: d["nome"] == "Programação Competitiva, Interinstitucionalidade E Mercado De Trabalho"
+     and d["modelo"] == "Formação Profissional", "nome em três linhas na ordem do PDF"),
+    ("CAART01", lambda d: d["nome"] == "Tópicos Em Música E Tecnologia: História Do Jazz",
+     "nome em duas linhas na ordem do PDF"),
 ]
 for cod, chk, desc in fatos:
     if cod not in by_cod:

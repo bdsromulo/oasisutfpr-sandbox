@@ -1409,6 +1409,50 @@
    "equivalentes": []
   },
   {
+   "codigo": "LICOM7AA",
+   "nome": "Comunicação E Educação",
+   "periodo": 2,
+   "conjunto": 1224,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 4,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 90,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "LICOM7AB",
+   "nome": "Comunicação, Sociedade E Eventos",
+   "periodo": 2,
+   "conjunto": 1224,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 4,
+    "total": 7,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 105,
+    "chead": 0,
+    "total": 105
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
    "codigo": "SMCHAL",
    "nome": "Smart Challenges",
    "periodo": 2,

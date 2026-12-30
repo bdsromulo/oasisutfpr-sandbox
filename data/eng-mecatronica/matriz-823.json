@@ -147,7 +147,7 @@
   },
   {
    "codigo": "ENADEI",
-   "nome": "Ingressante",
+   "nome": "Enade Ingressante",
    "periodo": 1,
    "conjunto": null,
    "modelo": "Enade Ingressante",
@@ -385,7 +385,9 @@
     "chead": 0,
     "total": 90
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL71E"
+   ],
    "equivalentes": [
     {
      "codigo": "ELB21",
@@ -418,7 +420,9 @@
     "chead": 0,
     "total": 75
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "MA71A"
+   ],
    "equivalentes": [
     {
      "codigo": "ELN72A",
@@ -461,7 +465,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "MA71A"
+   ],
    "equivalentes": [
     {
      "codigo": "FIS7F1",
@@ -552,7 +558,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "MA71A"
+   ],
    "equivalentes": [
     {
      "codigo": "MA62A",
@@ -590,7 +598,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "QB70D"
+   ],
    "equivalentes": [
     {
      "codigo": "MEC72B",
@@ -623,7 +633,9 @@
     "chead": 0,
     "total": 30
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "ME71G"
+   ],
    "equivalentes": [
     {
      "codigo": "MEC73A",
@@ -1275,7 +1287,9 @@
     "chead": 0,
     "total": 75
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL72F"
+   ],
    "equivalentes": [
     {
      "codigo": "ELN75A",
@@ -1308,7 +1322,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "FI71M"
+   ],
    "equivalentes": [
     {
      "codigo": "FIS7F2",
@@ -1356,7 +1372,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "MA72A"
+   ],
    "equivalentes": [
     {
      "codigo": "MA73A",
@@ -1389,7 +1407,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "ME72C"
+   ],
    "equivalentes": [
     {
      "codigo": "MEC73B",
@@ -1475,7 +1495,10 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "FI71M",
+    "MA71B"
+   ],
    "equivalentes": [
     {
      "codigo": "MEC73C",
@@ -1508,7 +1531,9 @@
     "chead": 0,
     "total": 30
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "ME72G"
+   ],
    "equivalentes": [
     {
      "codigo": "MEC72A",
@@ -1546,7 +1571,9 @@
     "chead": 0,
     "total": 90
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL72F"
+   ],
    "equivalentes": [
     {
      "codigo": "ELEE30",
@@ -1637,7 +1664,9 @@
     "chead": 0,
     "total": 30
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "FI71M"
+   ],
    "equivalentes": [
     {
      "codigo": "FIS7E1",
@@ -1695,7 +1724,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "MA73B"
+   ],
    "equivalentes": [
     {
      "codigo": "MAT7FZ",
@@ -1728,7 +1759,9 @@
     "chead": 0,
     "total": 30
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "ME72C"
+   ],
    "equivalentes": [
     {
      "codigo": "MEC7AK",
@@ -1771,7 +1804,9 @@
     "chead": 0,
     "total": 45
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "FI72M"
+   ],
    "equivalentes": [
     {
      "codigo": "ELB53",
@@ -1834,7 +1869,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "ME73E"
+   ],
    "equivalentes": [
     {
      "codigo": "MEC74A",
@@ -1867,7 +1904,9 @@
     "chead": 0,
     "total": 90
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "ME73E"
+   ],
    "equivalentes": [
     {
      "codigo": "MEC76A",
@@ -1905,7 +1944,9 @@
     "chead": 0,
     "total": 90
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL73F"
+   ],
    "equivalentes": [
     {
      "codigo": "EEB31",
@@ -1968,7 +2009,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL72F"
+   ],
    "equivalentes": [
     {
      "codigo": "ELN75C",
@@ -2011,7 +2054,9 @@
     "chead": 0,
     "total": 45
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "Período:5"
+   ],
    "equivalentes": [
     {
      "codigo": "ELEW40",
@@ -2092,7 +2137,9 @@
     "chead": 0,
     "total": 30
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "ME72C"
+   ],
    "equivalentes": [
     {
      "codigo": "MEC7AD",
@@ -2130,7 +2177,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "ME72C"
+   ],
    "equivalentes": [
     {
      "codigo": "MEC75E",
@@ -2168,7 +2217,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "Período:4"
+   ],
    "equivalentes": [
     {
      "codigo": "MEC76C",
@@ -2201,7 +2252,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "ME74E"
+   ],
    "equivalentes": [
     {
      "codigo": "MEC7AE",
@@ -2244,7 +2297,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "MA74C"
+   ],
    "equivalentes": [
     {
      "codigo": "EEC21",
@@ -2307,7 +2362,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL75F"
+   ],
    "equivalentes": [
     {
      "codigo": "ELF81",
@@ -2360,7 +2417,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL75F"
+   ],
    "equivalentes": [
     {
      "codigo": "CSW40",
@@ -2418,7 +2477,9 @@
     "chead": 0,
     "total": 75
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL74G"
+   ],
    "equivalentes": [
     {
      "codigo": "ELF84",
@@ -2466,7 +2527,9 @@
     "chead": 0,
     "total": 45
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL73F"
+   ],
    "equivalentes": [
     {
      "codigo": "ELN78C",
@@ -2552,7 +2615,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "ME74F"
+   ],
    "equivalentes": [
     {
      "codigo": "MEC77A",
@@ -2585,7 +2650,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "ME74E"
+   ],
    "equivalentes": [
     {
      "codigo": "FIS76B",
@@ -2623,7 +2690,9 @@
     "chead": 0,
     "total": 400
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "Período:7"
+   ],
    "equivalentes": []
   },
   {
@@ -2645,7 +2714,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL76A"
+   ],
    "equivalentes": [
     {
      "codigo": "ELF72",
@@ -2698,7 +2769,9 @@
     "chead": 0,
     "total": 45
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL75F"
+   ],
    "equivalentes": [
     {
      "codigo": "ELN7AC",
@@ -2736,7 +2809,9 @@
     "chead": 0,
     "total": 45
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL76B"
+   ],
    "equivalentes": [
     {
      "codigo": "ELN7AD",
@@ -2779,7 +2854,10 @@
     "chead": 0,
     "total": 75
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL76B",
+    "EL76F"
+   ],
    "equivalentes": [
     {
      "codigo": "ELN78B",
@@ -2807,7 +2885,9 @@
     "chead": 0,
     "total": 45
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL76H"
+   ],
    "equivalentes": [
     {
      "codigo": "ELT85D",
@@ -2835,7 +2915,9 @@
     "chead": 0,
     "total": 30
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL76B"
+   ],
    "equivalentes": [
     {
      "codigo": "MEC7AF",
@@ -2868,7 +2950,9 @@
     "chead": 0,
     "total": 45
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "ME75C"
+   ],
    "equivalentes": [
     {
      "codigo": "MEC77B",
@@ -2949,7 +3033,9 @@
     "chead": 0,
     "total": 45
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL76A"
+   ],
    "equivalentes": [
     {
      "codigo": "ELN7AE",
@@ -3078,7 +3164,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL76B"
+   ],
    "equivalentes": [
     {
      "codigo": "MEC78A",
@@ -3111,7 +3199,9 @@
     "chead": 0,
     "total": 75
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL77A"
+   ],
    "equivalentes": [
     {
      "codigo": "ELT7AH",
@@ -3149,7 +3239,9 @@
     "chead": 0,
     "total": 30
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "Período:7"
+   ],
    "equivalentes": [
     {
      "codigo": "ELT77H",
@@ -3202,7 +3294,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL77F"
+   ],
    "equivalentes": [
     {
      "codigo": "MEC79A",
@@ -3230,7 +3324,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL78G"
+   ],
    "equivalentes": [
     {
      "codigo": "ELN79A",
@@ -3354,7 +3450,9 @@
     "chead": 0,
     "total": 60
    },
-   "prerequisitos": [],
+   "prerequisitos": [
+    "EL79D"
+   ],
    "equivalentes": [
     {
      "codigo": "ELN70A",

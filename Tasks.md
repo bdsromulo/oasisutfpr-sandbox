@@ -1132,6 +1132,14 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - Publicado em `main` (merge de `fix/mobile-gating-pre-checkin`).
 
 ### Em Revisão
+- **TASK-117 — Matrizes publicadas com erro de leitura:**
+  - **Origem (30/12/2026).** O leitor por bordas da TASK-116, rodado sobre os PDFs do acervo, mostrou erros nas matrizes que saíram do leitor antigo.
+  - **Corrigido.** Pré-requisitos de 48 matérias na 823 e de quatro na 968. Nomes ou modelos na 806, 823, 844, 962 e 968. LICOM7AA e LICOM7AB entraram na 973. A curadoria da 962 e o complemento da 968 continuam iguais.
+  - **Conferência.** Cada célula foi lida também com o PDFium, e as páginas da 823, a trilha 1181 da 968 e as LICOM da 973 foram vistas em imagem. Os nomes batem com os das turmas abertas, e `tests/matrizes-lidas-certo.test.ts` cobra isso nas oito matrizes de Curitiba que ele cobre.
+  - **Efeito no aluno.** Na 823, matéria com pré-requisito pendente deixa de aparecer liberada. Na 844, a EEX11 passa a mostrar a turma da ELEX10, que tem o mesmo nome. Na 973, as duas LICOM aparecem nas optativas de extensão. Nos históricos do acervo, as horas do painel não mudaram.
+  - **Validador da 973.** Ele recusava as duas LICOM como ausentes da consulta. Elas estão no PDF, e a regra foi trocada.
+  - **Fica aberto.** Na 981, o leitor antigo cortou o nome da ICSA42 e misturou o da ICSA46 e o da ICSX50, e o modelo da ICSX50. Os dados da 981 não foram alterados. A MA73B da 823 não tem turma nas ofertas do curso, e quem depende dela agora vê a MA74C bloqueada. O `validate_matriz_equivalencias.py` acusa 7 casos na 973 e um na 962, e já acusava antes. As equivalências das duas batem com as células do PDF, então o erro é do validador.
+
 - **BUG-29 — Histórico novo apagava a grade guardada de outro semestre:**
   - **Sintoma (30/12/2026).** Quem subia um histórico de outro curso e era levado a outro semestre perdia a grade guardada nele. A grade que estava aberta ficava gravada por cima.
   - **Causa.** O `App.tsx` gravava a seleção aberta no semestre novo antes de abrir a grade que já existia ali.
