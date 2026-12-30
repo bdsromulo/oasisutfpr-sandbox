@@ -179,13 +179,13 @@ npm run indice-global
 python tools/validate_matriz.py
 python tools/validate_matriz_equivalencias.py data/eng-comp/matriz-844.json "matrizengcomp.pdf"
 
-# As matrizes 806, 823, 844, 962, 968 e 973 saem do leitor por bordas (TASK-117). O
+# As matrizes 806, 823, 844, 962, 968, 973 e 981 saem do leitor por bordas (TASK-117). O
 # parse_matriz.py embaralhava nomes e perdia pré-requisitos nelas, então não o use aqui.
 python tools/parse_matriz_tabela.py "matrizengcomp.pdf" data/eng-comp/matriz-844.json
 
 # Reimportar a matriz 981: o parse do PDF passa pela camada de anotação antes de
 # virar o arquivo servido à aplicação (a 844 não tem anotação, é só o parse)
-python tools/parse_matriz.py "Lista de Matérias Matriz Curricular.pdf" /tmp/base-981.json
+python tools/parse_matriz_tabela.py "Lista de Matérias Matriz Curricular.pdf" /tmp/base-981.json
 python tools/aplicar_anotacoes.py /tmp/base-981.json data/anotacoes-981.json data/matriz-981.json
 # A 962 usa o leitor por bordas e a anotação dela
 python tools/parse_matriz_tabela.py "Matriz Curricular Eng Comp 962.pdf" /tmp/base-962.json

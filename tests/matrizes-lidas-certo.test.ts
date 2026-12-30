@@ -41,6 +41,17 @@ describe("nome da matéria na matriz e nas turmas abertas", () => {
   });
 });
 
+describe("nomes da 981 que nenhuma turma aberta confere", () => {
+  it("ICSA42, ICSA46 e ICSX50 seguem o PDF", () => {
+    const lidos = matriz981.disciplinas.filter((d) => ["ICSA42", "ICSA46", "ICSX50"].includes(d.codigo));
+    expect(Object.fromEntries(lidos.map((d) => [d.codigo, [d.nome, d.modelo]]))).toEqual({
+      ICSA42: ["Programação Competitiva, Interinstitucionalidade E Mercado De Trabalho", "Formação Profissional"],
+      ICSA46: ["Algoritmos E Complexidade", "Formação Profissional"],
+      ICSX50: ["Atividades Complementares", "Atividades Complementares"],
+    });
+  });
+});
+
 describe("pré-requisitos lidos na coluna certa", () => {
   it("a 823 tem os 48 que o leitor antigo perdia", () => {
     expect(matriz823.disciplinas.filter((d) => d.prerequisitos.length > 0)).toHaveLength(48);
