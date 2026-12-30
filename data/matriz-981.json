@@ -360,10 +360,10 @@
   },
   {
    "codigo": "ICSX50",
-   "nome": "Atividades Complementares Complementares",
+   "nome": "Atividades Complementares",
    "periodo": 2,
    "conjunto": null,
-   "modelo": "Atividades",
+   "modelo": "Atividades Complementares",
    "aulas_semanais": {
     "teoricas": 0,
     "praticas": 0,
@@ -2440,7 +2440,7 @@
   },
   {
    "codigo": "ICSA42",
-   "nome": "Programação Competitiva, Interinstitucionalidade",
+   "nome": "Programação Competitiva, Interinstitucionalidade E Mercado De Trabalho",
    "periodo": 4,
    "conjunto": 1168,
    "modelo": "Formação Profissional",
@@ -2462,7 +2462,7 @@
   },
   {
    "codigo": "ICSA46",
-   "nome": "E Mercado De Trabalho Algoritmos E Complexidade",
+   "nome": "Algoritmos E Complexidade",
    "periodo": 4,
    "conjunto": 1168,
    "modelo": "Formação Profissional",

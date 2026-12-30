@@ -122,8 +122,10 @@ describe("componentes lidos da matriz de cada curso", () => {
   });
 
   it("o rótulo das atividades complementares não repete a palavra da fonte", () => {
-    const ac = componentesDeRegistro(m981).find((c) => c.tipo === "complementares")!;
-    expect(ac.nome).toBe("Atividades Complementares Complementares");
+    const nome = "Atividades Complementares Complementares";
+    const repetida = { ...m981, disciplinas: m981.disciplinas.map((d) => (d.codigo === "ICSX50" ? { ...d, nome } : d)) };
+    const ac = componentesDeRegistro(repetida).find((c) => c.tipo === "complementares")!;
+    expect(ac.nome).toBe(nome);
     expect(ac.rotulo).toBe("Atividades Complementares");
     expect(ac.horas).toBe(90);
   });
