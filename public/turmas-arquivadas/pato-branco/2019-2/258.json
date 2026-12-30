@@ -1,0 +1,17 @@
+{"curso":"CIÊNCIAS CONTÁBEIS",
+"semestre":"2019-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Rafael Kuramoto Gonzalez","Liliane Canopf Vera","Roger Alexandre Rossoni","Marcia Danieli Szeremeta Spak"],
+"salas":[["Q003","Centro"],["N105","Centro"],["P204","Centro"],["N106","Centro"],["O203","Centro"]],
+"prioridades":[[[1,"Agronomia"]],[[1,"Tec Analise Des Sist"]],[[1,"Tec Manutenção"]],[[1,"Eng De Computação"]],[[1,"Engenharia Elétrica"]]],
+"enquadramentos":[""],
+"reservas":["Aberta"],
+"disciplinas":[
+["IA27G","Administração De Empresa Agrícola",2,0,0,[["7G",44,0,0,0,0,[0],[[0,"5T2 5T3"]],[]]]],
+["EE25S","Empreendedorismo",2,0,0,[["5SI",15,0,0,0,1,[1],[[1,"5N1 5N2"]],[]]]],
+["EM35M","Empreendedorismo",2,0,0,[["5MN",30,0,0,0,2,[1],[[1,"5N1 5N2"]],[]]]],
+["EE27CP","Empreendedorismo A",3,0,0,[["9CP",15,0,0,0,3,[2],[[2,"2T3 2T4 2T5"]],[]]]],
+["EE29EL","Empreendedorismo A",3,0,0,[["9EL",16,0,0,0,4,[2],[[2,"2T3 2T4 2T5"]],[]]]],
+["GO36M","Gestão Organizacional",4,0,0,[["6MN",30,0,0,0,2,[3],[[3,"4N1 4N2 4N3 5N1"]],[]]]],
+["OI29EL","Organização Industrial",3,0,0,[["9EL",30,0,0,0,4,[0],[[4,"4T3 4T4 4T5"]],[]]]]
+]}

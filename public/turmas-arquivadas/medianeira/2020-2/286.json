@@ -1,0 +1,16 @@
+{"curso":"GESTÃO DO AGRONEGÓCIO",
+"semestre":"2020-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Dayse Grassi Bernardon","Carlos Laercio Wrasse","Nadia Cristiane Steinmacher","Marines Paula Corso","Celeide Pereira"],
+"salas":[["L23","Centro"],["L22","Centro"],["L27","Centro"],["I12","Centro"],["I43","Centro"],["I16","Centro"],["H37","Centro"],["H38","Centro"],["H36","Centro"],["H32","Centro"],["I44","Centro"]],
+"prioridades":[[[1,"Ciência Computação"]],[[1,"Engenharia Elétrica"]],[[1,"Engenharia Ambiental"]],[[1,"Eng.Produção"]],[],[[1,"Tecnol Em Alimentos"]]],
+"enquadramentos":[""],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["PP51H","Comunicação Linguística",2,0,0,[["C11",59,44,0,0,0,[0],[[0,"2M4 2M5"]],[]],["E11",56,44,0,0,1,[0],[[1,"3M4 3M5"]],[]],["M21",54,0,0,0,2,[0],[[2,"4T2 4T3"]],[]],["Y11",54,44,0,0,3,[0],[[3,"2T2 2T3"]],[]]]],
+["PP58A","Empreendedorismo",2,0,0,[["C71",30,0,0,0,0,[1],[[4,"4M2 4M3"]],[]],["E81",30,0,0,0,1,[1],[[5,"2T2 2T3"]],[]],["Y81",30,0,0,0,3,[1],[[5,"2T2 2T3"]],[]]]],
+["CH52Q","Língua Brasileira De Sinais 2",2,0,0,[["OPCH1",35,0,1,0,4,[0],[[6,"4M4 4M5"]],["571","548","518","641","639"]]]],
+["TAL54A","Tecnologia De Cereais",3,0,0,[["TA43",25,0,0,0,5,[2],[[7,"4N1 4N2 4N3"]],[]]]],
+["TAL55B","Tecnologia De Produtos Cárneos 2",3,0,0,[["TA53",30,0,0,0,5,[3],[[8,"2N1 2N2 2N3"]],[]]]],
+["TAL56B","Tecnologia E Industrialização De Produtos Lácteos 2",5,0,0,[["TA63",30,0,0,0,5,[4],[[9,"2N1"],[10,"4N2 4N3 4N4 4N5"]],[]]]]
+]}

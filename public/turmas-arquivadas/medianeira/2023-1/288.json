@@ -1,0 +1,16 @@
+{"curso":"TECNOL SEGURANÇA CIBER",
+"semestre":"2023-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Joice Maria Maltauro Juliano","Carlos Laercio Wrasse","Luciano Da Costa Barzotto","Claudimara Cassoli Bortoloto","Lairton Moacir Winter","Silvana Mendonca Lopes Valentin"],
+"salas":[["H37","Centro"],["I16","Centro"],["I12","Centro"],["L21","Centro"],["I11","Centro"],["I15","Centro"]],
+"prioridades":[[[1,"Engenharia Ambiental"]],[[1,"Ciência Computação"]],[[1,"Engenharia Elétrica"]],[[1,"Eng.Produção"]],[[1,"Licenc.Química"]],[],[[1,"Engenharia Alimentos"]],[[1,"Eng Amb/Sanitária"]],[[1,"Tecnol Em Alimentos"]],[[1,"Tecnol.Manut.Indl."]]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva","Aberta"],
+"disciplinas":[
+["PP51H","Comunicação Linguística",2,0,0,[["M21",44,0,0,0,0,[0],[[0,"4T2 4T3"]],[]]]],
+["PP58A","Empreendedorismo",2,0,0,[["CC7",44,0,1,0,1,[1],[[0,"3T4 3T5"]],[]],["E81",44,0,1,0,2,[2],[[1,"2T2 2T3"]],[]],["Y81",44,0,1,0,3,[2],[[1,"2T2 2T3"]],[]]]],
+["HLA1002","Estudos Culturais E Relações Étnico-Raciais",2,1,0,[["LQ1",54,44,1,0,4,[3],[[2,"5N4 5N5"]],["667","669","668","665","655","653","656","660","654","659","658"]]]],
+["HLA1010","Fundamentos Da Ética",2,1,0,[["OPCH",44,0,0,0,5,[4],[[3,"3M2 3M3"]],["667","669","668","655","653","656","660","657","654","659","658","662"]]]],
+["HLA1001","Leitura E Escrita Acadêmica",2,1,0,[["ALI1",50,44,1,0,6,[5],[[4,"4M3 4M4"]],[]],["AMB1",50,44,1,0,7,[4],[[5,"4T4 4T5"]],[]],["ELE1",48,44,1,0,2,[5],[[1,"2M4 2M5"]],[]],["EP1",48,44,1,0,3,[4],[[5,"3M4 3M5"]],[]],["LQ1",50,44,1,0,4,[5],[[2,"3N4 3N5"]],[]],["TAL1",42,30,1,0,8,[5],[[4,"3N2 3N3"]],[]],["TMI1",40,30,1,0,9,[5],[[1,"4N1 4N2"]],[]]]],
+["HLA1005","Sociologia",2,1,0,[["EP3",49,0,1,0,3,[3],[[3,"6M4 6M5"]],["667","669","668","665","655","656","660","657","654","659","658","662"]],["OPCH1",44,0,0,0,5,[3],[[2,"2T4 2T5"]],["667","669","668","665","655","656","660","657","654","659","658","662"]]]]
+]}

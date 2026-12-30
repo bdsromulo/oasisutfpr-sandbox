@@ -24,25 +24,16 @@ import {
   Card,
   Chevron,
   EtiquetaComOrigem,
-  MenuOrdenacao,
   ROTULO_COM_DICA,
-  type OpcaoOrdenacao,
 } from "../componentes";
 import { useAbrirFicha } from "../feedback/abrirFicha";
-import { IconFilter } from "../icons";
 import { itensDaSelecao, type PreviewTurma } from "../MiniGrade";
 import { listarSemestres, nomeLegivel } from "../textos";
 import { avisarChoque } from "../toasts/avisos";
 import { useToasts } from "../toasts/contexto";
+import { BarraDaLista, compararPorOrdem } from "./BarraDaLista";
 import { FiltroHorario, useFiltroHorario } from "./FiltroHorario";
 import { LinhaTurma } from "./LinhaTurma";
-
-const ORDENACOES: OpcaoOrdenacao[] = [
-  { id: "az", rotulo: "Ordem alfabética (A a Z)" },
-  { id: "za", rotulo: "Ordem alfabética (Z a A)" },
-  { id: "ch_desc", rotulo: "Mais horas" },
-  { id: "ch_asc", rotulo: "Menos horas" },
-];
 
 const TOM_DA_PREVISAO: Record<NivelPrevisao, "ok" | "neutro" | "aviso"> = {
   "muito-provavel": "ok",
@@ -63,7 +54,7 @@ export function ofertaCorrespondeBusca(d: DisciplinaOfertada, busca: string): bo
   );
 }
 
-function vagasDaTurma(t: Turma): string {
+export function vagasDaTurma(t: Turma): string {
   const partes: string[] = [];
   if (t.vagas_total !== null) partes.push(`${t.vagas_total} ${t.vagas_total === 1 ? "vaga" : "vagas"}`);
   if (t.vagas_calouros) partes.push(`${t.vagas_calouros} para calouros`);
@@ -179,7 +170,6 @@ export function TelaTurmasDoCurso(props: {
   const { oferta, previsoes, selecao, setSelecao, filtrarConflitos } = props;
   const [busca, setBusca] = useState("");
   const [ordenacao, setOrdenacao] = useState("az");
-  const [filtrosAbertos, setFiltrosAbertos] = useState(false);
   const [mostrarExtras, setMostrarExtras] = useState(false);
   const filtroHorario = useFiltroHorario();
   const { ativo: horarioFiltrado, turmaNoHorario } = filtroHorario;
@@ -206,13 +196,9 @@ export function TelaTurmasDoCurso(props: {
       );
       return turmas.length > 0 ? [{ disciplina: d, turmas, carga: cargaPelasAulas(d) ?? 0 }] : [];
     });
-    return visiveis.sort((a, b) => {
-      const nome = a.disciplina.nome.localeCompare(b.disciplina.nome, "pt-BR");
-      if (ordenacao === "za") return -nome;
-      if (ordenacao === "ch_desc") return b.carga - a.carga || nome;
-      if (ordenacao === "ch_asc") return a.carga - b.carga || nome;
-      return nome;
-    });
+    return visiveis.sort((a, b) =>
+      compararPorOrdem(ordenacao, { nome: a.disciplina.nome, carga: a.carga }, { nome: b.disciplina.nome, carga: b.carga }),
+    );
   }, [oferta, previsoes, selecao, marcadas, mostrarExtras, busca, turmaNoHorario, filtrarConflitos, ordenacao]);
 
   function alternar(codDisciplina: string, codTurma: string) {
@@ -234,64 +220,39 @@ export function TelaTurmasDoCurso(props: {
 
   return (
     <div className="space-y-4">
-      <div className="rounded-xl border border-zinc-200 bg-white text-sm dark:border-zinc-800 dark:bg-zinc-900">
-        <div className="flex flex-wrap items-center gap-2 p-3">
+      <BarraDaLista
+        busca={busca}
+        onBuscar={setBusca}
+        ordenacao={ordenacao}
+        onOrdenar={setOrdenacao}
+        filtrando={filtrando}
+        total={lista.length}
+      >
+        <label className="flex min-h-11 cursor-pointer items-center gap-2 text-zinc-700 sm:min-h-0 dark:text-zinc-300">
           <input
-            type="search"
-            value={busca}
-            onChange={(e) => setBusca(e.target.value)}
-            placeholder="Buscar matéria, código ou professor"
-            aria-label="Buscar matéria, código ou professor"
-            className="min-h-11 min-w-0 flex-1 basis-60 rounded-lg border border-zinc-300 bg-white px-3.5 py-2 text-sm dark:border-zinc-700 dark:bg-zinc-950"
+            type="checkbox"
+            checked={filtrarConflitos}
+            onChange={(e) => props.onMudarFiltrarConflitos(e.target.checked)}
+            className="h-4 w-4 shrink-0 accent-utfpr-500"
           />
-          <button
-            type="button"
-            onClick={() => setFiltrosAbertos(!filtrosAbertos)}
-            aria-expanded={filtrosAbertos}
-            className={`inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-lg border px-4 text-sm font-medium transition-colors ${
-              filtrosAbertos || filtrando
-                ? "border-zinc-900 bg-zinc-900 text-white dark:border-zinc-100 dark:bg-zinc-100 dark:text-zinc-900"
-                : "border-zinc-300 bg-white text-zinc-800 hover:bg-zinc-50 dark:border-zinc-700 dark:bg-zinc-900 dark:text-zinc-100 dark:hover:bg-zinc-800"
-            }`}
-          >
-            <IconFilter className="h-4 w-4" />
-            <span>Filtros</span>
-          </button>
-          <MenuOrdenacao valor={ordenacao} onMudar={setOrdenacao} opcoes={ORDENACOES} />
-          <div className="ml-auto whitespace-nowrap px-1 text-xs text-zinc-500 dark:text-zinc-400" aria-live="polite">
-            {lista.length} {lista.length === 1 ? "matéria" : "matérias"}
-          </div>
-        </div>
-
-        {filtrosAbertos && (
-          <div className="space-y-3 border-t border-zinc-200 p-4 dark:border-zinc-800">
-            <label className="flex min-h-11 cursor-pointer items-center gap-2 text-zinc-700 sm:min-h-0 dark:text-zinc-300">
-              <input
-                type="checkbox"
-                checked={filtrarConflitos}
-                onChange={(e) => props.onMudarFiltrarConflitos(e.target.checked)}
-                className="h-4 w-4 shrink-0 accent-utfpr-500"
-              />
-              <span>Esconder turmas que batem com a minha grade</span>
-            </label>
-            {qtdExtras > 0 && (
-              <label className="flex min-h-11 cursor-pointer items-center gap-2 text-zinc-700 sm:min-h-0 dark:text-zinc-300">
-                <input
-                  type="checkbox"
-                  checked={mostrarExtras}
-                  onChange={(e) => setMostrarExtras(e.target.checked)}
-                  className="h-4 w-4 shrink-0 accent-utfpr-500"
-                />
-                <span>
-                  Incluir {qtdExtras} {qtdExtras === 1 ? "matéria que não abriu" : "matérias que não abriram"} em{" "}
-                  {semestreEspelho}, mas {qtdExtras === 1 ? "abriu" : "abriram"} em outro semestre
-                </span>
-              </label>
-            )}
-            <FiltroHorario filtro={filtroHorario} />
-          </div>
+          <span>Esconder turmas que batem com a minha grade</span>
+        </label>
+        {qtdExtras > 0 && (
+          <label className="flex min-h-11 cursor-pointer items-center gap-2 text-zinc-700 sm:min-h-0 dark:text-zinc-300">
+            <input
+              type="checkbox"
+              checked={mostrarExtras}
+              onChange={(e) => setMostrarExtras(e.target.checked)}
+              className="h-4 w-4 shrink-0 accent-utfpr-500"
+            />
+            <span>
+              Incluir {qtdExtras} {qtdExtras === 1 ? "matéria que não abriu" : "matérias que não abriram"} em{" "}
+              {semestreEspelho}, mas {qtdExtras === 1 ? "abriu" : "abriram"} em outro semestre
+            </span>
+          </label>
         )}
-      </div>
+        <FiltroHorario filtro={filtroHorario} />
+      </BarraDaLista>
 
       {lista.length === 0 && (
         <Card classe="space-y-3 text-sm text-zinc-700 dark:text-zinc-300">

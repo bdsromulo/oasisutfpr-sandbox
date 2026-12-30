@@ -1,0 +1,19 @@
+{"curso":"QUÍMICA AMBIENTAL",
+"semestre":"2022-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Maria Jose Menezes Lourega Belli","Thomaz Aurelio Pagioro","Janete Terezinha Ferron","Paula Cristina Rodrigues","Tiago Pacheco De Camargo","Claudia Novaes Deina","Marcos Antonio Silverio","Luiz Marcos De Lira Faria","Alessandro Feitosa Machado","Keiko Veronica Ono Fonseca","Daniel Hioki","Tamara Simone Van Kaick","Nadia Puchalski Kozievitch","Paulo Daniel Batista De Sousa","Eunice Liu","Patricia Aparecida Manholi"],
+"salas":[["EL-211","Ecoville"],["EC-202","Ecoville"],["EB-304","Ecoville"],["EC-201","Ecoville"],["EC-204","Ecoville"],["EC-203","Ecoville"],["CA-202","Centro"],["EL-208","Ecoville"],["EC-022","Ecoville"],["EC-119","Ecoville"],["CQ-012","Centro"],["EB-204","Ecoville"],["EB-212","Ecoville"]],
+"prioridades":[[],[[1,"Química Ambiental"]],[[1,"Eng Eletrônica"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva","Fechada","Aberta"],
+"disciplinas":[
+["FCH7XF","Dimensão Ambiental Na Gestão Urbana",3,0,0,[["S01",44,0,0,0,0,[0],[[0,"6M3 6M4 6M5"]],["990","957","981","976","972","978","979","960","967","845","784","873","888","806","982","968","985","973","959","961","867","755","870","844","708","709","906","919","823","962","980","977","948"]]]],
+["QBI71F","Ecologia",2,0,0,[["S67",46,44,1,0,1,[1],[[1,"6N1 6N2"]],["974"]]]],
+["LIC70A","Interpretação E Produção De Texto",2,0,0,[["S67",35,30,1,0,1,[2],[[2,"2N1 2N2"]],[]]]],
+["QBI71B","Introdução Aos Estudos De Química",8,0,0,[["S67",35,30,1,0,1,[3,4],[[3,"3N3 3N4"],[1,"4N3 4N4"],[4,"5N1 5N2"],[5,"6N3 6N4"]],[]]]],
+["FCH7GA","Metropolização Contemporânea: Tecnologia E Território",3,0,0,[["S01",44,0,0,0,0,[5],[[6,"2T2 2T3 2T4"]],["990","973","980","957","981","976","978","979","960","823","845","784","873","888","806","982","968","985","961","867","870","844","708","709","906","919","962","755","948"]],["S02",44,0,0,0,0,[6],[[7,"4T4 4T5 4T6"]],["990","973","980","957","981","976","978","979","960","823","845","784","873","888","806","982","968","985","961","867","870","844","708","709","906","919","962","755","948"]],["S03",44,0,0,0,0,[6],[[7,"5M2 5M3 5M4"]],["990","973","980","957","981","976","978","979","960","823","845","784","873","888","806","982","968","985","961","867","870","844","708","709","906","919","962","755","948"]]]],
+["QBI71C","Química Fundamental Experimental",2,0,0,[["S67",15,15,1,0,1,[7],[[8,"5N3 5N4"]],[]],["S68",15,15,0,0,0,[8],[[9,"5N3 5N4"]],[]]]],
+["ELSC01","Smart Challenges",-4,6,120,[["S01",30,0,2,0,2,[9,10,11,12,13,14],[[10,"2N3 2N4"]],["948","957","844","919","540","906","616","759","806"]],["S02",15,0,2,0,2,[9,13,14],[[10,"5T5 5T6"]],["948","957","844","919","540","906","616","759","806"]]]],
+["ELSP01","Smart Projects",-4,6,120,[["S01",25,0,2,0,2,[9,10,11,12,13,14],[[10,"2N1 2N2"]],["948","957","844","919","616","540","906","759","806"]]]],
+["MAT7T1","Tópicos Matemáticos 1",6,0,0,[["S67",35,30,1,0,1,[15],[[11,"2N3 2N4"],[12,"3N1 3N2 4N1 4N2"]],[]]]]
+]}

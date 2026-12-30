@@ -1,0 +1,13 @@
+{"curso":"TEC INT MECÂNICA",
+"semestre":"2023-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Marcio Alves Sodre De Souza","Euclides Alexandre Bernardelli","Celso Salamon"],
+"salas":[["EK-003","Ecoville"],["EM-003","Ecoville"],["EK-004","Ecoville"]],
+"prioridades":[[],[[1,"Tec Int Mecânica"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva"],
+"disciplinas":[
+["ME06G","Controladores Lógico Programáveis",3,0,0,[["E51",1,0,0,0,0,[0],[[0,"3T3 3T4 3T5"]],[]]]],
+["ME06E","Ensaios Destrutivos",3,0,0,[["E51",1,0,0,0,0,[1],[[1,"5T3 5T4 5T5"]],[]]]],
+["ME08E","Hidráulica",3,0,0,[["E51",1,0,0,0,1,[2],[[2,"4T3 4T4 4T5"]],[]]]]
+]}

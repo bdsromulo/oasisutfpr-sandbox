@@ -1,0 +1,11 @@
+{"curso":"BIOLOGIA BACHARELADO",
+"semestre":"2022-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Patricia Franchi De Freitas"],
+"salas":[["BIOLREMOTO","Centro"]],
+"prioridades":[[[1,"Ciências Biológicas"]]],
+"enquadramentos":["EaD"],
+"reservas":["Aberta"],
+"disciplinas":[
+["HE32C","Histologia E Embriologia",6,0,0,[["2CB1",22,0,0,0,0,[0],[[0,"4N2 4N3 5N2 5N3 5N4 5N5"]],["21"]],["2CB2",26,0,0,0,0,[0],[[0,"4N4 4N5 5N2 5N3 5N4 5N5"]],["21"]]]]
+]}

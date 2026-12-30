@@ -98,13 +98,14 @@ describe("grade e navegação da Tier 3", () => {
     expect(grade(selecao, true)).toContain("Copiar relatório para a matrícula");
   });
 
-  it("a navegação tem dois itens e nenhum bloqueado", () => {
+  it("a navegação tem três itens e nenhum bloqueado", () => {
     const nav = renderToStaticMarkup(
       createElement(SidebarNavegacao, {
         abaAtiva: "planejamento", onSelecionarAba: nada, temPerfil: false, qtdTurmasSelecao: 0, soOferta: true,
       }),
     );
     expect(nav).toContain("Deixe seu Oásis mais completo");
+    expect(nav).toContain("Semestres arquivados");
     expect(nav).not.toMatch(/Match|Simulador|Minha Situação|disabled/);
   });
 

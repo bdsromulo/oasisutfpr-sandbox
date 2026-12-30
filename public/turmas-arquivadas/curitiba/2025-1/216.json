@@ -1,0 +1,14 @@
+{"curso":"TECNOL PROCESSOS AMB",
+"semestre":"2025-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Emilson Ribeiro Viana Junior","Elisane Longhinotti","Lucila Adriani De Almeida Coral"],
+"salas":[],
+"prioridades":[[],[[1,"Tecnol Processos Amb"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva","Fechada"],
+"disciplinas":[
+["FI51Z","Física Aplicada",4,0,0,[["E01",3,0,0,0,0,[0],[],[]]]],
+["QB51A","Química Fundamental",4,0,0,[["E01",1,0,0,0,0,[1],[],[]]]],
+["QB55I","Trabalho De Conclusão De Curso 1",2,0,0,[["E01",2,0,0,0,0,[2],[],[]]]],
+["QB50D","Trabalho De Conclusão De Curso 2",0,0,0,[["E01",50,0,1,0,1,[2],[],[]]]]
+]}

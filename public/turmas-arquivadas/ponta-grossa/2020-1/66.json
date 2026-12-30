@@ -1,0 +1,14 @@
+{"curso":"CIÊNCIAS NATURAIS",
+"semestre":"2020-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Isabel Ribeiro Gravonski","Bianca Sandrino","Antonio Carlos Frasson","Mario Jose Van Thienen Da Silva","Lia Maris Orth Ritter Antiqueira"],
+"salas":[["L005","Centro"],["L006","Centro"]],
+"prioridades":[[],[[1,"Ciências Biológicas"],[2,"Ciências Naturais"],[2,"Eng Bioproc E Biotec"]],[[1,"Ciências Naturais"]]],
+"enquadramentos":[""],
+"reservas":["Sem Reserva","Fechada"],
+"disciplinas":[
+["CB31G","Metodologia Da Pesquisa Em Educação",2,0,0,[["TSPO",1,0,0,0,0,[0],[],[]]]],
+["CB32D","Química Geral Teórica",4,0,0,[["CB21",50,0,1,0,1,[1],[[0,"2N3 2N4 4N3 4N4"]],[]]]],
+["CN35H","Trabalho De Conclusão De Curso 1",2,0,0,[["CNRE",44,0,1,0,2,[2],[[1,"3N1 3N2 3N3 3N4"]],[]]]],
+["CN36J","Trabalho De Conclusão De Curso 2",2,0,0,[["YYY",99,0,0,0,0,[3,4],[],[]]]]
+]}

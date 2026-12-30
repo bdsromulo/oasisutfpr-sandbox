@@ -1,0 +1,12 @@
+{"curso":"TECNOL. ALIMENTOS",
+"semestre":"2020-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Maria Carolina De Oliveira Ribeiro","Jose Mauro Giroto"],
+"salas":[],
+"prioridades":[[[1,"Tecnol. Alimentos"]],[]],
+"enquadramentos":[""],
+"reservas":["Fechada","Sem Reserva"],
+"disciplinas":[
+["TA36C","Gestão Tecnológica",2,0,0,[["INT",1,0,0,0,0,[0],[],[]]]],
+["TA37A","Trabalho De Conclusão De Curso",12,0,0,[["AT631",99,0,1,0,1,[1],[],[]]]]
+]}

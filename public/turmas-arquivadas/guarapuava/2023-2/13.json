@@ -1,0 +1,19 @@
+{"curso":"ENG. MECATRÔNICA",
+"semestre":"2023-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Marizete Righi Cechin","Johnny Albert Dos Santos Lima","Ricardo Vinicius Bubna Biscaia","Renata Luiza Stange Carneiro Gomes","Ana Lucia Ferreira","Thiago Henrique De Freitas","Lyvia Regina Biagi Silva Bertachi","Rolf De Campos Intema"],
+"salas":[["SALA F12","Centro"],["LAB C1","Centro"],["SALA B11","Centro"]],
+"prioridades":[[],[[1,"Eng. Mecânica"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva","Aberta"],
+"disciplinas":[
+["LMT11G","Comunicação Em Engenharia",2,0,0,[["MCT1",44,44,0,0,0,[0],[[0,"2N1 2N2"]],[]]]],
+["MMT11A","Cálculo Diferencial E Integral 1",6,0,0,[["MCT1",44,44,0,0,0,[1],[[0,"4N1 4N2 4N3 6N1 6N2 6N3"]],[]]]],
+["MCT11F","Desenho Técnico",3,0,0,[["MCT1",44,44,0,0,0,[2],[[0,"5N3 5N4 5N5"]],[]]]],
+["PMT11E","Fundamentos De Programação E Algoritmos",4,0,0,[["MCT1",44,44,0,0,0,[3],[[1,"2T5 2T6 3T5 3T6"]],[]]]],
+["FME32F","Física: Mecânica",4,0,0,[["NOVA2",40,0,1,0,1,[4],[[2,"2T1 2T2 6T1 6T2"]],[]]]],
+["MMT11B","Geometria Analítica",3,0,0,[["MCT1",44,44,0,0,0,[5],[[0,"2N3 2N4 2N5"]],[]]]],
+["MCT11H","Introdução À Engenharia Mecatrônica",2,0,0,[["MCT1",44,44,0,0,0,[6],[[0,"3N4 3N5"]],[]]]],
+["QMT11C","Química",3,0,0,[["MCT1",44,44,0,0,0,[7],[[0,"3N1 3N2 3N3"]],[]]]],
+["QMT11D","Química Experimental",2,0,0,[["MCT1",44,44,0,0,0,[7],[[0,"5N1 5N2"]],[]]]]
+]}

@@ -1,0 +1,21 @@
+{"curso":"TECNOL SEGURANÇA CIBER",
+"semestre":"2025-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Carlos Laercio Wrasse","Luciano Da Costa Barzotto","Rudy Nick Vencatto","Jacqueline Lidiane De Souza","Silvana Mendonca Lopes Valentin","Dayse Grassi Bernardon","Reginaldo Borges","Elias Lira Dos Santos Junior","Shiderlene Vieira De Almeida Araujo","Renato Santos Flauzino"],
+"salas":[["H614","Centro"],["H610","Centro"],["L27","Centro"],["L21","Centro"],["I44","Centro"],["I15","Centro"],["I11","Centro"],["I42","Centro"],["I16","Centro"],["I43","Centro"],["A301","Centro"],["L23","Centro"],["H34","Centro"]],
+"prioridades":[[[1,"Ciência Computação"]],[[1,"Engenharia Elétrica"]],[[1,"Licenc.Química"],[2,"Tecnol.Manut.Indl."]],[],[[1,"Licenc.Química"]],[[1,"Gestão Do Agronegócio"]],[[1,"Engenharia Alimentos"]],[[1,"Eng.Produção"]],[[1,"Tecnol.Manut.Indl."]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["PP58A","Empreendedorismo",2,0,0,[["CC7",36,0,0,0,0,[0],[[0,"2T4 2T5"]],[]],["E81",30,0,0,0,1,[1],[[1,"2T4 2T5"]],[]]]],
+["HLA1002","Estudos Culturais E Relações Étnico-Raciais",2,1,0,[["LQ1",32,22,0,0,2,[2],[[2,"5N4 5N5"]],["667","669","668","665","655","653","656","660","654","659","658"]]]],
+["HLA1010","Fundamentos Da Ética",2,1,0,[["OPENG1",44,0,1,0,3,[3,2],[[3,"4T4 4T5"]],["667","669","668","655","653","656","660","657","654","659","658","662"]],["OPENGE",44,0,1,0,3,[3,2],[[3,"4M4 4M5"]],["667","669","668","655","653","656","660","657","654","659","658","662"]]]],
+["HLA1015","Introdução À Língua Brasileira De Sinais",1,2,0,[["LQ4",40,0,0,0,4,[4],[[4,"4N3"]],[]]]],
+["HLA1001","Leitura E Escrita Acadêmica",2,1,0,[["AGR1",40,30,0,0,5,[4],[[5,"4N4 4N5"]],[]],["ALI1",48,44,0,0,6,[5],[[6,"3M4 3M5"]],[]],["CC5",44,0,0,0,0,[5],[[7,"2T4 2T5"]],[]],["ELE1",48,44,0,0,1,[5],[[6,"3M2 3M3"]],[]],["EP1",48,44,0,0,7,[5],[[3,"5M2 5M3"]],[]],["TMI1",40,30,0,0,8,[4],[[8,"4N1 4N2"]],[]]]],
+["HLA1004","Libras 1",1,2,0,[["OPHUMAN",44,0,1,0,3,[5],[[3,"5M1"]],["667","669","668","665","655","653","656","660","654","659","658"]]]],
+["HLA1017","Noções Linguísticas E Culturais Da Língua Brasileira De Sinais",1,2,0,[["LQ5",30,0,0,0,4,[4],[[9,"2N3"]],[]]]],
+["PRO1003","Projetos Inovadores Aplicados",2,6,120,[["MEIU1",0,0,1,0,7,[6,7],[[10,"3T4 3T5"]],["667","669","668","659","665","655","653","656","660","654","658","662"]]]],
+["HLA1007","Psicologia E Desenvolvimento Humano",2,1,0,[["OPCH",44,0,1,0,3,[8],[[6,"5T4 5T5"]],["667","669","668","665","655","653","656","660","657","654","659","658","662"]]]],
+["HLA1005","Sociologia",2,1,0,[["EP3",44,0,0,0,7,[2],[[11,"3M1 3M2"]],["667","669","668","665","655","656","660","657","654","659","658","662"]]]],
+["AMB1001","Sustentabilidade E Gestão",3,1,0,[["EP7",22,0,0,0,7,[9],[[12,"6M1 6M2 6M3"]],["667","654"]]]]
+]}

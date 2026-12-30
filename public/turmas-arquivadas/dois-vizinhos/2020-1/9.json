@@ -1,0 +1,22 @@
+{"curso":"EDUCAÇÃO DO CAMPO",
+"semestre":"2020-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Almir Antonio Gnoatto","Serinei Cesar Grigolo","Patricia Fernandes","Ramiro Faria Franca","Dineia Tessaro","Everton Marcos Batistela","Leandro Turmena","Sidemar Presotto Nunes","Luciana Boemer Cesar Pereira","Michele Potrich","Maria Antonia Michels De Souza"],
+"salas":[["B3-S5","Centro"],["B7-S7","Centro"],["B5-S4","Centro"],["LABZOOLOGI","Centro"]],
+"prioridades":[[[1,"Educação Do Campo"]],[],[[1,"Ciências Biológicas"]]],
+"enquadramentos":[""],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["EP27E","Elaboração E Análise De Projetos Para A Agricultura",2,0,0,[["ECESP",44,0,0,0,0,[0,1],[[0,"5M2 5M3 5M4 5M5"]],[]],["ECESP_PRES",44,0,0,0,1,[0,1],[[0,"5M2 5M3 5M4 5M5"]],[]]]],
+["FC29E","Fitotecnia 2",5,0,0,[["ECESP",44,0,0,0,0,[2],[[0,"3M3 3M4 3M5 4T1 4T2"]],["38","19"]]]],
+["FV29E","Funções Reais De Uma Variável Real",4,0,0,[["ECESP",44,0,0,0,0,[3],[[0,"2T3 2T4 6T1 6T2"]],["38","19"]],["ECESP_PRES",44,0,0,0,1,[3],[[0,"2T3 2T4 6T1 6T2"]],["38","19"]]]],
+["MV29E","Morfofisiologia De Vertebrados",3,0,0,[["ECESP",44,0,0,0,0,[4],[[0,"3T1 3T2 4T3 4T4 6M4 6M5"]],["38","19"]]]],
+["MO26E","Métodos De Organização E Educação Comunitária 2",1,0,0,[["ECESP",44,0,0,0,0,[5],[[0,"2T1 2T2"]],[]]]],
+["PE25E","Política Educacional 1",2,0,0,[["ECESP",44,0,0,0,0,[6],[[0,"4T5 4T6 5T4 5T5"]],[]]]],
+["PD27E","Projeto De Desenvolvimento Do Campo",2,0,0,[["ECESP",44,0,0,0,0,[7],[[0,"3M1 3M2 3T5 3T6"]],[]]]],
+["RL29E","Raciocínio Lógico E Quantitativo",3,0,0,[["ECESP",44,0,0,0,0,[8],[[1,"3M3 3M4 3M5"],[0,"4M1 4M2 4M3"]],["38","19"]]]],
+["TP24E","Teoria E Prática Pedagógica 3",2,0,0,[["ECESP",44,0,1,0,1,[6],[[0,"3T3 3T4 4M4 4M5"]],[]]]],
+["TC27E","Trabalho De Conclusão De Curso 1",2,0,0,[["ECESP",44,0,0,0,0,[5],[[0,"2M1 2M2 6T3 6T4"]],[]]]],
+["TR28E","Trabalho De Conclusão De Curso 2",2,0,0,[["8EC1",35,0,1,0,1,[5],[],[]]]],
+["ZO34C","Zoologia 2",5,0,0,[["4CB1",25,0,0,0,2,[9,10],[[2,"5N3 5N4 5N5"],[3,"6N3 6N4"]],[]],["4CB1_PRES",25,0,0,0,1,[9,10],[[2,"5N3 5N4 5N5"],[3,"6N3 6N4"]],[]]]]
+]}

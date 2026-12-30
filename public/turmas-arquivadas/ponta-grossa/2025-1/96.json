@@ -1,0 +1,23 @@
+{"curso":"LIC COMPUTAÇÃO - RIO",
+"semestre":"2025-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Eliana Claudia Mayumi Ishikawa","Romeu Miqueias Szmoski","Simone Bello Kaminski Aires","Geraldo Ranthum","Rogerio Ranthum","Joao Paulo Aires","Talicia Do Carmo Galan Kuhn","Thais Luisa Deschamps Moreira","Elaine Ferreira Machado","Lourival Aparecido De Gois"],
+"salas":[],
+"prioridades":[[[1,"Lic Computação - Umu"],[1,"Lic Computação - Sca"],[1,"Lic Computação - Tbo"],[1,"Lic Computação - Rio"],[1,"Lic Computação - Ppa"],[1,"Lic Computação - Par"],[1,"Lic Computação - Pal"],[1,"Lic Computação - Jac"],[1,"Lic Computação - Foz"],[1,"Lic Computação - Iba"],[1,"Lic Computação - Con"],[1,"Lic Computação - Cla"]],[[1,"Lic Computação - Rio"]]],
+"enquadramentos":["EaD"],
+"reservas":["Fechada"],
+"disciplinas":[
+["LC01A","Appc 1 - Instrumentalização Em Ead",0,4,0,[["RE1",10,0,0,0,0,[0],[],[]]]],
+["LC03A","Appc 3  Projeto Interdisciplinar 2",0,4,0,[["RIO3",35,0,0,0,1,[1],[],[]]]],
+["LC03E","Estrutura De Dados",0,4,0,[["RIO3",32,0,0,0,1,[2],[],[]]]],
+["LC01D","Fundamentos Da Computação",0,4,0,[["RE1",4,0,0,0,0,[3,4],[],[]]]],
+["LC01B","Fundamentos Da Educação",0,4,0,[["RE1",5,0,0,0,0,[4],[],[]]]],
+["LC01E","Fundamentos De Programação",0,6,0,[["RE1",5,0,0,0,0,[5],[],[]]]],
+["LC04F","Interação Humano-Computador",0,4,0,[["RIO3",33,0,0,0,1,[3],[],[]]]],
+["LC03C","Libras 2",0,4,0,[["RIO3",34,0,0,0,1,[6],[],[]]]],
+["LC02D","Linguagem De Programação 1",0,4,0,[["RE2",5,0,0,0,0,[2],[],[]]]],
+["LC03D","Programação Orientada A Objetos",0,4,0,[["RIO3",34,0,0,0,1,[5],[],[]]]],
+["LC01C","Prática De Leitura, Escrita E Oralidade",0,4,0,[["RE1",5,0,0,0,0,[4,7],[],[]]]],
+["LC03B","Psicologia Da Educação",0,4,0,[["RIO3",32,0,0,0,1,[8],[],[]]]],
+["LC01F","Sistemas Operacionais",0,6,0,[["RE1",2,0,0,0,0,[9],[],[]]]]
+]}

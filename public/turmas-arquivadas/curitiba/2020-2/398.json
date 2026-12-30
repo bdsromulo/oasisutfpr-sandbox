@@ -1,0 +1,12 @@
+{"curso":"QUÍMICA AMBIENTAL",
+"semestre":"2020-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Keiko Veronica Ono Fonseca"],
+"salas":[["Q-301","Centro"]],
+"prioridades":[[]],
+"enquadramentos":[""],
+"reservas":["Sem Reserva"],
+"disciplinas":[
+["ELSC01","Smart Challenges",-4,6,120,[["S11",44,0,0,0,0,[0],[[0,"6T6 6N1"]],["948","957","844","919","540","906","616","759","806"]]]],
+["ELSP01","Smart Projects",-4,6,120,[["S11",44,0,0,0,0,[0],[[0,"6N2 6N3"]],["948","957","844","919","616","540","906","759","806"]]]]
+]}

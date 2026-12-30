@@ -1,0 +1,13 @@
+{"curso":"TECN MECATRÔNICA IND",
+"semestre":"2022-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Roy Wilhelm Probst","Patricia Massae Kitani","Joao Luis Goncalves","Priscila Savulski Ferreira De Miranda","Rodrigo Garcia Eustaquio","Francismar Ferreira Lima","Patricia Aparecida Manholi","Luz Delicia Castillo Villalobos","Paula Olga Gneri","Fabio Antonio Dorini","Luiz Antonio Kretzschmar","Armando Rasoto","Antonio Barbosa Lemes Junior","Vanessa Ishikawa Rasoto","Sergio Moribe"],
+"salas":[["D-PTO","Centro"],["CE-207","Centro"],["CE-105","Centro"],["CE-201","Centro"],["CE-208","Centro"],["CE-101","Centro"],["CE-301","Centro"],["EB-307","Ecoville"],["EK-105","Ecoville"],["EB-210","Ecoville"],["EB-302","Ecoville"],["EB-203","Ecoville"],["CE-307","Centro"],["CE-108","Centro"],["CE-103","Centro"],["D-PTE","Ecoville"],["CC-205","Centro"]],
+"prioridades":[[],[[1,"Eng Eletrônica"]],[[1,"Eng Mecatrônica"]],[[1,"Eng Elétrica"]],[[1,"Eng Ind Automação"],[1,"Eng Contr/Automação"]],[[1,"Eng Civil"]],[[1,"Eng Amb/Sanitária"]],[[1,"Lic Química"],[2,"Química"]],[[1,"Eng De Computação"]],[[1,"Lic Física"]],[[1,"Tecnol.Em Radiologia"]],[[1,"Eng Ind Automação"],[1,"Eng Elétrica"],[1,"Eng Contr/Automação"]],[[1,"Arquitet E Urbanismo"]],[[1,"Tecn Mecatrônica Ind"]]],
+"enquadramentos":["Presencial","EaD"],
+"reservas":["Sem Reserva","Aberta","Fechada"],
+"disciplinas":[
+["MA71A","Cálculo Diferencial E Integral 1",6,0,0,[["EAD",85,0,0,0,0,[0,1,2],[[0,"5T1 5T2 5T3 5T4 5T5 5T6"]],[]],["S11",44,0,1,0,1,[3],[[1,"2T4 2T5 5T4 5T5"],[2,"6T4 6T5"]],[]],["S15",60,44,1,0,2,[3],[[1,"2T1 2T2 2T3 5T1 5T2 5T3"]],[]],["S21",60,44,1,0,3,[4],[[3,"3N4 3N5"],[1,"4N1 4N2"],[4,"5T6 5N1"]],[]],["S23",60,44,1,0,3,[5],[[5,"3T1 3T2 5M5 5M6 6M5 6M6"]],[]],["S25",60,44,1,0,4,[5],[[6,"2M1 2M2 6M2 6M3"],[4,"5M1 5M2"]],[]],["S51",60,44,1,0,5,[6],[[7,"2N1 2N2 4T4 4T5"],[8,"3T5 3T6"]],[]],["S55",60,44,1,0,6,[7],[[7,"2M2 2M3 3M2 3M3 4M2 4M3"]],[]],["S61",60,44,1,0,7,[8],[[9,"3M4 3M5"],[10,"4M4 4M5"],[11,"5M4 5M5"]],[]],["S71",60,44,1,0,8,[9],[[6,"3M4 3M5 3M6"],[12,"5T1 5T2 5T3"]],[]],["S81",60,0,1,0,9,[4],[[5,"2T5 2T6"],[13,"3T6 3N1"],[12,"6T5 6T6"]],[]],["T81",60,26,1,0,10,[10],[[6,"3T1 3T2 3T3"],[3,"5T1 5T2 5T3"]],[]]]],
+["GE70H","Gestão Financeira",2,0,0,[["S01",34,0,1,1,11,[11],[[0,"2M5 2M6"]],["708","709"]],["S02",44,0,1,0,11,[12],[[14,"3N1 3N2"]],["708","709"]],["S51",44,0,1,0,5,[13],[[11,"3N4 3N5"]],["708","709"]],["S53",44,0,1,1,12,[11],[[15,"3T4 3T5"]],["708","709"]],["S71",44,0,1,0,8,[12],[[16,"2M2 2M3"]],["708","709"]]]],
+["ME50F","Trabalho De Diplomação",0,0,0,[["E01",50,0,2,0,13,[14],[],[]]]]
+]}

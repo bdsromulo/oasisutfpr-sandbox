@@ -1,0 +1,14 @@
+{"curso":"TECNOL PROCESSOS AMB",
+"semestre":"2024-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Andre Nagalli","Lucila Adriani De Almeida Coral"],
+"salas":[],
+"prioridades":[[],[[1,"Tecnol Processos Amb"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva","Fechada"],
+"disciplinas":[
+["CC54Z","Hidrologia",3,0,0,[["E01",1,0,0,0,0,[0],[],[]]]],
+["QB52D","Metodologia Da Pesquisa",1,0,0,[["E01",1,0,0,0,0,[],[],[]]]],
+["QB55I","Trabalho De Conclusão De Curso 1",2,0,0,[["E01",1,0,0,0,0,[1],[],[]]]],
+["QB50D","Trabalho De Conclusão De Curso 2",0,0,0,[["E01",50,0,1,0,1,[1],[],[]]]]
+]}

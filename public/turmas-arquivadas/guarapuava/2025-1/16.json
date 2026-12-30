@@ -1,0 +1,13 @@
+{"curso":"ARQUITET E URBANISMO",
+"semestre":"2025-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Priscila Meier De Andrade Tribeck","Vilmar Fernando Carvalho Ferreira De Almeida"],
+"salas":[["SALA B2","Centro"],["SALA H306","Centro"],["SALA B11","Centro"]],
+"prioridades":[[[1,"Sistemas Internet"],[1,"Eng. Civil"],[1,"Eng. Mecatrônica"]],[[1,"Eng. Civil"]],[[1,"Eng. Mecânica"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta"],
+"disciplinas":[
+["HUM1I","História E Cultura Afro-Brasileira",2,0,0,[["COMUM",30,0,0,0,0,[0],[[0,"4T4 4T5"]],["25","27","22","15","19"]]]],
+["HUM1G","Libras 1",2,0,0,[["HUCI",30,0,0,0,1,[1],[[1,"3M2 3M3"]],["25","20","16","27","22","17","15","19"]],["HUME",30,0,0,0,2,[1],[[2,"5M4 5M5"]],["25","20","16","27","22","17","15","19"]]]],
+["HUM1H","Libras 2",2,0,0,[["HUCI",30,0,0,0,1,[1],[[1,"3M4 3M5"]],["25","20","16","27","22","17","15","19"]],["HUME",30,0,0,0,2,[1],[[2,"5T1 5T2"]],["25","20","16","27","22","17","15","19"]]]]
+]}

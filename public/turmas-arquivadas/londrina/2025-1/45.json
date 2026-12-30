@@ -1,0 +1,12 @@
+{"curso":"CIÊNCIA DE DADOS I A",
+"semestre":"2025-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Pricila Da Silva Barbosa","Reginaldo Fidelis"],
+"salas":[["K210","Centro"],["K206","Centro"]],
+"prioridades":[[[1,"Eng De Produção"]],[[1,"Eng. Amb. E Sanit."]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta"],
+"disciplinas":[
+["MAT07P","Álgebra Linear",3,0,0,[["EP33",44,0,0,0,0,[0],[[0,"6N1 6N2 6N3"]],[]]]],
+["MAT07S","Álgebra Linear",3,0,0,[["AS21",44,0,0,0,1,[1],[[1,"4M1 4M2 4M3"]],[]]]]
+]}

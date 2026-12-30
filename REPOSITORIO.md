@@ -62,6 +62,7 @@ oasis-utfpr/
 │   ├── eng-eletronica/       # Matriz 968, oferta e o complemento de conjuntos
 │   ├── eng-controle/         # Matriz 978 e ofertas próprias de Controle e Automação
 │   └── eng-mecatronica/      # Matrizes 823 e 973 e ofertas próprias de Mecatrônica
+├── public/turmas-arquivadas/ # Turmas de 2018/1 em diante, só para consulta, um arquivo por curso e semestre (TASK-115)
 ├── tools/                    # Pipeline de extração e validação de dados em Python 3
 │   ├── parse_matriz.py       # Extrai Lista de Matérias PDF -> matriz-<n>.json
 │   ├── aplicar_anotacoes.py  # Soma a curadoria (anotacoes-981.json) ao parse do PDF, com "origem": "curadoria"
@@ -75,6 +76,7 @@ oasis-utfpr/
 │   ├── parse_gnh.py          # Leitor secundário de JSON do Grade na Hora
 │   ├── parse_gnh_html.py     # Leitor terciário: página salva do GNH (ofertas passadas)
 │   ├── gerar_formas_letras.py # Medidas das letras do Windows -> data/formas-letras.json
+│   ├── gerar_turmas_arquivadas.py # Acervo + data/ofertas -> public/turmas-arquivadas/, com conferência de ida e volta
 │   └── publicar_reviews.py   # Roda o fluxo inteiro de reviews (CSV -> validação -> testes -> push)
 ├── scripts/                  # Automação em TypeScript, fora do pipeline Python de dados
 │   ├── ingerir-reviews.ts    # Ingestão diária do CSV de reviews -> data/reviews.json
@@ -227,6 +229,10 @@ python tools/validate_matriz_89.py
 python tools/parse_matriz.py "Matriz Curricular Lic. Química 76.pdf" data/campo-mourao-lic-quimica/matriz-76.json
 python tools/validate_matriz_76.py
 
+# Refazer os semestres arquivados (TASK-115). Lê o acervo em $OASIS_MATERIAL e data/ofertas,
+# grava em public/ e não grava nada se um arquivo divergir da fonte. Com --conferir só compara
+python tools/gerar_turmas_arquivadas.py
+
 # Ingestão diária das avaliações da comunidade (Estrategia.md §6) — roda via Action
 # no repositório de produção; local só para depurar, nunca para publicar direto
 # As avaliações antigas do Forms vêm de data/reviews-forms.json, e só as novas vêm da planilha
@@ -297,6 +303,9 @@ Ordem do trabalho:
    `semestrePadrao` de cada curso acompanha sozinho (`SEMESTRE_PLANEJAMENTO`) —
    ele é sempre o semestre de planejamento, porque quem abre o Oásis está
    montando a grade do período que vem.
+   Na mesma edição, empurre `PRIMEIRO_SEMESTRE_DO_SELETOR`, que deixa no seletor só os dois
+   semestres antigos mais novos. Em `tools/gerar_turmas_arquivadas.py`, `ULTIMO_ARQUIVADO`
+   passa a ser o semestre que saiu do seletor. Depois rode o script (TASK-115).
 4. Trocar a chave `CHAVE_VIRADA` em `App.tsx` para o novo semestre. É ela que
    move, uma vez só, quem estava no semestre que era o padrão antes da virada —
    sem ela, quem já usava o site continuaria abrindo no período cuja matrícula

@@ -1,0 +1,22 @@
+{"curso":"TEC INT MECÂNICA",
+"semestre":"2022-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Luis Paulo Laus","Marcio Alves Sodre De Souza","Cristovao Renato Morais Rincoski","Celso Salamon","Jacqueline Andreucci Lindstron","Adriana Cabral Dos Santos","Antonio Kozlik Junior","Danielle Durski Figueiredo","Joao Vicente Falleiro Salgado","Arilson Pereira Do Vale","Miraldo Matuichuk"],
+"salas":[["EK-003","Ecoville"],["D-PTO","Centro"],["EL-105","Ecoville"],["EK-013","Ecoville"]],
+"prioridades":[[[1,"Tec Int Mecânica"]],[]],
+"enquadramentos":["Presencial","EaD"],
+"reservas":["Sem Reserva","Fechada"],
+"disciplinas":[
+["ME06G","Controladores Lógico Programáveis",3,0,0,[["E51",5,0,0,0,0,[0],[[0,"3M3 3M4 3M5"]],[]],["E52",4,0,0,1,1,[1],[[0,"6M4 6M5 6M6"]],[]]]],
+["FI08A","Física 8",2,0,0,[["E15",5,0,0,0,1,[2],[[1,"2T1 2T2"]],[]]]],
+["ME08E","Hidráulica",3,0,0,[["E51",5,0,1,0,0,[3],[[0,"5T1 5T2 5T3"]],[]]]],
+["CL08A","Inglês 6",2,0,0,[["E15",5,0,0,0,1,[4],[[1,"2T5 2T6"]],[]]]],
+["CE08A","Língua Portuguesa 8",2,0,0,[["E15",5,0,0,0,1,[5],[[1,"2T3 2T4"]],[]]]],
+["ME08D","Manutenção Industrial",2,0,0,[["E51",5,0,0,1,1,[6],[[2,"6T5 6T6"]],[]]]],
+["MA08A","Matemática 8",3,0,0,[["E15",5,0,0,1,1,[7],[[1,"4T4 4T5 4T6"]],[]]]],
+["ME07E","Pneumática",3,0,0,[["E51",5,0,0,0,1,[3],[[1,"5M3 5M4 5M5"]],[]]]],
+["ME0AY","Segurança Do Trabalho",3,0,0,[["E51",5,0,0,1,0,[8],[[1,"4T1 4T2 4T3"]],["536","930"]]]],
+["ES07A","Sociologia 1",2,0,0,[["E15",1,0,0,0,1,[9],[[1,"6M2 6M3"]],[]]]],
+["ES08A","Sociologia 2",2,0,0,[["E15",5,0,0,1,1,[9],[[1,"6T1 6T2"]],[]]]],
+["ME0AQ","Usinagem De Engrenagens",3,0,0,[["E51",5,0,0,1,1,[10],[[3,"5T4 5T5 5T6"]],["930","536"]]]]
+]}

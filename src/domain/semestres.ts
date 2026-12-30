@@ -20,8 +20,15 @@ export const SEMESTRE_PLANEJAMENTO = "2027-1";
 export const SEMESTRE_CORRENTE = "2026-2";
 
 /**
+ * Semestre mais antigo do seletor do Planejamento. Os anteriores ficam na página de
+ * semestres arquivados, só para consulta (TASK-115). `tools/gerar_turmas_arquivadas.py`
+ * tem o par desta constante, `ULTIMO_ARQUIVADO`.
+ */
+export const PRIMEIRO_SEMESTRE_DO_SELETOR = "2025-2";
+
+/**
  * O que um semestre é para o aluno:
- *  - `planejamento`: o próximo, ainda sem oferta publicada;
+ *  - `planejamento`: o próximo, ainda sem oferta publicada, que a tela chama de simulação;
  *  - `corrente`: o que está acontecendo agora;
  *  - `passado`: os já encerrados, que servem de consulta e de espelho.
  */
@@ -33,7 +40,7 @@ export interface DescritorSemestre {
   estado: EstadoSemestre;
   /** como o semestre aparece escrito na interface: "2027.1" */
   rotulo: string;
-  /** "Planejamento" | "Corrente" | "Passado" */
+  /** "Simulação" | "Em curso" | "Antigo" */
   rotuloEstado: string;
   /** a oferta exibida não é a do próprio semestre */
   projetado: boolean;
@@ -108,9 +115,9 @@ export function estadoDoSemestre(semestre: string): EstadoSemestre {
 }
 
 const ROTULO_ESTADO: Record<EstadoSemestre, string> = {
-  planejamento: "Planejamento",
-  corrente: "Corrente",
-  passado: "Passado",
+  planejamento: "Simulação",
+  corrente: "Em curso",
+  passado: "Antigo",
 };
 
 const TOM_ESTADO: Record<EstadoSemestre, DescritorSemestre["tom"]> = {
@@ -151,4 +158,14 @@ export function descritorDoSemestre(
     ofertaEspelhada: espelho,
     tom: TOM_ESTADO[estado],
   };
+}
+
+/**
+ * Semestres que o seletor do Planejamento mostra. A Tier 3 conhece ofertas mais antigas, que
+ * servem à previsão, e elas ficam fora. `manter` segura o semestre em que a pessoa já montou
+ * grade e o que está aberto. Tirar da lista o semestre aberto trocaria o ativo sem trocar a
+ * seleção, e a grade dele seria gravada por cima da do semestre padrão.
+ */
+export function semestresDoSeletor(semestres: string[], manter: (semestre: string) => boolean): string[] {
+  return semestres.filter((s) => s >= PRIMEIRO_SEMESTRE_DO_SELETOR || manter(s));
 }

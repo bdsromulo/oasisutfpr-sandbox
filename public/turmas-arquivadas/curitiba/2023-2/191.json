@@ -1,0 +1,15 @@
+{"curso":"TECN MECATRÔNICA IND",
+"semestre":"2023-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Priscila Savulski Ferreira De Miranda","Danielle Durski Figueiredo","Francismar Ferreira Lima","Paula Olga Gneri","Lucila Adriani De Almeida Coral","Armando Rasoto","Antonio Barbosa Lemes Junior","Narco Afonso Ravazzoli Maciejewski","Carlo Alessandro Zanetti Pece","Fernando Luiz Martinechen Beghetto","Sergio Moribe"],
+"salas":[["CE-307","Centro"],["CE-207","Centro"],["CE-108","Centro"],["CE-201","Centro"],["CE-208","Centro"],["CE-101","Centro"],["CE-301","Centro"],["EB-307","Ecoville"],["CE-304","Centro"],["CE-106","Centro"],["EB-203","Ecoville"],["EA-208","Ecoville"],["CC-205","Centro"],["CQ-007","Centro"],["CB-005","Centro"],["EB-212","Ecoville"],["EB-303","Ecoville"]],
+"prioridades":[[[1,"Eng Eletrônica"]],[[1,"Eng Elétrica"]],[[1,"Eng Ind Automação"],[1,"Eng Contr/Automação"]],[[1,"Eng Amb/Sanitária"]],[[1,"Lic Física"]],[],[[1,"Eng Ind Automação"],[1,"Eng Elétrica"],[1,"Eng Contr/Automação"]],[[1,"Eng Mecatrônica"]],[[1,"Eng Civil"]],[[1,"Arquitet E Urbanismo"]],[[1,"Eng De Computação"]],[[1,"Eng Elétrica"],[2,"Eng Contr/Automação"]],[[1,"Eng Contr/Automação"],[2,"Eng Elétrica"]],[[1,"Eng Civil"],[2,"Eng Amb/Sanitária"]],[[1,"Tecn Mecatrônica Ind"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta","Sem Reserva","Fechada"],
+"disciplinas":[
+["MA71A","Cálculo Diferencial E Integral 1",6,0,0,[["S11",60,0,0,0,0,[0],[[0,"2T3 2T4"],[1,"5T4 5T5"],[2,"6T4 6T5"]],[]],["S21",60,44,0,0,1,[1],[[3,"3N4 3N5"],[1,"4N1 4N2"],[4,"5T6 5N1"]],[]],["S23",60,44,0,0,1,[2],[[5,"2M1 2M2 5M5 5M6 6M1 6M2"]],[]],["S25",60,44,0,0,2,[2],[[6,"2T1 2T2 5M1 5M2"],[3,"4M5 4M6"]],[]],["S55",60,44,0,0,3,[3],[[7,"2M2 2M3 3M2 3M3 6M2 6M3"]],[]],["S81",60,0,0,0,4,[0],[[0,"2T5 2T6 6T1 6T2"],[2,"5T1 5T2"]],[]]]],
+["QB78R","Gestão Da Qualidade E Ambiental",4,0,0,[["E01",1,0,1,0,5,[4],[],[]]]],
+["GE70H","Gestão Financeira",2,0,0,[["S01",44,0,0,0,6,[5],[[8,"2M5 2M6"]],["708","709"]],["S15",44,0,0,0,7,[6],[[9,"3T2 3T3"]],["708","709"]],["S51",44,0,0,0,8,[5],[[10,"3N4 3N5"]],["708","709"]],["S53",44,0,0,0,9,[5],[[11,"3T4 3T5"]],["708","709"]],["S71",44,0,0,0,10,[6],[[12,"2M2 2M3"]],["708","709"]]]],
+["FI70A","Mecânica Geral 1",4,0,0,[["S21",44,0,0,0,11,[7],[[13,"4T5 4T6 4N1 4N2"]],["844"]],["S23",44,0,0,0,11,[8],[[14,"3T1 3T2 4M3 4M4"]],["844"]],["S25",45,0,0,0,12,[8],[[14,"3M4 3M5 4M5 4M6"]],["844"]],["S51",44,0,0,0,13,[9],[[15,"2T2 2T3"],[16,"3N1 3N2"]],["844"]]]],
+["ME50F","Trabalho De Diplomação",0,0,0,[["E01",50,0,2,0,14,[10],[],[]]]]
+]}

@@ -1,0 +1,16 @@
+{"curso":"TECNOL.ANÁL.DES.SIS.",
+"semestre":"2018-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Neron Alipio Cortes Berghauser","Elisangela Danielli De Lima","Andre Inacio Melges","Andre Sandmann","Vanessa Hlenka","Jessica Caroline Zanette Barbieri","Flavia Konowalenko","Fausto Pinheiro Da Silva","Giselly Cristini Mondardo Brandalise","Ricardo Urubatan Dos Santos","Floida Moura Rocha Carlesso Batista","Tasia Hickmann","Neusa Idick Scherpinski","Samuel Bellido Rodrigues","Jorge Aikes Junior"],
+"salas":[["J47","Centro"],["L44","Centro"],["L23","Centro"],["I45","Centro"],["L41","Centro"],["L42","Centro"],["L27","Centro"],["I26","Centro"],["I21","Centro"],["L12A","Centro"],["I25","Centro"]],
+"prioridades":[[[1,"Tecnol.Manut.Indl."]],[[1,"Engenharia Alimentos"]],[[1,"Ciência Computação"]],[[1,"Engenharia Elétrica"]],[],[[1,"Engenharia Ambiental"]],[[1,"Eng.Produção"]]],
+"enquadramentos":[""],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["EQ54A","Comportamento Organizacional",3,0,0,[["TE63",30,0,0,0,0,[0],[[0,"5N3 5N4 5N5"]],[]]]],
+["PP51A","Cálculo Diferencial E Integral 1",6,0,0,[["A11",82,44,0,0,1,[1],[[1,"3T3 3T4 3T5 4T3 4T4 4T5"]],[]],["C11",60,44,0,0,2,[1],[[2,"2M1 2M2 2M3 3M1 3M2 3M3"]],[]],["E11",61,44,0,0,3,[2],[[1,"5T3 5T4 5T5 6T1 6T2 6T3"]],[]],["EAD1",100,0,1,0,4,[3],[[3,"3T3 3T4 3T5"],[4,"4T3 4T4 4T5"]],[]],["EAD2",100,0,1,0,4,[2,4],[[5,"5N1 5N2 5N3"],[3,"6N1 6N2 6N3"]],[]],["M11",79,44,0,0,5,[5],[[4,"2M1 2M2 2M3"],[5,"4T3 4T4 4T5"]],[]],["Y11",68,44,0,0,6,[6],[[6,"2M3 2M4 2M5 3M3 3M4 3M5"]],[]],["Z11",53,0,1,0,4,[7],[[4,"5N2 5N3 5N4 6N2 6N3 6N4"]],[]]]],
+["EQ51B","Estatística",3,0,0,[["TE23",35,0,0,0,0,[1],[[7,"5N3 5N4 5N5"]],[]]]],
+["PP52E","Metodologia Da Pesquisa",2,0,0,[["A31",44,0,0,0,1,[8],[[8,"2M2 2M3"]],[]],["C22B",30,0,1,0,4,[8],[[8,"4T4 4T5"]],[]],["E81",44,0,0,0,3,[9],[[7,"4T1 4T2"]],[]],["M31",44,0,0,0,5,[8],[[8,"2M4 2M5"]],[]],["Y21",44,0,0,0,6,[10],[[9,"5M4 5M5"]],[]]]],
+["PP53E","Probabilidade E Estatística",4,0,0,[["A31",44,0,0,0,1,[11],[[8,"3T4 3T5 4T1 4T2"]],[]],["E21",44,0,0,0,3,[12],[[0,"2M2 2M3"],[10,"3T2 3T3"]],[]],["M31",44,0,0,0,5,[13],[[7,"2M1 2M2 4M1 4M2"]],[]],["Y31",44,0,0,0,6,[12],[[7,"2T2 2T3"],[9,"4M2 4M3"]],[]]]],
+["DS58A","Trabalho De Diplomação",0,0,0,[["I63",1,0,1,0,4,[14],[],[]]]]
+]}

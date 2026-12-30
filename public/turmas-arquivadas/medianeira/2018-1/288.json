@@ -1,0 +1,14 @@
+{"curso":"TECNOL SEGURANÇA CIBER",
+"semestre":"2018-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Eliane Bianchi Wojslaw","Maria Fatima Menegazzo Nicodem","Carlos Laercio Wrasse","Edward Seabra Junior"],
+"salas":[["L23","Centro"],["L21","Centro"],["I12","Centro"],["L22","Centro"],["I11","Centro"],["H34","Centro"],["H35","Centro"],["L27","Centro"]],
+"prioridades":[[[1,"Ciência Computação"]],[[1,"Engenharia Elétrica"]],[[1,"Licenc.Química"]],[[1,"Engenharia Ambiental"]],[[1,"Eng.Produção"]],[[1,"Tecnol Em Alimentos"]],[],[[1,"Tecnol Em Gestão Amb"]]],
+"enquadramentos":[""],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["PP51H","Comunicação Linguística",2,0,0,[["C12",54,44,0,0,0,[0],[[0,"4T4 4T5"]],[]],["E11",54,44,0,0,1,[1],[[1,"3M2 3M3"]],[]],["LQ13",50,44,0,0,2,[0],[[0,"5N1 5N2"]],[]],["M21",44,0,0,0,3,[0],[[2,"4T2 4T3"]],[]],["Y11",51,44,0,0,4,[1],[[3,"4T2 4T3"]],[]]]],
+["TECN51G","Comunicação Linguística",2,0,0,[["TA13",34,30,0,0,5,[0],[[4,"4N4 4N5"]],["641"]]]],
+["PP58A","Empreendedorismo",2,0,0,[["C72",44,0,1,0,6,[2],[[5,"4T1 4T2"]],[]],["E81",44,0,1,0,6,[2],[[1,"5T2 5T3"]],[]],["Y81",44,0,0,0,4,[2],[[6,"4M2 4M3"]],[]]]],
+["TG55D","Empreendedorismo E Gestão Ambiental",3,0,0,[["TM53",44,0,0,0,7,[3],[[7,"3N3 3N4 3N5"]],[]]]]
+]}

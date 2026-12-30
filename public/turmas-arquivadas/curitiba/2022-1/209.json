@@ -1,0 +1,22 @@
+{"curso":"TÉC INT SEG TRABALHO",
+"semestre":"2022-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Arilson Pereira Do Vale","Cristovao Renato Morais Rincoski","Paulo Alexandre Maluf","Elena Camargo Shizuno","Jacqueline Andreucci Lindstron","Adriana Cabral Dos Santos","Luciana Schreiner De Oliveira","Sandro Marlus Wambier"],
+"salas":[["EL-105","Ecoville"],["CA-105","Centro"],["D-PTO","Centro"],["EL-103","Ecoville"]],
+"prioridades":[[]],
+"enquadramentos":["","Turma híbrida, com atividades desenvolvidas de forma mista entre remoto e presencial conforme Resolução 123/2021-COGEP.","Presencial","EaD"],
+"reservas":["Sem Reserva"],
+"disciplinas":[
+["ES06B","Filosofia 2",2,0,0,[["E01",5,0,0,0,0,[0],[],[]]]],
+["ES08B","Filosofia 4",2,0,0,[["E15",44,0,0,1,0,[0],[[0,"6T3 6T4"]],[]]]],
+["FI08A","Física 8",2,0,0,[["E15",44,0,0,2,0,[1],[[1,"2T1 2T2"]],[]]]],
+["ES06C","Geografia 4",2,0,0,[["E01",5,0,0,0,0,[2],[],[]]]],
+["ES04A","História 4",2,0,0,[["E01",2,0,0,0,0,[3],[],[]]]],
+["ES05A","História 5",2,0,0,[["E01",2,0,0,0,0,[3],[],[]]]],
+["CL06A","Inglês 4",2,0,0,[["E15",44,0,0,3,0,[4],[[2,"2T5 2T6"]],[]]]],
+["CL07A","Inglês 5",2,0,0,[["E15",44,0,0,3,0,[4],[[2,"2T5 2T6"]],[]]]],
+["CL08A","Inglês 6",2,0,0,[["E15",44,0,0,3,0,[4],[[2,"2T5 2T6"]],[]]]],
+["CE08A","Língua Portuguesa 8",2,0,0,[["E15",44,0,0,3,0,[5],[],[]]]],
+["MA08A","Matemática 8",3,0,0,[["E15",30,0,0,2,0,[6],[[1,"4T4 4T5 4T6"]],[]]]],
+["ES08A","Sociologia 2",2,0,0,[["E15",44,0,0,1,0,[7],[[3,"6T1 6T2"]],[]]]]
+]}

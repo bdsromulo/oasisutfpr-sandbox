@@ -1,0 +1,20 @@
+{"curso":"CIÊNCIAS NATURAIS",
+"semestre":"2023-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Lia Maris Orth Ritter Antiqueira","Elaine Ferreira Machado","Natalia De Lima Bueno","Nilceia Aparecida Maciel Pinheiro","Matheus Pereira Postigo","Graciela Leila Heep","Antonio Carlos Frasson","Jacqueline Peixoto Neves","Jose Carlos Alves Galvao","Celso Goncalves De Quadros"],
+"salas":[["K102","Centro"],["L004","Centro"],["K104","Centro"],["L114","Centro"],["K110","Centro"],["L010","Centro"],["L012","Centro"]],
+"prioridades":[[],[[1,"Ciências Biológicas"],[2,"Ciências Naturais"]],[[1,"Ciências Biológicas"],[2,"Ciências Naturais"],[2,"Eng Bioproc E Biotec"]],[[1,"Ciências Naturais"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva","Fechada"],
+"disciplinas":[
+["CN36A","Abordagens Interdisciplinares Em Ciências",2,0,0,[["INT",1,0,0,0,0,[0],[],[]]]],
+["CN02B","Bioética No Ensino De Ciências",2,0,0,[["INT",1,0,0,0,0,[1],[],["763"]]]],
+["CN03A","Educação De Jovens E Adultos No Brasil",2,0,0,[["INT",1,0,0,0,0,[2],[],["763"]]]],
+["CB31B","Fundamentos De Matemática",2,0,0,[["CB11",40,10,1,0,1,[3],[[0,"4T2 4T3"]],[]]]],
+["CN32C","Química 2",2,0,0,[["INT",1,0,0,0,0,[4],[],[]]]],
+["CB32D","Química Geral Teórica",4,0,0,[["CB21",44,0,1,0,2,[5],[[1,"2N1 2N2 3N1 3N2"]],[]]]],
+["CN35H","Trabalho De Conclusão De Curso 1",2,0,0,[["CNRE",44,0,1,0,3,[6],[[2,"3N1 3N2 3N3 3N4"]],[]]]],
+["CN36J","Trabalho De Conclusão De Curso 2",2,0,0,[["YYY",12,0,0,0,0,[7],[],[]]]],
+["CB32E","Tópicos De Física Geral 1",4,0,0,[["CB21",44,0,1,0,1,[8],[[3,"2N3 2N4 3N3 3N4"],[4,"2N3 2N4 3N3 3N4"]],[]]]],
+["CB33C","Tópicos De Física Geral 2",4,0,0,[["CB31",44,0,1,0,1,[9],[[5,"2N1 2N2"],[6,"4N3 4N4"]],[]]]]
+]}

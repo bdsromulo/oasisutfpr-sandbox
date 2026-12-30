@@ -1,0 +1,15 @@
+{"curso":"ENGENHARIA ELETRÔNICA",
+"semestre":"2024-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Lourival Aparecido De Gois","Abel Dionizio Azeredo","Rodrigo Frehse Pereira","Rui Tadashi Yoshino","Josmar Ivanqui"],
+"salas":[["C207","Centro"],["L001","Centro"],["L101","Centro"],["SLVIRTUAL1","Centro"]],
+"prioridades":[[],[[1,"Engenharia Eletrônica"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva","Fechada"],
+"disciplinas":[
+["CC37F","Comunicação De Dados",4,0,0,[["OPTCC",15,0,0,0,0,[0],[[0,"3M2 3M3 5M4 5M5"]],["799","797","65"]]]],
+["EN05A","Direito Aplicado Ao Trabalho",2,0,0,[["OPTE",44,0,0,0,0,[1],[[1,"2M2 2M3"]],["806"]]]],
+["EP33A","Equações Diferenciais Ordinárias",4,0,0,[["RE42",50,0,0,0,0,[2],[[2,"4T6 4N1 5T6 5N1"]],[]]]],
+["IND01A","Industry 4.0 E 5.0",8,0,120,[["ENRQ",100,0,0,0,0,[3],[[3,"4N1 4N2"]],["826","844","820","827","819","822","77","821","814"]]]],
+["ET30A","Trabalho De Conclusão De Curso 2",4,0,0,[["YYY",10,0,1,0,1,[4],[],[]]]]
+]}

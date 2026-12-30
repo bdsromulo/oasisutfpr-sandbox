@@ -1,0 +1,21 @@
+{"curso":"TECNOL. ALIMENTOS",
+"semestre":"2019-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Alessandra Cristine Novak Sydney","Jose Mauro Giroto","Maria Carolina De Oliveira Ribeiro","Louisi Francis Moura","Tatiane Teixeira","Shih Yung Chin","Eliane Fernandes","Antonio Luiz Fernandes Marinho","Katya Cristina De Lima Picanco"],
+"salas":[["L108","Centro"],["L109","Centro"],["LABOSP2","Centro"]],
+"prioridades":[[[1,"Tecnol. Alimentos"]],[[1,"Tecnol. Alimentos"],[2,"Engenharia Química"]],[[1,"Tecnol. Alimentos"],[1,"Tecnol. Análise D.Sist"],[2,"Ciência Da Computação"],[2,"Eng Bioproc E Biotec"]],[[1,"Tecnol. Alimentos"],[2,"Eng Bioproc E Biotec"]],[]],
+"enquadramentos":[""],
+"reservas":["Fechada","Sem Reserva"],
+"disciplinas":[
+["TA36N","Biotecnologia Aplicada À Tecnologia De Alimentos",2,0,0,[["AT631",30,0,0,0,0,[0],[[0,"3N1 3N2"]],[]]]],
+["TA36B","Desenvolvimento De Embalagens",3,0,0,[["AT631",31,0,0,0,1,[1],[[1,"6N3 6N4 6N5"]],[]]]],
+["TA36A","Desenvolvimento De Produtos",3,0,0,[["AT631",31,0,0,0,0,[2],[[1,"5N1 5N2 5N3"]],[]]]],
+["TA36M","Empreendedorismo",3,0,0,[["AT631",30,0,0,0,0,[3],[[2,"2N3 2N4 2N5"]],[]]]],
+["TA36L","Gestão Ambiental",2,0,0,[["AT631",30,0,0,0,0,[4],[[2,"5N4 5N5"]],[]]]],
+["TA36H","Gestão Da Produção",4,0,0,[["AT631",31,0,0,0,0,[5],[[1,"3N3 3N4 3N5 4N3"]],[]]]],
+["TA36C","Gestão Tecnológica",2,0,0,[["AT631",30,0,0,0,0,[6],[[2,"2N1 2N2"]],[]]]],
+["TA36D","Psicologia Organizacional",2,0,0,[["AT631",30,0,0,0,2,[7],[[1,"6N1 6N2"]],[]]]],
+["TA36I","Sistemas Agroindustriais",2,0,0,[["AT631",30,0,0,0,0,[1],[[1,"4N4 4N5"]],[]]]],
+["TA36E","Sociedade E Cidadania",2,0,0,[["AT631",30,0,0,0,3,[8],[[0,"4N1 4N2"]],[]]]],
+["TA37A","Trabalho De Conclusão De Curso",12,0,0,[["AT631",99,0,1,0,4,[1],[],[]]]]
+]}

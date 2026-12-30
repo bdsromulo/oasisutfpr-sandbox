@@ -1,0 +1,13 @@
+{"curso":"PROCESSOS QUÍMICOS",
+"semestre":"2019-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Marcio Eduardo Berezuk","Luciana De Souza Moraes","Patricia Salomao Garcia"],
+"salas":[["M007","Centro"]],
+"prioridades":[[[1,"Processos Químicos"]]],
+"enquadramentos":[""],
+"reservas":["Fechada"],
+"disciplinas":[
+["CR35A","Cinética E Reatores",4,0,0,[["PQ5A",2,0,0,0,0,[0],[[0,"5N1 5N2 5N3 5N4"]],[]]]],
+["OU34A","Operações Unitárias 1",4,0,0,[["PQ4C",1,0,0,0,0,[1],[],[]]]],
+["TC36A","Trabalho De Conclusão De Curso Ii",0,0,0,[["PQ6A",1,0,0,0,0,[2],[],[]]]]
+]}

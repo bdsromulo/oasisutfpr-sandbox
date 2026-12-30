@@ -1,0 +1,12 @@
+{"curso":"ENGENHARIA MECATRÔNICA",
+"semestre":"2022-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Vinicius Machado","Joao Frederico Haas Leandro Monteiro","Simone Delezuk Inglez"],
+"salas":[["K110","Centro"],["K103","Centro"],["H103","Centro"],["H001","Centro"]],
+"prioridades":[[[1,"Engenharia De Produção"],[2,"Engenharia Química"],[2,"Engenharia Mecânica"],[2,"Engenharia Eletrônica"]],[[1,"Engenharia Química"],[2,"Engenharia Mecânica"]]],
+"enquadramentos":["Turma híbrida, com atividades desenvolvidas de forma mista entre remoto e presencial conforme Resolução 123/2021-COGEP.","Presencial"],
+"reservas":["Sem Reserva"],
+"disciplinas":[
+["EP32B","Física 1",5,0,0,[["PE241A",22,0,0,0,0,[0,1],[[0,"2T2 2T3"],[1,"5T1 5T2 5T3"]],[]]]],
+["QM31H","Química Geral E Experimental",7,0,0,[["AE141A",23,22,0,1,1,[2],[[2,"3T4 3T5 5M4 5M5"],[3,"4M1 4M2 4M3"]],[]]]]
+]}

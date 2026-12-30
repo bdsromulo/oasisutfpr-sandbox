@@ -1,0 +1,21 @@
+{"curso":"CIÊNCIAS NATURAIS",
+"semestre":"2021-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Natalia De Lima Bueno","Nilceia Aparecida Maciel Pinheiro","Danislei Bertoni","Mario Jose Van Thienen Da Silva","Lia Maris Orth Ritter Antiqueira","Matheus Pereira Postigo","Antonio Carlos Frasson","Jose Carlos Alves Galvao","Celso Goncalves De Quadros"],
+"salas":[["L106","Centro"],["L005","Centro"],["L006","Centro"],["L010","Centro"],["L012","Centro"]],
+"prioridades":[[[1,"Ciências Naturais"]],[[1,"Ciências Biológicas"],[2,"Ciências Naturais"]],[],[[1,"Ciências Biológicas"],[2,"Ciências Naturais"],[2,"Eng Bioproc E Biotec"]]],
+"enquadramentos":[""],
+"reservas":["Fechada","Sem Reserva"],
+"disciplinas":[
+["CN03A","Educação De Jovens E Adultos No Brasil",2,0,0,[["INT",1,0,0,0,0,[0],[],["763"]]]],
+["CB31B","Fundamentos De Matemática",2,0,0,[["CB11",59,44,0,0,1,[1],[[0,"4T2 4T3"]],[]]]],
+["CN35D","Laboratório De Ensino De Ciências 1",2,0,0,[["INT",1,0,1,0,2,[0],[],[]]]],
+["CN36B","Laboratório De Ensino De Ciências 2",3,0,0,[["INT",0,0,1,0,2,[2],[],[]]]],
+["CN32B","Mecânica",3,0,0,[["INT",1,0,0,0,0,[3],[],[]]]],
+["CN34D","Metodologia E Instrumentação Para Ensino De Ciências",3,0,0,[["INT",4,0,0,0,0,[4],[],[]]]],
+["CB32D","Química Geral Teórica",4,0,0,[["CB21",51,0,0,0,3,[5],[[1,"2N3 2N4 3N1 3N2"]],[]]]],
+["CN35H","Trabalho De Conclusão De Curso 1",2,0,0,[["CNRE",1,0,0,0,0,[6],[[2,"3N1 3N2 3N3 3N4"]],[]]]],
+["CN36J","Trabalho De Conclusão De Curso 2",2,0,0,[["YYY",99,0,1,0,2,[3,4],[],[]]]],
+["CB32E","Tópicos De Física Geral 1",4,0,0,[["CB21",49,0,0,0,1,[7],[[1,"2N1 2N2 3N3 3N4"]],[]]]],
+["CB33C","Tópicos De Física Geral 2",4,0,0,[["CB31",44,0,0,0,1,[8],[[3,"2N1 2N2"],[4,"4N3 4N4"]],[]]]]
+]}

@@ -43,6 +43,7 @@ describe("caminhoDaTela", () => {
   it("dá caminho próprio ao Simulador e ao Match", () => {
     expect(caminhoDaTela({ ...base, aba: "simulador" })).toBe("/simulador");
     expect(caminhoDaTela({ ...base, aba: "match" })).toBe("/match");
+    expect(caminhoDaTela({ ...base, aba: "arquivados" })).toBe("/arquivados");
   });
 
   it("mostra o check-in quando ele está visível", () => {

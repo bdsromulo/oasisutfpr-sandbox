@@ -1,0 +1,15 @@
+{"curso":"TECNOL.ANÁL.DES.SIS.",
+"semestre":"2023-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Carlos Alberto Mucelin","Fausto Pinheiro Da Silva","Lucas Da Silva Ribeiro","Jessica Caroline Zanette Barbieri","Jairo Marlon Correa"],
+"salas":[["BLOCOEAD","Centro"],["L27","Centro"],["L22","Centro"],["I21","Centro"],["I16","Centro"],["I26","Centro"],["I25","Centro"]],
+"prioridades":[[],[[1,"Tecnol.Manut.Indl."]],[[1,"Engenharia Alimentos"]],[[1,"Engenharia Ambiental"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva","Aberta"],
+"disciplinas":[
+["TECN52B","Cálculo B",3,0,0,[["TECN",30,0,0,0,0,[0],[[0,"3N1 3N2 3N3"]],[]]]],
+["PP51A","Cálculo Diferencial E Integral 1",6,0,0,[["ENGE2",44,0,0,0,0,[1],[[1,"3T1 4T1 4T2 4T3"],[2,"3T2 3T3"]],[]]]],
+["MAT1010","Estatística",3,0,0,[["TMI2",30,0,1,0,1,[2],[[3,"4N1 4N2 4N3"]],[]]]],
+["MAT1009","Matemática Aplicada À Manutenção Industrial",5,0,0,[["TMI1",50,30,1,0,1,[3],[[4,"2N1 2N2 2N3 6N1 6N2"]],[]]]],
+["PP53E","Probabilidade E Estatística",4,0,0,[["A31",36,0,1,0,2,[4],[[5,"5T4 5T5 6T1 6T2"]],[]],["M31",36,0,1,0,3,[4],[[6,"5T2 5T3 6T4 6T5"]],[]]]]
+]}

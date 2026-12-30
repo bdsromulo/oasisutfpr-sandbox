@@ -1,0 +1,17 @@
+{"curso":"PROCESSOS QUÍMICOS",
+"semestre":"2019-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Ana Maria Da Cruz Ferrari","Patricia Krecl Abad","Marcio Eduardo Berezuk","Luciana De Souza Moraes","Graciana Freitas Palioto Pescim","Patricia Salomao Garcia"],
+"salas":[["I002","Centro"]],
+"prioridades":[[[1,"Processos Químicos"]],[]],
+"enquadramentos":[""],
+"reservas":["Fechada","Sem Reserva"],
+"disciplinas":[
+["CR35A","Cinética E Reatores",4,0,0,[["PQ5C",4,0,0,0,0,[0],[],[]]]],
+["EA34A","Gerenciamento E Tratamento De Emissões Atmosféricas",2,0,0,[["PQ4C",4,0,0,0,0,[1],[],[]]]],
+["SG34A","Sistemas De Gestão Ambiental",3,0,0,[["PQ4A",4,0,1,0,1,[1],[[0,"2N3 2N4 2N5"]],[]]]],
+["TI36A","Tecnologia Dos Processos Inorgânicos",4,0,0,[["PQ6C",4,0,0,0,0,[2],[],[]]]],
+["TO36A","Tecnologia Dos Processos Orgânicos",4,0,0,[["PQ6C",4,0,0,0,0,[3],[],[]]]],
+["TC35A","Trabalho De Conclusão De Curso I",2,0,0,[["PQ5C",4,0,0,0,0,[4],[],[]]]],
+["TC36A","Trabalho De Conclusão De Curso Ii",0,0,0,[["PQ6A",5,0,0,0,0,[5],[],[]]]]
+]}

@@ -1,0 +1,21 @@
+{"curso":"LIC. MATEMÁTICA (SEM)",
+"semestre":"2018-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Janecler Aparecida Amorin Colombo","Moises Aparecido Do Nascimento","Eperson Albino Fellini","Rodrigo Ribeiro Lopes","Andre Guerino Castoldi","Aruana Antonio Dos Passos","Mirelia Flausino Vogel","Heron Rodrigues Da Silva","Waldir Silva Soares Junior","Divanete Maria Bitdinger De Oliveira","Edival Sebastiao Teixeira"],
+"salas":[["N109","Centro"],["N111","Centro"],["N107","Centro"],["S","Centro"],["N108","Centro"],["N110","Centro"]],
+"prioridades":[[],[[1,"Lic. Matemática (Sem)"]]],
+"enquadramentos":[""],
+"reservas":["Sem Reserva","Aberta","Fechada"],
+"disciplinas":[
+["DM32M","Didática Da Matemática",4,0,0,[["2Z",17,0,0,0,0,[0],[[0,"2N3 4N3 4N4 4N5"]],[]]]],
+["ED34M","Equações Diferenciais",3,0,0,[["4Z",15,0,0,0,0,[1],[[1,"3N4 3N5 6N5"]],[]]]],
+["ES32M","Estatística",4,0,0,[["2Z",17,0,0,0,0,[2],[[0,"2N1 2N2 4N1 4N2"]],[]]]],
+["GA22M","Geometria Analitica:Vetores",2.8666666666666667,1.1333333333333333,0,[["2ZZ",50,0,1,0,1,[3],[[2,"2N2 2N3 4N2 4N3"],[3,"3N1"]],[]]]],
+["GE22M","Geometria Euclidiana Plana",2.8666666666666667,1.1333333333333333,0,[["2ZZ",50,0,1,0,1,[4],[[3,"5N1"],[4,"5N2 5N3 6N2 6N3"]],[]]]],
+["HE22M","História Da Educação",2,0,0,[["2ZZ",50,0,1,0,1,[5],[[4,"3N2 3N3"]],[]]]],
+["HM33M","História Da Matemática",4,0,0,[["3Z",26,0,0,0,0,[1],[[5,"2N3 4N3 4N4 4N5"]],[]]]],
+["LI322M","Libras Ii",2,0,0,[["2Z",15,0,0,0,0,[6,7],[[0,"5N4 5N5"]],[]]]],
+["LM22M","Lógica Matemática E Teoria Dos Conjuntos",2.8666666666666667,1.1333333333333333,0,[["2ZZ",50,0,1,0,1,[8],[[2,"5N4 5N5 6N4 6N5"],[3,"6N1"]],[]]]],
+["PP22M","Politicas Públicas, Gestão Escolar E A História Do Ensino Da Matemática",2.8666666666666667,1.1333333333333333,0,[["2ZZ",47,0,2,0,1,[9],[[3,"2N1"],[2,"2N4 2N5 4N4 4N5"]],[]]]],
+["PE22M","Psicologia Da Educação",2,0,0,[["2ZZ",50,0,1,0,1,[10],[[4,"3N4 3N5"]],[]]]]
+]}

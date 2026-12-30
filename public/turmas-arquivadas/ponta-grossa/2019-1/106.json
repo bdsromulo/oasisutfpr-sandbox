@@ -1,0 +1,16 @@
+{"curso":"ENGENHARIA MECATRÔNICA",
+"semestre":"2019-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Thiago Gilberto Do Prado","Maria Claudia Aguitoni","Tarcizio Alexandre Bini","Edson Jacinski","Abel Dionizio Azeredo","Luiz Andre Brito Coelho"],
+"salas":[["L109","Centro"],["C102","Centro"],["L103","Centro"],["K110","Centro"],["L105","Centro"],["L004","Centro"]],
+"prioridades":[[],[[1,"Engenharia De Produção"],[2,"Engenharia Mecânica"],[2,"Ciência Da Computação"],[2,"Engenharia Eletrônica"],[2,"Eng Bioproc E Biotec"],[2,"Engenharia Elétrica"]],[[1,"Engenharia Química"],[2,"Engenharia Mecânica"],[2,"Engenharia Eletrônica"],[2,"Engenharia De Produção"],[2,"Eng Bioproc E Biotec"]],[[1,"Engenharia Química"],[1,"Engenharia Mecânica"],[1,"Engenharia Eletrônica"],[1,"Engenharia De Produção"],[1,"Eng Bioproc E Biotec"],[1,"Engenharia Elétrica"]],[[1,"Engenharia Química"],[1,"Engenharia Mecânica"],[1,"Ciência Da Computação"],[1,"Engenharia Eletrônica"],[1,"Engenharia De Produção"],[1,"Eng Bioproc E Biotec"]]],
+"enquadramentos":[""],
+"reservas":["Sem Reserva","Aberta"],
+"disciplinas":[
+["EN31A","Cálculo Diferencial E Integral 1",6,0,0,[["EAD2",65,0,0,0,0,[0],[],[]],["EAD3",66,0,0,0,0,[0],[],[]]]],
+["EP31A","Cálculo Diferencial E Integral 1",6,0,0,[["PE141",45,44,1,0,1,[1],[[0,"3M4 3M5 3M6 4M1 4M2 4M3"]],[]]]],
+["QM32G","Computação I",4,0,0,[["AE241",35,0,1,0,2,[2],[[1,"4T2 4T3 6M4 6M5"]],[]]]],
+["PG0167","Ética Profissão E Cidadania",2,0,0,[["OPTT",40,0,0,0,0,[3],[[2,"4N4 4N5"]],["810","791"]]]],
+["EN31C","Física Experimental 1",2,0,0,[["RE42A",22,0,1,0,3,[4],[[3,"4T6 4N1"]],[]],["RE42B",22,0,1,0,3,[4],[[3,"4N2 4N3"]],[]]]],
+["CC38L","Libras",2,0,0,[["OPTHA",35,0,1,0,4,[5],[[4,"3T2 3T3"]],["799","797","65"]],["OPTHB",35,0,1,0,4,[5],[[5,"4M4 4M5"]],["799","797","65"]]]]
+]}

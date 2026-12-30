@@ -1,0 +1,19 @@
+{"curso":"CIÊNCIAS NATURAIS",
+"semestre":"2023-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Marcio Silva","Jezili Dias De Geus","Ednei Felix Reis","Thais Luisa Deschamps Moreira","Graciela Leila Heep","Antonio Carlos Frasson","Jacqueline Peixoto Neves","Jose Carlos Alves Galvao","Celso Goncalves De Quadros"],
+"salas":[["C004","Centro"],["L005","Centro"],["L113","Centro"],["C017","Centro"],["L110","Centro"],["L112","Centro"],["L004","Centro"],["K104","Centro"],["K110","Centro"],["L010","Centro"],["L012","Centro"]],
+"prioridades":[[[1,"Ciências Biológicas"]],[],[[1,"Ciências Biológicas"],[2,"Ciências Naturais"]],[[1,"Ciências Biológicas"],[2,"Ciências Naturais"],[2,"Eng Bioproc E Biotec"]],[[1,"Ciências Naturais"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva","Fechada"],
+"disciplinas":[
+["CB31A","Biologia Celular E Molecular E Noções De Biotecnologia",6,0,0,[["CB11A",21,20,0,0,0,[0],[[0,"2T2 2T3"],[1,"3T4 3T5 5T2 5T3"]],[]],["CB11B",21,20,0,0,0,[0],[[0,"2T4 2T5"],[1,"3T4 3T5 5T2 5T3"]],[]]]],
+["CB32A","Fundamentos De Biologia Vegetal",6,0,0,[["CB21",44,0,0,0,1,[1],[[2,"3T2 3T3 3T4 3T5"],[3,"4T4 4T5"]],[]]]],
+["CB31B","Fundamentos De Matemática",2,0,0,[["CB11",45,40,1,0,2,[2],[[4,"4T2 4T3"]],[]]]],
+["CB02I","Mercado De Trabalho Na Licenciatura: Perfil E Comportamento",2,0,0,[["OPT",12,0,0,0,1,[3],[[5,"3T2 3T3"]],["804","763"]]]],
+["CB32D","Química Geral Teórica",4,0,0,[["CB21",44,0,1,0,3,[4],[[6,"2N1 2N2 3N1 3N2"]],[]]]],
+["CN35H","Trabalho De Conclusão De Curso 1",2,0,0,[["CNRE",0,0,0,0,4,[5],[[7,"3N1 3N2 3N3 3N4"]],[]]]],
+["CN36J","Trabalho De Conclusão De Curso 2",2,0,0,[["YYY",12,0,0,0,1,[6],[],[]]]],
+["CB32E","Tópicos De Física Geral 1",4,0,0,[["CB21",44,0,1,0,2,[7],[[8,"2N3 2N4 3N3 3N4"],[1,"2N3 2N4 3N3 3N4"]],[]]]],
+["CB33C","Tópicos De Física Geral 2",4,0,0,[["CB31",44,0,1,0,2,[8],[[9,"2N1 2N2"],[10,"4N3 4N4"]],[]]]]
+]}

@@ -1,0 +1,12 @@
+{"curso":"ADMINISTRAÇÃO",
+"semestre":"2018-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Mirelia Flausino Vogel","Heron Rodrigues Da Silva","Marlize Rubin Oliveira","Nadia Sanzovo"],
+"salas":[["M105","Centro"],["M007","Centro"],["L104","Centro"],["L103","Centro"]],
+"prioridades":[[[1,"Letras (Sem)"]],[[1,"Eng De Computação"]],[[1,"Engenharia Elétrica"]],[[1,"Eng Mecânica"]]],
+"enquadramentos":[""],
+"reservas":["Aberta"],
+"disciplinas":[
+["LB52LT","Libras 2",2,0,0,[["2LN",44,0,0,0,0,[0,1],[[0,"2N4 2N5"]],[]]]],
+["MP22NB","Metodologia De Pesquisa",2,0,0,[["2CP",44,0,0,0,1,[2],[[1,"3N4 3N5"]],[]],["2EL",44,0,0,0,2,[2],[[2,"2T4 2T5"]],[]],["2MC",44,0,0,0,3,[3],[[3,"3T2 3T3"]],[]]]]
+]}

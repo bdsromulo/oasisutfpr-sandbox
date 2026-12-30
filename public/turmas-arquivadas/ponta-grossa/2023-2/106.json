@@ -1,0 +1,13 @@
+{"curso":"ENGENHARIA MECATRÔNICA",
+"semestre":"2023-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Luiz Andre Brito Coelho","Mauricio Koubay Do Amaral","Luiz Ledo Mota Melo Junior","Jose Carlos Pereira Coninck","Angelica Maria Tortola Ribeiro","Hercules Alves De Oliveira Junior"],
+"salas":[["L001","Centro"],["L-013","Centro"]],
+"prioridades":[[]],
+"enquadramentos":["Presencial","EaD"],
+"reservas":["Sem Reserva"],
+"disciplinas":[
+["LIBRAS1","Libras1",2,0,0,[["OPTHA",30,0,0,0,0,[0],[[0,"2N1 2N2"]],["843","844","819","826","827","824","814","821","820","822"]],["OPTHB",30,0,0,0,0,[0],[[0,"3T2 3T3"]],["843","844","819","826","827","824","814","821","820","822"]],["OPTHC",32,0,0,0,0,[0],[[0,"4M4 4M5"]],["843","844","819","826","827","824","814","821","820","822"]]]],
+["EST121","Probabilidade E Estatística",4,0,0,[["EAD1",38,0,0,1,0,[1,2],[],[]],["EAD2",38,0,0,1,0,[3,4],[],[]]]],
+["MAT101","Pré-Cálculo",4,0,0,[["RE42E",43,0,0,0,0,[5],[[1,"2N2 2N3 3N2 3N3"]],["844","814"]]]]
+]}

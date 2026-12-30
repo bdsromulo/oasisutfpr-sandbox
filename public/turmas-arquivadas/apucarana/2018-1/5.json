@@ -1,0 +1,21 @@
+{"curso":"PROCESSOS QUÍMICOS",
+"semestre":"2018-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Marcio Eduardo Berezuk","Ana Cristina Fernandes Pereira Wolff","Rafael Ribaski Borges","Simone Alves Da Silva","Marcia Cristina Alves","Ana Claudia Ueda","Cynthia Correa Lopes Barbosa","Graciana Freitas Palioto Pescim","Elton Guntendorfer Bonafe","Mauricio Khenaifes","Gisely Andressa Pires","Patricia Salomao Garcia"],
+"salas":[["I002","Centro"],["L003B","Centro"],["M003","Centro"],["M102","Centro"],["L001","Centro"]],
+"prioridades":[[[1,"Processos Químicos"]],[]],
+"enquadramentos":[""],
+"reservas":["Fechada","Sem Reserva"],
+"disciplinas":[
+["BI35A","Biocombustíveis",3,0,0,[["PQSH5A",2,0,0,0,0,[0],[],[]]]],
+["CL31A","Comunicação Lingüística",2,0,0,[["DM1A",40,30,1,0,1,[1],[[0,"5N3 5N4"]],[]]]],
+["CA32B","Cálculo 2",3,0,0,[["PQSH2A",5,0,0,0,0,[2,3],[],[]]]],
+["EG36A","Economia, Organização E Gestão Industrial",2,0,0,[["PQSH6A",2,0,0,0,0,[4],[],[]]]],
+["GT35A","Gerenciamento E Tratamento De Agua",4,0,0,[["PQ5A",4,0,1,0,1,[5],[[1,"4N1 4N2 4N3 4N4"]],[]]]],
+["MP31A","Metodologia Da Pesquisa",2,0,0,[["DM1A",31,30,1,0,1,[6],[[0,"6N4 6N5"]],[]]]],
+["MI33A","Microbiologia",4,0,0,[["PQSH3A",1,0,0,0,0,[7],[],[]]]],
+["QA33A","Química Analítica 1",4,0,0,[["PQ3A",1,0,1,0,1,[8],[[2,"2N1 2N2"],[3,"3N4 3N5"]],[]]]],
+["ST35A","Segurança No Trabalho",2,0,0,[["PQ5A",1,0,1,0,1,[9],[[1,"5N4 5N5"]],[]]]],
+["TC35A","Trabalho De Conclusão De Curso I",2,0,0,[["DM5A",28,0,1,0,1,[10],[[4,"3N4 3N5"]],[]],["PQSH5A",5,0,0,0,0,[7],[],[]]]],
+["TC36A","Trabalho De Conclusão De Curso Ii",0,0,0,[["PQ6A",20,0,0,0,0,[11],[],[]]]]
+]}

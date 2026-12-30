@@ -1,0 +1,23 @@
+{"curso":"CIÊNCIAS CONTÁBEIS",
+"semestre":"2020-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Marcia Oberderfer Consoli","Ricardo Adriano Antonelli","Norma Brambilla","Elizandra Machado Follmann","Cleonis Viater Figueira","Liliane Canopf Vera","Adair Casagrande","Egide Guareschi","Luiz Carlos Scheitt","Maria De Lourdes Bernartt"],
+"salas":[["N010","Centro"],["O001","Centro"],["N105","Centro"],["Q001","Centro"],["O204","Centro"],["M102","Centro"]],
+"prioridades":[[[1,"Tec Manutenção"]],[[1,"Ciências Contábeis"]],[[1,"Tec Analise Des Sist"]],[[1,"Eng Mecânica"]],[[1,"Eng De Computação"]],[[1,"Engenharia Elétrica"]],[[1,"Química"]]],
+"enquadramentos":[""],
+"reservas":["Aberta"],
+"disciplinas":[
+["CO31M","Comunicação Oral E Escrita",3,0,0,[["1MN",36,26,0,0,0,[0],[[0,"3N3 3N4 3N5"]],[]]]],
+["CI21B","Contabilidade Introdutória I",4,0,0,[["1B",50,0,0,0,1,[1],[[1,"4N2 4N3 6N4 6N5"]],[]]]],
+["EE25S","Empreendedorismo",2,0,0,[["5SI",37,0,0,0,2,[2],[[2,"5N1 5N2"]],[]]]],
+["EM29MC","Empreendedorismo",2,0,0,[["9MC",45,0,0,0,3,[3],[[3,"4T4 4T5"]],[]]]],
+["EM35M","Empreendedorismo",2,0,0,[["5MN",35,0,0,0,0,[2],[[2,"5N1 5N2"]],[]]]],
+["EE27CP","Empreendedorismo A",3,0,0,[["9CP",44,0,0,0,4,[2],[[4,"2T3 2T4 2T5"]],[]]]],
+["EE29EL","Empreendedorismo A",3,0,0,[["9EL",44,0,0,0,5,[2],[[4,"2T3 2T4 2T5"]],[]]]],
+["ES31QB","Estatística",3,0,0,[["1QB",88,44,0,0,6,[4],[[5,"2T4 2T5 2T6"]],[]]]],
+["FG21B","Fundamentos Da Gestão Organizacional",2,0,0,[["1B",50,0,0,0,1,[5],[[1,"5N4 5N5"]],[]]]],
+["ID21B","Instituições De Direito",4,0,0,[["1B",50,0,0,0,1,[6],[[1,"2N2 2N3 4N4 4N5"]],[]]]],
+["LA21B","Leitura E Produção De Textos Acadêmicos",2,0,0,[["1B",50,0,0,0,1,[7],[[1,"5N2 5N3"]],[]]]],
+["MF21B","Matemática Financeira",4,0,0,[["1B",50,0,0,0,1,[8],[[1,"2N4 2N5 3N4 3N5"]],[]]]],
+["MP21B","Metodologia Da Pesquisa",2,0,0,[["1B",50,0,0,0,1,[9],[[1,"6N2 6N3"]],[]]]]
+]}

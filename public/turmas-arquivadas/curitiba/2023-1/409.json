@@ -1,0 +1,17 @@
+{"curso":"LIC FISICA 9",
+"semestre":"2023-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Janete Terezinha Ferron","Camilo Catto","Marcelo Stein De Lima Sousa","Luz Delicia Castillo Villalobos","Fabio Antonio Dorini","Arilson Pereira Do Vale","Veronica Ferreira Bahr Calazans","Rodolfo Gotardi Begiato","Ricardo Paleari Da Silva","Zinara Marcet De Andrade","Maria Jose Menezes Lourega Belli"],
+"salas":[["EL-105","Ecoville"],["EB-308","Ecoville"],["NF-008","Neoville"],["CE-108","Centro"],["EB-307","Ecoville"],["CE-301","Centro"],["CE-307","Centro"],["EL-211","Ecoville"],["CE-207","Centro"],["CE-304","Centro"],["CE-208","Centro"],["CE-201","Centro"],["CN-022","Centro"],["CE-203","Centro"],["EB-201","Ecoville"]],
+"prioridades":[[[1,"Eng Civil"]],[[1,"Arquitet E Urbanismo"]],[[1,"Educação Física"]],[[1,"Tecnol.Em Radiologia"]],[[1,"Eng De Computação"]],[],[[1,"Lic Matemática"]],[[1,"Lic Letras Inglês"],[2,"Lic Física"],[2,"Lic Matemática"],[2,"Lic Química"],[2,"Lic Letras Português"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["COE70A","Comunicação Oral E Escrita",2,0,0,[["S51",46,44,0,0,0,[0],[[0,"4T6 4N1"]],["995","983","981","985","959","962","970","974"]],["S53",44,22,0,0,1,[0],[[1,"2T2 2T3"]],["995","983","981","985","959","962","970","974"]],["S93",46,44,0,0,2,[1],[[2,"3M5 3M6"]],["995","983","981","985","959","962","970","974"]],["T81",44,26,0,0,3,[2],[[3,"2T2 2T3"]],["995","983","981","985","959","962","970","974"]]]],
+["MAT7C1","Cálculo Diferencial E Integral 1",6,0,0,[["S51",60,44,0,0,0,[3],[[4,"2T1 2T2 4T1 4T2 6T1 6T2"]],[]],["S71",60,44,0,0,4,[4],[[5,"3M4 3M5 3M6"],[6,"5T1 5T2 5T3"]],[]]]],
+["FCH7FA","Filosofia Da Ciência E Da Tecnologia",3,0,0,[["S01",44,0,1,0,5,[5],[[7,"3M3 3M4 3M5"]],["990","995","973","983","957","976","972","979","978","960","920","968","985","982","961","974","980"]],["S83",46,44,0,0,6,[6],[[8,"5M4 5M5 5M6"]],["990","995","973","983","957","976","972","979","978","960","920","968","985","982","961","974","980"]],["S93",44,0,0,0,2,[5],[[9,"5M3 5M4 5M5"]],["990","995","973","983","957","976","972","979","978","960","920","968","985","982","961","974","980"]]]],
+["MAT7GA","Geometria Analítica",4,0,0,[["S51",60,44,0,0,0,[7],[[4,"2T3 2T4 4T3 4T4"]],[]],["S71",60,44,0,0,4,[8],[[10,"2M2 2M3"],[11,"3M1 3M2"]],[]]]],
+["EDU70A","História Da Profissão Docente",2,0,0,[["S83",50,44,0,0,6,[9],[[8,"3M3 3M4"]],["985","980"]],["S85",50,44,0,0,7,[9],[[12,"3T3 3T4"]],["985","980"]]]],
+["FCH7XE","Políticas Públicas",3,0,0,[["S01",44,0,1,0,5,[10],[[13,"4N1 4N2 4N3"]],["990","995","973","948","983","957","972","978","979","960","982","945","961","962","980"]]]],
+["FCH7FC","Teoria Das Ciências Humanas",3,0,0,[["S01",44,0,1,0,5,[6],[[14,"3T2 3T3 3T4"]],["990","995","983","957","976","981","978","979","960","845","784","873","888","806","968","985","982","945","959","961","867","755","870","844","708","709","906","919","823","962","970","974","980","973"]]]]
+]}

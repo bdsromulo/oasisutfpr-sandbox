@@ -1,0 +1,14 @@
+{"curso":"TECN MECATRÔNICA IND",
+"semestre":"2021-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Patricia Massae Kitani","Inacio Andruski Guimaraes","Paula Olga Gneri","Francismar Ferreira Lima","Luz Delicia Castillo Villalobos","Fabio Antonio Dorini","Rodrigo Garcia Eustaquio","Armando Rasoto","Antonio Barbosa Lemes Junior","Vanessa Ishikawa Rasoto","Luiz Carlos De Abreu Rodrigues","Sergio Moribe"],
+"salas":[["E-207","Centro"],["E-307","Centro"],["E-101","Centro"],["E-105","Centro"],["E-302","Centro"],["E-301","Centro"],["E-108","Centro"],["EB-212","Ecoville"],["EB-211","Ecoville"],["EB-203","Ecoville"],["E-202","Centro"],["E-308","Centro"],["E-201","Centro"],["E-S02","Centro"],["EB-301","Ecoville"],["E-205","Centro"],["Q-110","Centro"]],
+"prioridades":[[],[[1,"Eng Mecatrônica"]],[[1,"Eng Elétrica"]],[[1,"Eng Ind Automação"],[1,"Eng Contr/Automação"]],[[1,"Eng Civil"]],[[1,"Eng Amb/Sanitária"]],[[1,"Lic Química"],[2,"Química"]],[[1,"Eng De Computação"]],[[1,"Lic Física"]],[[1,"Tecnol.Em Radiologia"]],[[1,"Eng Ind Automação"],[1,"Eng Elétrica"],[1,"Eng Contr/Automação"]],[[1,"Arquitet E Urbanismo"]],[[1,"Tecn Mecatrônica Ind"]]],
+"enquadramentos":["","C - Remota."],
+"reservas":["Sem Reserva","Aberta","Fechada"],
+"disciplinas":[
+["MA71A","Cálculo Diferencial E Integral 1",6,0,0,[["EAD",120,0,0,0,0,[0],[],[]],["S15",55,44,1,1,1,[1],[[0,"3T1 3T2 5T2 5T3"],[1,"4T1 4T2"]],[]],["S21",55,44,1,1,2,[1],[[2,"2N2 2N3 3N4 3N5 4T6 4N1"]],[]],["S23",60,44,1,1,2,[2],[[3,"2M1 2M2"],[4,"4M4 4M5"],[5,"6M1 6M2"]],[]],["S25",55,44,1,1,3,[3],[[5,"2M1 2M2 5M1 5M2"],[6,"4M5 4M6"]],[]],["S51",55,44,1,1,4,[4],[[7,"3T2 3T3 4T6 4N1 5T4 5T5"]],[]],["S55",55,44,1,1,5,[3],[[8,"2M4 2M5"],[9,"3M5 3M6"],[7,"5M3 5M4"]],[]],["S61",55,44,1,1,6,[4],[[7,"2T3 2T4 3T2 3T3 5T2 5T3"]],[]],["S71",55,44,1,1,7,[5],[[4,"3M4 3M5 3M6"],[10,"5T1 5T2 5T3"]],[]],["S81",61,0,1,1,8,[6],[[11,"3T5 3T6 3N1"],[5,"4T4 4T5 4T6"]],[]],["T81",55,26,1,1,9,[6],[[12,"3T2 3T3 4T1 4T2 5T2 5T3"]],[]]]],
+["GE70H","Gestão Financeira",2,0,0,[["S01",51,0,1,1,10,[7],[[13,"2M5 2M6"]],["708","709"]],["S02",44,0,1,1,10,[8],[[3,"3N1 3N2"]],["708","709"]],["S51",60,0,1,1,4,[9],[[9,"3N4 3N5"]],["708","709"]],["S53",66,0,1,1,11,[7],[[14,"3T4 3T5"]],["708","709"]],["S71",44,0,1,1,7,[8],[[15,"2M2 2M3"]],["708","709"]]]],
+["EL71D","Introdução À Engenharia Mecatrônica",2,0,0,[["S16",23,0,0,1,0,[10],[[16,"4T5 4T6"]],[]]]],
+["ME50F","Trabalho De Diplomação",0,0,0,[["E01",50,0,2,0,12,[11],[],[]]]]
+]}

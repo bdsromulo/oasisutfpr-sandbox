@@ -1,0 +1,12 @@
+{"curso":"ENGENHARIA MECATRÔNICA",
+"semestre":"2024-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Pericles Secco Cancian","Rodrigo Frehse Pereira"],
+"salas":[["L110","Centro"],["L101","Centro"]],
+"prioridades":[[]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva"],
+"disciplinas":[
+["MEC68A","Comando Numérico Computadorizado",3,0,0,[["RE42",44,0,0,0,0,[0],[[0,"3N2 3N3 3N4"]],[]]]],
+["EP33A","Equações Diferenciais Ordinárias",4,0,0,[["RE42",50,0,0,0,0,[1],[[1,"4T6 4N1 5T6 5N1"]],[]]]]
+]}

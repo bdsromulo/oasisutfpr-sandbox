@@ -1,0 +1,11 @@
+{"curso":"TECNOL.ANÁL.DES.SIS.",
+"semestre":"2024-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Andre Sandmann"],
+"salas":[["I44","Centro"]],
+"prioridades":[[[1,"Tecnol.Manut.Indl."]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta"],
+"disciplinas":[
+["MAT1010","Estatística",3,0,0,[["TMI2",30,0,0,0,0,[0],[[0,"6N1 6N2 6N3"]],[]]]]
+]}

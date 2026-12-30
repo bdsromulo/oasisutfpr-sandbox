@@ -39,6 +39,7 @@ import {
 import {
   descritorDoSemestre,
   formatarSemestre,
+  semestresDoSeletor,
   SEMESTRE_CORRENTE,
   SEMESTRE_PLANEJAMENTO,
   type EstadoSemestre,
@@ -63,6 +64,9 @@ import { SidebarNavegacao, type AbaPrincipal } from "./SidebarNavegacao";
  */
 const TutorialFicha = lazy(() => import("./telas/TutorialFicha").then((m) => ({ default: m.TutorialFicha })));
 const TelaCompletar = lazy(() => import("./telas/TelaCompletar").then((m) => ({ default: m.TelaCompletar })));
+const TelaSemestresArquivados = lazy(() =>
+  import("./telas/SemestresArquivados").then((m) => ({ default: m.TelaSemestresArquivados })),
+);
 const TelaCursoNaoMapeado = lazy(() =>
   import("./telas/TelaCursoNaoMapeado").then((m) => ({ default: m.TelaCursoNaoMapeado })),
 );
@@ -136,6 +140,7 @@ import { nomeLegivel } from "./textos";
 import { comTransicao } from "./transicao";
 import { linkDeEnvio } from "./rotaDeEnvio";
 import { AvisoBeta } from "./telas/AvisoBeta";
+import type { ConsultaArquivada } from "./telas/SemestresArquivados";
 import { TelaTurmasDoCurso } from "./telas/TurmasDoCurso";
 import { preverOferta, VOLTARAM, type OfertaPrevista } from "../domain/motor/previsaoOferta";
 import { ProvedorToasts, useToasts } from "./toasts/contexto";
@@ -421,8 +426,14 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
   // Planejamento e a página de completar o curso. A aba guardada ou pedida de outro
   // lugar cai no Planejamento, e a de completar não existe nos cursos com matriz.
   const soOferta = !!dadosCurso.soOferta;
-  const abaExiste = abaEscolhida === "planejamento" || soOferta === (abaEscolhida === "completar");
+  const abaExiste =
+    abaEscolhida === "planejamento" || abaEscolhida === "arquivados" || soOferta === (abaEscolhida === "completar");
   const aba: AbaPrincipal = abaExiste ? abaEscolhida : "planejamento";
+
+  // Semestre e curso abertos na página de arquivados (TASK-115). Fica só na memória, à parte de
+  // `semestreAtivo`, e vale enquanto o curso da pessoa for o mesmo.
+  const [arquivado, setArquivado] = useState<{ cursoId: string; consulta: ConsultaArquivada } | null>(null);
+  const consultaArquivada = arquivado?.cursoId === dadosCurso.id ? arquivado.consulta : null;
 
   // As ofertas de turma chegam por curso, fora do JavaScript inicial. Primeiro
   // as do curso em uso. Depois, com o navegador ocioso, o índice global das
@@ -461,9 +472,41 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
   const ofertasDoCursoProntas = ofertasProntas(dadosCurso);
   const matriz = dadosCurso.matriz;
   const todasOfertas = dadosCurso.ofertas;
+  const [todasCestasPorSemestre, setTodasCestasPorSemestre] = useState<
+    Record<string, Record<string, SelecaoTurma[]>>
+  >(() => {
+    try {
+      const salvo = JSON.parse(localStorage.getItem(CHAVE_CESTAS_POR_SEMESTRE) ?? "null");
+      if (salvo && typeof salvo === "object" && Object.keys(salvo).length > 0) return salvo;
+    } catch {}
+    // Os semestres abaixo são LITERAIS DE PROPÓSITO e não acompanham a virada.
+    // São migrações de storage: a cesta v1 foi gravada quando 2026-1 era o
+    // semestre corrente, e a grade v0 quando era 2026-2. Trocá-los por
+    // SEMESTRE_CORRENTE arquivaria o planejamento antigo num semestre em que
+    // ele nunca existiu — na prática, apagaria a grade de quem migra.
+    try {
+      const salvoV1 = JSON.parse(localStorage.getItem(CHAVE_CESTA) ?? "null");
+      if (salvoV1 && typeof salvoV1 === "object") {
+        return { "2026-1": salvoV1 };
+      }
+    } catch {}
+    try {
+      const gradeAtual = JSON.parse(localStorage.getItem(CHAVE_GRADE) ?? "[]");
+      return { "2026-2": { A: gradeAtual } };
+    } catch {
+      return { [SEMESTRE_CORRENTE]: { A: [] } };
+    }
+  });
+
   const semestresDisponiveis = useMemo(
-    () => semestresDoCurso(dadosCurso),
-    [dadosCurso, versaoOfertas],
+    () =>
+      semestresDoSeletor(
+        semestresDoCurso(dadosCurso),
+        (s) =>
+          s === preferencias.semestreAtivo ||
+          Object.values(todasCestasPorSemestre[s] ?? {}).some((turmas) => turmas.length > 0),
+      ),
+    [dadosCurso, versaoOfertas, todasCestasPorSemestre, preferencias.semestreAtivo],
   );
 
   // o semestre guardado pode ser de outro curso: cai no padrão se não existir
@@ -586,32 +629,6 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
   const [erro, setErro] = useState<string | null>(null);
   const [gradeAtiva, setGradeAtiva] = useState<string>(() => {
     return localStorage.getItem(CHAVE_GRADE_ATIVA) ?? "A";
-  });
-
-  const [todasCestasPorSemestre, setTodasCestasPorSemestre] = useState<
-    Record<string, Record<string, SelecaoTurma[]>>
-  >(() => {
-    try {
-      const salvo = JSON.parse(localStorage.getItem(CHAVE_CESTAS_POR_SEMESTRE) ?? "null");
-      if (salvo && typeof salvo === "object" && Object.keys(salvo).length > 0) return salvo;
-    } catch {}
-    // Os semestres abaixo são LITERAIS DE PROPÓSITO e não acompanham a virada.
-    // São migrações de storage: a cesta v1 foi gravada quando 2026-1 era o
-    // semestre corrente, e a grade v0 quando era 2026-2. Trocá-los por
-    // SEMESTRE_CORRENTE arquivaria o planejamento antigo num semestre em que
-    // ele nunca existiu — na prática, apagaria a grade de quem migra.
-    try {
-      const salvoV1 = JSON.parse(localStorage.getItem(CHAVE_CESTA) ?? "null");
-      if (salvoV1 && typeof salvoV1 === "object") {
-        return { "2026-1": salvoV1 };
-      }
-    } catch {}
-    try {
-      const gradeAtual = JSON.parse(localStorage.getItem(CHAVE_GRADE) ?? "[]");
-      return { "2026-2": { A: gradeAtual } };
-    } catch {
-      return { [SEMESTRE_CORRENTE]: { A: [] } };
-    }
   });
 
   const [todasExclusoesPorSemestre, setTodasExclusoesPorSemestre] = useState<
@@ -1458,6 +1475,13 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
           executar: irPara(() => setAba("simulador")),
         });
       }
+      lista.push({
+        id: "ir:arquivados",
+        grupo: "Ir para",
+        rotulo: "Semestres arquivados",
+        termos: ["base histórica", "histórico de turmas", "turmas antigas", "2018"],
+        executar: irPara(() => setAba("arquivados")),
+      });
       lista.push(
         soOferta
           ? {
@@ -1567,6 +1591,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
       secaoSituacao: abaSituacao,
       secaoPlanejamento: abaPlanejamento,
       semestre: formatarSemestre(semestreAtivo),
+      semestreArquivado: consultaArquivada && formatarSemestre(consultaArquivada.semestre),
     });
     return montarContextoReporte({
       origem,
@@ -1753,7 +1778,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
       {/* Uma linha só, com o detalhe sob demanda. A versão anterior ocupava
           um quarto da tela do celular antes de qualquer conteúdo. O essencial
           (planejamento, turmas prováveis, vão mudar) continua sempre visível. */}
-      {dentroDaPlataforma && descritorSemestre.estado === "planejamento" && !sobreAberta && !comoUsarAberta && !guiaAberto && !naoMapeado && (
+      {dentroDaPlataforma && aba !== "arquivados" && descritorSemestre.estado === "planejamento" && !sobreAberta && !comoUsarAberta && !guiaAberto && !naoMapeado && (
         <details className="group mb-5 rounded-xl border border-zinc-200 bg-white text-sm text-zinc-800 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200">
           <summary className="flex min-h-11 cursor-pointer list-none items-center gap-2.5 px-3.5 py-2.5 [&::-webkit-details-marker]:hidden">
             <IconClipboard className="h-4 w-4 shrink-0 text-emerald-700 dark:text-emerald-400" />
@@ -1888,7 +1913,17 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
 
             {/* As turmas do curso ainda estão chegando (chunk sob demanda). Sem
                 elas o Planejamento mostraria um curso sem nenhuma matéria. */}
-            {!ofertasDoCursoProntas ? (
+            {aba === "arquivados" ? (
+              // Antes da espera das ofertas, porque esta página não usa nenhuma delas.
+              <Suspense fallback={<CarregadorPontos classe="text-zinc-400" rotulo="Carregando a página" />}>
+                <TelaSemestresArquivados
+                  key={dadosCurso.id}
+                  curso={dadosCurso}
+                  consulta={consultaArquivada}
+                  onConsultar={(consulta) => setArquivado({ cursoId: dadosCurso.id, consulta })}
+                />
+              </Suspense>
+            ) : !ofertasDoCursoProntas ? (
               <div className="flex min-h-64 flex-col items-center justify-center gap-3 rounded-xl border border-zinc-200 bg-white p-8 text-center text-sm text-zinc-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300">
                 {falhaOfertas ? (
                   <>
