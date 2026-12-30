@@ -34,8 +34,9 @@ import { criarMapaIdentidade } from "../../domain/motor/identidade";
 import { SeloAguardandoRegistro } from "./PainelRegistrosPendentes";
 
 export function renderizarTextoComCodigos(texto: string, matriz: Matriz) {
-  // Mesma forma de código do leitor de histórico. Cobre MAT7C2, FIS7F1 e LICOM7AB.
-  const partes = texto.split(/([A-Z]{2,5}\d[A-Z0-9]{0,4})/g);
+  // Qualquer palavra em maiúsculas de 3 a 12 letras e números pode ser código. Os câmpus usam
+  // MAT7C2, LICOM7AB, E8OPET2, PROJETOS00H e COE. Só ganha destaque a que existe na matriz.
+  const partes = texto.split(/(?<![\p{L}\d])([A-Z][A-Z0-9]{2,11})(?![\p{L}\d])/gu);
   return partes.map((parte, idx) => {
     const d = matriz.disciplinas.find((dm) => dm.codigo === parte);
     if (d) {

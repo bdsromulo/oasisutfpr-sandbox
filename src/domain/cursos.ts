@@ -1,3 +1,4 @@
+import { CURSOS_DOS_CAMPUS, hierarquiaDoRegistro, type CursoDoCampus } from "./cursosDosCampus";
 import type { Matriz, PerfilAluno } from "./tipos";
 
 /**
@@ -510,6 +511,35 @@ export const LIC_QUIMICA_CM_76: DescricaoCurso = {
   rotuloOpcoes: "Optativas",
 };
 
+/**
+ * Descrição de um curso do registro. Nenhum deles tem trilha a validar. As optativas são
+ * conjuntos com carga própria, que é o contrato de `gruposOpcao`.
+ */
+export function descricaoDoRegistro(c: CursoDoCampus): DescricaoCurso {
+  const hierarquia = hierarquiaDoRegistro(c);
+  return {
+    matriz: c.matriz,
+    agregadorTrilhas: null,
+    trilhasExigidas: 0,
+    categorias: c.humanidades
+      ? [{ id: "humanidades", conjunto: c.humanidades, rotulo: "humanidades", rotuloLongo: "Ciclo de Humanidades" }]
+      : [],
+    estagios: c.estagios.map(([codigo, ch], i) => ({
+      codigo,
+      rotulo: c.estagios.length > 1 ? `Estágio ${i + 1}` : "Estágio Curricular Obrigatório",
+      ch,
+    })),
+    rotuloBlocoTrilhas: "Optativas",
+    sufixoTrilha: "",
+    naoValidaveis: [],
+    trilhas: [],
+    gruposOpcao: c.grupos,
+    rotuloOpcoes: "Optativas",
+    ...(c.extensaoSoObrigatorias ? { extensaoSoObrigatorias: true } : {}),
+    ...(hierarquia ? { hierarquia } : {}),
+  };
+}
+
 const CURSOS: DescricaoCurso[] = [
   BSI_981,
   BSI_806,
@@ -524,6 +554,7 @@ const CURSOS: DescricaoCurso[] = [
   ENG_MECANICA_985,
   ENG_QUIMICA_CM_89,
   LIC_QUIMICA_CM_76,
+  ...CURSOS_DOS_CAMPUS.map(descricaoDoRegistro),
 ];
 
 /** Descrição do curso correspondente à matriz, com a BSI como padrão. */
@@ -682,6 +713,14 @@ export function rotuloDoConjunto(
 }
 
 /**
+ * Prova do ENADE. Nas licenciaturas há também a avaliação da prática, com o código APENADE.
+ * Nenhuma delas é disciplina, e as duas têm 0h.
+ */
+export function ehEnade(codigo: string): boolean {
+  return /^(AP)?ENADE/i.test(codigo);
+}
+
+/**
  * Componente da matriz que se cumpre fora da grade de aulas e nunca abre turma.
  *
  * São o ENADE, as Atividades Complementares, o Estágio e o TCC sem aula semanal.
@@ -695,7 +734,7 @@ export function cumpridoForaDaGrade(d: {
   modelo?: string;
   aulas_semanais?: { total: number };
 }): boolean {
-  if (d.codigo.startsWith("ENADE")) return true;
+  if (ehEnade(d.codigo)) return true;
   if ((d.aulas_semanais?.total ?? 0) > 0) return false;
   return /ativid|est[áa]gio|conclus/i.test(d.modelo ?? "");
 }

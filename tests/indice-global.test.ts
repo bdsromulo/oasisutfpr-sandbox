@@ -2,7 +2,7 @@ import "./comOfertas";
 import { readFileSync } from "node:fs";
 import { gzipSync } from "node:zlib";
 import { describe, expect, it } from "vitest";
-import { CURSOS } from "../src/domain/dadosCurso";
+import { CURSOS_COM_AVALIACAO as CURSOS } from "../src/domain/reviews/indiceGlobal";
 import { nomeDaDisciplinaParaAvaliacao } from "../src/domain/reviews/alvos";
 import {
   construirIndiceGlobal,

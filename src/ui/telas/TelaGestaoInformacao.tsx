@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { TOTAL_ATENDIDO } from "../../domain/matrizesAtendidas";
 import { IconFolders } from "../icons";
 
 /**
@@ -165,7 +166,7 @@ const SWOT = [
     tom: "bom" as const,
     itens: [
       "Histórico escolar processado inteiro no navegador, sem trânsito de dado pessoal.",
-      "Treze matrizes de dez cursos cobertas pelo mesmo motor de pré-requisitos e equivalências.",
+      `${TOTAL_ATENDIDO.matrizes} matrizes de ${TOTAL_ATENDIDO.cursos} cursos cobertas pelo mesmo motor de pré-requisitos e equivalências.`,
       "Pipeline de dados versionado, com validadores que reprovam a importação diante de qualquer erro.",
       "Avaliações da comunidade já publicadas, com moderação humana antes de irem ao ar.",
       "Custo de operação nulo, por rodar como site estático.",
@@ -421,7 +422,7 @@ const FONTES = [
 
 const AQUISICAO = [
   {
-    info: "Matrizes atendidas (981, 806, 844, 962, 968, 978, 823, 973, 976, 970, 985, 89 e 76)",
+    info: `Matrizes atendidas (${TOTAL_ATENDIDO.matrizes}, de ${TOTAL_ATENDIDO.cursos} cursos em ${TOTAL_ATENDIDO.campus} câmpus)`,
     dado: "Disciplinas, período, conjunto e categoria, cargas horárias, pré-requisitos e equivalências",
     fonte: (
       <>

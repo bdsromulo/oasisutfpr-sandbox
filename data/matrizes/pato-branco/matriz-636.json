@@ -1,0 +1,3433 @@
+{
+ "matriz": 636,
+ "curso": "ENGENHARIA CIVIL (203)",
+ "campus": "Pato Branco",
+ "fonte": "Consulta Curso e Matriz Curricular - Portal do Aluno UTFPR",
+ "cargas": {
+  "obrigatorias": 3660,
+  "optativas": 240,
+  "extensao": 430,
+  "eletiva": 0,
+  "soma": 4330,
+  "soma_sem_ext": 3900,
+  "chext_disc_obrigatorias": 30,
+  "chext_disc_optativas": 300,
+  "ch_total_ppc": 4300
+ },
+ "conjuntos": {
+  "785": {
+   "nome": "Optativas Profissionalizantes",
+   "pai": null,
+   "periodo_inicial": 7,
+   "periodo_final": 10,
+   "ch": 180,
+   "ch_semanal": 12
+  },
+  "786": {
+   "nome": "Optativas Ciclo De Humanidades",
+   "pai": null,
+   "periodo_inicial": 2,
+   "periodo_final": 4,
+   "ch": 60,
+   "ch_semanal": 3
+  }
+ },
+ "eletiva": null,
+ "disciplinas": [
+  {
+   "codigo": "EG41NB",
+   "nome": "Expressão Gráfica",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "DT41G",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "DT41QB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "DT42CP",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "DT44EL",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EG21NB",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENADEI",
+   "nome": "Enade Ingressante",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Enade Ingressante",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "GA41NB",
+   "nome": "Geometria Analítica",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "GA21NB",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "IE41CV",
+   "nome": "Introdução À Engenharia Civil",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "IE21NB",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LP41NB",
+   "nome": "Leitura E Produção De Gêneros Acadêmicos",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CL21NB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CL22NB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CO31M",
+     "cht": 48,
+     "grupo": null
+    },
+    {
+     "codigo": "CO31QB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LP41S",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PC41NB",
+   "nome": "Pré-Cálculo",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CD21NB",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AL42NB",
+   "nome": "Algebra Linear",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "GA41NB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "GA21NB",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CA42NB",
+   "nome": "Ciências Do Ambiente",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CA22NB",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CD42NB",
+   "nome": "Cálculo Diferencial E Integral",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "PC41NB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CD21NB",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "CV41NB",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QU42NB",
+   "nome": "Química",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 2,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "QU22NB",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TO42CV",
+   "nome": "Topografia",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "TG42G",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "TP22CV",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "TP41CA",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS42NB",
+   "nome": "Alongamento, Relaxamento E Saúde",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EC42NB",
+   "nome": "Esportes Coletivos",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EC22NB",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ED42NB",
+   "nome": "Envelhecimento Populacional/Demográfico E Desenvolvimento",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "FE42NB",
+   "nome": "Fundamentos Da Ética",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EP35QB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FE22HM",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FI42NB",
+   "nome": "Filosofia Da Ciência E Da Tecnologia",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FC22HM",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HC42NB",
+   "nome": "História E Cultura Afro- Brasileira",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HC22HM",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HT42NB",
+   "nome": "História Da Técnica E Da Tecnologia",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HT22HM",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LEM701",
+   "nome": "Francês Para Fins Acadêmicos Dd 1",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "LEM702",
+   "nome": "Francês Para Fins Acadêmicos Dd 2",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "LEM703",
+   "nome": "Francês Para Fins Acadêmicos Dd 3",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "LI42NB",
+   "nome": "Libras 1",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "IL42L",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "IL42NB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB22HM",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB23A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB24B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB25M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB51LT",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI27G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI37QL",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LR42NB",
+   "nome": "Libras 2",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "LB26M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB27G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB42NB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB43L",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB52LT",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI22HM",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI24B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LR23A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MA42NB",
+   "nome": "Meio Ambiente E Sociedade",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MA37QB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MS22HM",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QV42NB",
+   "nome": "Qualidade De Vida",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "QV22HM",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QV23A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "RL42NB",
+   "nome": "Relações Humanas E Liderança",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HL22HM",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "RH22HM",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SP42NB",
+   "nome": "Sociedade E Política No Brasil",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CH22NB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "SP22HM",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ST42NB",
+   "nome": "Sociologia Do Trabalho",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CH22NB",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TS42NB",
+   "nome": "Tecnologia E Sociedade",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CH22NB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "TS22HM",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "VL42NB",
+   "nome": "Voleibol",
+   "periodo": 2,
+   "conjunto": 786,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AP43NB",
+   "nome": "Algoritmos E Programação",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CP21NB",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CV42NB",
+   "nome": "Cálculo Em Várias Variáveis Reais",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CD42NB",
+    "GA41NB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CD22NB",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "DA43NB",
+   "nome": "Desenho Arquitetônico",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EG41NB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "DA23CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FT41NB",
+   "nome": "Física Teórica I",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FI21NB",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "MM42QB",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MC43CV",
+   "nome": "Materiais De Construção 1",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "QU42NB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MC25CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PE43NB",
+   "nome": "Probabilidade E Estatística",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CD42NB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ES31QB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "PE22NB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PE23NB",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CN44NB",
+   "nome": "Cálculo Numérico",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "AP43NB",
+    "CD42NB",
+    "GA41NB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CN24NB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CN43NB",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ES44CV",
+   "nome": "Estática",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "AL42NB",
+    "FT41NB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MG24NB",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FS42NB",
+   "nome": "Física Experimental A",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FT41NB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FE43QB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FI22NB",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FT42NB",
+   "nome": "Física Teórica Ii",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FT41NB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AM43QB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FI22NB",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GO44CV",
+   "nome": "Geoprocessamento",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "SR24CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MC44CV",
+   "nome": "Materiais De Construção 2",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MC23CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TC44CV",
+   "nome": "Tecnologia Da Construção 1",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PC24CV",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FS43NB",
+   "nome": "Física Experimental B",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FS42NB",
+    "FT42NB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FE44QB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FI23NB",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GA45CV",
+   "nome": "Geologia Aplicada À Engenharia",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "GO44CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "GA26CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MC45CV",
+   "nome": "Materiais De Construção 3",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MC44CV",
+    "PE43NB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MC24CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MF45NB",
+   "nome": "Mecânica Dos Fluidos 1",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FT42NB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MF24NB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MF44MC",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PA42NB",
+   "nome": "Psicologia Aplicada Ao Trabalho",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PS22HM",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "RM45CV",
+   "nome": "Resistência Dos Materiais 1",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ES44CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MM44MC",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "RM25CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SE45CV",
+   "nome": "Sistemas Estruturais",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "ES44CV"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TC45CV",
+   "nome": "Tecnologia Da Construção 2",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 2,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [
+    "MC43CV",
+    "MC44CV",
+    "TC44CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PC25CV",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EI46CV",
+   "nome": "Estruturas Isostáticas",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ES44CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "TE26CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GE46NB",
+   "nome": "Gestão De Pessoas",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "GP28NB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GP29NB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GP42NB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GP43G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GP45M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GP46QB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GS28EL",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GS46CV",
+   "nome": "Gestão Da Segurança Do Trabalho Na Construção Civil",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FE24CV",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HA46CV",
+   "nome": "Hidrologia",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MF45NB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "HA26CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "IE46CV",
+   "nome": "Instalações Elétricas Prediais",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FS43NB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "IE25CV",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "IE45EL",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MF46NB",
+   "nome": "Mecânica Dos Fluidos 2",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MF25NB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MF45MC",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MS46CV",
+   "nome": "Mecânica Dos Solos",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "GA45CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MS27CV",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "RM46CV",
+   "nome": "Resistência Dos Materiais 2",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "RM45CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "RM26CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TR46CV",
+   "nome": "Transportes",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "TR25CV",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CT47NB",
+   "nome": "Custos",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CS43G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CT43MC",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CT46M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CT47QB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GF24NB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GF27NB",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EA47CV",
+   "nome": "Estruturas De Aço",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "RM46CV",
+    "SE45CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CM28CV",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EH47CV",
+   "nome": "Estruturas Hiperestáticas",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EI46CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "TE27CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EM47CV",
+   "nome": "Estruturas De Madeira",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "RM45CV",
+    "SE45CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CM27CV",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ES40CV",
+   "nome": "Estágio Curricular Obrigatório",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Estágio",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 360
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HI47CV",
+   "nome": "Hidráulica",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 1,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "MF45NB",
+    "MF46NB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "HI26CV",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PA47CV",
+   "nome": "Projeto Arquitetônico",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "DA43NB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PA27CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PG47CV",
+   "nome": "Projeto Geométrico De Rodovias",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "GO44CV",
+    "TO42CV",
+    "TR46CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ES26CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AA47CV",
+   "nome": "Concreto Auto-Adensável",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "MC45CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AA29CV",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AD47CV",
+   "nome": "Análise Dinâmica De Estruturas",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AP47CV",
+   "nome": "Avaliações E Perícias",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "EO48CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AP28CV",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CI47CV",
+   "nome": "Projeto De Prevenção E Combate A Incêndio",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "CP47CV",
+   "nome": "Concreto Protendido",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "RM45CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP29CV",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CS47CV",
+   "nome": "Construções Sustentáveis",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CS29CV",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CT47CV",
+   "nome": "Canalização De Tráfego",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CT28CV",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "DC47CV",
+   "nome": "Durabilidade Do Concreto",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "MC45CV"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE47CV",
+   "nome": "Estruturas De Edifícios",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 15,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CA48CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EE30CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FE47CV",
+   "nome": "Ferrovias",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "PG47CV",
+    "TO42CV",
+    "TR46CV"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "FJ47CV",
+   "nome": "Fundamentos Juridicos Na Engenharia Civil",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FJ29CV",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GA47CV",
+   "nome": "Gestão Ambiental Aplicada À Engenharia Civil",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "GV47CV",
+   "nome": "Gerência De Pavimentos",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "PV48CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "GP29CV",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "IM47CV",
+   "nome": "Introdução À Modelagem Hidrológica E Hidráulica",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 45,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "HA46CV"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ME47CV",
+   "nome": "Método Dos Elementos Finitos Para Mecânica Estrutural",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "RM46CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ME28CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MP47CV",
+   "nome": "Manutenção Predial E Patologias Das Estruturas De Concreto Armado",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "CA48CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PP29CV",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MU47CV",
+   "nome": "Mobilidade Urbana",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "GO44CV"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "NR47CV",
+   "nome": "Noções De Recuperação De Áreas Degradadas",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 30,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "GA45CV"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PE47CV",
+   "nome": "Projetos Arquitetônicos Utilizando Estratégias Bioclimáticas",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PN47CV",
+   "nome": "Pontes",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CA48CV",
+    "EI46CV"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PS47CV",
+   "nome": "Projeto De Sistemas De Drenagem Urbana",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "HA46CV",
+    "HI47CV"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "QC47CV",
+   "nome": "Qualidade Na Construção Civil",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "EO48CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "QC28CV",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SP47CV",
+   "nome": "Sistemas Produtivos",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "SS47CV",
+   "nome": "Sistemas Sustentáveis De Drenagem Urbana",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "SA48CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "SS28CV",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SV47CV",
+   "nome": "Segurança Viária",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TR46CV"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TM47CV",
+   "nome": "Tópicos Matemáticos Para Engenheiros",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 45,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "US47CV",
+   "nome": "Incompatibilidades No Uso Do Solo",
+   "periodo": 7,
+   "conjunto": 785,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "GA45CV"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "CA48CV",
+   "nome": "Concreto Armado 1",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "RM45CV",
+    "SE45CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CA28CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE48NB",
+   "nome": "Empreendedorismo",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EE25S",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EE27CP",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EE29EL",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EE43G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EE45MC",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EE45S",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EE46M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EE47CA",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EE47EL",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EE48CP",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EM29MC",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EM31E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EM35M",
+     "cht": 32,
+     "grupo": null
+    },
+    {
+     "codigo": "EP22B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EO48CV",
+   "nome": "Especificações E Orçamentos",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TC45CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EO27CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "IH48CV",
+   "nome": "Instalações Hidrossanitárias Prediais",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "HI47CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "IH28CV",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MP48NB",
+   "nome": "Metodologia Da Pesquisa",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MP23NB",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PV48CV",
+   "nome": "Pavimentação",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MS46CV",
+    "TR46CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PV27CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SA48CV",
+   "nome": "Saneamento Ambiental",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 1,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "HA46CV",
+    "HI47CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "SN27CV",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CA49CV",
+   "nome": "Concreto Armado 2",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CA48CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CA29CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "DF49CV",
+   "nome": "Dimensionamento De Fundações E Obras De Terra",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 5,
+    "praticas": 0,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "CA48CV",
+    "MS46CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EF29CV",
+     "cht": 60,
+     "grupo": "1"
+    },
+    {
+     "codigo": "FU28CV",
+     "cht": 60,
+     "grupo": "1"
+    }
+   ]
+  },
+  {
+   "codigo": "GO49CV",
+   "nome": "Gerenciamento De Obras",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EO48CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "GO29CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PI49CV",
+   "nome": "Projeto Integrador",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 30,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "CA42NB",
+    "GE46NB",
+    "LP41NB",
+    "MP48NB",
+    "PA42NB"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TC49CV",
+   "nome": "Trabalho De Conclusão De Curso 1",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "TC29CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AC40CV",
+   "nome": "Atividades Complementares",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Atividades Complementares",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ENADEC",
+   "nome": "Enade Concluinte",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Enade Concluinte",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TC40CV",
+   "nome": "Trabalho De Conclusão De Curso 2",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Trabalho De Conclusão",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TC49CV"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "TC30CV",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it, vi } from "vitest";
 import { CURSOS } from "../src/domain/dadosCurso";
+import { CURSOS_DOS_CAMPUS } from "../src/domain/cursosDosCampus";
 import { descricaoDoCurso, hierarquiaDe } from "../src/domain/cursos";
 
 // TASK-102. O setup global já carregou todas as matrizes. Aqui cada teste importa
@@ -87,7 +88,8 @@ describe("matrizes sob demanda", () => {
     // mudar a legenda, este teste avisa.
     // Só os cursos que declaram hierarquia. Os outros nunca usaram o mapa.
     const declarados = CURSOS.filter((c) => descricaoDoCurso(c.matriz.matriz).hierarquia);
-    expect(declarados.map((c) => c.matriz.matriz).sort()).toEqual([823, 968, 973, 978]);
+    const doRegistro = new Set(CURSOS_DOS_CAMPUS.map((c) => c.matriz));
+    expect(declarados.map((c) => c.matriz.matriz).filter((m) => !doRegistro.has(m)).sort()).toEqual([823, 968, 973, 978]);
     for (const c of declarados) {
       const escrita = descricaoDoCurso(c.matriz.matriz).hierarquia;
       expect(escrita, c.id).toEqual(hierarquiaDe(c.matriz.conjuntos));

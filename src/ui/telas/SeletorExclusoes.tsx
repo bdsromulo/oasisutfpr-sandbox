@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import type { Matriz, OfertaSemestre } from "../../domain/tipos";
-import { descricaoDoCurso, ehTrilha } from "../../domain/cursos";
+import { descricaoDoCurso, ehTrilha, ehEnade } from "../../domain/cursos";
 import { IconBan, IconInfo } from "../icons";
 
 /**
@@ -151,7 +151,7 @@ export function SeletorExclusoes(props: {
   const discDisponiveis = useMemo(() => {
     const vistas = new Map<string, { codigo: string; nome: string }>();
     for (const d of matriz.disciplinas) {
-      if (d.codigo.startsWith("ENADE")) continue;
+      if (ehEnade(d.codigo)) continue;
       vistas.set(d.codigo, { codigo: d.codigo, nome: d.nome });
     }
     return [...vistas.values()].sort((a, b) => a.nome.localeCompare(b.nome, "pt-BR"));

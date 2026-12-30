@@ -36,7 +36,8 @@ import {
   idDaUnidade,
   type Roster,
 } from "../src/domain/reviews/professores";
-import { CURSOS, carregarTodasMatrizes, carregarTodasOfertas } from "../src/domain/dadosCurso";
+import { carregarTodasMatrizes, carregarTodasOfertas } from "../src/domain/dadosCurso";
+import { CURSOS_COM_AVALIACAO } from "../src/domain/reviews/indiceGlobal";
 
 const CAMINHO_SAIDA = "data/reviews.json";
 const CAMINHO_CONGELADAS = "data/reviews-forms.json";
@@ -190,9 +191,9 @@ export function validarEConverter(tabela: string[][], antigas: readonly Review[]
   }
   if (erros.length) return { reviews: [], erros, ignoradas: 0, pendentes: [] };
 
-  const roster = construirRoster(CURSOS);
+  const roster = construirRoster(CURSOS_COM_AVALIACAO);
   const codigosConhecidos = new Set<string>();
-  for (const curso of CURSOS) {
+  for (const curso of CURSOS_COM_AVALIACAO) {
     for (const d of curso.matriz.disciplinas) codigosConhecidos.add(d.codigo);
     for (const oferta of Object.values(curso.ofertas)) {
       for (const d of oferta.disciplinas) codigosConhecidos.add(d.codigo);

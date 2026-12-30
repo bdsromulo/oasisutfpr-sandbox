@@ -34,6 +34,7 @@ import {
   categoriaSimples,
   grupoOpcaoDe,
   TETO_CH_SEMESTRE,
+  ehEnade,
 } from "../cursos";
 import { criarMapaIdentidade, type MapaIdentidade } from "./identidade";
 import { buscarOfertaParaPlanejamento, cumpre } from "./elegiveis";
@@ -410,7 +411,7 @@ function categoriaDe(d: DisciplinaMatriz, matriz: Matriz): IdCategoria | null {
 
 /** Estágio e atividades complementares não são turma: não disputam vaga na grade. */
 function ocupaVaga(d: DisciplinaMatriz): boolean {
-  return d.aulas_semanais.total > 0 && !d.codigo.startsWith("ENADE");
+  return d.aulas_semanais.total > 0 && !ehEnade(d.codigo);
 }
 
 /**
@@ -515,7 +516,7 @@ export function alternativasPara(
 
   return matriz.disciplinas
     .filter((d) => {
-      if (d.codigo === codigo || d.codigo.startsWith("ENADE")) return false;
+      if (d.codigo === codigo || ehEnade(d.codigo)) return false;
       if (ocupados.has(d.codigo)) return false;
       if (categoriaDe(d, matriz) !== cat) return false;
       if (cumpre(d.codigo, perfil, mapa)) return false;
@@ -730,7 +731,7 @@ export function simularFormatura(
   const obrigatoriasPendentes = matriz.disciplinas.filter(
     (d) =>
       d.conjunto === null &&
-      !d.codigo.startsWith("ENADE") &&
+      !ehEnade(d.codigo) &&
       !ehEstagio(d.codigo) &&
       !cumpre(d.codigo, perfil, mapa),
   );
@@ -781,7 +782,7 @@ export function simularFormatura(
   // Obrigatórias: o mínimo é o roster inteiro. Demais categorias: escolhe-se o
   // menor conjunto que fecha a carga, então todas entram no pool de candidatas.
   const elegiveisAoPlano = matriz.disciplinas.filter((d) => {
-    if (d.codigo.startsWith("ENADE")) return false;
+    if (ehEnade(d.codigo)) return false;
     if (cumpre(d.codigo, perfil, mapa)) return false;
     const cat = categoriaDe(d, matriz);
     if (cat === null) return false;
@@ -847,7 +848,7 @@ export function simularFormatura(
   const semOfertaObrigatorias = matriz.disciplinas.filter(
     (d) =>
       d.conjunto === null &&
-      !d.codigo.startsWith("ENADE") &&
+      !ehEnade(d.codigo) &&
       !cumpre(d.codigo, perfil, mapa) &&
       ocupaVaga(d) &&
       saz.de(d.codigo) === "sem_oferta",

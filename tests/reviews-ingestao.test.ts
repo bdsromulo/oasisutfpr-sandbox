@@ -13,7 +13,7 @@ import {
   COLUNAS_OBRIGATORIAS,
 } from "../scripts/ingerir-reviews";
 import { construirRoster } from "../src/domain/reviews/professores";
-import { CURSOS } from "../src/domain/dadosCurso";
+import { CURSOS_COM_AVALIACAO as CURSOS } from "../src/domain/reviews/indiceGlobal";
 import { LIMITE_COMENTARIO, type Review } from "../src/domain/reviews/tipos";
 import congeladas from "../data/reviews-forms.json";
 

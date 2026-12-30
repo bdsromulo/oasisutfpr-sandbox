@@ -5,6 +5,7 @@ import {
   descricaoDoCurso,
   ehTrilha,
   grupoOpcaoDe,
+  ehEnade,
 } from "../cursos";
 import { criarMapaIdentidade } from "./identidade";
 
@@ -167,8 +168,6 @@ function noDe(
 /** Board das obrigatórias + 2º estrato, em colunas por período. */
 export function montarBoardObrigatorias(matriz: Matriz): Board {
   // O Enade não é disciplina cursável (0h) e só polui o fluxo.
-  const ehEnade = (c: string) => c.startsWith("ENADE");
-
   const obrigatorias = matriz.disciplinas.filter((d) => d.conjunto === null && !ehEnade(d.codigo));
   const curso = descricaoDoCurso(matriz);
   const conjSegundoEstrato = curso.categorias.find((c) => c.id === "segundoEstrato")?.conjunto ?? null;

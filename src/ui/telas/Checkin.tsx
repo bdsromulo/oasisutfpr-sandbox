@@ -1,7 +1,9 @@
 import { useId, useState } from "react";
 import { buscarCursos, CAMPI, CAMPUS_PADRAO, campusPorId, cursoDoCatalogo, CURSOS_MAPEADOS, idDoCurso } from "../../domain/catalogo";
+import { chaveNoCatalogo, CURSOS_DOS_CAMPUS, type CursoDoCampus } from "../../domain/cursosDosCampus";
+import { MATRIZES_ATENDIDAS } from "../../domain/matrizesAtendidas";
 import type { SavefileOasis } from "../../domain/savefile";
-import { Card, Botao, Badge, CarregadorPontos, LinkBotao } from "../componentes";
+import { Card, Botao, Badge, CarregadorPontos, Chevron, LinkBotao } from "../componentes";
 import { linkDeEnvio } from "../rotaDeEnvio";
 import { ModalComoGerarHistorico } from "./ModalComoGerarHistorico";
 import {
@@ -23,6 +25,28 @@ export interface OpcaoMatriz {
   rotulo: string;
   nota: string;
   disponivel: boolean;
+}
+
+/** Opções dos cursos do registro. Com duas matrizes no curso, a primeira é a vigente. */
+function opcoesDoRegistro(): Record<string, OpcaoMatriz[]> {
+  const horas = (n: number) => `${n.toLocaleString("pt-BR")}h`;
+  const nota = ({ horas: [obrigatorias, optativas, extensao, eletivas] }: CursoDoCampus) => {
+    const partes = [
+      `${horas(obrigatorias)} obrigatórias`,
+      `${horas(optativas)} de optativas`,
+      ...(extensao ? [`${horas(extensao)} de extensão`] : []),
+      ...(eletivas ? [`${horas(eletivas)} de eletivas`] : []),
+    ];
+    return `Implementada com ${partes.slice(0, -1).join(", ")} e ${partes[partes.length - 1]}.`;
+  };
+  const opcoes: Record<string, OpcaoMatriz[]> = {};
+  for (const c of CURSOS_DOS_CAMPUS) {
+    if (c.antiga) continue;
+    const doCurso = (opcoes[chaveNoCatalogo(c)] ??= []);
+    const situacao = doCurso.length === 0 ? "Vigente" : "Anterior";
+    doCurso.push({ numero: String(c.matriz), rotulo: `${c.matriz} (${situacao})`, nota: nota(c), disponivel: true });
+  }
+  return opcoes;
 }
 
 /**
@@ -114,6 +138,7 @@ export const MATRIZES_DO_CURSO: Record<string, OpcaoMatriz[]> = {
       disponivel: true,
     },
   ],
+  ...opcoesDoRegistro(),
   design: [
     {
       numero: "976",
@@ -123,20 +148,6 @@ export const MATRIZES_DO_CURSO: Record<string, OpcaoMatriz[]> = {
     },
   ],
 };
-
-/** Relação pública exibida junto da importação, inclusive matrizes detectadas só pelo PDF. */
-const CURSOS_DISPONIVEIS = [
-  { nome: "Sistemas de Informação", matrizes: ["806", "981"] },
-  { nome: "Engenharia de Computação", matrizes: ["844", "962"] },
-  { nome: "Engenharia Eletrônica", matrizes: ["968"] },
-  { nome: "Engenharia de Controle e Automação", matrizes: ["978"] },
-  { nome: "Engenharia Mecatrônica", matrizes: ["823", "973"] },
-  { nome: "Design", matrizes: ["976"] },
-  { nome: "Design Gráfico", matrizes: ["970"] },
-  { nome: "Engenharia Mecânica", matrizes: ["985"] },
-  { nome: "Engenharia Química (Campo Mourão)", matrizes: ["89"] },
-  { nome: "Licenciatura em Química (Campo Mourão)", matrizes: ["76"] },
-];
 
 /** O que o check-in guarda para entrar sem histórico num curso do catálogo. Nulo se ele não existe. */
 export function dadosParaEntrar(cursoId: string): DadosCheckin | null {
@@ -266,22 +277,36 @@ export function TelaCheckin(props: Props) {
             <div className="border-t border-zinc-200 pt-4 dark:border-zinc-800">
               <h3 className={ROTULO}>Cursos e matrizes disponíveis</h3>
               <p className="mt-1 text-xs text-zinc-600 dark:text-zinc-400">
-                O histórico funciona para estes cursos. Os de fora de Curitiba trazem o nome do câmpus. Se o
-                seu não está aqui,{" "}
+                O histórico funciona para estes cursos. Abra o seu câmpus para ver a lista. Se o seu curso não
+                está nela,{" "}
                 <a href={linkDeEnvio()} className="underline underline-offset-2">envie o seu curso</a>.
               </p>
-              <ul className="mt-2 space-y-1">
-                {CURSOS_DISPONIVEIS.map((item) => (
-                  <li key={item.nome} className="flex items-baseline justify-between gap-3 text-sm text-zinc-700 dark:text-zinc-300">
-                    <span className="min-w-0">{item.nome}</span>
-                    <span className="flex shrink-0 gap-2 text-xs text-zinc-600 dark:text-zinc-400">
-                      {item.matrizes.map((numero) => (
-                        <span key={numero}>{numero}</span>
+              <div className="mt-2 divide-y divide-zinc-200 rounded-lg border border-zinc-200 dark:divide-zinc-800 dark:border-zinc-800">
+                {MATRIZES_ATENDIDAS.map((c) => (
+                  <details key={c.id} className="group">
+                    <summary className="flex min-h-11 cursor-pointer list-none items-center gap-3 px-3 py-2 text-sm text-zinc-800 transition-colors hover:bg-zinc-50 dark:text-zinc-200 dark:hover:bg-zinc-800/50 [&::-webkit-details-marker]:hidden">
+                      <span className="min-w-0 flex-1">{c.campus}</span>
+                      <span className="shrink-0 text-xs text-zinc-600 dark:text-zinc-400">
+                        {c.cursos.length === 1 ? "1 curso" : `${c.cursos.length} cursos`}
+                      </span>
+                      <span className="group-open:hidden"><Chevron aberto={false} classe="text-zinc-500 dark:text-zinc-400" /></span>
+                      <span className="hidden group-open:inline"><Chevron aberto classe="text-zinc-500 dark:text-zinc-400" /></span>
+                    </summary>
+                    <ul className="space-y-1 px-3 pb-3 pt-1">
+                      {c.cursos.map((item) => (
+                        <li key={item.nome} className="flex items-baseline justify-between gap-3 text-sm text-zinc-700 dark:text-zinc-300">
+                          <span className="min-w-0">{item.nome}</span>
+                          <span className="flex shrink-0 gap-2 text-xs text-zinc-600 dark:text-zinc-400">
+                            {item.matrizes.map((numero) => (
+                              <span key={numero}>{numero}</span>
+                            ))}
+                          </span>
+                        </li>
                       ))}
-                    </span>
-                  </li>
+                    </ul>
+                  </details>
                 ))}
-              </ul>
+              </div>
             </div>
 
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-zinc-200 pt-4 dark:border-zinc-800">

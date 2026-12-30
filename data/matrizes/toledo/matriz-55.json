@@ -1,0 +1,3166 @@
+{
+ "matriz": 55,
+ "curso": "ENG. DE COMPUTAÇÃO (20)",
+ "campus": "Toledo",
+ "fonte": "Consulta Curso e Matriz Curricular - Portal do Aluno UTFPR",
+ "cargas": {
+  "obrigatorias": 3255,
+  "optativas": 255,
+  "extensao": 360,
+  "eletiva": 0,
+  "soma": 3870,
+  "soma_sem_ext": 3510,
+  "chext_disc_obrigatorias": 360,
+  "chext_disc_optativas": 0,
+  "ch_total_ppc": 3510
+ },
+ "conjuntos": {
+  "61": {
+   "nome": "Aprofundamento",
+   "pai": null,
+   "periodo_inicial": 8,
+   "periodo_final": 9,
+   "ch": 120,
+   "ch_semanal": 8
+  },
+  "62": {
+   "nome": "Humanidades",
+   "pai": null,
+   "periodo_inicial": 3,
+   "periodo_final": 10,
+   "ch": 135,
+   "ch_semanal": 9
+  }
+ },
+ "eletiva": null,
+ "disciplinas": [
+  {
+   "codigo": "ECP41A",
+   "nome": "Geometria Analítica",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CP41C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "LMA2E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP41B",
+   "nome": "Matemática Discreta",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CP41D",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP41C",
+   "nome": "Fundamentos De Programação",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CP41F",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EET41B",
+     "cht": 60,
+     "grupo": "1"
+    },
+    {
+     "codigo": "EET42B",
+     "cht": 60,
+     "grupo": "1"
+    }
+   ]
+  },
+  {
+   "codigo": "ENADEI",
+   "nome": "Enade Ingressante",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Enade Ingressante",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "FIS001",
+   "nome": "Física 1",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP42B",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "CP41E",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "CV42C",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "ET41C",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "OPMAT20",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT001",
+   "nome": "Cálculo Diferencial E Integral 1",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 6,
+    "praticas": 0,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP41A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "CP41B",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "CV41B",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "ET41B",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "LMA2D",
+     "cht": 60,
+     "grupo": "6"
+    },
+    {
+     "codigo": "LMA3D",
+     "cht": 45,
+     "grupo": "6"
+    }
+   ]
+  },
+  {
+   "codigo": "ECP42A",
+   "nome": "Álgebra Linear",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP41A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP42C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP42B",
+   "nome": "Lógica Para Computação",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CP42D",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP42C",
+   "nome": "Algoritmos E Estrutura De Dados 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP41C"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP42F",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS002",
+   "nome": "Física 2",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "FIS001"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP43D",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "CP42E",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "CV43C",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "ET42C",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "OPMAT21",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT003",
+   "nome": "Cálculo Diferencial E Integral 2",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT001"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP42A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CP42B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CV42B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ET42B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "LMA4D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MA4B",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP43A",
+   "nome": "Probabilidade E Estatística",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CP43A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EBP42D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ECV43C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EET42A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "LMA6F",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MA8B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP43B",
+   "nome": "Algoritmos E Estrutura De Dados 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP42C"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP43F",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS003",
+   "nome": "Física 3",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "FIS002"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP44C",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "CP43E",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "CV44C",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "ET42D",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "OPMAT22",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT004",
+   "nome": "Cálculo Diferencial E Integral 3",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT003"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP43B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CV43B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ET43L",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT005",
+   "nome": "Equações Diferenciais Ordinárias",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP41A",
+    "MAT003"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP43C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CV43E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ET43A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "LMA5D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MA5B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM001",
+   "nome": "Leitura E Escrita Acadêmica",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:3"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP41D",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CP42A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CV41G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EQ51B",
+     "cht": 32,
+     "grupo": null
+    },
+    {
+     "codigo": "ET42A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT51E",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MA1B",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "TSIN34G",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "TSI31F",
+     "cht": 48,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM002",
+   "nome": "Economia Contemporânea",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:3"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP45F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "TSI36G",
+     "cht": 33,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM003",
+   "nome": "Economia Política",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:3"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "HU40P",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM004",
+   "nome": "Engenharia E Gestão Financeira 1",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:5"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM005",
+   "nome": "Engenharia E Gestão Financeira 2",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "HUM004"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM006",
+   "nome": "Estudos Culturais E Relações Étnico- Raciais",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HU40I",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM007",
+   "nome": "Filosofia Da Tecnologia",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:3"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "HU40D",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM008",
+   "nome": "Gestão Da Produção",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:6"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM009",
+   "nome": "Inglês 1",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM010",
+   "nome": "Inglês 2",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "HUM009",
+    "Período:4"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM011",
+   "nome": "Inglês 3",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "HUM010",
+    "Período:4"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM012",
+   "nome": "Inglês 4",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "HUM011",
+    "Período:4"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM013",
+   "nome": "Inglês 5",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "HUM012"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM014",
+   "nome": "Libras",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HU40M",
+     "cht": 30,
+     "grupo": "5"
+    },
+    {
+     "codigo": "HU40N",
+     "cht": 30,
+     "grupo": "5"
+    }
+   ]
+  },
+  {
+   "codigo": "HUM015",
+   "nome": "Meio Ambiente E Sociedade",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HU40F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "OPMAT19",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM016",
+   "nome": "Historia Da Tecnologia",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:3"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "HU40B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "TSIN33G",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM018",
+   "nome": "Gestão De Projetos",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:6"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ET46A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM019",
+   "nome": "Comunicação Organizacional",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:3"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "HUM041",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "TSIN33F",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM020",
+   "nome": "Empreendedorismo",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:5"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP48A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ET47A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "TSIN35G",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM027",
+   "nome": "Francês Para Fins Acadêmicos Dd 1",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "LEM701",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM028",
+   "nome": "Francês Para Fins Acadêmicos Dd 2",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "HUM027"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "LEM702",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM029",
+   "nome": "Francês Para Fins Acadêmicos Dd 3",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "HUM028"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "LEM703",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM030",
+   "nome": "Promoção Da Saúde E Qualidade De Vida",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM031",
+   "nome": "Noções Básicas De Primeiros Socorros",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM032",
+   "nome": "Dinâmica Das Relações Interpessoais",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM039",
+   "nome": "Primeiros Socorros",
+   "periodo": 3,
+   "conjunto": 62,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ECP44A",
+   "nome": "Cálculo 4",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT005"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP44A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EET44A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OPMAT23",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP44B",
+   "nome": "Circuitos Elétricos 1",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FIS003"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP44C",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EET43B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP44C",
+   "nome": "Fundamentos De Orientação A Objetos",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP43B"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ECP44D",
+   "nome": "Banco De Dados",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP42C"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP45E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "TSIN32D",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT006",
+   "nome": "Cálculo Numérico",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT003"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP45B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CP44B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CV44B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ET43F",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "LMA6D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT54B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MA8E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP45A",
+   "nome": "Sinais E Sistemas",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP44A",
+    "ECP44B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP45A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EET45B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP45B",
+   "nome": "Eletrônica Analógica 1",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP44B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP45B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EET44E",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP45C",
+   "nome": "Circuitos Elétricos 2",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP44B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP44C",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EET44F",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP45D",
+   "nome": "Engenharia De Software",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ECP45E",
+   "nome": "Circuitos Digitais",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP41B",
+    "ECP44B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP45C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EET46A",
+     "cht": 105,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP45F",
+   "nome": "Metodologia De Pesquisa",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CP47F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EBP41E",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ECV44D",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EET48D",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP45G",
+   "nome": "Estágio Curricular Obrigatório",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Estágio",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 360
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CP47G",
+     "cht": 400,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP46A",
+   "nome": "Controle 1",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP45A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP46A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EET46B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP46B",
+   "nome": "Eletrônica Analógica 2",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP45A",
+    "ECP45B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP46B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EET45E",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP46C",
+   "nome": "Sistemas Digitais",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP45E"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EET46A",
+     "cht": 105,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP46D",
+   "nome": "Comunicação De Dados",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP45A",
+    "ECP45B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP46F",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EET46E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP46E",
+   "nome": "Organização E Arquitetura De Computadores",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP45E"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP46E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EET43A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP46F",
+   "nome": "Teoria Da Computação",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP43B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP44D",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP46G",
+   "nome": "Atividades Extensionistas 1",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP44C",
+    "ECP45D"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ECP47A",
+   "nome": "Controle 2",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP46A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP47A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EET47B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP47B",
+   "nome": "Redes De Computadores",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP46D"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP47D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "TSIN32F",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP47C",
+   "nome": "Sistemas Microcontrolados",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP46C"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EET47A",
+     "cht": 135,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP47D",
+   "nome": "Sistemas Operacionais",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP46E"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP47E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EET44D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "TSIN32E",
+     "cht": 30,
+     "grupo": "2"
+    },
+    {
+     "codigo": "TSIN34A",
+     "cht": 30,
+     "grupo": "2"
+    }
+   ]
+  },
+  {
+   "codigo": "ECP47E",
+   "nome": "Compiladores",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP46F"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP46D",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP47F",
+   "nome": "Pré-Tcc",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 3,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "ECP44C",
+    "ECP45B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP48C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP48A",
+   "nome": "Segurança Computacional",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP47B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP48E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP48B",
+   "nome": "Sistemas Embarcados",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP47C",
+    "ECP47D"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP48B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EET48A",
+     "cht": 105,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP48C",
+   "nome": "Inteligência Artificial E Computacional",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP44C"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP47C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP48D",
+   "nome": "Atividades Extensionistas 2",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP46C",
+    "ECP47C"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPECP001",
+   "nome": "Instrumentação",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPECP002",
+   "nome": "Processamento Paralelo",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "OPCPC",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPECP003",
+   "nome": "Controle Digital",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "OPCPD",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPECP004",
+   "nome": "Processamento Digital De Imagens",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "OPCPF",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEET014",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPECP005",
+   "nome": "Projeto De Algoritmos",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP43B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "OPCPA",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPECP006",
+   "nome": "Análise De Algoritmos E Complexidade Computacional",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP46F"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPECP007",
+   "nome": "Algoritmos E Teoria Dos Grafos",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP43B"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPECP008",
+   "nome": "Lógica Reconfigurável",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP46C"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EET48C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OPCPE",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEET034",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPECP009",
+   "nome": "Infraestrutura De Redes",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP47B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP48D",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPECP010",
+   "nome": "Processamento Digital De Sinais",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP45A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EET47E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPECP011",
+   "nome": "Modelagem E Prototipagem",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPECP012",
+   "nome": "Ciência De Dados",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPECP013",
+   "nome": "Processamento De Linguagem Natural",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP48C"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPECP014",
+   "nome": "Robótica",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP41C",
+    "ECP42A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPECP015",
+   "nome": "Computação Quântica",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP42A",
+    "ECP44B",
+    "FIS002"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPECP016",
+   "nome": "Tópicos Especiais Em Computação 1",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPECP017",
+   "nome": "Tópicos Especiais Em Computação 2",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPECP018",
+   "nome": "Tópicos Especiais Em Engenharia 1",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "OPEET006",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEET007",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEET026",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEET027",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEET028",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEET029",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEET030",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEET031",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEET032",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEET033",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPECP019",
+   "nome": "Tópicos Especiais Em Engenharia 2",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPECP020",
+   "nome": "Inteligência Geográfica",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPECP021",
+   "nome": "Ciência Dos Materiais",
+   "periodo": 8,
+   "conjunto": 61,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP41A",
+    "FIS001"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ECP49A",
+   "nome": "Trabalho De Conclusão De Curso 1",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 3,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "ECP47F"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP49C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP49B",
+   "nome": "Computação Gráfica",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP41A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP49A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP49C",
+   "nome": "Sistemas Distribuídos",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP47B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP49B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECP410A",
+   "nome": "Trabalho De Conclusão De Curso 2",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Trabalho De Conclusão",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECP49A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP40I",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENADEC",
+   "nome": "Enade Concluinte",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Enade Concluinte",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  }
+ ]
+}

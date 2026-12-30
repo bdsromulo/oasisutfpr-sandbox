@@ -61,10 +61,14 @@ oasis-utfpr/
 │   ├── eng-comp/             # Matrizes 844 e 962 e ofertas de Engenharia de Computação
 │   ├── eng-eletronica/       # Matriz 968, oferta e o complemento de conjuntos
 │   ├── eng-controle/         # Matriz 978 e ofertas próprias de Controle e Automação
-│   └── eng-mecatronica/      # Matrizes 823 e 973 e ofertas próprias de Mecatrônica
+│   ├── eng-mecatronica/      # Matrizes 823 e 973 e ofertas próprias de Mecatrônica
+│   ├── matrizes/<campus>/    # Matrizes dos cursos do registro (cursosDosCampus.ts), um JSON por matriz
+│   └── ofertas/<campus>/     # Turmas de todos os cursos dos câmpus, por semestre e código do Portal
 ├── public/turmas-arquivadas/ # Turmas de 2018/1 em diante, só para consulta, um arquivo por curso e semestre (TASK-115)
 ├── tools/                    # Pipeline de extração e validação de dados em Python 3
 │   ├── parse_matriz.py       # Extrai Lista de Matérias PDF -> matriz-<n>.json
+│   ├── parse_matriz_tabela.py # Mesma saída, lendo pelas bordas da tabela. Serve para qualquer curso
+│   ├── validate_matrizes_campus.py # Invariantes M1 a M7 de todas as matrizes de data/matrizes
 │   ├── aplicar_anotacoes.py  # Soma a curadoria (anotacoes-981.json) ao parse do PDF, com "origem": "curadoria"
 │   ├── validate_matriz.py    # Valida invariantes M1 a M7 da matriz 981
 │   ├── validate_matriz_806.py / _823.py / _968.py / _973.py / _978.py # Invariantes por matriz
@@ -232,6 +236,14 @@ python tools/validate_matriz_76.py
 # Refazer os semestres arquivados (TASK-115). Lê o acervo em $OASIS_MATERIAL e data/ofertas,
 # grava em public/ e não grava nada se um arquivo divergir da fonte. Com --conferir só compara
 python tools/gerar_turmas_arquivadas.py
+
+# Curso novo de qualquer câmpus (TASK-116). O leitor usa as bordas da tabela, então não há
+# perfil de coluna por curso. Ele recusa a matriz quando não consegue ler uma célula. Depois do
+# JSON, falta uma linha em src/domain/cursosDosCampus.ts. As anomalias da fonte ficam em
+# AUDITADAS, no validador. O protocolo completo está em docs/PROTOCOLO-CURSO-NOVO.md
+python tools/parse_matriz_tabela.py "Matriz.pdf" data/matrizes/<campus>/matriz-<n>.json
+python tools/validate_matrizes_campus.py
+npx vitest run tests/cursos-dos-campus.test.ts tests/bateria-logica.test.ts
 
 # Ingestão diária das avaliações da comunidade (Estrategia.md §6) — roda via Action
 # no repositório de produção; local só para depurar, nunca para publicar direto

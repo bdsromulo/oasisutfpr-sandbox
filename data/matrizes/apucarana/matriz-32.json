@@ -1,0 +1,3830 @@
+{
+ "matriz": 32,
+ "curso": "ENGENHARIA COMPUTAÇÃO (22)",
+ "campus": "Apucarana",
+ "fonte": "Consulta Curso e Matriz Curricular - Portal do Aluno UTFPR",
+ "cargas": {
+  "obrigatorias": 3595,
+  "optativas": 330,
+  "extensao": 420,
+  "eletiva": 0,
+  "soma": 4345,
+  "soma_sem_ext": 3925,
+  "chext_disc_obrigatorias": 150,
+  "chext_disc_optativas": 120,
+  "ch_total_ppc": 4195
+ },
+ "conjuntos": {
+  "834": {
+   "nome": "Ciclo De Humanidades",
+   "pai": null,
+   "periodo_inicial": 5,
+   "periodo_final": 9,
+   "ch": 150,
+   "ch_semanal": 10
+  },
+  "835": {
+   "nome": "Optativas Específicas - Eng_Computação",
+   "pai": null,
+   "periodo_inicial": 7,
+   "periodo_final": 9,
+   "ch": 180,
+   "ch_semanal": 12
+  }
+ },
+ "eletiva": null,
+ "disciplinas": [
+  {
+   "codigo": "CGCO1A",
+   "nome": "Cálculo Diferencial E Integral 1",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 6,
+    "praticas": 0,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CAEC1A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "CAEQ1A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "CA61A",
+     "cht": 90,
+     "grupo": "14"
+    },
+    {
+     "codigo": "CDEL1A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "CD61A",
+     "cht": 90,
+     "grupo": "14"
+    },
+    {
+     "codigo": "CFET1A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "CF61A",
+     "cht": 90,
+     "grupo": "14"
+    },
+    {
+     "codigo": "CG61A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "DI61A",
+     "cht": 90,
+     "grupo": "14"
+    }
+   ]
+  },
+  {
+   "codigo": "DECO1A",
+   "nome": "Desenho Técnico",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "DE62A",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECCO1A",
+   "nome": "Introdução À Engenharia De Computação",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ID61A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENADEI",
+   "nome": "Enade Ingressante",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Enade Ingressante",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "FDCO1A",
+   "nome": "Fundamentos De Programação 1",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CO62A",
+     "cht": 60,
+     "grupo": "20"
+    },
+    {
+     "codigo": "CP62A",
+     "cht": 60,
+     "grupo": "20"
+    },
+    {
+     "codigo": "CT62A",
+     "cht": 60,
+     "grupo": "20"
+    },
+    {
+     "codigo": "FD61A",
+     "cht": 90,
+     "grupo": "10"
+    },
+    {
+     "codigo": "FP61A",
+     "cht": 60,
+     "grupo": "20"
+    }
+   ]
+  },
+  {
+   "codigo": "GACO1A",
+   "nome": "Geometria Analítica",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AL61A",
+     "cht": 90,
+     "grupo": "11"
+    },
+    {
+     "codigo": "GAEC1A",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "GAEL1A",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "GAEQ1A",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "GAET1A",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LCCO1A",
+   "nome": "Introdução À Lógica Para Computação",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "LC62A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LICO1A",
+   "nome": "Comunicação Linguística",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CLEQ1A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CLLQ1A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CL41A",
+     "cht": 30,
+     "grupo": "15"
+    },
+    {
+     "codigo": "CM61A",
+     "cht": 30,
+     "grupo": "15"
+    },
+    {
+     "codigo": "CO61A",
+     "cht": 30,
+     "grupo": "15"
+    },
+    {
+     "codigo": "LI61A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LT61A",
+     "cht": 30,
+     "grupo": "15"
+    }
+   ]
+  },
+  {
+   "codigo": "MECO1A",
+   "nome": "Materiais E Equipamentos Elétricos",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AICO2A",
+   "nome": "Atividades Complementares",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Atividades Complementares",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 40
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ALCO2A",
+   "nome": "Álgebra Linear",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "GACO1A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ALEC2A",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ALEL2A",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ALEQ2A",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "AL61A",
+     "cht": 90,
+     "grupo": "11"
+    }
+   ]
+  },
+  {
+   "codigo": "CGCO2B",
+   "nome": "Cálculo Diferencial E Integral 2",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CGCO1A",
+    "GACO1A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CAEC2B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CAEQ2B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CDEL2B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CFET2B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CICO2A",
+   "nome": "Circuitos Digitais",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CD64A",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "CI64A",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FDCO2B",
+   "nome": "Fundamentos De Programação 2",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FDCO1A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FD61A",
+     "cht": 90,
+     "grupo": "10"
+    }
+   ]
+  },
+  {
+   "codigo": "FTCO2A",
+   "nome": "Física Teórica 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CGCO1A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FTEC2A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FTEL2A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FTEQ2A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FT61A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "INCO2A",
+   "nome": "Inglês Instrumental",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "IAEL2A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "IFHU2O",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "II62O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PECO2A",
+   "nome": "Metodologia De Pesquisa",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MD62A",
+     "cht": 30,
+     "grupo": "21"
+    },
+    {
+     "codigo": "MPDM3A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MPEL4A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MPEQ3A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MP62A",
+     "cht": 30,
+     "grupo": "21"
+    },
+    {
+     "codigo": "MP65A",
+     "cht": 30,
+     "grupo": "21"
+    },
+    {
+     "codigo": "MT63A",
+     "cht": 30,
+     "grupo": "21"
+    },
+    {
+     "codigo": "PE65A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ARCO3A",
+   "nome": "Arquitetura E Organização De Computadores",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CICO2A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AR65A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CGCO3C",
+   "nome": "Cálculo Diferencial E Integral 3",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CGCO2B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CAEC3C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CAEQ3C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CA63C",
+     "cht": 60,
+     "grupo": "16"
+    },
+    {
+     "codigo": "CDEL3C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CD63C",
+     "cht": 60,
+     "grupo": "16"
+    },
+    {
+     "codigo": "CF63C",
+     "cht": 60,
+     "grupo": "16"
+    },
+    {
+     "codigo": "CG63C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CMET3C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "DI63C",
+     "cht": 60,
+     "grupo": "16"
+    }
+   ]
+  },
+  {
+   "codigo": "CICO3A",
+   "nome": "Ciências Do Ambiente",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AM64A",
+     "cht": 30,
+     "grupo": "17"
+    },
+    {
+     "codigo": "CA65A",
+     "cht": 30,
+     "grupo": "17"
+    },
+    {
+     "codigo": "CA68A",
+     "cht": 30,
+     "grupo": "17"
+    },
+    {
+     "codigo": "CI67A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EDCO3A",
+   "nome": "Estrutura De Dados 1",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FDCO2B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ED62A",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EFCO3A",
+   "nome": "Equações Diferenciais Ordinárias",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ALCO2A",
+    "CGCO2B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "DO63A",
+     "cht": 60,
+     "grupo": "18"
+    },
+    {
+     "codigo": "EDEC4A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EDEL3A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EDEQ4A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ED63A",
+     "cht": 60,
+     "grupo": "18"
+    },
+    {
+     "codigo": "ED64A",
+     "cht": 60,
+     "grupo": "18"
+    },
+    {
+     "codigo": "EF63A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EO63A",
+     "cht": 60,
+     "grupo": "18"
+    }
+   ]
+  },
+  {
+   "codigo": "FECO3A",
+   "nome": "Física Experimental 1",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FTCO2A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FEEC3A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FEEL3A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FSEQ3A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FX62A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FTCO3B",
+   "nome": "Física Teórica 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FTCO2A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FTEC3B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FTEL3B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FTEQ3B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FT62B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MDCO3A",
+   "nome": "Matemática Discreta",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "LCCO1A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MD61A",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BDCO4A",
+   "nome": "Banco De Dados",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FDCO2B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BD63A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EDCO4B",
+   "nome": "Estrutura De Dados 2",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EDCO3A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PC63A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FECO4B",
+   "nome": "Física Experimental 2",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FECO3A",
+    "FTCO3B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FEEC4B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FEEL4B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FI63C",
+     "cht": 75,
+     "grupo": "13"
+    },
+    {
+     "codigo": "FSEQ4B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FX64B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FTCO4C",
+   "nome": "Física Teórica 3",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FTCO3B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FI63C",
+     "cht": 75,
+     "grupo": "13"
+    },
+    {
+     "codigo": "FTEC4C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FTEL4C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FTEQ4C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FT63C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "POCO4A",
+   "nome": "Programação Orientada A Objetos",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FDCO2B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PO64A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QECO4A",
+   "nome": "Química Experimental",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "LQEC1A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LQET1A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QEEL1A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QEEQ1A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QU62A",
+     "cht": 90,
+     "grupo": "12"
+    }
+   ]
+  },
+  {
+   "codigo": "QUCO4A",
+   "nome": "Química Geral",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "QGEC1A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QGEL1A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QGEQ1A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QGET1A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QU62A",
+     "cht": 90,
+     "grupo": "12"
+    }
+   ]
+  },
+  {
+   "codigo": "SLCO4A",
+   "nome": "Análise De Sistemas Lineares",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "EFCO3A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "SS65A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CDCO5A",
+   "nome": "Comunicação De Dados",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "SLCO4A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CD66A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CLCO5A",
+   "nome": "Cálculo Numérico",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CGCO2B",
+    "FDCO1A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CA64A",
+     "cht": 60,
+     "grupo": "19"
+    },
+    {
+     "codigo": "CC64A",
+     "cht": 60,
+     "grupo": "19"
+    },
+    {
+     "codigo": "CL64A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CNEC4A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CNEL4A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CNEQ4A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CN63A",
+     "cht": 60,
+     "grupo": "19"
+    },
+    {
+     "codigo": "CN64A",
+     "cht": 60,
+     "grupo": "19"
+    }
+   ]
+  },
+  {
+   "codigo": "FUCO5A",
+   "nome": "Análise De Circuitos Elétricos 1",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FTCO4C"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AC64A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OFCO5A",
+   "nome": "Oficina De Integração 1",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 0,
+    "total": 1,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 30,
+    "chext": 45,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:5"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "POCO5A",
+   "nome": "Probabilidade E Estatística",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CGCO1A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AEEC3A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "AEET5A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES62A",
+     "cht": 60,
+     "grupo": "22"
+    },
+    {
+     "codigo": "PBEQ2A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PB62A",
+     "cht": 60,
+     "grupo": "22"
+    },
+    {
+     "codigo": "PEEL3A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PE63A",
+     "cht": 60,
+     "grupo": "22"
+    },
+    {
+     "codigo": "PO62A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PR62A",
+     "cht": 60,
+     "grupo": "22"
+    }
+   ]
+  },
+  {
+   "codigo": "SICO5A",
+   "nome": "Sistemas Digitais",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CICO2A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "SD65A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "SI65A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SOCO5A",
+   "nome": "Sistemas Operacionais",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ARCO3A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "SO66A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TCCO5A",
+   "nome": "Teoria Da Computação",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "EDCO3A",
+    "MDCO3A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "LF65A",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ADCO5O",
+   "nome": "Atividade Física E Saúde",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ASHU2O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AFCO5O",
+   "nome": "Aptidão Física",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AFHU2O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CRHU2O",
+   "nome": "Carreira 360º",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CAET3O",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CREQ7O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "DPR01MEIU",
+   "nome": "Design De Soluções Para Problemas Reais",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 90,
+    "chext": 120,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ER62O",
+   "nome": "Estudos Culturais E Relações Étnicos Raciais",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 2,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EC62O",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ESHU2O",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "HC62O",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "IELQ1A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ET62O",
+   "nome": "Fundamentos Da Ética",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 2,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FE61A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FE62O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GICO5O",
+   "nome": "Gestão Da Inovação E Tecnologia",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "GIHU2O",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ITHU2O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GNCO5O",
+   "nome": "Gestão Estratégica De Negócios",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "GEHU2O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GPCO5O",
+   "nome": "Gestão De Projetos",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "GPHU2O",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "PR68A",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HC62O",
+   "nome": "História E Cultura Indígena E Afro- Brasileira",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 2,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EC62O",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ER62O",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ESHU2O",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "HA62O",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "IELQ1A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LEM701AP",
+   "nome": "Francês Para Fins Acadêmicos Dd1",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "LEM702AP",
+   "nome": "Francês Para Fins Acadêmicos Dd2",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "LEM703AP",
+   "nome": "Francês Para Fins Acadêmicos Dd3",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "LI62A",
+   "nome": "Libras 1",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 2,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "LBHUO1",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LBLQ6A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LBO1B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LO62A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LI62B",
+   "nome": "Libras 2",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 2,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "LI62A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "LBHUO2",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LBLQ7B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LBO2B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LO62B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MA62O",
+   "nome": "Meio Ambiente E Sociedade",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 2,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "MDCO5O",
+   "nome": "Método De Apoio À Decisão Multicritério",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PRGP5O",
+   "nome": "Problemas Reais Em Gestão De Processos",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 4,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 30,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PRGP4O",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "PRPG3O",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "PRPG5O",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QA62O",
+   "nome": "Qualidade De Vida",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 2,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "QV62O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "RH62O",
+   "nome": "Relações Humanas E Liderança",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 2,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "RHLQ1A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "RH61A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "RL62O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TE62O",
+   "nome": "Tecnologia E Sociedade",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 2,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "TN61A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "TS62O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TT62O",
+   "nome": "História Da Técnica E Da Tecnologia",
+   "periodo": 5,
+   "conjunto": 834,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 2,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HT61A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "HT62O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CPCO6A",
+   "nome": "Compiladores",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TCCO5A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CO66A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EECO6A",
+   "nome": "Eletrônica A",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "FUCO5A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EE65A",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "ET65A",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENCO6A",
+   "nome": "Engenharia De Software",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "POCO4A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN65A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FNCO6A",
+   "nome": "Fundamentos De Controle",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "SLCO4A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PDCO6A",
+   "nome": "Processamento Digital De Sinais",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SLCO4A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PD66A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "RECO6A",
+   "nome": "Redes De Computadores",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CDCO5A",
+    "SOCO5A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "RE67A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CDCO7A",
+   "nome": "Controle Digital",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FNCO6A",
+    "PDCO6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EACO7A",
+   "nome": "Estágio Curricular Obrigatório",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Estágio",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 360
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ELCO7A",
+   "nome": "Eletrônica B",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EECO6A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EL66A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EOCO7A",
+   "nome": "Empreendedorismo",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EMEL4A",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LRCO7A",
+   "nome": "Lógica Reconfigurável",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SICO5A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "LR67A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SICO7A",
+   "nome": "Sistemas Inteligentes 1",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EDCO3A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "SI67A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "STCO7A",
+   "nome": "Sistemas Microcontrolados",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EECO6A",
+    "SICO5A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ST66A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ACCO7O",
+   "nome": "Análise De Circuitos Elétricos 2",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FUCO5A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AICO7O",
+   "nome": "Automação Industrial",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CDCO5A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BDCO7O",
+   "nome": "Banco De Dados 2",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "BDCO4A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "CAEL6O",
+   "nome": "Controle Avançado",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CDCO7A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "CDCO7O",
+   "nome": "Computação De Alto Desempenho",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ARCO3A",
+    "SOCO5A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EBEL6O",
+   "nome": "Introdução À Engenharia Biomédica",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ELCO7O",
+   "nome": "Eletrônica C",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ELCO7A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EPEL7A",
+   "nome": "Eletrônica De Potência",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "EECO6A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EP67O",
+     "cht": 60,
+     "grupo": "84"
+    },
+    {
+     "codigo": "ET67C",
+     "cht": 60,
+     "grupo": "84"
+    }
+   ]
+  },
+  {
+   "codigo": "FTCO7O",
+   "nome": "Física Teórica 4",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EFCO3A",
+    "FTCO4C"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FT64A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "IEEL6O",
+   "nome": "Instrumentação Eletrônica 2",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "IECO8A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "IHCO7O",
+   "nome": "Interação Humano- Computador",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENCO6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "IIEL6O",
+   "nome": "Introdução À Instrumentação Biomédica",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "EECO6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ILCO7O",
+   "nome": "Infraestrutura De Lans",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "RECO6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "IWCO7O",
+   "nome": "Infraestrutura De Wans",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "RECO6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "MSCO7O",
+   "nome": "Modelagem De Sistemas Dinâmicos",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CDCO7A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OLCO7O",
+   "nome": "Otimização Linear",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CLCO5A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OMCO7O",
+   "nome": "Otimização Inteira Mista",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CLCO5A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PDCO7O",
+   "nome": "Processamento Digital De Imagens",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "PDCO6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PLCO7O",
+   "nome": "Paradigmas De Linguagem De Programação",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FDCO2B"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PPCO7O",
+   "nome": "Processamento Paralelo",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SOCO5A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "RBCO7O",
+   "nome": "Robótica",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CDCO7A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "RDCO7O",
+   "nome": "Redes Industriais I",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "RECO6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "RMCO7O",
+   "nome": "Robótica Móvel",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CDCO7A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "SCCO7O",
+   "nome": "Introdução À Simulação Computacional",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "CLCO5A",
+    "EFCO3A",
+    "FTCO3B"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "SICO7O",
+   "nome": "Sistemas Inteligentes 2",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SICO7A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "SMCO7O",
+   "nome": "Simulação",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CLCO5A",
+    "FDCO2B"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "SOCO7O",
+   "nome": "Sistemas Operacionais 2",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SOCO5A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TICO7O",
+   "nome": "Tópicos Avançados Em Inteligência Computacional",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SICO7A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TMEL6O",
+   "nome": "Princípios De Instrumentação Em Imagens E Tratamento Médicos",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TPCO7O",
+   "nome": "Tópicos Em Projeto E Análise De Algoritmos",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TCCO5A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TSCO7O",
+   "nome": "Tópicos Em Engenharia De Software",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENCO6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TVCO7O",
+   "nome": "Tópicos Em Visão Computacional",
+   "periodo": 7,
+   "conjunto": 835,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "PDCO7O"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "DWCO8A",
+   "nome": "Desenvolvimento De Aplicações Web",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FDCO2B"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ENCO8A",
+   "nome": "Economia",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ECHU2O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "IECO8A",
+   "nome": "Instrumentação Eletrônica",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "ELCO7A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OFCO8B",
+   "nome": "Oficina De Integração 2",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 0,
+    "total": 1,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 30,
+    "chext": 45,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:8"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "SDCO8A",
+   "nome": "Sistemas Distribuidos",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "RECO6A",
+    "SOCO5A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "SD68A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SECO8A",
+   "nome": "Sistemas Embarcados",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SOCO5A",
+    "STCO7A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "SE67A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SSCO9A",
+   "nome": "Segurança E Auditoria De Sistemas",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "RECO6A",
+    "SOCO5A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "SA68A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TRCO9A",
+   "nome": "Trabalho De Conclusão De Curso 1",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "PECO2A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ENADEC",
+   "nome": "Enade Concluinte",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Enade Concluinte",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TRCO0B",
+   "nome": "Trabalho De Conclusão De Curso 2",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Trabalho De Conclusão",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 60,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TRCO9A"
+   ],
+   "equivalentes": []
+  }
+ ]
+}

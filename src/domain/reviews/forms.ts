@@ -8,6 +8,7 @@
 // Nada aqui é segredo: o formulário é público por natureza, e a fronteira de
 // confiança fica na planilha, onde envio nenhum vira acervo sem aprovação humana.
 
+import { ehEnade } from "../cursos";
 import type { DisciplinaCursada } from "../tipos";
 
 /** Alvo da avaliação: uma disciplina cursada num semestre específico. */
@@ -109,7 +110,7 @@ export function podeSerAvaliada(
 ): boolean {
   if ((c.situacao !== "aprovado" && c.situacao !== "consignado") || !c.ano || !c.semestre) return false;
   if (codigosDeEstagio.includes(c.codigo)) return false;
-  if (/^ENADE/i.test(c.codigo)) return false;
+  if (ehEnade(c.codigo)) return false;
   return !NAO_AVALIAVEIS.some((re) => re.test(c.nome ?? ""));
 }
 

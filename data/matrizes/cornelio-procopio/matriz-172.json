@@ -1,0 +1,4215 @@
+{
+ "matriz": 172,
+ "curso": "ENG. ELETRÔNICA (62)",
+ "campus": "Cornélio Procópio",
+ "fonte": "Consulta Curso e Matriz Curricular - Portal do Aluno UTFPR",
+ "cargas": {
+  "obrigatorias": 3390,
+  "optativas": 300,
+  "extensao": 390,
+  "eletiva": 0,
+  "soma": 4080,
+  "soma_sem_ext": 3690,
+  "chext_disc_obrigatorias": 180,
+  "chext_disc_optativas": 0,
+  "ch_total_ppc": 3900
+ },
+ "conjuntos": {
+  "1013": {
+   "nome": "Humanidades",
+   "pai": null,
+   "periodo_inicial": 2,
+   "periodo_final": 3,
+   "ch": 60,
+   "ch_semanal": 4
+  },
+  "1014": {
+   "nome": "Aprofundamento",
+   "pai": null,
+   "periodo_inicial": 8,
+   "periodo_final": 9,
+   "ch": 240,
+   "ch_semanal": 16
+  },
+  "1015": {
+   "nome": "Aprofundamento Biomédica/Sinais/Telecom",
+   "pai": "1014",
+   "periodo_inicial": 8,
+   "periodo_final": 9,
+   "ch": 0,
+   "ch_semanal": null
+  },
+  "1016": {
+   "nome": "Aprofundamento Eletrônica De Potência",
+   "pai": "1014",
+   "periodo_inicial": 8,
+   "periodo_final": 9,
+   "ch": 0,
+   "ch_semanal": null
+  },
+  "1017": {
+   "nome": "Aprofundamento Sistemas Embarcados",
+   "pai": "1014",
+   "periodo_inicial": 8,
+   "periodo_final": 9,
+   "ch": 0,
+   "ch_semanal": null
+  },
+  "1018": {
+   "nome": "Aprofundamento Desenvolvimento Projetos",
+   "pai": "1014",
+   "periodo_inicial": 8,
+   "periodo_final": 9,
+   "ch": 0,
+   "ch_semanal": null
+  }
+ },
+ "eletiva": null,
+ "disciplinas": [
+  {
+   "codigo": "COE",
+   "nome": "Comunicação Oral E Escrita",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A2COE",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CE32C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CE61A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EM31B",
+     "cht": 34,
+     "grupo": null
+    },
+    {
+     "codigo": "E1COE",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ELB",
+   "nome": "Eletricidade Básica",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A1ELB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EC41C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EL21A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ET62F",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E1ELB",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENADEI",
+   "nome": "Enade Ingressantes",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Enade Ingressante",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EXG",
+   "nome": "Expressão Gráfica",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A1EXG",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ET31K",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "E1EXG",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FME",
+   "nome": "Fundamentos De Matemática Para Engenharia",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A1FME",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EC41E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EM41C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E1FME",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GAL",
+   "nome": "Geometria Analítica E Álgebra Linear",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 6,
+    "praticas": 0,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A1GAL",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EL11A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EM31C",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "E1GAL",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "MA31I",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "MA61B",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "MA61G",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ITE",
+   "nome": "Introdução À Engenharia",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ET61A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QMC",
+   "nome": "Química",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A5QMC",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EC32H",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EL21F",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E1QMC",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QB31B",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "QB62A",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ACC",
+   "nome": "Análise De Circuitos Em Corrente Contínua",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 2,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [
+    "ELB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A2ACC",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EC43C",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "ET33Q",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "E2ACC",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AOC",
+   "nome": "Arquitetura E Organização De Computadores",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EC31B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EC42B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "IF65D",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CDI1",
+   "nome": "Cálculo Diferencial E Integral 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 6,
+    "praticas": 0,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [
+    "FME"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A1CDI1",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "E2CDI1",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "MA31G",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "MA61A",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LCD",
+   "nome": "Laboratório De Cinemática E Dinâmica",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "GAL"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A2LCD",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EL21C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EM31C",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EM42F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E2LCD",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TCD",
+   "nome": "Teoria De Cinemática E Dinâmica",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FME",
+    "GAL"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A2TCD",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EM42E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E2TCD",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ESP",
+   "nome": "Espanhol Instrumental",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPH1",
+   "nome": "A Presença Africana No Brasil",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A2OPH1",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ES61C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E2OPH1",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "OP11B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPH10",
+   "nome": "Trabalho E Sociedade",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A2OPH10",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E2OPH10",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPH11",
+   "nome": "Tópicos Especiais Em Humanidades 1",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A2OPH11",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E2OPH11",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPH12",
+   "nome": "Tópicos Especiais Em Humanidades 2",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A2OPH12",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E2OPH12",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPH14",
+   "nome": "Filosofia Da Ciência E Da Tecnologia",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A2OPH14",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ES34A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E2OPH14",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPH15",
+   "nome": "Fundamentos Da Ética",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A2OPH15",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ES33A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E2OPH15",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPH16",
+   "nome": "História Da Técnica E Da Tecnologia",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A2OPH16",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ES61D",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E2OPH16",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPH17",
+   "nome": "Relações Humanas",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A2OPH17",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ES32D",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E2OPH17",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPH18",
+   "nome": "Tecnologia E Sociedade",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A2OPH18",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ES63A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E2OPH18",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPH19",
+   "nome": "Comunicação Acadêmica",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A2OPH19",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPH2",
+   "nome": "Comunicação Organizacional",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A2OPH2",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E2OPH2",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPH3",
+   "nome": "História Econômica",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A2OPH3",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E2OPH3",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPH40",
+   "nome": "Inglês Instrumental",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPH50",
+   "nome": "Libras I",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPH60",
+   "nome": "Libras Ii",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPH70",
+   "nome": "Qualidade De Vida I",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPH80",
+   "nome": "Qualidade De Vida Ii",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPH9",
+   "nome": "Sociedade E Política",
+   "periodo": 2,
+   "conjunto": 1013,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A2OPH9",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ES64A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E2OPH9",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ACA",
+   "nome": "Análise De Circuitos Em Corrente Alternada",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 2,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [
+    "ACC"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A3ACA",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "ET34L",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "E3ACA",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CDI2",
+   "nome": "Cálculo Diferencial E Integral 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CDI1"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A2CDI2",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EC43F",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EM43A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E3CDI2",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MA32G",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MA62A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "DCE",
+   "nome": "Dispositivos E Circuitos Eletrônicos",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ACC"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A8DCE",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EL34A",
+     "cht": 120,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LGP",
+   "nome": "Lógica De Programação",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A2LGP",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E2LGP",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "IF61D",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PBE",
+   "nome": "Probabilidade E Estatística",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CDI1"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A4PBE",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EC43G",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EM42G",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E3PBE",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "LM35C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MA35B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MA63C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TEM",
+   "nome": "Teoria De Eletricidade E Magnetismo",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CDI1"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A3TEM",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EC45D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EM44D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E3TEM",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FI33B",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AMP",
+   "nome": "Amplificadores",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "DCE"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A8AMP",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EL41N",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CAN",
+   "nome": "Cálculo Numérico",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CDI2"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A3CAN",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EM43B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E4CAN",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MA33A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MA66B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CDI3",
+   "nome": "Cálculo Diferencial E Integral 3",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CDI2"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC44F",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E4CDI3",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MA33B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ELT",
+   "nome": "Eletromagnetismo",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TEM"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ET34M",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E4ELT",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EQD",
+   "nome": "Equações Diferenciais",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CDI2"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC44G",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EL39A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E4EQD",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LDP",
+   "nome": "Linguagem De Programação",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "LGP"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A3LDP",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E3LDP",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "IF62B",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LTF",
+   "nome": "Laboratório De Termodinâmica, Fluidos E Ondas",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "TCD"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A4LTF",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EC44E",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EL39C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EM43F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E4LTF",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TTF",
+   "nome": "Teoria De Termodinâmica, Fluidos E Ondas",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TCD"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A4TTF",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EM43E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E4TTF",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FI32B",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CCD",
+   "nome": "Circuitos Digitais",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ACC"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A6ELD",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EC42C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EL35B",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "ET35N",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E5CCD",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "DPC",
+   "nome": "Design De Placas De Circuito Impresso",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "DCE"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A8DPC",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EL31J",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FAN",
+   "nome": "Filtros Analógicos",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "AMP"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "LOF",
+   "nome": "Laboratório De Óptica E Física Moderna",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "TEM"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FI34C",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MRM",
+   "nome": "Mecânica E Resistência Dos Materiais",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TCD"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A4MRM",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E5MRM",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "POE",
+   "nome": "Propagação De Ondas Eletromagnéticas",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ELT"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EL35D",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SCS",
+   "nome": "Sensores E Condicionamento De Sinais",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "AMP"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A8SCS",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EL36B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SNS",
+   "nome": "Sinais E Sistemas",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EQD"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A4SNS",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EC45F",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EL35F",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E5SNS",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TOF",
+   "nome": "Teoria De Óptica E Física Moderna",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TEM"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FI34B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CAM",
+   "nome": "Ciências Do Ambiente",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ES35B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ES38A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ES62B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CTC",
+   "nome": "Controle Contínuo",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SNS"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A5CTC",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EL51A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ET65C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E6CTC",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CTF10",
+   "nome": "Certificadora 1",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 30,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:6"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "CVE",
+   "nome": "Conversão De Energia",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ELT"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EL35C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ELP",
+   "nome": "Eletrônica De Potência",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 2,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [
+    "DCE"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ET36M",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "E5ELP",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FNT",
+   "nome": "Fenômenos De Transporte",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MRM"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A5FNT",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E6FNT",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MCC",
+   "nome": "Microcontroladores",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CCD"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A7SMC",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EC45C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EL35E",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "ET37I",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E6MCC",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PDS",
+   "nome": "Processamento Digital De Sinais",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SNS"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A5PDS",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EL36F",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ET65B",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "COD",
+   "nome": "Controle Discreto",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CTC"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A6COD",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EL61A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ET66D",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECO",
+   "nome": "Economia",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A6ECO",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E6ECO",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GE35B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GE68B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EPD",
+   "nome": "Empreendedorismo",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A4EPD",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EM38G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ES63J",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GE39A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GE67A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FEB",
+   "nome": "Fundamentos De Engenharia Biomédica",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "SCS"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A8FEB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EL37B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FST1",
+   "nome": "Fundamentos De Engenharia De Segurança Do Trabalho",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 30,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A5FST",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E7FST",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GESP",
+   "nome": "Gestão Empresarial",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A4GESP",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GE68A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "IME",
+   "nome": "Introdução À Microeletrônica",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "DCE"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EL37A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MCT2",
+   "nome": "Metodologia Científica E Tecnológica",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A6MCT2",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CE32D",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E7MCT",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MCT",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TMD",
+   "nome": "Transmissão De Dados",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SNS"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A8TMD",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EC35F",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EC46F",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EL71C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E7TMD",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CTF20",
+   "nome": "Certificadora 2",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 30,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:8"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ENP",
+   "nome": "Engenharia Do Produto",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A8ENP",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ET69E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "VFP",
+   "nome": "Viabilidade Econômica E Financeira De Projetos",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A4VFP",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EL38A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPB1",
+   "nome": "Comunicação Sem Fio",
+   "periodo": 8,
+   "conjunto": 1015,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TMD"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EL30H",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPB2",
+   "nome": "Instrumentação Biomédica",
+   "periodo": 8,
+   "conjunto": 1015,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPB3",
+   "nome": "Laboratório De Processamento Digital De Sinais",
+   "periodo": 8,
+   "conjunto": 1015,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPB4",
+   "nome": "Processamento Digital De Sinais Biológicos",
+   "periodo": 8,
+   "conjunto": 1015,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPB5",
+   "nome": "Tópicos Especiais Em Engenharia Biomédica, Processamento De Sinais E Telecomunicações 1",
+   "periodo": 8,
+   "conjunto": 1015,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPB6",
+   "nome": "Tópicos Especiais Em Engenharia Biomédica, Processamento De Sinais E Telecomunicações 2",
+   "periodo": 8,
+   "conjunto": 1015,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPC10",
+   "nome": "Sistemas De Comunicação",
+   "periodo": 8,
+   "conjunto": 1015,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "POE",
+    "TMD"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EL30I",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E8OPC10",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPC1",
+   "nome": "Compatibilidade Eletromagnética",
+   "periodo": 8,
+   "conjunto": 1016,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "DCE",
+    "ELT",
+    "SNS"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EL30Q",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E8OPC1",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OP72A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPET10",
+   "nome": "Projeto E Dimensionamento De Fontes Chaveadas",
+   "periodo": 8,
+   "conjunto": 1016,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPET11",
+   "nome": "Tópicos Especiais Em Eletrônica De Potência 1",
+   "periodo": 8,
+   "conjunto": 1016,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPET12",
+   "nome": "Tópicos Especiais Em Eletrônica De Potência 2",
+   "periodo": 8,
+   "conjunto": 1016,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPET6",
+   "nome": "Correção Ativa Do Fator De Potência De Fontes De Alimentação",
+   "periodo": 8,
+   "conjunto": 1016,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "E8OPET6",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OP72E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPET7",
+   "nome": "Modelagem E Controle De Conversores Estáticos",
+   "periodo": 8,
+   "conjunto": 1016,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A8OPET7",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ET38D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E8OPET7",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPE4",
+   "nome": "Filtros Ativos E Passivos De Potência",
+   "periodo": 8,
+   "conjunto": 1016,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A8OPE4",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ET30C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E8OPE4",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPC8",
+   "nome": "Redes De Computadores",
+   "periodo": 8,
+   "conjunto": 1017,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A8OPC8",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EC47B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES43E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E8OPC8",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "IF67D",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPC9",
+   "nome": "Redes Industriais",
+   "periodo": 8,
+   "conjunto": 1017,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ET39G",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E8OPC9",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPS1",
+   "nome": "Eletrônica Para Sistemas Embarcados",
+   "periodo": 8,
+   "conjunto": 1017,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A8OPS1",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPS2",
+   "nome": "Lógica Reconfigurável",
+   "periodo": 8,
+   "conjunto": 1017,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CCD"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A8OPS2",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EL38B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPS3",
+   "nome": "Sistemas Embarcados",
+   "periodo": 8,
+   "conjunto": 1017,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MCC"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "A8OPS3",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EC48D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "IF68E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPS4",
+   "nome": "Sistemas Inteligentes",
+   "periodo": 8,
+   "conjunto": 1017,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A8OPS4",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ET69B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OPS5",
+   "nome": "Tópicos Especiais Em Sistemas Embarcados 1",
+   "periodo": 8,
+   "conjunto": 1017,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OPS6",
+   "nome": "Tópicos Especiais Em Sistemas Embarcados 2",
+   "periodo": 8,
+   "conjunto": 1017,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "CSA11",
+   "nome": "Processo Estratégico Organizacional",
+   "periodo": 8,
+   "conjunto": 1018,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A4CSA11",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E9CSA11",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CSA14",
+   "nome": "Gestão Da Qualidade",
+   "periodo": 8,
+   "conjunto": 1018,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A4CSA14",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E9CSA14",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GE39B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CSA15",
+   "nome": "Gestão De Custos",
+   "periodo": 8,
+   "conjunto": 1018,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A4CSA15",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E9CSA15",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GE38B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CSA16",
+   "nome": "Gestão De Pessoas",
+   "periodo": 8,
+   "conjunto": 1018,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A4CSA16",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E9CSA16",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GE37A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CSA18",
+   "nome": "Gestão Financeira",
+   "periodo": 8,
+   "conjunto": 1018,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A4CSA18",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E9CSA18",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GE36D",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CSA19",
+   "nome": "Liderança E Gerenciamento",
+   "periodo": 8,
+   "conjunto": 1018,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A4CSA19",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ET33K",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E9CSA19",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CSA2",
+   "nome": "Estratégias De Inovação",
+   "periodo": 8,
+   "conjunto": 1018,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A4CSA2",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E9CSA2",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CSA20",
+   "nome": "Gestão Da Produção",
+   "periodo": 8,
+   "conjunto": 1018,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A4CSA20",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GE36C",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CSA21",
+   "nome": "Marketing Para Produtos E Processos Tecnológicos",
+   "periodo": 8,
+   "conjunto": 1018,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "CSA22",
+   "nome": "Tópicos Especiais Em Desenvolvimento De Projetos 1",
+   "periodo": 8,
+   "conjunto": 1018,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "CSA23",
+   "nome": "Tópicos Especiais Em Desenvolvimento De Projetos 2",
+   "periodo": 8,
+   "conjunto": 1018,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "CSA4",
+   "nome": "Gestão Comercial",
+   "periodo": 8,
+   "conjunto": 1018,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A4CSA4",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E9CSA4",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CSA5",
+   "nome": "Gestão Da Tecnologia E Da Inovação",
+   "periodo": 8,
+   "conjunto": 1018,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A4CSA5",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E9CSA5",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CSA6",
+   "nome": "Gestão De Produtos Tecnológicos",
+   "periodo": 8,
+   "conjunto": 1018,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A4CSA6",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E9CSA6",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CSA7",
+   "nome": "Gestão De Projetos",
+   "periodo": 8,
+   "conjunto": 1018,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A4CSA7",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EL30X",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "E9CSA7",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CSA8",
+   "nome": "Logística E Cadeia De Suprimentos",
+   "periodo": 8,
+   "conjunto": 1018,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A4CSA8",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E9CSA8",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CSA9",
+   "nome": "Marketing Digital",
+   "periodo": 8,
+   "conjunto": 1018,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A4CSA9",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "E9CSA9",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EL003",
+   "nome": "Trabalho De Conclusão De Curso 1",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Trabalho De Conclusão",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EL004",
+   "nome": "Trabalho De Conclusão De Curso 2",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Trabalho De Conclusão",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 6,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 90,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EL101",
+   "nome": "Estágio Curricular Supervisionado",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Estágio",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 360
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "A8ESC",
+     "cht": 360,
+     "grupo": null
+    },
+    {
+     "codigo": "E10ECS",
+     "cht": 360,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENADEC",
+   "nome": "Enade Concluintes",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Enade Concluinte",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  }
+ ]
+}

@@ -4,10 +4,6 @@
 // os câmpus e não pode pesar no JavaScript inicial.
 import type { OfertaSemestre } from "../tipos";
 
-const CARREGADORES = import.meta.glob<OfertaSemestre>("../../../data/ofertas/*/*/[0-9]*.json", {
-  import: "default",
-});
-
 export async function baixarOfertas(
   campus: string,
   codigo: string,
@@ -15,9 +11,9 @@ export async function baixarOfertas(
 ): Promise<Record<string, OfertaSemestre>> {
   const pares = await Promise.all(
     semestres.map(async (semestre) => {
-      const carregar = CARREGADORES[`../../../data/ofertas/${campus}/${semestre}/${codigo}.json`];
-      if (!carregar) throw new Error(`Sem oferta de ${campus}/${codigo} em ${semestre}`);
-      return [semestre, await carregar()] as const;
+      // Caminho variável, e não `import.meta.glob`, porque os scripts de Node também passam aqui.
+      const m = await import(`../../../data/ofertas/${campus}/${semestre}/${codigo}.json`);
+      return [semestre, (m as { default: unknown }).default as OfertaSemestre] as const;
     }),
   );
   return Object.fromEntries(pares);

@@ -1,0 +1,3047 @@
+{
+ "matriz": 60,
+ "curso": "ENG. AMB. E SANIT. (3)",
+ "campus": "Londrina",
+ "fonte": "Consulta Curso e Matriz Curricular - Portal do Aluno UTFPR",
+ "cargas": {
+  "obrigatorias": 3750,
+  "optativas": 90,
+  "extensao": 420,
+  "eletiva": 120,
+  "soma": 4380,
+  "soma_sem_ext": 3960,
+  "chext_disc_obrigatorias": 195,
+  "chext_disc_optativas": 0,
+  "ch_total_ppc": 4185
+ },
+ "conjuntos": {
+  "897": {
+   "nome": "Optativas 1",
+   "pai": null,
+   "periodo_inicial": 2,
+   "periodo_final": 3,
+   "ch": 60,
+   "ch_semanal": 4
+  },
+  "898": {
+   "nome": "Optativas 2",
+   "pai": null,
+   "periodo_inicial": 9,
+   "periodo_final": 9,
+   "ch": 30,
+   "ch_semanal": 2
+  }
+ },
+ "eletiva": {
+  "ch": 120,
+  "periodo_inicial": 5,
+  "periodo_final": 10,
+  "prereq_periodo": 5
+ },
+ "disciplinas": [
+  {
+   "codigo": "AMB001",
+   "nome": "Introdução À Engenharia Ambiental E Sanitária",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EMA003",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP001",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENQ001",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MEC002",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AMB002",
+   "nome": "Desenho Técnico Assistido Por Computador",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EMA006",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MEC001",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MEC028",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CHS002",
+   "nome": "Interpretação E Produção De Textos Científicos E Profissionais Na Engenharia",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CE12A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CE62B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS001",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS016",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS032",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS110",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS32C",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EEC001",
+   "nome": "Computação 1",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EEC007",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "IF11A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "IF61A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENADEI",
+   "nome": "Enade Ingressante",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Enade Ingressante",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "MAT002",
+   "nome": "Fundamentos De Cálculo Para Engenharia",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MAT001",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT004",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT019",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT201",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT003",
+   "nome": "Geometria Analítica",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MAT03M",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT03P",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT03T",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT301",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI004",
+   "nome": "Química Geral Inorgânica",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "QUI001",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "QUI005",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QUI007",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AMB004",
+   "nome": "Topografia",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "AMB002"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB005",
+   "nome": "Princípios De Ciência Dos Materiais",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "CHS04S",
+   "nome": "Comunicação Oral E Estratégica",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "FIS03S",
+   "nome": "Física 1: Fundamentos De Cinemática E Dinâmica Para Engenharia",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FIS003",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS009",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS012",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS03M",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS04S",
+   "nome": "Física Experimental 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FIS004",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS013",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS04M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS04P",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT06S",
+   "nome": "Cálculo Diferencial E Integral 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MAT006",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT015",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT06M",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT06P",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT07S",
+   "nome": "Álgebra Linear",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MAT007",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT07M",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT07P",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT07Q",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI011",
+   "nome": "Laboratório De Química Geral",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "QUI004"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EMA001",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENQ002",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QUI006",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QUI008",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI012",
+   "nome": "Química Orgânica Ambiental",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "QUI004"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "QUI017",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QUI019",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CHS005",
+   "nome": "Libras 1",
+   "periodo": 2,
+   "conjunto": 897,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CHS05B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS05M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS05P",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS05Q",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS05T",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CHS006",
+   "nome": "Libras 2",
+   "periodo": 2,
+   "conjunto": 897,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CHS06B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS06M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS06P",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS06Q",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CHS007",
+   "nome": "Estudos Étnicos E Raciais",
+   "periodo": 2,
+   "conjunto": 897,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CHS07B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS07M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS07P",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS07Q",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS07T",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CHS009",
+   "nome": "Estudos Sociais De Ciência E Tecnologia",
+   "periodo": 2,
+   "conjunto": 897,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CHS09B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS09M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS09P",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS09Q",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CHS010",
+   "nome": "Meio Ambiente E Sociedade",
+   "periodo": 2,
+   "conjunto": 897,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AMB003",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS10B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS10M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS10P",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS10Q",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CHS011",
+   "nome": "Estudos Políticos E Sociais Contemporâneos",
+   "periodo": 2,
+   "conjunto": 897,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CHS11B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS11M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS11P",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS11Q",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS11T",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ALM022",
+   "nome": "Bioquímica Geral",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "QUI012"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB006",
+   "nome": "Climatologia A",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB007",
+   "nome": "Geologia",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "CHS03S",
+   "nome": "Metodologia De Pesquisa",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "FIS05S",
+   "nome": "Física 2 Fundamentos De Ondas, Fluidos E Termodinâmica Para Engenharia",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FIS03S",
+    "MAT06S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FIS005",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS010",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS014",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS05M",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS06S",
+   "nome": "Física Experimental 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS03S",
+    "FIS04S",
+    "MAT06S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FIS006",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS015",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS06M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS06P",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT08S",
+   "nome": "Cálculo Diferencial E Integral 2B",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT06S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MAT008",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT014",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT015",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT08M",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI013",
+   "nome": "Química Analítica Ambiental",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "QUI004"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "QUI024",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AMB008",
+   "nome": "Biologia Dos Organismos",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB009",
+   "nome": "Cartografia",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB010",
+   "nome": "Geotecnia Ambiental",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "AMB007"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB011",
+   "nome": "Mecânica Geral 1",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FIS03S",
+    "FIS04S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MEC029",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP03S",
+   "nome": "Economia",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "FIS07S",
+   "nome": "Física 3 Fundamentos Do Eletromagnetismo",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FIS03S",
+    "MAT08S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FIS007",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS011",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS016",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS07M",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS08S",
+   "nome": "Física Experimental 3",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS06S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FIS008",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS017",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS023",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS08M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS08P",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT09S",
+   "nome": "Equações Diferenciais Ordinárias",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT07S",
+    "MAT08S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MAT009",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT012",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT09M",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI014",
+   "nome": "Química Analítica Ambiental Experimental",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "QUI013"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "QUI016",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QUI023",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AMB012",
+   "nome": "Ecologia",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 1,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "AMB008"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB013",
+   "nome": "Fundamentos De Geomática",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "AMB009"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB014",
+   "nome": "Qualidade Da Água",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 3,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 75,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "QUI014"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB015",
+   "nome": "Mecânica Dos Fluidos 1",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "MAT09S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EMA013",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "MEC016",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MEC030",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AMB016",
+   "nome": "Resistência Dos Materiais",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "AMB011"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EA65C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EMA014",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EM94B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EEC02S",
+   "nome": "Eletrotécnica Básica",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS07S",
+    "FIS08S"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EEC002",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EEC02M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ET15A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP06S",
+   "nome": "Gestão Empresarial",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "MAT10S",
+   "nome": "Estatística Aplicada A Engenharia",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MAT005",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT010",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT013",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT10M",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT10Q",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI02S",
+   "nome": "Físico-Química Aplicada",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "QUI004"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "QUI002",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "QUI032",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AMB017",
+   "nome": "Gestão Ambiental",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB018",
+   "nome": "Legislação Ambiental",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB019",
+   "nome": "Restauração Florestal",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "AMB012"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB020",
+   "nome": "Fundamentos De Engenharia De Segurança Do Trabalho",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AMB20M",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "AMB20T",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP018",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AMB021",
+   "nome": "Microbiologia Aplicada",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ALM022"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ALM004",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AMB022",
+   "nome": "Conversão, Conservação E Eficiência Energética",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB023",
+   "nome": "Hidráulica Aplicada",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "AMB015"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB024",
+   "nome": "Hidrologia Aplicada",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "AMB015"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB025",
+   "nome": "Transferência De Calor E De Massa",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "MAT09S"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB026",
+   "nome": "Auditoria Ambiental",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "AMB017"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB027",
+   "nome": "Recuperação De Ecossistemas Aquáticos",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "AMB012"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB028",
+   "nome": "Poluição Dos Solos",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "AMB010",
+    "QUI014"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB029",
+   "nome": "Gerenciamento De Resíduos Sólidos",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "AMB021"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB030",
+   "nome": "Modelagem Aplicada Ao Ambiente",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MAT011",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT11M",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT11P",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MA64A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AMB031",
+   "nome": "Sistemas Urbanos De Abastecimento De Água E Esgotamento Sanitário",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "AMB023"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB032",
+   "nome": "Instalações Prediais Hidrossanitárias",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "AMB023",
+    "AMB024"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB033",
+   "nome": "Operações Unitárias A",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "AMB025"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ESTAS1",
+   "nome": "Estágio Obrigatório",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Estágio",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 360
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB034",
+   "nome": "Gerenciamento E Tratamento De Poluentes Atmosféricos",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 3,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 75,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB035",
+   "nome": "Gerenciamento E Tratamento De Esgoto Sanitário",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "AMB014"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB036",
+   "nome": "Disposição Final De Resíduos Sólidos",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "AMB010",
+    "AMB013",
+    "AMB029"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB037",
+   "nome": "Sistemas De Drenagem Urbana",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "AMB023",
+    "AMB024"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB038",
+   "nome": "Gerenciamento De Recursos Hídricos",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 45,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "AMB024"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB039",
+   "nome": "Trabalho De Conclusão 1",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:8"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ENP05S",
+   "nome": "Desenvolvimento De Novos Negócios",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB040",
+   "nome": "Avaliação Dos Impactos Ambientais",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB041",
+   "nome": "Gerenciamento E Tratamento De Efluentes Industriais",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "AMB035"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMB042",
+   "nome": "Gerenciamento E Tratamento De Água",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "AMB014",
+    "AMB023"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ENP11S",
+   "nome": "Gestão Da Qualidade",
+   "periodo": 9,
+   "conjunto": 898,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP004",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP11B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP11Q",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP11T",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP16S",
+   "nome": "Planejamento E Controle Da Produção 1",
+   "periodo": 9,
+   "conjunto": 898,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP16Q",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP16T",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP21S",
+   "nome": "Gestão Da Manutenção",
+   "periodo": 9,
+   "conjunto": 898,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP007",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP21Q",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP21T",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP22S",
+   "nome": "Gestão De Pessoas",
+   "periodo": 9,
+   "conjunto": 898,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP22B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP22Q",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP22T",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP23S",
+   "nome": "Engenharia Econômica",
+   "periodo": 9,
+   "conjunto": 898,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP035",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP23Q",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP24S",
+   "nome": "Gestão Da Cadeia De Suprimentos 1",
+   "periodo": 9,
+   "conjunto": 898,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP26Q",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP26T",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP29S",
+   "nome": "Gestão De Projetos",
+   "periodo": 9,
+   "conjunto": 898,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP29B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP29Q",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP29T",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP34S",
+   "nome": "Economia Do Meio Ambiente",
+   "periodo": 9,
+   "conjunto": 898,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP034",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP34B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP34Q",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEP17",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP36S",
+   "nome": "Gestão Da Inovação E Da Tecnologia",
+   "periodo": 9,
+   "conjunto": 898,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP036",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP05A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP36B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP36Q",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEP22",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP37S",
+   "nome": "Gestão Da Qualidade De Vida No Trabalho",
+   "periodo": 9,
+   "conjunto": 898,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP037",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP37Q",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEP23",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP39S",
+   "nome": "Planejamento Estratégico",
+   "periodo": 9,
+   "conjunto": 898,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP039",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP39Q",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEP27",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP40S",
+   "nome": "Tópicos Em Finanças",
+   "periodo": 9,
+   "conjunto": 898,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP040",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP40Q",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEP18",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ATCAS1",
+   "nome": "Atividades Complementares",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Atividades Complementares",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ENADEC",
+   "nome": "Enade Concluinte",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Enade Concluinte",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TCCAS2",
+   "nome": "Trabalho De Conclusão 2",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Trabalho De Conclusão",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 4,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "AMB039"
+   ],
+   "equivalentes": []
+  }
+ ]
+}

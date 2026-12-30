@@ -5,6 +5,9 @@ import {
   SEMESTRE_PLANEJAMENTO,
 } from "./semestres";
 import { corrigirOferta } from "./motor/aulasOferta";
+import { CAMPUS_PADRAO } from "./catalogo";
+import { ehEnade } from "./cursos";
+import { chaveNoCatalogo, CURSOS_DOS_CAMPUS, idDoRegistro } from "./cursosDosCampus";
 import { ajustarForaDeCuritiba, carregarSoOferta, cursoSoOferta, ofertasSoOfertaProntas } from "./cursosSoOferta";
 
 /**
@@ -69,8 +72,13 @@ export const SEMESTRES_COM_OFERTA = ["2026-2", "2026-1", "2025-2"];
  * Grupos de oferta: matrizes do mesmo curso leem a mesma lista de Turmas
  * Abertas, então compartilham o chunk e os mesmos objetos de oferta.
  */
-type GrupoOferta = "bsi" | "eng-comp" | "eletronica" | "controle" | "mecatronica" | "design" | "design-grafico"
+type GrupoFixo = "bsi" | "eng-comp" | "eletronica" | "controle" | "mecatronica" | "design" | "design-grafico"
   | "mecanica" | "quimica-cm" | "lic-quimica-cm";
+
+/** Os cursos do registro usam o próprio id do catálogo, como `londrina-28`. */
+type GrupoOferta = GrupoFixo | (string & {});
+
+const DO_REGISTRO = new Map(CURSOS_DOS_CAMPUS.map((c) => [chaveNoCatalogo(c), c]));
 
 /** Grupos de fora de Curitiba, onde não há sedes e uma aula sai em várias salas. */
 const GRUPOS_DE_OUTRO_CAMPUS = new Set<GrupoOferta>(["quimica-cm", "lic-quimica-cm"]);
@@ -81,7 +89,7 @@ const GRUPOS_DE_OUTRO_CAMPUS = new Set<GrupoOferta>(["quimica-cm", "lic-quimica-
  * própria, o placeholder de 2025-2 nunca seria substituído e o curso mostraria
  * um período vazio para sempre.
  */
-const SEMESTRES_DO_GRUPO: Record<GrupoOferta, string[]> = {
+const SEMESTRES_DO_GRUPO_FIXO: Record<GrupoFixo, string[]> = {
   bsi: SEMESTRES_COM_OFERTA,
   "eng-comp": SEMESTRES_COM_OFERTA,
   eletronica: SEMESTRES_COM_OFERTA,
@@ -94,7 +102,11 @@ const SEMESTRES_DO_GRUPO: Record<GrupoOferta, string[]> = {
   "lic-quimica-cm": SEMESTRES_COM_OFERTA,
 };
 
-const NOME_DO_GRUPO: Record<GrupoOferta, string> = {
+function semestresDoGrupo(grupo: GrupoOferta): string[] {
+  return SEMESTRES_DO_GRUPO_FIXO[grupo as GrupoFixo] ?? SEMESTRES_COM_OFERTA;
+}
+
+const NOME_DO_GRUPO_FIXO: Record<GrupoFixo, string> = {
   bsi: "SISTEMAS DE INFORMAÇÃO",
   "eng-comp": "ENG DE COMPUTAÇÃO",
   eletronica: "ENG ELETRÔNICA",
@@ -107,7 +119,7 @@ const NOME_DO_GRUPO: Record<GrupoOferta, string> = {
   "lic-quimica-cm": "LIC QUÍMICA",
 };
 
-const CARREGADORES: Record<GrupoOferta, () => Promise<Record<string, OfertaSemestre>>> = {
+const CARREGADORES_FIXOS: Record<GrupoFixo, () => Promise<Record<string, OfertaSemestre>>> = {
   bsi: () => import("./ofertas/bsi").then((m) => m.OFERTAS_BSI),
   "eng-comp": () => import("./ofertas/engComp").then((m) => m.OFERTAS_ENG_COMP),
   eletronica: () => import("./ofertas/eletronica").then((m) => m.OFERTAS_ELETRONICA),
@@ -120,13 +132,23 @@ const CARREGADORES: Record<GrupoOferta, () => Promise<Record<string, OfertaSemes
   "lic-quimica-cm": () => import("./ofertas/licQuimicaCampoMourao").then((m) => m.OFERTAS_LIC_QUIMICA_CM),
 };
 
+function baixarGrupo(grupo: GrupoOferta): Promise<Record<string, OfertaSemestre>> {
+  const c = DO_REGISTRO.get(grupo);
+  if (!c) return CARREGADORES_FIXOS[grupo as GrupoFixo]();
+  return import("./ofertas/porCampus").then((m) => m.baixarOfertas(c.campus, c.portal, semestresDoGrupo(grupo)));
+}
+
+function foraDeCuritiba(grupo: GrupoOferta): boolean {
+  return GRUPOS_DE_OUTRO_CAMPUS.has(grupo) || (DO_REGISTRO.get(grupo)?.campus ?? CAMPUS_PADRAO) !== CAMPUS_PADRAO;
+}
+
 /** Oferta vazia que segura o lugar de cada semestre até o chunk chegar. */
 function ofertasEmCarregamento(grupo: GrupoOferta): Record<string, OfertaSemestre> {
   return Object.fromEntries(
-    SEMESTRES_DO_GRUPO[grupo].map((semestre) => [
+    semestresDoGrupo(grupo).map((semestre) => [
       semestre,
       {
-        curso: NOME_DO_GRUPO[grupo],
+        curso: DO_REGISTRO.get(grupo)?.nome ?? NOME_DO_GRUPO_FIXO[grupo as GrupoFixo],
         semestre,
         fonte: "Turmas em carregamento",
         disciplinas: [],
@@ -137,7 +159,7 @@ function ofertasEmCarregamento(grupo: GrupoOferta): Record<string, OfertaSemestr
 
 /**
  * Carregadores das matrizes, um chunk por arquivo. A chave é o id do curso. Curso
- * com matriz novo entra aqui e na lista `CURSOS`.
+ * com matriz novo entra em `cursosDosCampus.ts`. Só o que precisa de código próprio entra aqui.
  */
 const CARREGADORES_MATRIZ: Record<string, () => Promise<unknown>> = {
   "bsi-981": () => import("../../data/matriz-981.json"),
@@ -153,6 +175,12 @@ const CARREGADORES_MATRIZ: Record<string, () => Promise<unknown>> = {
   "eng-mecanica-985": () => import("../../data/eng-mecanica/matriz-985.json"),
   "campo-mourao-eng-quimica-89": () => import("../../data/campo-mourao-eng-quimica/matriz-89.json"),
   "campo-mourao-lic-quimica-76": () => import("../../data/campo-mourao-lic-quimica/matriz-76.json"),
+  ...Object.fromEntries(
+    CURSOS_DOS_CAMPUS.map((c) => [
+      idDoRegistro(c),
+      () => import("./matrizesDosCampus").then((m) => m.baixarMatriz(c.campus, c.matriz)),
+    ]),
+  ),
 };
 
 /**
@@ -213,6 +241,21 @@ export function matrizPronta(c: DadosCurso): boolean {
 }
 
 /**
+ * Carga que o Portal publica zerada. O JSON guarda o publicado e a leitura corrige.
+ *
+ * - Na 968, ELTD12 e ELTD13 saem com CHEAD 60 e total 0. A carga real é a CHEAD.
+ * - ES46MC (642) e CC60L (826) têm quatro aulas semanais e total 0. Uma aula vale 15h.
+ * - A 19 traz uma optativa chamada "Erro" (XMT12F), sem aula e sem hora. É sobra de cadastro
+ *   no Portal e sai da lista.
+ */
+function corrigirCargasZeradas(matriz: Matriz): void {
+  for (const d of matriz.disciplinas) {
+    if (!d.horas.total && !ehEnade(d.codigo)) d.horas.total = d.horas.chead || d.aulas_semanais.total * 15;
+  }
+  matriz.disciplinas = matriz.disciplinas.filter((d) => d.horas.total || !/^erro$/i.test(d.nome.trim()));
+}
+
+/**
  * Baixa a matriz do curso e preenche o objeto que ele já tem, sem trocar a
  * referência. Pedidos repetidos recebem a mesma promessa. Uma falha também fica
  * guardada até `esquecerFalhasDeMatriz`, porque o React pede a promessa de novo a
@@ -232,9 +275,7 @@ export function carregarMatrizDoCurso(c: DadosCurso): Promise<void> {
         if (matriz.matriz !== c.matriz.matriz) {
           throw new Error(`O chunk da matriz ${c.matriz.matriz} trouxe a matriz ${matriz.matriz}.`);
         }
-        // Anomalia A1 da 968: ELTD12 e ELTD13 saem no PDF com CHEAD 60 e total 0.
-        // A carga real é a CHEAD. O JSON guarda o publicado e a leitura corrige.
-        for (const d of matriz.disciplinas) if (!d.horas.total && d.horas.chead) d.horas.total = d.horas.chead;
+        corrigirCargasZeradas(matriz);
         Object.assign(c.matriz, matriz);
         matrizesProntas.add(c.id);
       })
@@ -434,16 +475,30 @@ export const LIC_QUIMICA_CM = curso(
   "lic-quimica-cm",
 );
 
+/** Cursos do registro. A matriz vem no rótulo, como nos demais. */
+const DOS_CAMPUS = CURSOS_DOS_CAMPUS.map((c) =>
+  curso(
+    {
+      id: idDoRegistro(c),
+      rotulo: `${c.nome} (${c.matriz})`,
+      rotuloCurto: c.curto,
+      codigoPortal: c.portal,
+      matriz: matrizVazia(c.matriz),
+    },
+    chaveNoCatalogo(c),
+  ),
+);
+
 function carregarGrupo(grupo: GrupoOferta): Promise<void> {
   if (prontos.has(grupo)) return Promise.resolve();
   const andamento = emAndamento.get(grupo);
   if (andamento) return andamento;
-  const promessa = CARREGADORES[grupo]()
+  const promessa = baixarGrupo(grupo)
     .then((ofertas) => {
       // A fonte desconta as aulas assíncronas em dobro em várias disciplinas (R8).
       for (const oferta of Object.values(ofertas)) {
         corrigirOferta(oferta);
-        if (GRUPOS_DE_OUTRO_CAMPUS.has(grupo)) ajustarForaDeCuritiba(oferta);
+        if (foraDeCuritiba(grupo)) ajustarForaDeCuritiba(oferta);
       }
       // Muta o objeto que os cursos já têm, em vez de trocar a referência:
       // quem guardou `curso.ofertas` passa a ver os dados reais.
@@ -476,7 +531,7 @@ export function ofertasProntas(c: DadosCurso): boolean {
  * global (§6.10), e a ingestão e os testes precisam de tudo carregado.
  */
 export async function carregarTodasOfertas(): Promise<void> {
-  await Promise.all((Object.keys(CARREGADORES) as GrupoOferta[]).map(carregarGrupo));
+  await Promise.all([...Object.keys(CARREGADORES_FIXOS), ...DO_REGISTRO.keys()].map(carregarGrupo));
 }
 
 /** Mantido para quem já chamava o carregador antigo só de Mecatrônica. */
@@ -503,6 +558,7 @@ export const CURSOS = [
   ENG_MECANICA,
   ENG_QUIMICA_CM,
   LIC_QUIMICA_CM,
+  ...DOS_CAMPUS,
 ];
 
 /**
@@ -511,7 +567,7 @@ export const CURSOS = [
  */
 export function semestresComOfertaDoCurso(c: DadosCurso): string[] {
   const grupo = grupoDoCurso.get(c.id);
-  return grupo ? SEMESTRES_DO_GRUPO[grupo] : SEMESTRES_COM_OFERTA;
+  return grupo ? semestresDoGrupo(grupo) : SEMESTRES_COM_OFERTA;
 }
 
 /**

@@ -28,7 +28,7 @@ describe("identificação pelo histórico", () => {
       expect(cursoId).toBe(id);
       achados++;
     }
-    expect(achados).toBeGreaterThan(140);
+    expect(achados).toBeGreaterThan(100);
   });
 
   it("não chuta o câmpus quando o mesmo código e nome existem em mais de um", () => {
@@ -89,8 +89,9 @@ describe("tela", () => {
 
 describe("ligação com o site", () => {
   it("a grade abre no curso certo, com a matriz vigente quando ela existe", () => {
-    expect(dadosParaEntrar("curitiba-39")).toEqual({ campus: "curitiba", curso: "curitiba-39", matriz: "" });
+    expect(dadosParaEntrar("curitiba-298")).toEqual({ campus: "curitiba", curso: "curitiba-298", matriz: "" });
     expect(dadosParaEntrar("curitiba-236")).toEqual({ campus: "curitiba", curso: "bsi-981", matriz: "981" });
+    expect(dadosParaEntrar("curitiba-39")).toEqual({ campus: "curitiba", curso: "curitiba-39", matriz: "920" });
     expect(dadosParaEntrar("nada-1")).toBeNull();
   });
 

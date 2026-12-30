@@ -8,10 +8,18 @@
 // versionados por `scripts/gerar-indice-global.ts`, e `tests/indice-global.test.ts`
 // falha se ele ficar diferente do que os dados geram.
 import { CURSOS, type DadosCurso } from "../dadosCurso";
+import { reviewsHabilitadasPara } from "./config";
 import { rosterDeUnidades, unidadesDasOfertas, type Roster, type UnidadeIndexada } from "./professores";
 
+/**
+ * Cursos que entram no índice e na ingestão. Curso sem a camada de avaliações fica fora,
+ * porque os docentes de outro câmpus só trariam homônimos e peso (TASK-116). Quem liga a
+ * matriz em `MATRIZES_COM_REVIEWS` roda `npm run indice-global` em seguida.
+ */
+export const CURSOS_COM_AVALIACAO: DadosCurso[] = CURSOS.filter((c) => reviewsHabilitadasPara(c.matriz.matriz));
+
 export interface IndiceGlobal {
-  /** Unidades docentes de todos os cursos com matriz. */
+  /** Unidades docentes de todos os cursos com avaliações. */
   unidades: UnidadeIndexada[];
   /** Nome público de cada código, das matrizes primeiro e das ofertas depois. */
   nomes: Record<string, string>;
@@ -100,5 +108,5 @@ export async function carregarRosterGlobal(): Promise<Roster> {
  * até ali, como era antes do índice existir.
  */
 export function fonteGlobal(): ConsultaGlobal | DadosCurso[] {
-  return consultaCarregada ?? CURSOS;
+  return consultaCarregada ?? CURSOS_COM_AVALIACAO;
 }

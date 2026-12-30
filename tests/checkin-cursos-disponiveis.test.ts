@@ -1,8 +1,13 @@
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
 import { describe, expect, it } from "vitest";
+import { CURSOS_MAPEADOS } from "../src/domain/catalogo";
+import { CURSOS_DOS_CAMPUS } from "../src/domain/cursosDosCampus";
+import { MATRIZES_ATENDIDAS } from "../src/domain/matrizesAtendidas";
 import { MATRIZES_DO_CURSO, TelaCheckin } from "../src/ui/telas/Checkin";
 import { dadosDoCursoPorMatriz } from "../src/domain/dadosCurso";
+
+const CURSOS_DE_CURITIBA_COM_MATRIZ = Object.keys(CURSOS_MAPEADOS).filter((id) => id.startsWith("curitiba-")).length;
 
 function renderizarCheckin() {
   return renderToStaticMarkup(createElement(TelaCheckin, {
@@ -33,7 +38,7 @@ describe("cursos disponíveis no check-in", () => {
     // Desde a coleta de 21/12/2026 (TASK-96) os 13 câmpus têm turmas.
     expect(html).toContain(">Ponta Grossa<");
     expect(html).not.toContain("ainda sem turmas");
-    expect(html.match(/Visão completa</g)).toHaveLength(8);
+    expect(html.match(/Visão completa</g)).toHaveLength(CURSOS_DE_CURITIBA_COM_MATRIZ);
   });
 
   it("exibe todos os cursos e matrizes cobertos logo abaixo do botão do histórico", () => {
@@ -49,6 +54,25 @@ describe("cursos disponíveis no check-in", () => {
     expect(html).toContain("Engenharia Mecatrônica");
     for (const matriz of ["806", "981", "844", "962", "968", "978", "823", "973"]) {
       expect(html).toContain(`>${matriz}<`);
+    }
+  });
+});
+
+describe("lista de cursos por câmpus", () => {
+  it("traz cada câmpus com os seus cursos e todas as matrizes", () => {
+    const html = renderizarCheckin();
+    const lista = html.slice(html.indexOf("Cursos e matrizes disponíveis"), html.indexOf("Já tenho um savefile"));
+    expect(lista.match(/<details/g)).toHaveLength(MATRIZES_ATENDIDAS.length);
+    for (const c of MATRIZES_ATENDIDAS) {
+      expect(lista).toContain(`>${c.campus}<`);
+      for (const curso of c.cursos) for (const m of curso.matrizes) expect(lista, `${c.campus} ${m}`).toContain(`>${m}<`);
+    }
+  });
+
+  it("põe a matriz vigente antes da anterior, e deixa a antiga fora da escolha à mão", () => {
+    expect(MATRIZES_DO_CURSO["londrina-28"].map((o) => o.rotulo)).toEqual(["73 (Vigente)", "62 (Anterior)"]);
+    for (const c of CURSOS_DOS_CAMPUS.filter((x) => x.antiga)) {
+      expect(MATRIZES_DO_CURSO[`${c.campus}-${c.portal}`], String(c.matriz)).toBeUndefined();
     }
   });
 });

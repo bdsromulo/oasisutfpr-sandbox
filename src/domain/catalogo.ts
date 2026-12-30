@@ -3,6 +3,7 @@
 // Gerado por `tools/gerar_catalogo_cursos.py`. Câmpus novo entra sozinho quando a
 // coleta dele é publicada e o catálogo é gerado de novo.
 import catalogoJson from "../../data/catalogo/cursos.json";
+import { chaveNoCatalogo, CURSOS_DOS_CAMPUS } from "./cursosDosCampus";
 
 export interface CursoDoCatalogo {
   /** código do curso no Portal, único só dentro do câmpus */
@@ -37,6 +38,10 @@ export const CURSOS_MAPEADOS: Record<string, string> = {
   "curitiba-217": "design-grafico",
   "curitiba-253": "eng-mecanica",
   "campo-mourao-54": "campo-mourao-eng-quimica",
+  // No registro o código do Portal já é a chave.
+  ...Object.fromEntries(
+    CURSOS_DOS_CAMPUS.filter((c) => !c.antiga).map((c) => [chaveNoCatalogo(c), chaveNoCatalogo(c)]),
+  ),
 };
 
 export function idDoCurso(campus: string, codigo: string): string {

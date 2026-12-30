@@ -1,7 +1,7 @@
 // "O que posso cursar": cruza matriz (pré-requisitos e equivalências) com o
 // perfil do aluno e a oferta do semestre.
 import type { DisciplinaMatriz, DisciplinaOfertada, Matriz, OfertaSemestre, PerfilAluno } from "../tipos";
-import { ADIANTAMENTO_MAXIMO_PERIODOS, foraDaJanelaDePeriodo, rotuloDoConjunto } from "../cursos";
+import { ADIANTAMENTO_MAXIMO_PERIODOS, foraDaJanelaDePeriodo, rotuloDoConjunto, ehEnade } from "../cursos";
 import { criarMapaIdentidade, type MapaIdentidade } from "./identidade";
 import { liberadoPorDesempenho } from "./prerequisitos";
 import { matriculasAtivas } from "./matriculas";
@@ -61,7 +61,7 @@ function bloqueio(d: DisciplinaMatriz, perfil: PerfilAluno | null, matriz: Matri
 
   const pendentes: string[] = [];
   for (const p of d.prerequisitos) {
-    const mPer = p.match(/^Período:(\d)$/);
+    const mPer = p.match(/^Período:(\d+)$/);
     if (mPer) {
       if ((perfil.periodo ?? 0) < parseInt(mPer[1])) pendentes.push(`estar no ${mPer[1]}º período`);
     } else if (!cumpre(p, perfil, mapa) && !liberadoPorDesempenho(p, perfil, mapa)) {
@@ -193,7 +193,7 @@ export function listarElegiveis(
   const codigosAdicionados = new Set<string>();
 
   for (const d of matriz.disciplinas) {
-    if (d.codigo.startsWith("ENADE")) continue;
+    if (ehEnade(d.codigo)) continue;
     const cumprida = cumpre(d.codigo, perfil, mapa);
     if (cumprida && !incluirConcluidas) continue;
     codigosAdicionados.add(d.codigo);
@@ -213,7 +213,7 @@ export function listarElegiveis(
 
   // Adicionar disciplinas ofertadas no semestre que não estão diretamente na matriz (por equivalência ou optativas/eletivas)
   for (const [codOf, of] of ofertadas.entries()) {
-    if (codigosAdicionados.has(codOf) || codOf.startsWith("ENADE")) continue;
+    if (codigosAdicionados.has(codOf) || ehEnade(codOf)) continue;
     const cumprida = cumpre(codOf, perfil, mapa);
     if (cumprida && !incluirConcluidas) continue;
 
@@ -277,7 +277,7 @@ export function listarElegiveis(
     for (const c of perfil?.cursadas ?? []) {
       if (c.situacao !== "aprovado" && c.situacao !== "consignado" && c.situacao !== "dispensado") continue;
       const nome = c.nome?.trim();
-      if (!nome || nome === c.codigo || c.codigo.startsWith("ENADE") || codigosAdicionados.has(c.codigo)) continue;
+      if (!nome || nome === c.codigo || ehEnade(c.codigo) || codigosAdicionados.has(c.codigo)) continue;
       const canonico = mapa.resolver(c.codigo);
       const daMatriz = matriz.disciplinas.some((d) => d.codigo === canonico || mapa.mesmaExigencia(d.codigo, c.codigo));
       if (daMatriz || mapa.resolverPorNome(nome)) continue;

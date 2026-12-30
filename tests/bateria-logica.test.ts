@@ -1,4 +1,5 @@
 import "./comOfertas";
+import { ehEnade } from "../src/domain/cursos";
 import { describe, expect, it } from "vitest";
 import {
   ENG_CONTROLE,
@@ -69,7 +70,7 @@ describe("identidade das matérias", () => {
 describe("carga horária", () => {
   it("nenhuma matéria da matriz fica com 0h, tirando o ENADE", () => {
     for (const c of CURSOS) {
-      const zeradas = c.matriz.disciplinas.filter((d) => !d.horas.total && !d.codigo.startsWith("ENADE"));
+      const zeradas = c.matriz.disciplinas.filter((d) => !d.horas.total && !ehEnade(d.codigo));
       expect(zeradas.map((d) => d.codigo), String(c.matriz.matriz)).toEqual([]);
     }
   });

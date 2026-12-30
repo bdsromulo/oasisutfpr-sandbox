@@ -1,44 +1,38 @@
 import { readFileSync, readdirSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import * as cursos from "../src/domain/cursos";
+import { CURSOS } from "../src/domain/dadosCurso";
+import { MATRIZES_ATENDIDAS, TOTAL_ATENDIDO } from "../src/domain/matrizesAtendidas";
 import { TelaSobre } from "../src/ui/telas/TelaSobre";
 import { renderToStaticMarkup } from "react-dom/server";
 
 const fonte = (caminho: string) => readFileSync(new URL(`../${caminho}`, import.meta.url), "utf8");
 
-const matrizes = Object.values(cursos)
-  .map((v) => (v as { matriz?: unknown })?.matriz)
-  .filter((m): m is number => typeof m === "number");
-
 const sobre = () =>
   renderToStaticMarkup(TelaSobre({ onAbrirGestaoInformacao: () => undefined }));
 
-/** O trecho que lista as matrizes atendidas, em cada texto que promete isso. */
-function trecho(caminho: string, de: string, ate: string) {
-  const texto = fonte(caminho);
-  const inicio = texto.indexOf(de);
-  return texto.slice(inicio, texto.indexOf(ate, inicio + de.length));
-}
-
 describe("os textos citam todas as matrizes atendidas", () => {
-  const listas = {
-    "Como usar": trecho("src/ui/telas/TelaComoUsar.tsx", "Hoje o histórico identifica", "regra da matriz correta"),
-    "Gestão da Informação": trecho("src/ui/telas/TelaGestaoInformacao.tsx", "Matrizes atendidas (", ")\","),
-    README: trecho("README.md", "Hoje cobre", "preservando"),
-  };
-
-  it("encontra as treze matrizes registradas", () => {
-    expect(matrizes).toHaveLength(13);
+  it("a lista pública tem as mesmas matrizes que o app abre", () => {
+    const publicas = MATRIZES_ATENDIDAS.flatMap((c) => c.cursos.flatMap((x) => x.matrizes));
+    expect([...publicas].sort()).toEqual(CURSOS.map((c) => c.matriz.matriz).sort());
+    expect(TOTAL_ATENDIDO.matrizes).toBe(publicas.length);
   });
 
-  for (const [nome, lista] of Object.entries(listas)) {
-    it(nome, () => {
-      expect(matrizes.filter((m) => !new RegExp(`\\b${m}\\b`).test(lista))).toEqual([]);
-    });
-  }
+  it("o README traz cada câmpus com os seus cursos e a contagem certa", () => {
+    const readme = fonte("README.md").replace(/\r\n/g, "\n");
+    expect(readme).toContain(
+      `Hoje cobre ${TOTAL_ATENDIDO.matrizes}\nmatrizes de ${TOTAL_ATENDIDO.cursos} cursos em ${TOTAL_ATENDIDO.campus} câmpus`,
+    );
+    for (const c of MATRIZES_ATENDIDAS) {
+      const linha = readme.split("\n").find((l) => l.startsWith(`| ${c.campus} |`));
+      const itens = c.cursos.map((x) => `${x.nome} (${x.matrizes.join(" e ")})`);
+      expect(linha).toBe(`| ${c.campus} | ${itens.join(", ")} |`);
+    }
+  });
 
-  it("a contagem de Gestão da Informação acompanha", () => {
-    expect(fonte("src/ui/telas/TelaGestaoInformacao.tsx")).toContain("Treze matrizes de dez cursos");
+  it("Como usar e Gestão da Informação tiram a contagem da lista", () => {
+    for (const tela of ["TelaComoUsar", "TelaGestaoInformacao"]) {
+      expect(fonte(`src/ui/telas/${tela}.tsx`)).toContain("TOTAL_ATENDIDO.matrizes");
+    }
   });
 });
 

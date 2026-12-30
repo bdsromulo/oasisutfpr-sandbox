@@ -23,7 +23,7 @@ const nada = () => undefined;
 const pdf = (nome: string, bytes = 1000) => ({ nome, tipo: "application/pdf", bytes, base64: "AAAA" });
 const envio = (extra: Partial<EnvioCurso> = {}): EnvioCurso => ({
   tipo: "curso", id: "id-1", ambiente: "sandbox", versao: "t",
-  curso: { id: "curitiba-39", nome: "Tecnologia em Radiologia", campus: "Curitiba", codigo: "39" },
+  curso: { id: "curitiba-298", nome: "Tecnologia em Radiologia", campus: "Curitiba", codigo: "39" },
   matriz: pdf("matriz.pdf"), historico: pdf("historico-coberto.pdf"), dados: "{}", revisou: true, comoEsta: false,
   nome: null, agradecer: false, email: "aluna@alunos.utfpr.edu.br", isca: "", abertoEm: 0, enviadoEm: 10_000, ...extra,
 });
@@ -37,8 +37,8 @@ describe("endereço próprio", () => {
   });
 
   it("o link pode levar o curso, e curso inexistente ou já completo é ignorado", () => {
-    expect(linkDeEnvio("curitiba-39")).toMatch(/enviar-curso\/\?curso=curitiba-39$/);
-    expect(cursoDoLink("?curso=curitiba-39")).toBe("curitiba-39");
+    expect(linkDeEnvio("curitiba-298")).toMatch(/enviar-curso\/\?curso=curitiba-298$/);
+    expect(cursoDoLink("?curso=curitiba-298")).toBe("curitiba-298");
     for (const s of ["", "?curso=", "?curso=nada-1", "?curso=curitiba-236", "?curso=%3Cscript%3E"]) expect(cursoDoLink(s)).toBeNull();
   });
 
@@ -64,7 +64,7 @@ describe("endereço próprio", () => {
 
 describe("escolha do curso", () => {
   it("quem já está num curso vê ele preenchido e pode trocar", () => {
-    const tela = html(createElement(TelaCompletar, { cursoId: "curitiba-39" }));
+    const tela = html(createElement(TelaCompletar, { cursoId: "curitiba-298" }));
     expect(tela).toContain("Você está enviando");
     expect(tela).toContain("Estou enviando outro curso");
     expect(tela).not.toContain("<select");
@@ -105,7 +105,7 @@ describe("histórico do jeito da pessoa", () => {
   });
 
   it("o formulário oferece os dois caminhos e começa no que cobre", () => {
-    const tela = html(createElement(TelaCompletar, { cursoId: "curitiba-39" }));
+    const tela = html(createElement(TelaCompletar, { cursoId: "curitiba-298" }));
     expect(tela).toMatch(/<input[^>]*type="radio"[^>]*checked=""[^>]*value="cobrir"|<input[^>]*value="cobrir"[^>]*checked=""/);
     expect(tela).toContain("O Oásis cobre meus dados");
     expect(tela).toContain("Quero enviar do meu jeito");
