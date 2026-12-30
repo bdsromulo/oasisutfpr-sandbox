@@ -30,9 +30,30 @@ export interface ItemNovidade {
  * Trocar isto reacende o ponto de novidade no sino para toda a base. `App.tsx` monta a chave
  * do `localStorage` a partir daqui, e uma chave nova nunca foi lida por ninguém.
  */
-export const VERSAO_NOVIDADES = "guias_de_horas_2026_12_v1";
+export const VERSAO_NOVIDADES = "mais_cursos_e_arquivados_2026_12_v1";
 
 export const NOVIDADES: ItemNovidade[] = [
+  {
+    id: "mais-cursos",
+    titulo: "Visão completa em mais 35 cursos",
+    icone: "estrela",
+    destaque: true,
+    resumo:
+      "Com as matrizes que os alunos enviaram, 12 câmpus já têm cursos com situação do aluno, árvore de matérias e Simulador de Formatura.",
+    detalhes: [
+      "Importe o histórico e o Oásis reconhece o curso e a matriz.",
+      "A lista completa está na página inicial, em Cursos e matrizes disponíveis.",
+      "Se você já usava um destes cursos só com as turmas, importe o histórico para ver a sua situação.",
+    ],
+  },
+  {
+    id: "semestres-arquivados",
+    titulo: "Turmas de todos os semestres desde 2018",
+    icone: "calendario",
+    destaque: true,
+    resumo:
+      "Em Semestres arquivados, escolha um semestre e veja as turmas que o curso abriu, com horários e professores. É só para consulta e não mexe na sua grade.",
+  },
   {
     id: "guias-de-horas",
     titulo: "Guias de horas, estágio e Enade",

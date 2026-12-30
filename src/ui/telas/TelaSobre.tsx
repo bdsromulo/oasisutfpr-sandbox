@@ -252,6 +252,20 @@ const ROADMAP: Marco[] = [
     estado: "concluido",
   },
   {
+    data: "30 dez 2026",
+    titulo: "Mais 36 matrizes, em 12 câmpus",
+    descricao:
+      "Entram as matrizes completas que os alunos enviaram pelo site. As optativas de cada uma foram conferidas com a coluna Optativa das turmas do Portal.",
+    estado: "concluido",
+  },
+  {
+    data: "30 dez 2026",
+    titulo: "Semestres arquivados",
+    descricao:
+      "As turmas abertas de 2018.1 em diante ficam disponíveis para consulta, em todos os câmpus, separadas do planejamento.",
+    estado: "concluido",
+  },
+  {
     data: "Etapa 1",
     titulo: "Escolher o professor no Simulador",
     descricao:
@@ -269,7 +283,7 @@ const ROADMAP: Marco[] = [
     data: "Etapa 3",
     titulo: "Visão completa nos outros câmpus",
     descricao:
-      "Campo Mourão foi o primeiro. Os outros câmpus entram conforme os alunos enviarem a matriz e o histórico.",
+      "Doze câmpus já têm algum curso. Santa Helena e os cursos que faltam entram conforme os alunos enviarem a matriz e o histórico.",
     estado: "aberto",
   },
   {

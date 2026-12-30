@@ -19,10 +19,9 @@
 
 ## Contexto
 
-Plataforma de acompanhamento acadêmico para UTFPR Curitiba. Cobre **Sistemas de
-Informação (matrizes 981 e 806)**, **Engenharia de Computação (844 e 962)**,
-**Engenharia Eletrônica (968)**, **Engenharia de Controle e Automação (978)** e
-**Engenharia Mecatrônica (823 e 973)**. Documentos-fonte (PDFs do Portal do Aluno)
+Plataforma de acompanhamento acadêmico para a UTFPR. Todos os câmpus têm as turmas, e 45
+cursos de 12 câmpus têm a matriz (lista no `README.md`). Curso novo entra pelo registro
+`src/domain/cursosDosCampus.ts`, seguindo `docs/PROTOCOLO-CURSO-NOVO.md`. Documentos-fonte (PDFs do Portal do Aluno)
 ficam fora do repo, na pasta local do dono do projeto. `data/` contém apenas dados
 públicos derivados.
 
