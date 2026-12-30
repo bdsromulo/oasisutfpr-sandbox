@@ -1,0 +1,22 @@
+{"curso":"CIÊNCIAS NATURAIS",
+"semestre":"2022-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Maria Selia Blonski","Rosilene Aparecida Prestes","Nilceia Aparecida Maciel Pinheiro","Igor De Paiva Affonso","Danislei Bertoni","Cesar Arthur Martins Chornobai","Matheus Pereira Postigo","Antonio Carlos Frasson","Jacqueline Peixoto Neves","Jose Carlos Alves Galvao","Celso Goncalves De Quadros"],
+"salas":[["L003","Centro"],["L005","Centro"],["SLVIRTUAL3","Centro"],["L010","Centro"],["L012","Centro"]],
+"prioridades":[[[1,"Ciências Naturais"]],[[1,"Ciências Biológicas"],[2,"Ciências Naturais"]],[[1,"Ciências Biológicas"],[2,"Ciências Naturais"],[2,"Eng Bioproc E Biotec"]],[]],
+"enquadramentos":["EaD","Presencial","Turma híbrida, com atividades desenvolvidas de forma mista entre remoto e presencial conforme Resolução 123/2021-COGEP."],
+"reservas":["Fechada","Sem Reserva"],
+"disciplinas":[
+["CN34A","Eletricidade E Magnetismo",3,0,0,[["INT",1,0,0,0,0,[0],[],[]]]],
+["CN34B","Fundamentos De Genética",2,0,0,[["INT",1,0,0,0,0,[1],[],[]]]],
+["CB31B","Fundamentos De Matemática",2,0,0,[["CB11",74,44,0,0,1,[2],[[0,"4T2 4T3"]],[]]]],
+["CN01A","Meio Ambiente E Sociedade",2,0,0,[["INT",1,0,0,0,0,[3],[],["763"]]]],
+["CN34E","Pesquisa Em Ensino De Ciências Naturais",2,0,0,[["INT",1,0,0,0,0,[4],[],[]]]],
+["CN33C","Química 3",2,0,0,[["INT",1,0,0,0,0,[5],[],[]]]],
+["CB32D","Química Geral Teórica",4,0,0,[["CB21",44,0,0,1,2,[6],[[1,"2N3 2N4 3N1 3N2"]],[]]]],
+["CN36C","Seminários",2,0,0,[["INT",1,0,0,0,0,[3],[],[]]]],
+["CN35H","Trabalho De Conclusão De Curso 1",2,0,0,[["CNRE",0,0,0,0,0,[7],[[2,"3N1 3N2 3N3 3N4"]],[]]]],
+["CN36J","Trabalho De Conclusão De Curso 2",2,0,0,[["YYY",12,0,1,1,3,[8],[],[]]]],
+["CB32E","Tópicos De Física Geral 1",4,0,0,[["CB21",44,0,0,0,1,[9],[[2,"2N1 2N2 3N3 3N4"]],[]]]],
+["CB33C","Tópicos De Física Geral 2",4,0,0,[["CB31",44,0,0,2,1,[10],[[3,"2N1 2N2"],[4,"4N3 4N4"]],[]]]]
+]}

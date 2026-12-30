@@ -1,0 +1,18 @@
+{"curso":"TECNOL.ANÁL.DES.SIS.",
+"semestre":"2022-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Neron Alipio Cortes Berghauser","Silvana Mendonca Lopes Valentin","Vanessa Hlenka","Tatiane Tambarussi Thomaz","Jairo Marlon Correa","Tasia Hickmann","Andre Sandmann","Eliane Colla","Thiago Edwiges","Tatiane Cardoso Batista Flores","Carlos Alberto Mucelin"],
+"salas":[["L22","Centro"],["I15","Centro"],["I12","Centro"],["L44","Centro"],["I21","Centro"],["L42","Centro"],["L45","Centro"],["I26","Centro"],["L12A","Centro"],["I11","Centro"],["I25","Centro"],["EAD","Centro"]],
+"prioridades":[[[1,"Tecnol.Manut.Indl."]],[[1,"Tecnol Em Alimentos"]],[[1,"Ciência Computação"]],[[1,"Engenharia Ambiental"]],[[1,"Eng.Produção"]],[[1,"Engenharia Alimentos"]],[]],
+"enquadramentos":["Presencial","Turma híbrida, com atividades desenvolvidas de forma mista entre remoto e presencial conforme Resolução 123/2021-COGEP."],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["PRO101","Administração",4,0,0,[["TE23",36,0,0,0,0,[0],[[0,"5N1 5N2 6N4 6N5"]],[]]]],
+["HLA112","Comunicação Oral E Escrita",2,0,0,[["TE13",38,30,0,0,0,[1],[[1,"4N1 4N2"]],["641"]]]],
+["TECN52B","Cálculo B",3,0,0,[["TA23",30,0,0,0,1,[2],[[2,"5N1 5N2 5N3"]],[]]]],
+["PP51A","Cálculo Diferencial E Integral 1",6,0,0,[["CC1",55,44,0,0,2,[3],[[3,"3M1 3M2 3M3 5M1 5M2 5M3"]],[]],["M11",46,20,0,0,3,[4],[[4,"3M3 3M4 3M5"],[5,"5M3 5M4 5M5"]],[]],["Y11",50,24,0,0,4,[5],[[6,"2T4 2T5 3T2 3T3 4T4 4T5"]],[]]]],
+["MAT108","Estatística Experimental",3,0,0,[["TE23",30,0,0,1,0,[6],[[7,"4N1 4N2 4N3"]],[]]]],
+["PP52E","Metodologia Da Pesquisa",2,0,0,[["A31",44,0,0,1,5,[7],[[8,"4M2 4M3"]],[]],["M31",44,0,0,1,3,[8],[[9,"4T1 4T2"]],[]],["Y21",44,0,0,0,4,[0],[[8,"4M4 4M5"]],[]]]],
+["PP53E","Probabilidade E Estatística",4,0,0,[["A31",44,0,0,0,5,[9],[[7,"5T2 5T3"],[10,"6T2 6T3"]],[]],["CC2",44,0,0,0,2,[10],[[11,"2T4 2T5 3T1 3T2"]],[]],["Y31",44,0,0,0,4,[4],[[10,"3M1 3M2 6M4 6M5"]],[]]]],
+["DS58A","Trabalho De Diplomação",0,0,0,[["TADS",1,0,1,0,6,[],[],[]]]]
+]}

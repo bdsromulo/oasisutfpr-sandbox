@@ -1,0 +1,14 @@
+{"curso":"EDUCAÇÃO DO CAMPO",
+"semestre":"2022-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Celso Eduardo Pereira Ramos","Everton Marcos Batistela","Carlos Rodrigo Brocardo"],
+"salas":[["B3-S2","Centro"],["B3-S6","Centro"],["LABZOOLOGI","Centro"],["B5-S4","Centro"]],
+"prioridades":[[[1,"Ciências Biológicas"]],[]],
+"enquadramentos":["Turma híbrida, com atividades desenvolvidas de forma mista entre remoto e presencial conforme Resolução 123/2021-COGEP.","Presencial"],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["EP27E","Elaboração E Análise De Projetos Para A Agricultura",2,0,0,[["ECESP",44,0,0,0,0,[0],[[0,"3N1 3N2"]],[]]]],
+["MO27E","Métodos De Organização E Educação Comunitária 3",1,0,0,[["ECESP1",44,0,1,0,1,[1],[[1,"3T3"]],[]]]],
+["TR28E","Trabalho De Conclusão De Curso 2",2,0,0,[["ECESP",50,0,1,1,1,[1],[],[]]]],
+["ZO34C","Zoologia 2",5,0,0,[["4CB1",12,0,0,1,0,[2],[[2,"4N4 4N5"],[3,"6N1 6N2 6N3"]],[]],["4CB2",22,0,0,1,0,[2],[[2,"4N2 4N3"],[3,"6N1 6N2 6N3"]],[]]]]
+]}

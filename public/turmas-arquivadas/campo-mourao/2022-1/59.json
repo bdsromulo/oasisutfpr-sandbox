@@ -1,0 +1,23 @@
+{"curso":"TEC INT INFO INTERNET",
+"semestre":"2022-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Eduardo Henrique Monteiro Pena","Emilio Gonzalez","Sara Tatiana Moreira","Edson Hirata","Everton Marcos Batistela","Maristela Denise Moresco Mezzomo","Narci Nogueira Da Silva","Alex Sandro De Medeiros","Marli Aparecida Pedro","Flavia Aparecida Reitz Cardoso","Fernando Cezar Goncalves Manso","Sandro Marlus Wambier"],
+"salas":[["E001","Centro"],["E007","Centro"],["E105","Centro"]],
+"prioridades":[[[1,"Técnico Integ Info"],[1,"Tec Int Info Internet"]],[[1,"Tec Int Info Internet"]],[]],
+"enquadramentos":["Presencial","EaD"],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["TI21M","Algoritmos",5,0,0,[["M31A",21,20,0,0,0,[0],[[0,"2T2 2T3 2T4"],[1,"3T4 3T5"]],[]],["M31B",21,20,0,0,0,[0],[[0,"2T2 2T3 2T4"],[2,"3T2 3T3"]],[]]]],
+["TI21D","Artes",2,0,0,[["M31A",41,40,0,0,1,[1],[[0,"6M2 6M3"]],[]]]],
+["TI21L","Biologia 1",2,0,0,[["M31A",41,40,0,0,1,[2],[[0,"4T1 4T2"]],[]]]],
+["TI21C","Educação Física 1",2,0,0,[["M31A",41,40,0,0,1,[3],[[0,"2T5 5M4"]],[]]]],
+["TI21H","Filosofia 1",1,0,0,[["M31A",44,40,0,1,1,[4],[[0,"6M4"]],[]]]],
+["TI21G","Geografia 1",2,0,0,[["M31A",41,40,0,0,1,[5],[[0,"4T3 4T4"]],[]]]],
+["TI21F","História 1",2,0,0,[["M31A",41,40,0,0,1,[1],[[0,"5T4 5T5"]],[]]]],
+["TI21E","Informática",2,0,0,[["M31A",21,20,0,0,0,[6],[[1,"3T2 3T3"]],[]],["M31B",21,20,0,0,0,[6],[[2,"3T4 3T5"]],[]]]],
+["TI21A","Lingua Portuguesa E Literatura Brasileira 1",4,0,0,[["M31A",41,40,0,0,0,[7],[[0,"3M4 3M5 5M2 5M3"]],[]]]],
+["TI21B","Língua Estrangeira Moderna 1",2,0,0,[["M31A",41,40,0,0,0,[8],[[0,"3M2 3M3"]],[]]]],
+["TI21J","Matemática 1",3,0,0,[["M31A",44,40,0,0,0,[9],[[0,"2M2 2M3 4M2"]],[]]]],
+["TI21K","Química 1",3,0,0,[["M31A",44,40,0,0,0,[10],[[0,"4M4 5T2 5T3"]],[]],["M31B",20,20,1,0,2,[10],[[0,"2M4 2M5 4M5"]],[]]]],
+["TI21I","Sociologia 1",1,0,0,[["M31A",44,40,0,1,1,[11],[[0,"4M3"]],[]]]]
+]}

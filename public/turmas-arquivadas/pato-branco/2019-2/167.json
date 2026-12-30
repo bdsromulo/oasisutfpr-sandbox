@@ -1,0 +1,16 @@
+{"curso":"ADMINISTRAÇÃO",
+"semestre":"2019-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Adriana Santos Auzani","Yohanna Hemilly Katleen Kuhl","Leticia Lemos Gritti","Edson Airton Gambetta","Rodrigo Ribeiro Lopes"],
+"salas":[["Q008","Centro"],["M004","Centro"],["Q001","Centro"],["V109","Centro"],["M106","Centro"],["N010","Centro"]],
+"prioridades":[[[1,"Eng De Computação"]],[[1,"Engenharia Elétrica"]],[[1,"Eng Mecânica"]],[[1,"Tec Analise Des Sist"]],[[1,"Engenharia Civil"]],[[1,"Tec Manutenção"]],[[1,"Química"]]],
+"enquadramentos":[""],
+"reservas":["Aberta"],
+"disciplinas":[
+["CL21NB","Comunicação Linguística",2,0,0,[["1CP",44,44,0,0,0,[0],[[0,"4N1 4N2"]],[]],["1EL",44,44,0,0,1,[1],[[1,"2T2 2T3"]],[]],["1MC",48,44,0,0,2,[2],[[2,"4T2 4T3"]],[]]]],
+["CL21S","Comunicação Linguística",2,0,0,[["1SI",30,26,0,0,3,[0],[[3,"6N1 6N2"]],[]]]],
+["CL22NB","Comunicação Linguística",2,0,0,[["2CV",44,0,0,0,4,[1],[[4,"3T4 3T5"]],[]]]],
+["CO31M","Comunicação Oral E Escrita",3,0,0,[["1MN",40,26,0,0,5,[1],[[5,"3N3 3N4 3N5"]],[]]]],
+["CO31QB","Comunicação Oral E Escrita",2,0,0,[["1QB",44,44,0,0,6,[2],[[5,"4T4 4T5"]],[]]]],
+["ES31QB","Estatística",3,0,0,[["1QB",44,44,0,0,6,[3,4],[[5,"2T4 2T5 2T6"]],[]]]]
+]}

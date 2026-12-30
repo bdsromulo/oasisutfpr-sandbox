@@ -1,0 +1,13 @@
+{"curso":"ENGENHARIA MECATRÔNICA",
+"semestre":"2020-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Denise Do Rocio Maciel","Maria Claudia Aguitoni","Ednei Felix Reis","Luiz Andre Brito Coelho"],
+"salas":[["C102","Centro"],["L109","Centro"],["L105","Centro"],["L004","Centro"]],
+"prioridades":[[[1,"Engenharia Química"],[2,"Engenharia Mecânica"],[2,"Engenharia Eletrônica"],[2,"Engenharia De Produção"],[2,"Eng Bioproc E Biotec"]],[[1,"Engenharia De Produção"],[2,"Engenharia Mecânica"],[2,"Ciência Da Computação"],[2,"Engenharia Eletrônica"],[2,"Eng Bioproc E Biotec"],[2,"Engenharia Elétrica"]],[[1,"Engenharia Química"],[1,"Engenharia Mecânica"],[1,"Ciência Da Computação"],[1,"Engenharia Eletrônica"],[1,"Engenharia De Produção"],[1,"Eng Bioproc E Biotec"]]],
+"enquadramentos":[""],
+"reservas":["Aberta"],
+"disciplinas":[
+["QM32G","Computação I",4,0,0,[["AE241",44,0,0,0,0,[0],[[0,"4T2 4T3 6M4 6M5"]],[]]]],
+["EP31A","Cálculo Diferencial E Integral 1",6,0,0,[["PE141",45,44,0,0,1,[1,2],[[1,"3M4 3M5 3M6 4M1 4M2 4M3"]],[]]]],
+["CC38L","Libras",2,0,0,[["OPTHA",31,0,0,0,2,[3],[[2,"3T2 3T3"]],["799","797","65"]],["OPTHB",31,0,0,0,2,[3],[[3,"4M4 4M5"]],["799","797","65"]]]]
+]}

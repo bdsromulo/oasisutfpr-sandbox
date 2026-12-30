@@ -1,0 +1,19 @@
+{"curso":"EDUCAÇÃO DO CAMPO",
+"semestre":"2022-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Celso Eduardo Pereira Ramos","Renata Da Silva Dessbesel","Everton Marcos Batistela","Luciana Boemer Cesar Pereira","Leandro Turmena","Sidemar Presotto Nunes"],
+"salas":[["EDUCREMOTO","Centro"],["SOFTREMOTO","Centro"]],
+"prioridades":[[]],
+"enquadramentos":["EaD","Turma híbrida, com atividades desenvolvidas de forma mista entre remoto e presencial conforme Resolução 123/2021-COGEP."],
+"reservas":["Sem Reserva"],
+"disciplinas":[
+["EP27E","Elaboração E Análise De Projetos Para A Agricultura",2,0,0,[["ECESP",20,0,0,0,0,[0],[[0,"5M4 5M5"]],[]]]],
+["FV29E","Funções Reais De Uma Variável Real",4,0,0,[["ECESP",20,0,0,0,0,[1],[[0,"3M4 3M5 6M2 6M3"]],["38","19"]]]],
+["HC28E","História E Cultura Afro-Brasileira",2,0,0,[["7ES1OPT",44,0,0,0,0,[2],[[1,"6N1 6N2"]],[]]]],
+["IR29E","Introdução À Análise Real",3,0,0,[["ECESP",20,0,0,0,0,[3],[[0,"3N1 3N2 3N3"]],["38","19"]]]],
+["OE27E","Organização Escolar E Método De Trabalho Pedagógico 3",2,0,0,[["ECESP",20,0,0,0,0,[4],[[0,"4N4 4N5"]],[]]]],
+["PD27E","Projeto De Desenvolvimento Do Campo",2,0,0,[["ECESP",20,0,0,0,0,[5],[[0,"6M4 6M5"]],[]]]],
+["TP24E","Teoria E Prática Pedagógica 3",2,0,0,[["ECESP",20,0,0,0,0,[4],[[0,"4N1 4N2"]],[]]]],
+["TC27E","Trabalho De Conclusão De Curso 1",2,0,0,[["ECESP",20,0,0,0,0,[2],[[0,"3M2 3M3"]],[]]]],
+["TR28E","Trabalho De Conclusão De Curso 2",2,0,0,[["ECESP",50,0,0,1,0,[2],[],[]]]]
+]}

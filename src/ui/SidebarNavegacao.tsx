@@ -1,20 +1,21 @@
 import { useState } from "react";
 import {
   IconBookOpen,
+  IconFolders,
   IconGraduationCap,
   IconHandshake,
   IconLock,
   IconUser,
 } from "./icons";
 
-export type AbaPrincipal = "situacao" | "planejamento" | "simulador" | "match" | "completar";
+export type AbaPrincipal = "situacao" | "planejamento" | "simulador" | "match" | "arquivados" | "completar";
 
 interface SidebarNavegacaoProps {
   abaAtiva: AbaPrincipal;
   onSelecionarAba: (aba: AbaPrincipal) => void;
   temPerfil: boolean;
   qtdTurmasSelecao: number;
-  /** curso da Tier 3: só Planejamento e a página de completar o curso (TASK-96) */
+  /** curso da Tier 3: Planejamento, semestres arquivados e a página de completar o curso (TASK-96) */
   soOferta?: boolean;
 }
 
@@ -53,9 +54,19 @@ export function SidebarNavegacao({
     badge: qtdTurmasSelecao > 0 ? qtdTurmasSelecao : undefined,
   };
 
+  const arquivados: ItemNav = {
+    id: "arquivados",
+    rotulo: "Semestres arquivados",
+    rotuloCurto: "Arquivados",
+    subrotulo: "Turmas desde 2018",
+    bloqueado: false,
+    icone: <IconFolders className="h-5 w-5 shrink-0" />,
+  };
+
   // Na Tier 3 o que depende de matriz não aparece, nem bloqueado.
   const itens: ItemNav[] = soOferta ? [
     planejamento,
+    arquivados,
     {
       id: "completar",
       rotulo: "Deixe seu Oásis mais completo",
@@ -95,6 +106,7 @@ export function SidebarNavegacao({
       icone: <IconHandshake className="h-5 w-5 shrink-0" />,
       badge: "P2P",
     },
+    arquivados,
   ];
 
   return (
@@ -180,7 +192,7 @@ export function SidebarNavegacao({
         aria-label="Navegação principal"
         className="fixed inset-x-0 bottom-0 z-40 border-t border-zinc-200 bg-white pb-[env(safe-area-inset-bottom)] lg:hidden dark:border-zinc-800 dark:bg-zinc-950"
       >
-        <div className={`mx-auto grid max-w-lg ${soOferta ? "grid-cols-2" : "grid-cols-4"}`}>
+        <div className={`mx-auto grid max-w-lg ${soOferta ? "grid-cols-3" : "grid-cols-5"}`}>
           {itens.map((item) => {
             const ativo = abaAtiva === item.id;
             return (

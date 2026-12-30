@@ -209,23 +209,23 @@ export function IlustracaoSemestres() {
   const etapas = [
     {
       titulo: "Semestres anteriores",
-      fonte: "Grade na Hora",
+      fonte: "Portal ou Grade na Hora",
       nota: "referência histórica",
       rodape: "fechado",
       cor: "zinc" as const,
     },
     {
-      titulo: "Semestre corrente",
+      titulo: "Semestre em curso",
       fonte: "Portal do Aluno",
       nota: "oferta consolidada",
-      rodape: "em curso",
+      rodape: "aulas acontecendo",
       cor: "orange" as const,
     },
     {
       titulo: "Próximo semestre",
       fonte: "espelho da mesma paridade",
       nota: "turmas prováveis",
-      rodape: "planejamento",
+      rodape: "simulação",
       cor: "emerald" as const,
     },
   ];
@@ -233,7 +233,7 @@ export function IlustracaoSemestres() {
     <svg
       viewBox="0 0 720 150"
       role="img"
-      aria-label="Semestres anteriores vêm do Grade na Hora, como referência histórica. O semestre corrente vem do Portal do Aluno, com oferta consolidada. O próximo semestre ainda não tem PDF publicado: mostra as turmas prováveis, espelhadas do último semestre de mesma paridade."
+      aria-label="Semestres anteriores vêm do Portal ou do Grade na Hora, como referência histórica. O semestre em curso vem do Portal do Aluno, com oferta consolidada. O próximo semestre ainda não tem PDF publicado: mostra as turmas prováveis, espelhadas do último semestre de mesma paridade."
       className="h-auto w-full"
       preserveAspectRatio="xMidYMid meet"
     >

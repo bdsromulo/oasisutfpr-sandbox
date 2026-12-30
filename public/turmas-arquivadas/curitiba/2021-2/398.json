@@ -1,0 +1,12 @@
+{"curso":"QUÍMICA AMBIENTAL",
+"semestre":"2021-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Keiko Veronica Ono Fonseca","Daniel Hioki","Joao Israel Bernardo","Luiz Celso Gomes Junior","Eunice Liu"],
+"salas":[["Q-011","Centro"]],
+"prioridades":[[[1,"Eng Eletrônica"]]],
+"enquadramentos":["C - Remota."],
+"reservas":["Aberta"],
+"disciplinas":[
+["ELSC01","Smart Challenges",-4,6,120,[["S01",30,0,0,0,0,[0,1,2,3,4],[[0,"7M5 7M6"]],["948","957","844","919","540","906","616","759","806"]]]],
+["ELSP01","Smart Projects",-4,6,120,[["S01",30,0,0,0,0,[0,1,2,3,4],[[0,"7M3 7M4"]],["948","957","844","919","616","540","906","759","806"]]]]
+]}

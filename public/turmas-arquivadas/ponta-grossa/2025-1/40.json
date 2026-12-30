@@ -1,0 +1,13 @@
+{"curso":"ENGENHARIA ELETRÔNICA",
+"semestre":"2025-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Rui Tadashi Yoshino","Murilo Oliveira Leme","Josmar Ivanqui"],
+"salas":[["SLVIRTUAL1","Centro"],["L001","Centro"]],
+"prioridades":[[],[[1,"Engenharia Eletrônica"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva","Fechada"],
+"disciplinas":[
+["IND01A","Industry 4.0 E 5.0",8,0,120,[["ENRQ",104,0,0,0,0,[0],[[0,"4N1 4N2"]],["826","844","820","827","819","822","77","821","814"]]]],
+["EN05H","Liderança E Gerenciamento",2,0,0,[["OPTQ",44,0,0,0,0,[1],[[1,"4T6 4N1"]],["806"]]]],
+["ET30A","Trabalho De Conclusão De Curso 2",4,0,0,[["YYY",10,0,1,0,1,[2],[],[]]]]
+]}

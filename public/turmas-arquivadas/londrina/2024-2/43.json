@@ -1,0 +1,15 @@
+{"curso":"ENG. AMBIENTAL",
+"semestre":"2024-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Andre Luis Trevisan","Edson Luiz Valmorbida","Fabiano Palhares Galao","Kleber Eiti Yamaguti","Marco Aurelio Toledo Da Silva","Marcos Roberto Rossini"],
+"salas":[["K206","Centro"],["K107","Centro"],["K312","Centro"],["K301","Centro"],["K314","Centro"],["K308","Centro"],["K304","Centro"]],
+"prioridades":[[[1,"Eng. Amb. E Sanit."]],[[1,"Eng Mecânica"]],[[1,"Eng De Produção"]],[[1,"Eng De Materiais"],[2,"Eng Química"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta"],
+"disciplinas":[
+["MAT06S","Cálculo Diferencial E Integral 1",4,0,0,[["AS21",44,0,0,0,0,[0],[[0,"4M4 4M5 5M4 5M5"]],[]]]],
+["MAT11M","Cálculo Numérico",4,0,0,[["ME41",30,0,0,0,1,[1],[[1,"3T1 3T2 4T4 4T5"]],[]]]],
+["GE66B","Empreendedorismo",2,0,0,[["ME71",30,0,0,0,1,[2],[[2,"3T5 3T6"]],[]]]],
+["FI14A","Física 3",5,0,0,[["DP41",25,0,0,0,2,[3,4],[[3,"3N1 3N2"],[4,"4N1 4N2 4N3"]],[]]]],
+["FI95A","Física 4",4,0,0,[["EM51",35,0,0,0,3,[5],[[5,"2T1 2T2"],[6,"5T2 5T3"]],[]]]]
+]}

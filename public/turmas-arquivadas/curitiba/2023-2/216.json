@@ -1,0 +1,23 @@
+{"curso":"TECNOL PROCESSOS AMB",
+"semestre":"2023-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Giselle Maria Maciel","Maria Giovana Binder Pagnoncelli","Diogenes Borges Vasconcelos","Sara Rachel Orsi Moretto","Marcos Brown Goncalves","Cristovao Renato Morais Rincoski","Ricardo Canute Kamikawachi","Keli Fabiana Seidel","Andreia Gerniski Macedo","Palimecio Gimenes Guerrero Junior","Luiz Ledo Mota Melo Junior","Inacio Andruski Guimaraes","Silvana Heidemann Rocha","Angelica Maria Tortola Ribeiro","Wesley Bertoli Da Silva","Jose Carlos Pereira Coninck","Roberto Molina De Souza","Valma Martins Barbosa","Maurici Luzia Charnevski Del Monego","Fernando Molin","Juliana Regina Kloss","Lucila Adriani De Almeida Coral","Fernando Hermes Passig","Fabio Antonio Dorini"],
+"salas":[["CE-202","Centro"],["CE-303","Centro"],["CE-301","Centro"],["CE-302","Centro"],["CE-103","Centro"],["CE-206","Centro"],["CE-203","Centro"],["CE-102","Centro"],["EC-205","Ecoville"],["CE-306","Centro"],["EC-201","Ecoville"],["EB-304","Ecoville"],["EC-006","Ecoville"],["EC-007","Ecoville"],["CE-101","Centro"],["CE-208","Centro"]],
+"prioridades":[[],[[1,"Eng Mecatrônica"]],[[1,"Eng Civil"]],[[1,"Eng Amb/Sanitária"]],[[1,"Química"],[1,"Lic Química"]],[[1,"Eng Elétrica"]],[[1,"Eng Contr/Automação"]],[[1,"Eng Mecânica"]],[[1,"Arquitet E Urbanismo"]],[[1,"Eng De Computação"]],[[1,"Sist De Informação"]],[[1,"Tecnol Processos Amb"]]],
+"enquadramentos":["Presencial","EaD"],
+"reservas":["Sem Reserva","Aberta","Fechada"],
+"disciplinas":[
+["QB55F","Biotecnologia Ambiental",3,0,0,[["E01",2,0,0,0,0,[0,1],[],[]]]],
+["FI72M","Física Teórica 2",4,0,0,[["S15",44,0,1,0,1,[2],[[0,"3T1 3T2"],[1,"5T5 5T6"]],[]],["S51",44,0,1,0,2,[3],[[2,"4T3 4T4"],[3,"6T3 6T4"]],[]],["S55",44,0,1,0,3,[4],[[4,"5T3 5T4"],[5,"6T3 6T4"]],[]],["S61",44,0,1,0,4,[5],[[6,"4T1 4T2 5T1 5T2"]],[]]]],
+["FI73M","Física Teórica 3",4,0,0,[["S51",44,0,1,0,2,[6,7],[[7,"2T5 2T6"],[0,"4T4 4T5"]],["872"]],["S55",30,0,1,0,3,[8],[[8,"2T1 2T2 4T1 4T2"]],["872"]],["S61",31,0,1,0,4,[8],[[8,"2T1 2T2 4T1 4T2"]],["872"]]]],
+["QB53C","Mecanismos De Reações Orgânicas 2",3,0,0,[["E01",1,0,0,0,0,[9],[],[]]]],
+["MA70H","Probabilidade E Estatística",4,0,0,[["S01",44,0,0,0,0,[10],[[5,"4N3 4N4"],[4,"6N3 6N4"]],["826","596","701"]],["S02",0,0,0,0,0,[11],[[3,"2T4 2T5"],[9,"3T2 3T3"]],["826","596","701"]],["S21",49,0,1,1,5,[12],[],["826","596","701"]],["S23",49,0,1,1,5,[13],[],["826","596","701"]],["S25",49,0,1,1,6,[14],[],["826","596","701"]],["S41",49,0,1,1,7,[15],[],["826","596","701"]],["S43",49,0,1,1,7,[13],[],["826","596","701"]],["S53",49,0,1,1,8,[12],[],["826","596","701"]],["S55",49,0,1,1,3,[13],[],["826","596","701"]],["S71",49,0,1,1,9,[16],[],["826","596","701"]],["S73",49,0,1,1,10,[15],[],["826","596","701"]]]],
+["QB55H","Qualidade Do Ar",4,0,0,[["E01",1,0,0,0,0,[17],[],[]]]],
+["QB78I","Qualidade Do Ar",3,0,0,[["S61",0,0,0,0,0,[],[[10,"4M4 4M5 4M6"]],["888","872","873","784","675","805","804"]]]],
+["QB71M","Química Geral",6,0,0,[["S55",34,44,1,0,3,[18,19],[[11,"5T1 5T2 5T5 5T6"],[12,"5T3 5T4"]],[]],["S56",24,24,0,0,0,[18,20],[[11,"5T1 5T2 5T5 5T6"],[13,"5T3 5T4"]],[]]]],
+["QB78G","Resíduos Sólidos Urbanos",3,0,0,[["E01",2,0,0,0,0,[17],[],["804","888","873","675","805"]]]],
+["QB55I","Trabalho De Conclusão De Curso 1",2,0,0,[["E01",15,0,2,0,11,[21],[],[]]]],
+["QB50D","Trabalho De Conclusão De Curso 2",0,0,0,[["E01",50,0,2,0,11,[21],[],[]]]],
+["QB55A","Tratamento De Águas Residuárias",4,0,0,[["E01",1,0,0,0,0,[22],[],[]]]],
+["MA70E","Tópicos Matemáticos",6,0,0,[["S73",60,44,1,0,10,[23],[[14,"2T1 2T2 2T3"],[15,"4T1 4T2 4T3"]],[]]]]
+]}

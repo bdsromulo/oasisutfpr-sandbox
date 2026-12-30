@@ -1,0 +1,14 @@
+{"curso":"TECNOL PROCESSOS AMB",
+"semestre":"2024-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Lucia Regina Rocha Martins","Luiz Ledo Mota Melo Junior","Inacio Andruski Guimaraes","Angelica Maria Tortola Ribeiro","Wesley Bertoli Da Silva","Jose Carlos Pereira Coninck","Roberto Molina De Souza","Lucila Adriani De Almeida Coral"],
+"salas":[["CE-206","Centro"],["CE-104","Centro"],["CE-302","Centro"],["CE-306","Centro"]],
+"prioridades":[[],[[1,"Eng Elétrica"]],[[1,"Eng Contr/Automação"]],[[1,"Eng Mecânica"]],[[1,"Eng Amb/Sanitária"]],[[1,"Eng De Computação"]],[[1,"Sist De Informação"]],[[1,"Tecnol Processos Amb"]]],
+"enquadramentos":["Presencial","EaD"],
+"reservas":["Sem Reserva","Aberta","Fechada"],
+"disciplinas":[
+["QB52D","Metodologia Da Pesquisa",1,0,0,[["E01",1,0,0,0,0,[0],[],[]]]],
+["MA70H","Probabilidade E Estatística",4,0,0,[["S01",44,0,0,0,0,[1],[[0,"4N3 4N4"],[1,"6N3 6N4"]],["826","596","701"]],["S02",44,0,0,0,0,[2],[[2,"2T4 2T5"],[3,"3T2 3T3"]],["826","596","701"]],["S21",35,0,1,1,1,[3],[],["826","596","701"]],["S23",35,0,1,1,1,[3],[],["826","596","701"]],["S25",35,0,1,1,2,[4],[],["826","596","701"]],["S41",35,0,1,1,3,[5],[],["826","596","701"]],["S43",35,0,1,1,3,[3],[],["826","596","701"]],["S55",35,0,1,1,4,[3],[],["826","596","701"]],["S71",35,0,1,1,5,[6],[],["826","596","701"]],["S73",35,0,1,1,6,[5],[],["826","596","701"]]]],
+["QB55I","Trabalho De Conclusão De Curso 1",2,0,0,[["E01",15,0,2,0,7,[7],[],[]]]],
+["QB50D","Trabalho De Conclusão De Curso 2",0,0,0,[["E01",50,0,2,0,7,[7],[],[]]]]
+]}

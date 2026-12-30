@@ -55,7 +55,7 @@ describe("descritor do semestre", () => {
     expect(d.projetado).toBe(true);
     expect(d.ofertaEspelhada).toBe("2026-1");
     expect(d.rotulo).toBe("2027.1");
-    expect(d.rotuloEstado).toBe("Planejamento");
+    expect(d.rotuloEstado).toBe("Simulação");
     expect(d.tom).toBe("ok");
   });
 
@@ -64,14 +64,14 @@ describe("descritor do semestre", () => {
 
     expect(d.projetado).toBe(false);
     expect(d.ofertaEspelhada).toBeNull();
-    expect(d.rotuloEstado).toBe("Corrente");
+    expect(d.rotuloEstado).toBe("Em curso");
     expect(d.tom).toBe("aviso");
   });
 
   it("o semestre encerrado fica em cinza", () => {
     const d = descritorDoSemestre("2026-1", reais);
 
-    expect(d.rotuloEstado).toBe("Passado");
+    expect(d.rotuloEstado).toBe("Antigo");
     expect(d.tom).toBe("neutro");
   });
 });

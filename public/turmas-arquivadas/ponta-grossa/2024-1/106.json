@@ -1,0 +1,13 @@
+{"curso":"ENGENHARIA MECATRÔNICA",
+"semestre":"2024-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Flavio Madalosso Vieira","Taiza Alissul Sauer Do Carmo","Wagner Eduardo Richter"],
+"salas":[["L004","Centro"],["L112","Centro"]],
+"prioridades":[[],[[1,"Engenharia Química"],[1,"Engenharia Mecânica"],[1,"Ciência Da Computação"],[1,"Engenharia De Produção"],[1,"Eng Bioproc E Biotec"],[1,"Engenharia Elétrica"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva"],
+"disciplinas":[
+["CL101","Comunicação Linguística",2,0,0,[["EQ11",45,44,0,0,0,[0],[[0,"5M4 5M5"]],[]]]],
+["MAT121","Matrizes E Vetores",3,0,0,[["RE42B",44,0,0,0,1,[1],[[1,"4T2 4T3 4T4"]],["844","814"]]]],
+["QUI101","Química Geral 1",2,0,0,[["ESP",100,0,0,0,0,[2],[],[]]]]
+]}

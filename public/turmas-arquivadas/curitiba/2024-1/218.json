@@ -1,0 +1,12 @@
+{"curso":"TECN. COMUN. INST.",
+"semestre":"2024-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Lino Trevisan"],
+"salas":[["CC-203","Centro"],["CA-103","Centro"]],
+"prioridades":[[[1,"Comunic Organizacional"]],[[1,"Tecn. Comun. Inst."]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta","Fechada"],
+"disciplinas":[
+["ES70V","Tecnologia E Sociedade",4,0,0,[["S95",44,0,0,0,0,[0],[[0,"2M4 2M5"],[1,"3M4 3M5"]],[]]]],
+["CE50D","Trabalho De Conclusão De Curso 2",6,0,0,[["E01",50,0,1,0,1,[],[],[]]]]
+]}

@@ -1,0 +1,19 @@
+{"curso":"GESTÃO DO AGRONEGÓCIO",
+"semestre":"2018-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Alencar Servat","Eliane Bianchi Wojslaw","Maria Fatima Menegazzo Nicodem","Andre Inacio Melges","Carlos Laercio Wrasse","Edward Seabra Junior","Elisangela Danielli De Lima","Vanderlei Leopold Magalhaes","Valdemar Padilha Feltrin"],
+"salas":[["I42","Centro"],["L23","Centro"],["L21","Centro"],["I12","Centro"],["L22","Centro"],["I11","Centro"],["H34","Centro"],["H35","Centro"],["L27","Centro"],["I21","Centro"],["I25","Centro"],["L39C","Centro"]],
+"prioridades":[[[1,"Tecnol Em Alimentos"]],[[1,"Ciência Computação"]],[[1,"Engenharia Elétrica"]],[[1,"Licenc.Química"]],[[1,"Engenharia Ambiental"]],[[1,"Eng.Produção"]],[],[[1,"Tecnol Em Gestão Amb"]]],
+"enquadramentos":[""],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["TECN52A","Administração",4,0,0,[["TA23",26,0,0,0,0,[0],[[0,"3N3 3N4 3N5 5N1"]],[]]]],
+["PP51H","Comunicação Linguística",2,0,0,[["C12",54,44,0,0,1,[1],[[1,"4T4 4T5"]],[]],["E11",54,44,0,0,2,[2],[[2,"3M2 3M3"]],[]],["LQ13",50,44,0,0,3,[1],[[1,"5N1 5N2"]],[]],["M21",44,0,0,0,4,[1],[[3,"4T2 4T3"]],[]],["Y11",51,44,0,0,5,[2],[[4,"4T2 4T3"]],[]]]],
+["TECN51G","Comunicação Linguística",2,0,0,[["TA13",34,30,0,0,0,[1],[[5,"4N4 4N5"]],["641"]]]],
+["TECN51A","Cálculo A",4,0,0,[["SF01",3,0,1,0,6,[3],[],[]]]],
+["PP58A","Empreendedorismo",2,0,0,[["C72",44,0,1,0,6,[4],[[6,"4T1 4T2"]],[]],["E81",44,0,1,0,6,[4],[[2,"5T2 5T3"]],[]],["Y81",44,0,0,0,5,[4],[[7,"4M2 4M3"]],[]]]],
+["TG55D","Empreendedorismo E Gestão Ambiental",3,0,0,[["TM53",44,0,0,0,7,[5],[[8,"3N3 3N4 3N5"]],[]]]],
+["TECN53A","Estatística Experimental",2,0,0,[["TA33",30,0,0,0,0,[6],[[9,"2N1 2N2"]],[]]]],
+["EM55E","Geoprocessamento",5,0,0,[["M51",44,0,0,0,4,[7],[[10,"3M2 3M3 5M3 5M4 5M5"]],[]]]],
+["TECN52E","Microbiologia Geral",4,0,0,[["TA23",22,0,0,0,0,[8],[[3,"2N1 2N2"],[11,"5N4 5N5"]],[]],["TA25",20,0,0,0,0,[8],[[3,"2N1 2N2"],[11,"5N2 5N3"]],[]]]]
+]}

@@ -1,0 +1,17 @@
+{"curso":"TECNOL SEGURANÇA CIBER",
+"semestre":"2024-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Carlos Laercio Wrasse","Luciano Da Costa Barzotto","Rudy Nick Vencatto","Dayse Grassi Bernardon","Silvana Mendonca Lopes Valentin","Reginaldo Borges","Elias Lira Dos Santos Junior","Shiderlene Vieira De Almeida Araujo"],
+"salas":[["H611","Centro"],["H610","Centro"],["I12","Centro"],["I16","Centro"],["L22","Centro"],["I11","Centro"],["I45","Centro"],["L21","Centro"]],
+"prioridades":[[[1,"Ciência Computação"]],[[1,"Engenharia Elétrica"]],[[1,"Licenc.Química"],[2,"Tecnol.Manut.Indl."]],[[1,"Engenharia Alimentos"]],[[1,"Eng Amb/Sanitária"]],[[1,"Eng.Produção"]],[[1,"Tecnol Em Alimentos"]],[[1,"Tecnol.Manut.Indl."]],[]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["PP58A","Empreendedorismo",2,0,0,[["CC7",25,0,0,0,0,[0],[[0,"2T4 2T5"]],[]],["ENGEN",25,0,0,0,1,[1],[[1,"2T2 2T3"]],[]]]],
+["HLA1002","Estudos Culturais E Relações Étnico-Raciais",2,1,0,[["LQ1",46,22,0,0,2,[2],[[2,"5N4 5N5"]],["667","669","668","665","655","653","656","660","654","659","658"]]]],
+["HLA1001","Leitura E Escrita Acadêmica",2,1,0,[["ALI1",48,44,0,0,3,[3],[[3,"2M2 2M3"]],[]],["AMB1",48,44,0,0,4,[3],[[4,"2T4 2T5"]],[]],["ELE1",48,44,0,0,1,[3],[[3,"3M3 3M4"]],[]],["EP1",48,44,0,0,5,[3],[[4,"5M1 5M2"]],[]],["TAL1",34,30,0,0,6,[4],[[5,"2N4 2N5"]],[]],["TMI1",34,30,0,0,7,[4],[[3,"4N1 4N2"]],[]]]],
+["HLA1004","Libras 1",1,2,0,[["OPHUMAN",40,0,0,0,5,[3],[[4,"5M3"]],["667","669","668","665","655","653","656","660","654","659","658"]]]],
+["PRO1003","Projetos Inovadores Aplicados",2,6,120,[["MEIU1",8,0,1,0,8,[5,6],[[6,"2T4 2T5"]],["667","669","668","659","665","655","653","656","660","654","658","662"]]]],
+["HLA1007","Psicologia E Desenvolvimento Humano",2,1,0,[["OPCH",44,0,1,0,8,[7],[[5,"5T4 5T5"]],["667","669","668","665","655","653","656","660","657","654","659","658","662"]]]],
+["HLA1005","Sociologia",2,1,0,[["EP3",44,0,0,0,5,[2],[[7,"6M4 6M5"]],["667","669","668","665","655","656","660","657","654","659","658","662"]]]]
+]}

@@ -1,0 +1,18 @@
+{"curso":"ENGENHARIA MECATRÔNICA",
+"semestre":"2025-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Pericles Secco Cancian","Ednei Felix Reis","Rodrigo Frehse Pereira","Angelo Marcelo Tusset","Alexandre De Castro Alves","Rodrigo Villaca Santos","Luiz Eduardo Melo Lima","Marcos Tadeu Andrade Cordeiro","Cristiane Toniolo Dias","Edson Jacinski","Rafael De Araujo E Viana Leite"],
+"salas":[["L104","Centro"],["L106","Centro"],["L011","Centro"],["L002","Centro"],["K003","Centro"],["L010","Centro"],["L004","Centro"],["L113","Centro"],["L114","Centro"],["L005","Centro"]],
+"prioridades":[[],[[1,"Tecnol. Automação Ind."]],[[1,"Eng Bioproc E Biotec"],[2,"Engenharia Química"],[2,"Engenharia Mecânica"],[2,"Ciência Da Computação"],[2,"Engenharia De Produção"],[2,"Engenharia Elétrica"]],[[1,"Engenharia Elétrica"],[2,"Engenharia Química"],[2,"Engenharia Mecânica"],[2,"Ciência Da Computação"],[2,"Engenharia De Produção"],[2,"Eng Bioproc E Biotec"]],[[1,"Engenharia Mecânica"],[2,"Engenharia Química"]],[[1,"Engenharia Elétrica"],[2,"Engenharia De Produção"]],[[1,"Engenharia Química"],[2,"Engenharia De Produção"],[2,"Eng Bioproc E Biotec"],[2,"Engenharia Elétrica"]],[[1,"Engenharia Química"],[1,"Engenharia Mecânica"],[1,"Ciência Da Computação"],[1,"Engenharia De Produção"],[1,"Eng Bioproc E Biotec"],[1,"Engenharia Elétrica"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva"],
+"disciplinas":[
+["MEC68A","Comando Numérico Computadorizado",3,0,0,[["FMRE",20,0,0,0,0,[0],[[0,"3N3 3N4 3N5"]],[]]]],
+["MAT131","Cálculo 1",4,0,0,[["AI21",48,0,0,0,1,[1],[[1,"2N1 2N2 4N1 4N2"]],[]]]],
+["MAT141","Cálculo Numérico",4,0,0,[["BP51",44,0,0,0,2,[2],[[2,"4M2 4M3 5T2 5T3"]],["843"]],["EE41",40,0,0,0,3,[3],[[2,"2M4 2M5"],[3,"4M2 4M3"]],["843"]]]],
+["DESENHO2","Desenho Técnico 2",3,0,0,[["EM31A",20,0,0,0,4,[4],[[4,"2T1 2T2 2T3"]],[]],["EM31B",21,0,0,0,4,[5],[[4,"4T1 4T2 4T3"]],[]]]],
+["FT101","Fenômenos De Transporte",3,0,0,[["EE41",44,0,0,0,5,[6],[[5,"2T1 2T2 2T3"]],[]]]],
+["EST121","Probabilidade E Estatística",4,0,0,[["EQ51",44,0,0,0,6,[7],[[6,"4M4 4M5 6M4 6M5"]],[]]]],
+["MAT101","Pré-Cálculo",4,0,0,[["RE42C",45,0,0,0,7,[8],[[7,"3T4 3T5"],[8,"5T4 5T5"]],["844","814"]]]],
+["ETICAPC00H","Ética, Profissão E Cidadania",2,0,0,[["OPTAI",31,0,0,0,1,[9,10],[[9,"4N1 4N2"]],["843","844","820","824","814"]]]]
+]}

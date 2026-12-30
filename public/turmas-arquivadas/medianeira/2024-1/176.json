@@ -1,0 +1,13 @@
+{"curso":"TECNOL.ANÁL.DES.SIS.",
+"semestre":"2024-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Tatiane Tambarussi Thomaz","Edilza Martins Da Silva","Pedro Elton Weber"],
+"salas":[["I43","Centro"],["I44","Centro"]],
+"prioridades":[[],[[1,"Tecnol.Manut.Indl."]]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva","Aberta"],
+"disciplinas":[
+["TECN52B","Cálculo B",3,0,0,[["EXTRA",22,0,0,0,0,[0],[[0,"2N3 2N4 2N5"]],[]]]],
+["MAT1010","Estatística",3,0,0,[["TMI2",30,0,1,0,1,[1],[[1,"6N1 6N2 6N3"]],[]]]],
+["MAT1009","Matemática Aplicada À Manutenção Industrial",5,0,0,[["SPO",2,0,0,0,0,[2],[],[]]]]
+]}

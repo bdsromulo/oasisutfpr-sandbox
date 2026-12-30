@@ -1,0 +1,15 @@
+{"curso":"TECN MECATRÔNICA IND",
+"semestre":"2023-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Lilian Cordeiro Brambila","Priscila Savulski Ferreira De Miranda","Rodrigo Garcia Eustaquio","Francismar Ferreira Lima","Paula Olga Gneri","Patricia Aparecida Manholi","Rodrigo Dos Santos Pacheco","Armando Rasoto","Antonio Barbosa Lemes Junior","Luiz Carlos De Abreu Rodrigues","Narco Afonso Ravazzoli Maciejewski","Carlo Alessandro Zanetti Pece","Fernando Luiz Martinechen Beghetto","Sergio Moribe"],
+"salas":[["CE-107","Centro"],["CE-307","Centro"],["CE-207","Centro"],["CE-108","Centro"],["CE-201","Centro"],["CE-208","Centro"],["CE-101","Centro"],["CE-301","Centro"],["EB-307","Ecoville"],["EC-205","Ecoville"],["CE-304","Centro"],["CE-103","Centro"],["EB-203","Ecoville"],["EB-303","Ecoville"],["CC-205","Centro"],["CQ-110","Centro"],["CQ-007","Centro"],["CB-005","Centro"],["EB-202","Ecoville"]],
+"prioridades":[[],[[1,"Eng Eletrônica"]],[[1,"Eng Mecatrônica"]],[[1,"Eng Elétrica"]],[[1,"Eng Ind Automação"],[1,"Eng Contr/Automação"]],[[1,"Eng Amb/Sanitária"]],[[1,"Química"],[2,"Lic Química"]],[[1,"Lic Química"]],[[1,"Lic Física"]],[[1,"Eng Ind Automação"],[1,"Eng Elétrica"],[1,"Eng Contr/Automação"]],[[1,"Eng Civil"]],[[1,"Arquitet E Urbanismo"]],[[1,"Eng De Computação"]],[[1,"Eng Elétrica"],[2,"Eng Ind Automação"],[2,"Eng Contr/Automação"],[3,"Eng Eletrônica"]],[[1,"Eng Contr/Automação"],[2,"Eng Elétrica"]],[[1,"Eng Civil"],[2,"Eng Amb/Sanitária"],[3,"Eng Eletrônica"]],[[1,"Tecn Mecatrônica Ind"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva","Aberta","Fechada"],
+"disciplinas":[
+["MA71A","Cálculo Diferencial E Integral 1",6,0,0,[["S01",60,0,0,0,0,[0],[[0,"3M3 3M4 3M5"],[1,"5M3 5M4 5M5"]],[]],["S11",60,0,1,0,1,[1],[[2,"2T4 2T5 5T4 5T5"],[3,"6T4 6T5"]],[]],["S15",60,44,1,0,2,[1],[[2,"2T1 2T2 2T3 5T1 5T2 5T3"]],[]],["S21",60,44,1,0,3,[2],[[4,"3N4 3N5"],[2,"4N1 4N2"],[5,"5T6 5N1"]],[]],["S23",60,44,1,0,3,[3],[[6,"2M1 2M2 5M5 5M6 6M1 6M2"]],[]],["S25",60,44,1,0,4,[3],[[7,"2T1 2T2"],[4,"4M5 4M6"],[5,"5M1 5M2"]],[]],["S55",60,44,1,0,5,[4],[[8,"2M2 2M3 3M2 3M3 4M2 4M3"]],[]],["S61",30,22,1,0,6,[5],[[9,"2T3 2T4 3T5 3T6 4T5 4T6"]],[]],["S65",30,22,1,0,7,[5],[[9,"2T3 2T4 3T5 3T6 4T5 4T6"]],[]],["S81",60,0,1,0,8,[6],[[6,"2T5 2T6"],[3,"5T1 5T2"],[1,"6T1 6T2"]],[]]]],
+["GE70H","Gestão Financeira",2,0,0,[["S01",44,0,1,0,9,[7],[[10,"2M5 2M6"]],["708","709"]],["S02",44,0,1,0,9,[8],[[11,"3N1 3N2"]],["708","709"]],["S51",44,0,1,0,10,[7],[[12,"3N4 3N5"]],["708","709"]],["S53",44,0,1,0,11,[7],[[13,"3T4 3T5"]],["708","709"]],["S71",44,0,1,0,12,[8],[[14,"2M2 2M3"]],["708","709"]]]],
+["EL71D","Introdução À Engenharia Mecatrônica",2,0,0,[["S16",26,0,0,0,0,[9],[[15,"4T3 4T4"]],[]]]],
+["FI70A","Mecânica Geral 1",4,0,0,[["S21",44,0,1,0,13,[10],[[16,"4T5 4T6 4N1 4N2"]],["844"]],["S23",44,0,1,0,14,[11],[[17,"3T1 3T2 4M3 4M4"]],["844"]],["S25",44,0,1,0,14,[11],[[17,"3M4 3M5 4M5 4M6"]],["844"]],["S51",44,0,1,0,15,[12],[[18,"2T2 2T3 3N1 3N2"]],["844"]]]],
+["ME50F","Trabalho De Diplomação",0,0,0,[["E01",50,0,2,0,16,[13],[],[]]]]
+]}

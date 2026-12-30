@@ -1,0 +1,13 @@
+{"curso":"ENGENHARIA MECATRÔNICA",
+"semestre":"2020-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Ednei Felix Reis","Luiz Andre Brito Coelho","Edson Jacinski"],
+"salas":[["L107","Centro"],["L103","Centro"]],
+"prioridades":[[],[[1,"Tecnol. Automação Ind."],[1,"Tecnol. Análise D.Sist"]]],
+"enquadramentos":[""],
+"reservas":["Sem Reserva"],
+"disciplinas":[
+["BP31A","Cálculo Diferencial E Integral 1",6,0,0,[["INT",11,0,0,0,0,[0],[],[]]]],
+["PG0165","Libras 1",2,0,0,[["OPTT",33,0,0,0,1,[1],[[0,"2N1 2N2"]],["810","791"]]]],
+["PG0167","Ética Profissão E Cidadania",2,0,0,[["OPTT",15,0,0,0,1,[2],[[1,"4N4 4N5"]],["810","791"]]]]
+]}

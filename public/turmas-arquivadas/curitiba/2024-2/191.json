@@ -1,0 +1,11 @@
+{"curso":"TECN MECATRÔNICA IND",
+"semestre":"2024-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Paula Pontes De Campos Rasera","Armando Rasoto"],
+"salas":[["EB-209","Ecoville"],["CE-304","Centro"],["CE-106","Centro"],["CC-205","Centro"]],
+"prioridades":[[[1,"Eng Contr/Automação"],[1,"Eng Civil"]],[],[[1,"Eng Mecatrônica"]],[[1,"Eng De Computação"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["GE70H","Gestão Financeira",2,0,0,[["S01",44,0,0,0,0,[0],[[0,"3T6 3N1"]],["708","709"]],["S02",44,0,1,0,1,[1],[[1,"2M5 2M6"]],["708","709"]],["S15",44,0,0,0,2,[1],[[2,"3T2 3T3"]],["708","709"]],["S71",44,0,0,0,3,[0],[[3,"2M2 2M3"]],["708","709"]]]]
+]}

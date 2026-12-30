@@ -1,0 +1,13 @@
+{"curso":"CIÊNCIA DE DADOS I A",
+"semestre":"2023-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Givan Jose Ferreira Dos Santos","Reginaldo Fidelis","Ricardo De Sa Teles"],
+"salas":[["K206","Centro"],["K210","Centro"]],
+"prioridades":[[[1,"Eng. Amb. E Sanit."]],[[1,"Eng Mecânica"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta"],
+"disciplinas":[
+["CHS002","Interpretação E Produção De Textos Científicos E Profissionais Na Engenharia",2,0,0,[["AS11",44,44,0,0,0,[0],[[0,"5T3 5T4"]],[]]]],
+["MAT07M","Álgebra Linear",3,0,0,[["ME21",48,0,0,0,1,[1],[[1,"2T1 2T2 2T3"]],[]]]],
+["MAT07S","Álgebra Linear",3,0,0,[["AS21",44,0,0,0,0,[2],[[0,"4M1 4M2 4M3"]],[]]]]
+]}

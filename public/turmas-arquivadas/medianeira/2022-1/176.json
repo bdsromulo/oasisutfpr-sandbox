@@ -1,0 +1,17 @@
+{"curso":"TECNOL.ANÁL.DES.SIS.",
+"semestre":"2022-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Neron Alipio Cortes Berghauser","Silvana Mendonca Lopes Valentin","Vanessa Hlenka","Cleverson Goncalves Dos Santos","Carlos Alberto Mucelin","Tatiane Tambarussi Thomaz","Pedro Elton Weber","Neusa Idick Scherpinski","Andre Sandmann","Eliane Colla","Neylor Michel","Ricardo Souza Senandes","Thiago Edwiges","Priscila Pigatto Gasparin","Jairo Marlon Correa"],
+"salas":[["L22","Centro"],["I15","Centro"],["L41","Centro"],["L42","Centro"],["EAD","Centro"],["L21","Centro"],["L43","Centro"],["I45","Centro"],["L45","Centro"],["L12A","Centro"],["L27","Centro"],["I12","Centro"],["H39","Centro"],["I25","Centro"],["I26","Centro"],["I21","Centro"]],
+"prioridades":[[[1,"Tecnol.Manut.Indl."]],[[1,"Tecnol Em Alimentos"]],[[1,"Engenharia Alimentos"]],[[1,"Ciência Computação"]],[[1,"Engenharia Elétrica"]],[],[[1,"Engenharia Ambiental"]],[[1,"Eng.Produção"]]],
+"enquadramentos":["Presencial","EaD","Turma híbrida, com atividades desenvolvidas de forma mista entre remoto e presencial conforme Resolução 123/2021-COGEP."],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["PRO101","Administração",4,0,0,[["TE23",30,0,0,0,0,[0],[[0,"5N1 5N2 6N4 6N5"]],[]]]],
+["HLA112","Comunicação Oral E Escrita",2,0,0,[["TE13",42,30,0,1,0,[1],[[1,"4N1 4N2"]],["641"]]]],
+["TECN52B","Cálculo B",3,0,0,[["TA23",36,0,0,0,1,[2],[[2,"5N1 5N2 5N3"]],[]]]],
+["PP51A","Cálculo Diferencial E Integral 1",6,0,0,[["A11",50,44,0,2,2,[3],[[3,"2T1 2T2 2T3 4T3 4T4 4T5"]],[]],["CC1",50,44,0,2,3,[4],[[4,"3T1 3T2 3T3 5T1 5T2 5T3"]],[]],["E11",50,44,0,2,4,[5],[[5,"2T1 2T2 2T3"],[6,"5T1 5T2 5T3"]],[]],["ENGE",54,0,1,1,5,[6],[[7,"2N1 2N2 2N3 5N1 5N2 5N3"]],[]],["M11",50,44,0,2,6,[3],[[3,"3M3 3M4 3M5 5M3 5M4 5M5"]],[]],["Y11",50,44,0,2,7,[5],[[8,"2T4 2T5 4T4 4T5 6M4 6M5"]],[]]]],
+["MAT108","Estatística Experimental",3,0,0,[["TE23",31,0,0,2,0,[7,8],[[9,"4N1 4N2 4N3"]],[]]]],
+["PP52E","Metodologia Da Pesquisa",2,0,0,[["A31",44,0,0,2,2,[9],[[10,"5M4 5M5"]],[]],["CC2",44,0,0,0,3,[10],[[9,"5M4 5M5"]],[]],["E81",44,0,0,0,4,[11],[[11,"4T1 4T2"]],[]],["M31",44,0,0,2,6,[12],[[12,"4T1 4T2"]],[]],["Y21",44,0,0,0,7,[0],[[13,"4M2 4M3"]],[]]]],
+["PP53E","Probabilidade E Estatística",4,0,0,[["A31",30,0,0,0,2,[13],[[14,"5T4 5T5"],[15,"6T2 6T3"]],[]],["CC2",32,0,0,2,3,[4,7],[[9,"2M4 2M5 3M1 3M2"]],[]],["E21",32,0,0,2,4,[7,14],[[9,"2M2 2M3"],[13,"5T4 5T5"]],[]],["M31",30,0,0,0,6,[13],[[13,"4M4 4M5"],[14,"5T2 5T3"]],[]],["Y31",30,0,0,0,7,[14],[[14,"4T4 4T5 6M4 6M5"]],[]]]]
+]}

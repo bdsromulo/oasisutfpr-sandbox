@@ -1,0 +1,21 @@
+{"curso":"GESTÃO DO AGRONEGÓCIO",
+"semestre":"2021-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Cidmar Ortiz Dos Santos","Dayse Grassi Bernardon","Silvana Mendonca Lopes Valentin","Carlos Laercio Wrasse","Carlos Alberto Mucelin","Claudimara Cassoli Bortoloto","Lairton Moacir Winter","Neron Alipio Cortes Berghauser","Nadia Cristiane Steinmacher"],
+"salas":[["I12","Centro"],["L23","Centro"],["L22","Centro"],["L27","Centro"],["I11","Centro"],["I15","Centro"],["I43","Centro"],["I16","Centro"],["L12A","Centro"],["L21","Centro"],["I41","Centro"],["H37","Centro"],["H38","Centro"]],
+"prioridades":[[[1,"Tecnol Em Alimentos"]],[[1,"Ciência Computação"]],[[1,"Engenharia Elétrica"]],[[1,"Engenharia Ambiental"]],[[1,"Eng.Produção"]],[[1,"Tecnol.Manut.Indl."]],[[1,"Licenc.Química"]],[]],
+"enquadramentos":["C - Remota."],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["TECN52A","Administração",4,0,0,[["TA23",30,0,0,0,0,[0],[[0,"2N1 4N1 4N2 4N3"]],[]]]],
+["PP51H","Comunicação Linguística",2,0,0,[["CC1",52,44,0,0,1,[1],[[1,"2M4 2M5"]],[]],["E11",50,44,0,0,2,[1],[[2,"3M2 3M3"]],[]],["M21",44,0,0,0,3,[1],[[3,"4T2 4T3"]],[]],["Y11",54,44,0,0,4,[1],[[0,"3M4 3M5"]],[]]]],
+["TECN51G","Comunicação Linguística",2,0,0,[["TA13",42,30,0,0,0,[2],[[4,"3N1 3N2"]],["641"]]]],
+["HLA112","Comunicação Oral E Escrita",2,0,0,[["TE13",40,30,0,0,5,[2],[[5,"4N1 4N2"]],["641"]]]],
+["PP58A","Empreendedorismo",2,0,0,[["CC7",44,0,0,0,1,[3],[[6,"4M2 4M3"]],[]],["E81",44,0,0,0,2,[3],[[7,"2T2 2T3"]],[]],["Y81",44,0,0,0,4,[3],[[7,"2T2 2T3"]],[]]]],
+["TECN53A","Estatística Experimental",2,0,0,[["TA33",30,0,0,0,0,[4],[[8,"2N1 2N2"]],[]]]],
+["HLA104","Estudos Culturais E Relações Étnico-Raciais",2,0,0,[["LQ13",60,40,0,0,6,[5],[[9,"5N4 5N5"]],["641"]]]],
+["HLA103","Filosofia",2,0,0,[["LQ13",54,44,0,0,6,[6],[[9,"4N1 4N2"]],["641"]]]],
+["PRO104","Gestão De Projetos",3,0,0,[["TE63",30,0,0,0,5,[7],[[10,"6N1 6N2 6N3"]],["647"]]]],
+["CH52Q","Língua Brasileira De Sinais 2",2,0,0,[["OPCH1",30,0,1,0,7,[1],[[11,"4M4 4M5"]],["571","548","518","641","639"]]]],
+["TAL54A","Tecnologia De Cereais",3,0,0,[["TA43",30,0,0,0,0,[8],[[12,"3N1 3N2 3N3"]],[]]]]
+]}

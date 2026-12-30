@@ -1,0 +1,14 @@
+{"curso":"ENGENHARIA ELETRÔNICA",
+"semestre":"2023-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Jose Alves De Faria Filho","Rui Tadashi Yoshino","Luiz Andre Brito Coelho","Josmar Ivanqui"],
+"salas":[["GINÁSIO","Centro"],["L012","Centro"],["L001","Centro"]],
+"prioridades":[[],[[1,"Engenharia Eletrônica"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva","Fechada"],
+"disciplinas":[
+["ATIV01H","Atividade Física E Qualidade De Vida",2,0,0,[["OPTHA",22,0,0,0,0,[0],[[0,"2T4 2T5"]],["844","826","819","827","821","814","822"]],["OPTHB",22,0,0,0,0,[0],[[0,"5T2 5T3"]],["844","826","819","827","821","814","822"]]]],
+["IND01A","Industry 4.0 E 5.0",8,0,120,[["OPT",100,0,0,0,0,[1],[[1,"3N1 3N2"]],["826","844","820","827","819","822","77","821","814"]]]],
+["LIBRAS1","Libras1",2,0,0,[["OPTHA",30,0,0,0,0,[2],[[2,"2N1 2N2"]],["843","844","819","826","827","824","814","821","820","822"]],["OPTHB",30,0,0,0,0,[2],[[2,"3T2 3T3"]],["843","844","819","826","827","824","814","821","820","822"]],["OPTHC",32,0,0,0,0,[2],[[2,"4M4 4M5"]],["843","844","819","826","827","824","814","821","820","822"]]]],
+["ET30A","Trabalho De Conclusão De Curso 2",4,0,0,[["YYY",10,0,1,0,1,[3],[],[]]]]
+]}

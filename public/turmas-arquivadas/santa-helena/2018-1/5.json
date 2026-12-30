@@ -1,0 +1,21 @@
+{"curso":"AGRONOMIA",
+"semestre":"2018-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Adriana Maria Meneghetti","Denise Lange","Anderleia Sotoriva Damke","Carlos Frederico Charret Brandt","Alessandro Samuel Rosa","Edilena Da Silva Frazao","Rejane Barbosa De Oliveira","Jociani Ascari"],
+"salas":[["K2","Centro"],["C1","Centro"],["K6","Centro"],["K10","Centro"],["E09","Centro"],["L2-LAMIA","Centro"],["K4","Centro"],["L10","Centro"]],
+"prioridades":[[]],
+"enquadramentos":[""],
+"reservas":["Sem Reserva"],
+"disciplinas":[
+["QU53A","Bioquímica Geral",5,0,0,[["CB30",10,0,0,0,0,[0],[],[]],["CB33A",22,0,0,0,0,[0],[[0,"2N1 2N2 2N3"],[1,"3N2 3N3"]],[]],["CB33B",22,0,0,0,0,[0],[[0,"2N1 2N2 2N3"],[1,"3N4 3N5"]],[]]]],
+["CB56A","Ecologia Geral E De Ecossistemas",3,0,0,[["CB60",10,0,0,0,0,[1],[],[]],["CB63",44,0,0,0,0,[1],[[2,"2N1 2N2 2N3"]],[]]]],
+["ED112C","Filosofia Geral",2,0,0,[["CB23",44,0,0,0,0,[2],[[3,"3N4 3N5"]],[]]]],
+["FI52C","Física Aplicada À Biologia",3,0,0,[["CB23",44,0,0,0,0,[3],[[3,"5N1 5N2 5N3"]],[]]]],
+["CC28B","Gestão Da Inovação E Tecnologia",2,0,0,[["CC82",44,0,0,0,0,[4],[[4,"6T4 6T5"]],[]]]],
+["ED116A","Libras 1",2,0,0,[["CB43",44,0,0,0,0,[5],[[5,"2N1 2N2"]],[]]]],
+["ED117D","Libras 2",2,0,0,[["CB73",44,0,0,0,0,[5],[[6,"2N4 2N5"]],[]]]],
+["CB51E","Morfologia E Anatomia Vegetal",4,0,0,[["CB10",10,0,0,0,0,[6],[],[]]]],
+["QU51F","Química Geral Aplicada",4,0,0,[["CB10",10,0,0,0,0,[7],[],[]],["CB13A",25,22,0,0,0,[7],[[7,"3N1 3N2 3N3"],[1,"6N5"]],[]],["CB13B",25,22,0,0,0,[7],[[7,"3N1 3N2 3N3"],[1,"6N4"]],[]]]],
+["QU52F","Química Orgânica Aplicada",2,0,0,[["CB20",10,0,0,0,0,[7],[],[]],["CB23",44,0,0,0,0,[7],[[3,"6N1 6N2"]],[]]]],
+["OP2AE","Relações Humanas E Liderança",2,0,0,[["CC21",44,0,0,0,0,[2],[[7,"2M1 2M2"]],["2"]]]]
+]}

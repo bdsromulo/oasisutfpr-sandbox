@@ -1,0 +1,14 @@
+{"curso":"TECN. COMUN. INST.",
+"semestre":"2023-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Kalliandra Quevedo Conrad","Daniel Teixeira Dos Santos Braz","Lino Trevisan"],
+"salas":[["CE-206","Centro"],["CE-303","Centro"],["CC-205","Centro"],["CC-206","Centro"],["CE-203","Centro"]],
+"prioridades":[[[1,"Comunic Organizacional"],[2,"Tecn. Comun. Inst."]],[[1,"Comunic Organizacional"]],[[1,"Tecn. Comun. Inst."]]],
+"enquadramentos":["Presencial"],
+"reservas":["Fechada","Aberta"],
+"disciplinas":[
+["CE76A","Análise Do Discurso",4,0,0,[["S95",47,0,0,0,0,[0],[[0,"5N1 5N2 5N3 5N4"]],["919"]]]],
+["GE70S","Introdução À Economia",4,0,0,[["S95",44,0,0,0,0,[1],[[1,"4N1 4N2"],[2,"5N1 5N2"]],[]]]],
+["ES70V","Tecnologia E Sociedade",4,0,0,[["S95",45,0,1,0,1,[2],[[3,"2N4 2N5"],[4,"3N1 3N2"]],[]]]],
+["CE50D","Trabalho De Conclusão De Curso 2",6,0,0,[["E01",50,0,0,0,2,[],[],[]]]]
+]}

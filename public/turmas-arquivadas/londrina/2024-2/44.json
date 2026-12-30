@@ -1,0 +1,13 @@
+{"curso":"SISTEMAS DE INFORMAÇÃO",
+"semestre":"2024-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Daniel Guerrini","Roberto Antonio Alves"],
+"salas":[["A106","Centro"],["K203","Centro"],["K211","Centro"]],
+"prioridades":[[[1,"Eng. Amb. E Sanit."]],[[1,"Tecnol Alimentos"]],[[1,"Eng De Produção"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta"],
+"disciplinas":[
+["CHS009","Estudos Sociais De Ciência E Tecnologia",2,0,0,[["AS21",44,0,0,0,0,[0],[[0,"4T2 4T3"]],["60"]]]],
+["CHS005","Libras 1",2,0,0,[["A23",40,0,0,0,1,[1],[[1,"5T5 5T6"]],["60"]]]],
+["CHS10P","Meio Ambiente E Sociedade",2,0,0,[["EP23",44,0,0,0,2,[0],[[2,"5T5 5T6"]],["61"]]]]
+]}

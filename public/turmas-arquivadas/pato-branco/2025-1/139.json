@@ -1,0 +1,21 @@
+{"curso":"LIC MATEMATICA (ANUAL)",
+"semestre":"2025-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Carlos Alexandre Ribeiro Martins","Gilberto Souto","Romel Da Rosa Da Silva","Franciele Clara Peloso","Glademir Alves Trindade","Ivan Italo Gonzales Gargate","Elida Maiara Velozo De Castro","Mirelia Flausino Vogel","Aline Brancalione","Luiz Carlos Scheitt","Marcio Bennemann","Andre Guerino Castoldi"],
+"salas":[["N108","Centro"],["S001","Centro"],["N109","Centro"],["N107","Centro"],["N110","Centro"],["S002","Centro"]],
+"prioridades":[[[1,"Lic. Matemática (Sem)"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta"],
+"disciplinas":[
+["CG23M","Construções Geométricas E Geometria Euclidiana Espacial",2.8666666666666667,1.1333333333333333,0,[["3ZZ",44,0,0,0,0,[0],[[0,"2N2 2N3 4N2 4N3"],[1,"4N1"]],[]]]],
+["CD23M","Cálculo Diferencial",2.8666666666666667,1.1333333333333333,0,[["3ZZ",44,0,0,0,0,[1],[[0,"2N4 2N5 4N4 4N5"],[1,"6N1"]],[]]]],
+["CV25M","Cálculo Em Várias Variáveis",2.8666666666666667,1.1333333333333333,0,[["5ZZ",44,0,0,0,0,[2],[[2,"3N2 3N3 5N4 5N5"],[1,"4N1"]],[]]]],
+["DG23M","Didática Geral",2,0,0,[["3ZZ",44,0,0,0,0,[3],[[0,"3N2 3N3"]],[]]]],
+["FE21M","Filosofia Da Educação",2,0,0,[["1ZZ",31,30,0,0,0,[4],[[3,"4N2 4N3"]],[]]]],
+["FG21M","Fundamentos Da Matemática Elementar: Geometria",4,0,0,[["1ZZ",32,30,0,0,0,[5],[[3,"2N2 2N3 6N2 6N3"]],[]]]],
+["EE25M","História Da Matemática",4,0,0,[["5ZZ",44,0,0,0,0,[6],[[2,"5N1 5N2 5N3 6N1"]],["652","620"]]]],
+["LB25M","Libras 1",2,0,0,[["5ZZ",35,0,0,0,0,[7,8],[[2,"3N4 3N5"]],[]]]],
+["MF27M","Matemática Financeira",2.8666666666666667,1.1333333333333333,0,[["7ZZ",44,0,0,0,0,[9],[[1,"3N1"],[4,"3N4 3N5 5N4 5N5"]],[]]]],
+["TD21M","Tecnologias Digitais No Ensino De Matemática",2.8666666666666667,1.1333333333333333,0,[["1ZZB",30,29,0,0,0,[10],[[5,"3N2 3N3 5N2 5N3"],[1,"5N1"]],[]]]],
+["TI25M","Tratamento Da Informação",4,0,0,[["5ZZ",44,0,0,0,0,[11],[[2,"4N2 4N3 6N2 6N3"]],[]]]]
+]}

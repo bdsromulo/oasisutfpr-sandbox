@@ -169,6 +169,18 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
 
 ### Em Revisão
 
+- **TASK-115 — Semestres arquivados desde 2018.1:**
+  - **Pedido do dono (30/12/2026).** O seletor fica com 2027.1 como simulação, 2026.2 em curso e 2026.1 e 2025.2 como antigos. Uma opção nova do menu mostra as turmas abertas de qualquer semestre desde 2018, no template do curso, só para ver.
+  - **Feito.** Página "Semestres arquivados" (`src/ui/telas/SemestresArquivados.tsx`) para os cursos com matriz e os da Tier 3, com semestre, curso do câmpus, busca, filtros e ordenação. Está no menu, no Ctrl+K e em Como usar. `tools/gerar_turmas_arquivadas.py` gera 2.267 arquivos em `public/turmas-arquivadas/`, de 2018.1 a 2025.1, e confere cada um contra a fonte.
+  - **Só consulta.** A tela não recebe a grade nem o perfil, e o semestre aberto nela não é guardado no navegador.
+  - **Códigos antigos.** A matriz do curso lê a relação por código, equivalência, grupo ou nome igual. No caso do nome, a tela avisa que a equivalência não está declarada. Na relação de outro curso nada é comparado.
+  - **2025.1.** Saiu do seletor da Tier 3, menos para quem já tem grade nele, e continua servindo à previsão de oferta.
+  - **Cursos extintos.** Sete entram com o nome por extenso, em "Fora da lista de hoje". Idiomas e atividades extracurriculares ficam de fora, como no catálogo.
+  - **D-PTO.** Antes de 2021.1 era a sala do departamento, e por isso não vira aula online.
+  - **Limite.** Os nomes de matérias e professores são os que o Portal mostra hoje, porque ele não guarda os antigos.
+  - **Testado.** Suíte, `tools/tests`, build e Chrome sem interface em 390 e 1366 pixels, claro e escuro, no BSI 981 e na Engenharia Mecatrônica de Ponta Grossa, com semestre sem turmas, curso extinto, rede fora e teclado.
+  - **Falta.** Validação do dono no sandbox, promoção à produção e item em Novidades.
+
 - **TASK-114 — Três cursos enviados por alunos, matrizes 985, 89 e 76:**
   - **Pedido do dono (29/12/2026).** Analisar os quatro cursos que chegaram pelo formulário do site, incluir os que vieram completos e pedir de novo o que faltou.
   - **Feito.** Engenharia Mecânica de Curitiba (985), Engenharia Química de Campo Mourão (89) e Licenciatura em Química de Campo Mourão (76). São os primeiros cursos de fora de Curitiba com matriz. Cada um tem matriz, validador, turmas da coleta do câmpus e entrada pelo histórico.

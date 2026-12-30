@@ -1,0 +1,15 @@
+{"curso":"CIÊNCIAS NATURAIS",
+"semestre":"2024-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Elaine Ferreira Machado","Graciela Leila Heep","Jacqueline Peixoto Neves","Ezequiel Costa Siqueira","Celso Goncalves De Quadros"],
+"salas":[["L003","Centro"],["L004","Centro"],["K110","Centro"],["L005","Centro"],["L008","Centro"]],
+"prioridades":[[],[[1,"Ciências Biológicas"],[2,"Ciências Naturais"],[2,"Eng Bioproc E Biotec"]],[[1,"Ciências Biológicas"],[2,"Ciências Naturais"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva","Fechada"],
+"disciplinas":[
+["CB01A","Bioética E Ensino De Ciências E Biologia",4,0,0,[["OPT",44,0,0,0,0,[0],[[0,"3N1 3N2 3N3 3N4"]],["830","804"]]]],
+["CB32D","Química Geral Teórica",4,0,0,[["CB21",44,0,1,0,1,[1],[[1,"2N1 2N2 3N1 3N2"]],[]]]],
+["CN36J","Trabalho De Conclusão De Curso 2",2,0,0,[["YYY",12,0,0,0,0,[2],[],[]]]],
+["CB32E","Tópicos De Física Geral 1",4,0,0,[["CB21",44,0,1,0,2,[3],[[2,"2N3 2N4 3N3 3N4"],[3,"2N3 2N4 3N3 3N4"]],[]]]],
+["CB33C","Tópicos De Física Geral 2",4,0,0,[["CB31",44,0,1,0,2,[4],[[4,"2N1 2N2"],[3,"4N1 4N2"]],[]]]]
+]}

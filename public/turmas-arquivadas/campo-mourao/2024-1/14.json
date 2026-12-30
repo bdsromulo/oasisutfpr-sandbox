@@ -1,0 +1,23 @@
+{"curso":"TÉCNICO INTEG INFO",
+"semestre":"2024-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Thiago Alexandre Nakao Franca","Tanatiana Ferreira Guelbert","Emilio Gonzalez","Everton Marcos Batistela","Oscar Rodrigues Dos Santos","Radames Juliano Halmeman","Denize Ricardi","Mauricio Cesar Menon","Flavia Aparecida Reitz Cardoso","Edson Hirata"],
+"salas":[["E003","Centro"],["G104","Centro"],["B106","Centro"],["E001","Centro"],["H003","Centro"],["B102","Centro"],["E007","Centro"]],
+"prioridades":[[[1,"Técnico Integ Info"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta"],
+"disciplinas":[
+["DW24B0","Desenvolvimento Web 2",2,0,0,[["M34A",35,0,0,0,0,[0],[[0,"2M2 2M3"]],[]]]],
+["EP24B0","Empreendedorismo",2,0,0,[["M34A",40,0,0,0,0,[1],[[1,"5M4 5M5"]],[]]]],
+["EA24B0","Expressão E Interação Artística",2,0,0,[["M34A",40,0,0,0,0,[2],[[2,"5T4 5T5"]],[]]]],
+["ES24C0","Filosofia 4",1,0,0,[["M34A",40,0,0,0,0,[3],[[2,"4M3"]],[]]]],
+["FS24B0","Física 3",3,0,0,[["M34A",30,0,0,0,0,[4],[[3,"3M4 3M5"],[4,"6M3"]],[]]]],
+["LP24B0","Linguagem De Programação 3",2,0,0,[["M34A",40,0,0,0,0,[5],[[0,"4M1 4M2"]],[]]]],
+["LI24B0","Língua Estrangeira Moderna 4",2,0,0,[["M34A",40,0,0,0,0,[6],[[5,"2T4 2T5"]],[]]]],
+["PL24B0","Língua Portuguesa, Literatura E Produção Textual 4",4,0,0,[["M34A",40,0,0,0,0,[7],[[2,"4M4 4M5 5T2 5T3"]],[]]]],
+["MA24B0","Matemática 4",2,0,0,[["M34A",40,0,0,0,0,[8],[[5,"2T2 2T3"]],[]]]],
+["PI24B0","Projeto Integrador",2,0,0,[["M34A",40,0,0,0,0,[5],[[0,"5M1 5M2"]],[]]]],
+["QV24B0","Qualidade De Vida",2,0,0,[["M34A",40,0,0,0,0,[9],[[3,"3M2 3M3"]],[]]]],
+["RC24B0","Redes De Computadores 2",2,0,0,[["M34A",40,0,0,0,0,[0],[[6,"6M4 6M5"]],[]]]],
+["SC24B0","Sociologia 4",1,0,0,[["M34A",40,0,0,0,0,[2],[[1,"5M3"]],[]]]]
+]}

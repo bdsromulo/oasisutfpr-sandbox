@@ -1,0 +1,23 @@
+{"curso":"GESTÃO DO AGRONEGÓCIO",
+"semestre":"2018-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Simone Geitenes Colombo","Silvana Mendonca Lopes Valentin","Dayse Grassi Bernardon","Maria Fatima Menegazzo Nicodem","Andre Inacio Melges","Carlos Laercio Wrasse","Edward Seabra Junior","Priscila Pigatto Gasparin","Ivone Teresinha Carletto De Lima","Lairton Moacir Winter","Vanderlei Leopold Magalhaes","Valdemar Padilha Feltrin"],
+"salas":[["I12","Centro"],["L21","Centro"],["L23","Centro"],["L28","Centro"],["L27","Centro"],["I11","Centro"],["H37","Centro"],["H34","Centro"],["H36","Centro"],["I25","Centro"],["L39C","Centro"]],
+"prioridades":[[[1,"Tecnol Em Alimentos"]],[[1,"Licenc.Química"]],[[1,"Ciência Computação"]],[[1,"Engenharia Elétrica"]],[[1,"Engenharia Ambiental"]],[[1,"Eng.Produção"]],[],[[1,"Tecnol Em Gestão Amb"]]],
+"enquadramentos":[""],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["TECN52A","Administração",4,0,0,[["TA23",30,0,0,0,0,[0],[[0,"3N3 3N4 3N5 5N1"]],[]]]],
+["HLA101","Comunicação Linguística",2,0,0,[["LQ13",48,44,0,0,1,[1],[[1,"4N1 4N2"]],["641"]]]],
+["PP51H","Comunicação Linguística",2,0,0,[["C11",50,44,0,0,2,[2],[[2,"2M4 2M5"]],[]],["E11",54,44,0,0,3,[3],[[3,"2M4 2M5"]],[]],["M21",44,0,0,0,4,[1],[[0,"4T2 4T3"]],[]],["Y11",50,44,0,0,5,[3],[[4,"2T2 2T3"]],[]]]],
+["TECN51G","Comunicação Linguística",2,0,0,[["TA13",34,30,0,0,0,[2],[[5,"4N4 4N5"]],["641"]]]],
+["TECN51A","Cálculo A",4,0,0,[["SF01",4,0,1,0,6,[4],[],[]]]],
+["PP58A","Empreendedorismo",2,0,0,[["C71",44,0,0,0,2,[5],[[6,"2M4 2M5"]],[]],["E81",44,0,0,0,3,[5],[[6,"3T2 3T3"]],[]],["Y81",44,0,0,0,5,[5],[[7,"3M4 3M5"]],[]]]],
+["TG55D","Empreendedorismo E Gestão Ambiental",3,0,0,[["TM53",30,0,0,0,7,[6],[[7,"3N3 3N4 3N5"]],[]]]],
+["TECN53A","Estatística Experimental",2,0,0,[["TA33",30,0,0,0,0,[7],[[8,"2N1 2N2"]],[]]]],
+["CH52Y","Estudos Culturais E Relações Étnico-Raciais",2,0,0,[["TA43",12,0,1,0,6,[8],[[1,"5N4 5N5"]],["639","641"]]]],
+["HLA104","Estudos Culturais E Relações Étnico-Raciais",2,0,0,[["LQ13",48,44,0,0,1,[8],[[1,"5N4 5N5"]],["641"]]]],
+["HLA103","Filosofia",2,0,0,[["LQ13",74,44,0,0,1,[9],[[1,"5N1 5N2"]],["641"]]]],
+["EM55E","Geoprocessamento",5,0,0,[["M51",44,0,0,0,4,[10],[[9,"3M4 3M5 5M3 5M4 5M5"]],[]]]],
+["TECN52E","Microbiologia Geral",4,0,0,[["TA23",36,0,0,0,0,[11],[[0,"2N1 2N2"],[10,"5N4 5N5"]],[]],["TA25",18,0,0,0,0,[11],[[0,"2N1 2N2"],[10,"5N2 5N3"]],[]]]]
+]}

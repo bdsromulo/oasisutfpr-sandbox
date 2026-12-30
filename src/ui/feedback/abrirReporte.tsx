@@ -30,6 +30,8 @@ export interface TelaVisivel {
   secaoPlanejamento: "cursar" | "grade";
   /** Semestre ativo, já no formato da tela (2027.1). */
   semestre: string;
+  /** Semestre aberto na página de arquivados, no mesmo formato. Nulo antes da primeira escolha. */
+  semestreArquivado?: string | null;
 }
 
 const SECAO_SITUACAO: Record<TelaVisivel["secaoSituacao"], { origem: TelaOrigem; rotulo: string }> = {
@@ -70,6 +72,11 @@ export function telaDoReporte(t: TelaVisivel): { origem: TelaOrigem; selecao: Re
       };
     case "simulador":
       return { origem: "simulador", selecao: { Tela: "Simulador de Formatura", ...semestre } };
+    case "arquivados":
+      return {
+        origem: "outra",
+        selecao: { Tela: "Semestres arquivados", ...(t.semestreArquivado ? { Semestre: t.semestreArquivado } : {}) },
+      };
     case "completar":
       return { origem: "outra", selecao: { Tela: "Deixe seu Oásis mais completo" } };
     default:

@@ -1,0 +1,21 @@
+{"curso":"TECN. COMUN. INST.",
+"semestre":"2021-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Valeria Oliveira Santos","Adriana Cabral Dos Santos","Paulo Juarez Rueda Strogenski","Simone Azevedo Floripi","Julherme Jose Pires","Manoel Moabis Pereira Dos Anjos","Joao Augusto Moliani","Evandro De Melo Catelan","Maurini De Souza","Elza Aparecida De Oliveira Filha","Rogerio Allon Duenhas","Michelle Moreira Braz Dos Santos"],
+"salas":[["E-306","Centro"],["E-103","Centro"],["E-208","Centro"],["E-307","Centro"],["EB-308","Ecoville"],["E-304","Centro"],["E-207","Centro"],["Q-305","Centro"],["A-101","Centro"],["E-107","Centro"],["E-303","Centro"],["E-308","Centro"],["C-006","Centro"],["C-206","Centro"],["Q-310","Centro"],["A-205","Centro"],["E-205","Centro"]],
+"prioridades":[[[1,"Comunic Organizacional"],[2,"Tecn. Comun. Inst."]],[],[[1,"Eng Mecatrônica"]],[[1,"Design"]],[[1,"Eng Civil"],[2,"Química"],[2,"Arquitet E Urbanismo"]],[[1,"Arquitet E Urbanismo"]],[[1,"Eng Amb/Sanitária"]],[[1,"Química"],[1,"Lic Química"]],[[1,"Lic Física"],[1,"Lic Matemática"]],[[1,"Lic Matemática"]],[[1,"Educação Física"]],[[1,"Comunic Organizacional"]],[[1,"Tecnol.Em Radiologia"]],[[1,"Tecn. Comun. Inst."]]],
+"enquadramentos":["C - Remota.",""],
+"reservas":["Fechada","Sem Reserva","Aberta"],
+"disciplinas":[
+["CE74F","Antropologia E Comunicação",4,0,0,[["S95",44,0,0,0,0,[0],[[0,"5M2 5M3 5M4 5M5"]],["919"]]]],
+["CE76A","Análise Do Discurso",4,0,0,[["S95",44,0,0,0,0,[1],[[1,"5M2 5M3 5M4 5M5"]],["919"]]]],
+["CE70B","Comunicação Oral E Escrita",2,0,0,[["S01",50,0,1,0,1,[2],[[2,"4N1 4N2"]],["806"]],["S15",50,44,2,0,2,[3],[[3,"3T5 3T6"]],["806"]],["S31",50,44,2,0,3,[3],[[3,"4M5 4M6"]],["806"]],["S51",50,44,2,0,4,[4],[[4,"4T4 4T5"]],["806"]],["S53",50,22,2,0,5,[4],[[4,"2T2 2T3"]],["806"]],["S55",50,0,2,0,6,[3],[[5,"5M1 5M2"]],["806"]],["S61",50,44,2,0,7,[4],[[4,"2T5 2T6"]],["806"]],["S81",50,44,2,0,8,[2],[[1,"3T4 3T5"]],["806"]],["S83",50,44,2,0,9,[5],[[6,"3M1 3M2"]],["806"]],["S93",50,0,2,0,10,[6],[[7,"5M4 5M5"]],["806"]],["S95",49,44,2,0,11,[5],[[8,"2M1 2M2"]],["806"]],["T81",50,26,2,0,12,[7],[[9,"2T2 2T3"]],["806"]]]],
+["CE73C","Comunicação Organizacional 3",4,0,0,[["S95",44,0,0,0,0,[4],[[10,"4M2 4M3"],[11,"4M4 4M5"]],[]]]],
+["CE73B","Criação Publicitária",4,0,0,[["S95",44,0,0,0,0,[8],[[12,"3M1 3M2 3M3 5M1"]],[]]]],
+["CE72F","História Da Comunicação No Brasil",4,0,0,[["S95",48,0,0,0,0,[9],[[13,"3N1 3N2 3N3 3N4"]],[]]]],
+["GE70S","Introdução À Economia",4,0,0,[["S95",44,0,0,0,0,[10],[[14,"3M2 3M3"],[8,"4M4 4M5"]],[]]]],
+["CE72D","Linguagem Visual 1",3,0,0,[["S95",46,0,0,0,0,[11],[[15,"2N1 2N2 2N3"]],[]]]],
+["CE74D","Linguagem Visual 2",3,0,0,[["S95",44,0,0,0,0,[11],[[16,"6M1 6M2 6M3"]],[]]]],
+["CE73E","Redação Jornalística",4,0,0,[["S95",44,0,0,0,0,[9],[[8,"5M2 5M3 5M4 5M5"]],[]]]],
+["CE50D","Trabalho De Conclusão De Curso 2",6,0,0,[["E01",50,0,0,1,13,[],[],[]]]]
+]}

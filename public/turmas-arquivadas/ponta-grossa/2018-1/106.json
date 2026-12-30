@@ -1,0 +1,22 @@
+{"curso":"ENGENHARIA MECATRÔNICA",
+"semestre":"2018-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Mariza Perobelli","Eloiza Aparecida Silva Avila De Matos","Hercules Alves De Oliveira Junior","Robson Moreira De Oliveira","Carlos Eduardo Krassinski Soares","Ana Maria Bueno","Fernanda Tavares Treinta","Carla Cristiane Sokulski","Nelson Ari Canabarro De Oliveira","Katya Cristina De Lima Picanco","Luiz Andre Brito Coelho","Edson Jacinski"],
+"salas":[["Z001","Centro"],["K107","Centro"],["V1-105","Centro"],["L111","Centro"],["L002","Centro"],["L012","Centro"],["L108","Centro"],["L107","Centro"]],
+"prioridades":[[]],
+"enquadramentos":[""],
+"reservas":["Sem Reserva"],
+"disciplinas":[
+["QM31D","Comunicação Oral E Escrita",2,0,0,[["AE141B",22,22,0,0,0,[0],[[0,"3T2 3T3"]],[]]]],
+["PG0011","Comunicação Linguística",2,0,0,[["EM21A",44,0,0,0,0,[1],[[1,"3M4 3M5"]],[]],["EM21B",0,0,0,0,0,[0],[[0,"3M4 3M5"]],[]]]],
+["PG0001","Cálculo Diferencial E Integral 1",6,0,0,[["EAD",300,0,0,0,0,[2],[],[]]]],
+["PG0155","Eficiência Energética",2,0,0,[["AI61",30,0,0,0,0,[3],[[2,"6N2 6N3"]],[]]]],
+["PG0002","Geometria Analítica E Álgebra Linear",6,0,0,[["RE42",50,0,0,0,0,[4],[[3,"3T6 3N1 3N2 6N1 6N2 6N3"]],[]]]],
+["PG0159","Gestão Da Manutenção",2,0,0,[["AI61",30,0,0,0,0,[5],[[4,"2N3 2N4"]],[]]]],
+["PG0153","Gestão Da Qualidade",4,0,0,[["AI61",30,0,0,0,0,[6],[[4,"2N1 2N2 3N1 3N2"]],[]]]],
+["PG0158","Gestão De Custos",2,0,0,[["AI61",30,0,0,0,0,[7],[[4,"4N1 4N2"]],[]]]],
+["PG0146","Gestão De Projetos",3,0,0,[["AI51",30,0,0,0,0,[8],[[5,"5N1 5N2 5N3"]],[]]]],
+["EP05L","História E Cultura Afro-Brasileira",2,0,0,[["OPTH",30,0,0,0,0,[9],[[6,"2N1 2N2"]],["77"]]]],
+["PG0165","Libras 1",2,0,0,[["OPTT",30,0,0,0,0,[10],[[7,"2N1 2N2"]],["810","791"]]]],
+["PG0167","Ética Profissão E Cidadania",2,0,0,[["OPTT",30,0,0,0,0,[11],[[4,"5N4 5N5"]],["810","791"]]]]
+]}

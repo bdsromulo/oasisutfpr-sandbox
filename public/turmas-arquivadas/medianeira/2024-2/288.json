@@ -1,0 +1,17 @@
+{"curso":"TECNOL SEGURANÇA CIBER",
+"semestre":"2024-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Carlos Laercio Wrasse","Luciano Da Costa Barzotto","Rudy Nick Vencatto","Silvana Mendonca Lopes Valentin","Dayse Grassi Bernardon","Shiderlene Vieira De Almeida Araujo"],
+"salas":[["H614","Centro"],["H610","Centro"],["L21","Centro"],["L27","Centro"],["I15","Centro"],["L28","Centro"],["I12","Centro"],["L22","Centro"],["I16","Centro"],["I11","Centro"]],
+"prioridades":[[[1,"Ciência Computação"]],[[1,"Engenharia Elétrica"]],[],[[1,"Tecnol.Manut.Indl."]],[[1,"Licenc.Química"],[2,"Tecnol.Manut.Indl."]],[[1,"Licenc.Química"]],[[1,"Gestão Do Agronegócio"]],[[1,"Engenharia Alimentos"]],[[1,"Química Industrial"]],[[1,"Eng.Produção"]],[[1,"Tecnol Em Alimentos"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["PP58A","Empreendedorismo",2,0,0,[["CC7",30,0,0,0,0,[0],[[0,"2M4 2M5"]],[]],["E81",20,0,0,0,1,[1],[[1,"2T4 2T5"]],[]],["ENGEN",20,0,1,0,2,[1],[[1,"2T2 2T3"]],[]]]],
+["HLA1002","Estudos Culturais E Relações Étnico-Raciais",2,1,0,[["BQ1",30,17,1,0,3,[2],[[2,"5N4 5N5"]],["667","669","668","665","655","653","656","660","654","659","658"]],["LQ1",29,9,0,0,4,[2],[[2,"5N4 5N5"]],["667","669","668","665","655","653","656","660","654","659","658"]]]],
+["HLA1015","Introdução À Língua Brasileira De Sinais",1,2,0,[["LQ4",30,0,0,0,5,[3],[[3,"4N3"]],[]]]],
+["HLA1001","Leitura E Escrita Acadêmica",2,1,0,[["AGR1",36,30,0,0,6,[3],[[4,"4N4 4N5"]],[]],["ALI1",48,44,0,0,7,[4],[[5,"4M2 4M3"]],[]],["BQ1",23,17,0,0,8,[3],[[6,"3N4 3N5"]],[]],["ELE1",48,44,0,0,1,[4],[[2,"3T2 3T3"]],[]],["EP1",48,44,0,0,9,[4],[[7,"5M2 5M3"]],[]],["LQ1",17,9,0,0,5,[3],[[6,"3N4 3N5"]],[]],["TAL1",32,30,0,0,10,[3],[[7,"2N4 2N5"]],[]],["TMI1",41,30,0,0,3,[3],[[8,"4N1 4N2"]],[]]]],
+["HLA1004","Libras 1",1,2,0,[["OPHUMAN",44,0,1,0,9,[4],[[7,"5M1"]],["667","669","668","665","655","653","656","660","654","659","658"]]]],
+["HLA1007","Psicologia E Desenvolvimento Humano",2,1,0,[["OPCH",44,0,1,0,2,[5],[[9,"5T4 5T5"]],["667","669","668","665","655","653","656","660","657","654","659","658","662"]]]],
+["HLA1005","Sociologia",2,1,0,[["EP3",44,0,0,0,9,[2],[[7,"3M1 3M2"]],["667","669","668","665","655","656","660","657","654","659","658","662"]]]]
+]}

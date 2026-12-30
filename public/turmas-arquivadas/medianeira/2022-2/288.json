@@ -1,0 +1,17 @@
+{"curso":"TECNOL SEGURANÇA CIBER",
+"semestre":"2022-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Silvana Mendonca Lopes Valentin","Dayse Grassi Bernardon","Carlos Laercio Wrasse","Claudimara Cassoli Bortoloto"],
+"salas":[["L28","Centro"],["I16","Centro"],["I11","Centro"],["I15","Centro"],["H38","Centro"]],
+"prioridades":[[[1,"Licenc.Química"]],[[1,"Engenharia Ambiental"]],[[1,"Tecnol Em Alimentos"]],[[1,"Tecnol.Manut.Indl."]],[[1,"Ciência Computação"]],[[1,"Engenharia Elétrica"]],[[1,"Eng.Produção"]],[]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["HLA101","Comunicação Linguística",2,0,0,[["LQ13",50,44,0,0,0,[0],[[0,"2N2 2N3"]],["641"]]]],
+["PP51H","Comunicação Linguística",2,0,0,[["M21",44,0,0,0,1,[1],[[1,"4T2 4T3"]],[]]]],
+["TECN51G","Comunicação Linguística",2,0,0,[["TA13",38,30,0,0,2,[0],[[2,"3N1 3N2"]],["641"]]]],
+["HLA112","Comunicação Oral E Escrita",2,0,0,[["TE13",38,30,0,0,3,[0],[[3,"4N1 4N2"]],["641"]]]],
+["PP58A","Empreendedorismo",2,0,0,[["CC7",36,0,0,0,4,[2],[[4,"4M2 4M3"]],[]],["E81",26,0,0,0,5,[2],[[1,"2T2 2T3"]],[]],["Y81",26,0,0,0,6,[2],[[1,"2T2 2T3"]],[]]]],
+["HLA104","Estudos Culturais E Relações Étnico-Raciais",2,0,0,[["LQ13",52,40,0,0,0,[3],[[0,"5N4 5N5"]],["641"]]]],
+["CH52Q","Língua Brasileira De Sinais 2",2,0,0,[["OPCH",44,0,1,0,7,[1],[[1,"4T4 4T5"]],["571","548","518","641","639"]]]]
+]}

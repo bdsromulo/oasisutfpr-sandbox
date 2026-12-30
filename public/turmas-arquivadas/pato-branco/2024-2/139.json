@@ -1,0 +1,22 @@
+{"curso":"LIC MATEMATICA (ANUAL)",
+"semestre":"2024-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Jackson Luchesi","Waldir Silva Soares Junior","Elida Maiara Velozo De Castro","Mateus Eduardo Salomao","Raquel Dosciatti Bini","Marcos Paulo Belancon","Clementina Verginia Andreolla","Ivan Italo Gonzales Gargate","Mirelia Flausino Vogel","Aline Brancalione","Matheus Henrique Dal Molin Ribeiro","Edival Sebastiao Teixeira"],
+"salas":[["N111","Centro"],["N109","Centro"],["L006","Centro"],["N011","Centro"],["S001","Centro"],["N104","Centro"],["N108","Centro"],["N110","Centro"]],
+"prioridades":[[[1,"Lic. Matemática (Sem)"]],[[1,"Eng De Computação"],[1,"Engenharia Elétrica"],[1,"Engenharia Civil"],[1,"Eng Mecânica"]],[[1,"Química"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta"],
+"disciplinas":[
+["AM28M","Análise Matemática",4,0,0,[["8ZZ",44,0,0,0,0,[0],[[0,"3N2 3N3 5N2 5N3"]],[]]]],
+["CG23M","Construções Geométricas E Geometria Euclidiana Espacial",2.8666666666666667,1.1333333333333333,0,[["3ZZ",44,0,0,0,0,[1],[[0,"4N4 4N5 6N4 6N5"]],[]]]],
+["DM24M","Didática Da Matemática",4,0,0,[["4ZZ",44,0,0,0,0,[2],[[1,"3N4 3N5 5N4 5N5"]],[]]]],
+["EA28M","Estruturas Algébricas",4,0,0,[["8ZZ",44,0,0,0,0,[3],[[0,"4N2 4N3 6N2 6N3"]],[]]]],
+["FI23NB","Física 3",5,0,0,[["EXTA",29,0,0,0,1,[4,5],[[2,"2M4 2M5"],[3,"3T2 3T3 5T2 5T3"]],[]],["EXTB",15,0,0,0,1,[4,5],[[2,"2M4 2M5"],[3,"3T2 3T3 5T2 5T3"]],[]]]],
+["FI34QB","Física 4",4,0,0,[["4QBE",44,0,0,0,2,[6],[[1,"2T4 2T5 4T4 4T5"]],[]]]],
+["FL24M","Física Para Licenciatura Matemática",4,0,0,[["4ZZ",44,0,0,0,0,[6],[[1,"2N4 2N5 4N4 4N5"]],[]]]],
+["GA24M","Geometria Analitica: Cônica, Quádricas E Superficies",2.8666666666666667,1.1333333333333333,0,[["4ZZ",44,0,0,0,0,[7],[[4,"3N1"],[1,"3N2 3N3 5N2 5N3"]],[]]]],
+["LB26M","Libras 2",2,0,0,[["6ZZ",44,0,0,0,0,[8,9],[[5,"3N2 3N3"]],[]]]],
+["LM22M","Lógica Matemática E Teoria Dos Conjuntos",2.8666666666666667,1.1333333333333333,0,[["2ZZ",44,0,0,0,0,[1],[[6,"2N4 2N5 4N2 4N3"],[4,"6N1"]],[]]]],
+["PE26M","Probabilidade E Estatistica",2.8666666666666667,1.1333333333333333,0,[["6ZZ",44,0,0,0,0,[10],[[7,"2N2 2N3 2N4 2N5"],[4,"3N1"]],[]]]],
+["PE22M","Psicologia Da Educação",2,0,0,[["2ZZ",44,0,0,0,0,[11],[[6,"3N4 3N5"]],[]]]]
+]}

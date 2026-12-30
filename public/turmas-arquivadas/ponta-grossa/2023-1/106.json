@@ -1,0 +1,13 @@
+{"curso":"ENGENHARIA MECATRÔNICA",
+"semestre":"2023-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Fabio Edenei Mainginski","Luiz Andre Brito Coelho","Graciela Leila Heep"],
+"salas":[["L110","Centro"],["L004","Centro"],["C113","Centro"]],
+"prioridades":[[[1,"Engenharia De Produção"],[2,"Engenharia Química"],[2,"Engenharia Mecânica"],[2,"Engenharia Eletrônica"]],[[1,"Engenharia Química"],[1,"Engenharia Mecânica"],[1,"Ciência Da Computação"],[1,"Engenharia De Produção"],[1,"Eng Bioproc E Biotec"],[1,"Engenharia Elétrica"]],[]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva"],
+"disciplinas":[
+["EP32E","Ciência Dos Materiais",4,0,0,[["PE241",44,0,0,0,0,[0],[[0,"3T2 3T3 4T2 4T3"]],[]]]],
+["CC38L","Libras",2,0,0,[["OPTHB",30,0,0,0,1,[1],[[1,"4M4 4M5"]],["799","797","65"]]]],
+["QUI121","Química Experimental",2,0,0,[["EE11C",22,0,0,0,2,[2],[[2,"5T2 5T3"]],[]]]]
+]}

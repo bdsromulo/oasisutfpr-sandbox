@@ -1,0 +1,20 @@
+{"curso":"QUÍMICA INDUSTRIAL",
+"semestre":"2018-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Eliane Bianchi Wojslaw","Maria Fatima Menegazzo Nicodem","Elisangela Danielli De Lima","Flavia Konowalenko","Andre Inacio Melges","Vanessa Hlenka","Edilio Moacir Antoniolli","Carlos Aparecido Fernandes","Carine Cristiane Machado Urbim Pasa","Ivair Marchetti","Jairo Marlon Correa","Tasia Hickmann","Pedro Elton Weber","Eliane Rodrigues Dos Santos Gomes","Elizandra Sehn","Gustavo Vinicius Bassi Lukasievicz","Fabio Rogerio Longen","Rafaela Greici Da Motta Camicia","Priscila Pigatto Gasparin","Cleverson Goncalves Dos Santos","Fausto Pinheiro Da Silva","Jessica Caroline Zanette Barbieri","Neusa Idick Scherpinski","Samuel Bellido Rodrigues"],
+"salas":[["L23","Centro"],["L21","Centro"],["I12","Centro"],["L22","Centro"],["I11","Centro"],["L28","Centro"],["L27","Centro"],[null,"Centro"],["L42","Centro"],["I21","Centro"],["J47","Centro"],["L41","Centro"],["I52","Centro"],["L26B","Centro"],["L44","Centro"],["L43","Centro"],["I26","Centro"],["L12A","Centro"]],
+"prioridades":[[[1,"Ciência Computação"]],[[1,"Engenharia Elétrica"]],[[1,"Licenc.Química"]],[[1,"Engenharia Ambiental"]],[[1,"Eng.Produção"]],[[1,"Tecnol Em Alimentos"]],[[1,"Engenharia Alimentos"]],[]],
+"enquadramentos":[""],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["PP51H","Comunicação Linguística",2,0,0,[["C12",54,44,0,0,0,[0],[[0,"4T4 4T5"]],[]],["E11",54,44,0,0,1,[1],[[1,"3M2 3M3"]],[]],["LQ13",50,44,0,0,2,[0],[[0,"5N1 5N2"]],[]],["M21",44,0,0,0,3,[0],[[2,"4T2 4T3"]],[]],["Y11",51,44,0,0,4,[1],[[3,"4T2 4T3"]],[]]]],
+["TECN51G","Comunicação Linguística",2,0,0,[["TA13",34,30,0,0,5,[0],[[4,"4N4 4N5"]],["641"]]]],
+["PP51A","Cálculo Diferencial E Integral 1",6,0,0,[["A11",56,44,0,0,6,[2],[[5,"3T3 3T4 3T5 4T3 4T4 4T5"]],[]],["C12",55,44,0,0,0,[3],[[0,"2T1 2T2 2T3 3T1 3T2 3T3"]],[]],["E11",53,44,0,0,1,[4],[[6,"5T3 5T4 5T5 6T1 6T2 6T3"]],[]],["EAD",200,0,1,0,7,[5],[[7,"4M3 4M4 4M5 4M6 5M3 5M4 5M5 5M6 6M3 6M4 6M5 6M6"]],[]],["M11",66,44,0,0,3,[2],[[8,"2T3 2T4 2T5 5T3 5T4 5T5"]],[]],["Y11",54,44,0,0,4,[3],[[6,"2M3 2M4 2M5 3M3 3M4 3M5"]],[]]]],
+["PP51D","Desenho Técnico",3,0,0,[["A21",44,0,0,0,6,[6],[[9,"5T3 5T4 5T5"]],[]],["M21",44,0,0,0,3,[7],[[9,"2T1 2T2 2T3"]],[]],["Y14",28,22,1,0,7,[8],[[10,"4M1 4M2 4M3"]],[]]]],
+["TECN51E","Desenho Técnico",3,0,0,[["TA13",32,30,0,0,5,[9],[[9,"4N1 4N2 4N3"]],["641"]]]],
+["PP53A","Equações Diferenciais Ordinárias",4,0,0,[["A31",44,0,0,0,6,[10],[[1,"3T2 3T3 4T4 4T5"]],[]],["E31",44,0,0,0,1,[11],[[5,"2T4 2T5 3T1 3T2"]],[]],["M31",44,0,0,0,3,[10],[[8,"3T4 3T5 4T1 4T2"]],[]],["Y31",44,0,0,0,4,[12],[[3,"2T4 2T5 3M4 3M5"]],[]]]],
+["EG54B","Fenômenos De Transporte 1",2,0,0,[["M41",44,0,0,0,3,[13],[[3,"4M2 4M3"]],[]]]],
+["PP53B","Física 3",5,0,0,[["A31",26,0,0,0,6,[14,15],[[11,"5M2 5M3 6M2 6M3"],[12,"6T2 6T3"]],[]],["A34",25,0,0,0,6,[14,15],[[11,"5M2 5M3 6M2 6M3"],[12,"6T2 6T3"]],[]],["E31",24,0,0,0,1,[14,15],[[1,"3M4 3M5"],[12,"6M2 6M3"],[11,"6M4 6M5"]],[]],["E34",24,0,0,0,1,[14,15],[[1,"3M4 3M5"],[12,"6M2 6M3"],[11,"6M4 6M5"]],[]],["M31",24,0,0,0,3,[14,15],[[8,"3M2 3M3"],[11,"5M4 5M5"],[12,"6T4 6T5"]],[]],["M34",24,0,0,0,3,[14,15],[[8,"3M2 3M3"],[11,"5M4 5M5"],[12,"6T4 6T5"]],[]],["Y31",24,0,0,0,4,[16,15],[[13,"3M1 3M2 4M4 4M5"],[12,"5T2 5T3"]],[]],["Y34",22,0,1,0,7,[16,15],[[13,"3M1 3M2 4M4 4M5"],[12,"5T2 5T3"]],[]]]],
+["PP51F","Geometria Analítica E Álgebra Linear",6,0,0,[["A11",56,44,0,0,6,[17],[[13,"5M3 5M4 5M5"],[14,"6M3 6M4 6M5"]],[]],["E11",52,44,0,0,1,[18],[[15,"2T1 2T2 2T3 3T1 3T2 3T3"]],[]],["EAD",200,0,1,0,7,[19],[[7,"2T2 2T3 2T4 2T5 4T2 4T3 4T4 4T5 5T2 5T3 5T4 5T5"]],[]],["ESPECIAL",58,0,1,0,7,[20],[[11,"7M1 7M2 7M3 7M4 7M5 7M6"]],[]],["M11",56,44,0,0,3,[21],[[5,"3M1 3M2 3M3 4M3 4M4 4M5"]],[]],["Y11",54,44,0,0,4,[17],[[14,"5T1 5T2 5T3"],[15,"6T1 6T2 6T3"]],[]]]],
+["PP53E","Probabilidade E Estatística",4,0,0,[["A31",44,0,0,0,6,[11],[[16,"3T4 3T5 4T1 4T2"]],[]],["C21",45,0,0,0,0,[22],[[17,"2M4 2M5 3M4 3M5"]],[]],["E21",44,0,0,0,1,[22],[[17,"2M2 2M3 3T2 3T3"]],[]],["M31",44,0,0,0,3,[23],[[9,"2M1 2M2"],[16,"4M1 4M2"]],[]],["Y31",44,0,0,0,4,[22],[[17,"2T2 2T3 5M1 5M2"]],[]]]]
+]}

@@ -1,0 +1,14 @@
+{"curso":"BIOLOGIA BACHARELADO",
+"semestre":"2018-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Fernando Carlos De Sousa","Jheniffer Valmira Warmling","Marciele Filippi","Cleverson Busso","Gustavo Sene Silva"],
+"salas":[["B5-S3","Centro"],["LABANA HUM","Centro"],["LABMICRS2","Centro"],["LABMICROBI","Centro"],["LABZOOLOGI","Centro"]],
+"prioridades":[[[1,"Ciências Biológicas"]]],
+"enquadramentos":[""],
+"reservas":["Aberta"],
+"disciplinas":[
+["AH33C","Anatomia Humana",5,0,0,[["3CB1",22,0,0,0,0,[0],[[0,"3N4 3N5 4N1"],[1,"4N2 4N3"]],["21"]],["3CB2",22,0,0,0,0,[0],[[0,"3N4 3N5 4N1"],[1,"4N4 4N5"]],["21"]]]],
+["BM33C","Botânica Morfológica",5,0,0,[["3CB1",22,0,0,0,0,[1,2],[[0,"3N1 3N2 3N3"],[2,"4N4 4N5"]],[]],["3CB2",22,0,0,0,0,[1,2],[[0,"3N1 3N2 3N3"],[2,"4N2 4N3"]],[]]]],
+["MI33C","Microbiologia",4,0,0,[["3CB1",22,0,0,0,0,[3],[[3,"2N4 2N5"],[0,"6N4 6N5"]],[]],["3CB2",22,0,0,0,0,[3],[[3,"2N2 2N3"],[0,"6N4 6N5"]],[]]]],
+["ZO33C","Zoologia 1",4,0,0,[["3CB1",22,0,0,0,0,[4],[[4,"2N2 2N3"],[0,"5N1 5N2"]],[]],["3CB2",22,0,0,0,0,[4],[[4,"2N4 2N5"],[0,"5N1 5N2"]],[]]]]
+]}

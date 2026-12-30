@@ -1,0 +1,12 @@
+{"curso":"ADMINISTRAÇÃO",
+"semestre":"2019-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Mirelia Flausino Vogel","Aline Brancalione","Maria De Lourdes Bernartt","Nadia Sanzovo"],
+"salas":[["L105","Centro"],["M007","Centro"],["L103","Centro"]],
+"prioridades":[[[1,"Letras (Sem)"]],[[1,"Eng De Computação"]],[[1,"Engenharia Elétrica"]],[[1,"Eng Mecânica"]]],
+"enquadramentos":[""],
+"reservas":["Aberta"],
+"disciplinas":[
+["LB52LT","Libras 2",2,0,0,[["2LN",45,0,0,0,0,[0,1],[[0,"5N2 5N3"]],[]]]],
+["MP22NB","Metodologia De Pesquisa",2,0,0,[["2CP",44,0,0,0,1,[2],[[1,"4N3 4N4"]],[]],["2EL",44,0,0,0,2,[3],[[2,"2T4 2T5"]],[]],["2MC",44,0,0,0,3,[3],[[2,"3T2 3T3"]],[]]]]
+]}

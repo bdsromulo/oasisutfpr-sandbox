@@ -1,0 +1,13 @@
+{"curso":"ARQUITET E URBANISMO",
+"semestre":"2024-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Priscila Meier De Andrade Tribeck","Vilmar Fernando Carvalho Ferreira De Almeida"],
+"salas":[["SALA H209","Centro"],["SALA B11","Centro"]],
+"prioridades":[[[1,"Eng. Civil"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta"],
+"disciplinas":[
+["HUM1I","História E Cultura Afro-Brasileira",2,0,0,[["HUCI",28,0,0,0,0,[0],[[0,"4T4 4T5"]],["25","27","22","15","19"]]]],
+["HUM1G","Libras 1",2,0,0,[["HUCI",31,0,0,0,0,[1],[[1,"2M2 2M3"]],["25","20","16","27","22","17","15","19"]]]],
+["HUM1H","Libras 2",2,0,0,[["HUCI",30,0,0,0,0,[1],[[1,"2M4 2M5"]],["25","20","16","27","22","17","15","19"]]]]
+]}

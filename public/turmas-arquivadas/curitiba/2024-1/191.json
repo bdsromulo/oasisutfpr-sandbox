@@ -1,0 +1,14 @@
+{"curso":"TECN MECATRÔNICA IND",
+"semestre":"2024-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Rayane Camila Da Silva Sousa","Paulo Apelles Camboim De Oliveira","Armando Rasoto","Giovanna Pezarico","Sergio Moribe"],
+"salas":[["D-PTO","Centro"],["CE-202","Centro"],["EB-203","Ecoville"]],
+"prioridades":[[[1,"Eng Civil"]],[[1,"Tecn Automação Ind"],[2,"Eng Elétrica"],[2,"Eng Contr/Automação"]],[[1,"Eng Elétrica"],[1,"Eng Contr/Automação"]],[[1,"Eng Mecatrônica"]],[[1,"Arquitet E Urbanismo"]],[[1,"Eng De Computação"]],[[1,"Tecn Mecatrônica Ind"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta","Sem Reserva","Fechada"],
+"disciplinas":[
+["GE70E","Contabilidade E Gestão De Custos",4,0,0,[["S51",44,0,0,0,0,[0],[[0,"2T5 2T6 4T5 4T6"]],[]]]],
+["GE56A","Empreendedorismo",3,0,0,[["N21",30,0,1,0,1,[1],[[1,"2N3 2N4 2N5"]],[]]]],
+["GE70H","Gestão Financeira",2,0,0,[["S01",44,0,1,0,2,[2],[[0,"2M5 2M6"]],["708","709"]],["S15",44,0,0,0,3,[3],[[0,"3T2 3T3"]],["708","709"]],["S51",44,0,0,0,0,[2],[[2,"3N4 3N5"]],["708","709"]],["S53",44,0,0,0,4,[2],[[0,"3T4 3T5"]],["708","709"]],["S71",44,0,0,0,5,[3],[[0,"2M2 2M3"]],["708","709"]]]],
+["ME50F","Trabalho De Diplomação",0,0,0,[["E01",50,0,2,0,6,[4],[],[]]]]
+]}

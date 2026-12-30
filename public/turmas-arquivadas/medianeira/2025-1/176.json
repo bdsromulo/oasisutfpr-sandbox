@@ -1,0 +1,11 @@
+{"curso":"TECNOL.ANÁL.DES.SIS.",
+"semestre":"2025-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Joao Augusto Navarro Cossich"],
+"salas":[["I26","Centro"]],
+"prioridades":[[[1,"Tecnol.Manut.Indl."]]],
+"enquadramentos":["Presencial"],
+"reservas":["Aberta"],
+"disciplinas":[
+["MAT1010","Estatística",3,0,0,[["TMI2",30,0,0,0,0,[0],[[0,"4N1 4N2 4N3"]],[]]]]
+]}

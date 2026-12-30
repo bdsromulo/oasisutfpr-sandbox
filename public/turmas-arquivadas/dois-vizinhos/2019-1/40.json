@@ -1,0 +1,22 @@
+{"curso":"BIOLOGIA BACHARELADO",
+"semestre":"2019-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Elton Celton De Oliveira","Fernando Carlos De Sousa","Daniela Macedo De Lima","Adrieli Signorati","Fernanda Ferrari","Daniela Aparecida Estevan","Diesse Aparecida De Oliveira Sereia","Raquel De Almeida Rocha","Caroline Dall Agnol","Michael Steinhorst Alcantara","Deborah Catharine De Assis Leite","Gustavo Sene Silva","Michele Potrich","Maria Antonia Michels De Souza"],
+"salas":[["B5-S3","Centro"],["LABANA HUM","Centro"],["B5-S5","Centro"],["LABMICROSC","Centro"],["LABMICRS2","Centro"],["LAB ECOLOG","Centro"],["B5-S4","Centro"],["LABZOOLOGI","Centro"],["LABANATOMI","Centro"],["B6-S4","Centro"],["LABMICROBI","Centro"]],
+"prioridades":[[[1,"Ciências Biológicas"]]],
+"enquadramentos":[""],
+"reservas":["Aberta"],
+"disciplinas":[
+["AH33C","Anatomia Humana",5,0,0,[["3CB1",22,0,0,0,0,[0,1],[[0,"3N1 3N2 4N1"],[1,"4N2 4N3"]],["21"]],["3CB2",22,0,0,0,0,[0,1],[[0,"3N1 3N2 4N1"],[1,"4N4 4N5"]],["21"]]]],
+["BF35C","Botânica Fisiológica",6,0,0,[["5CB1",44,0,0,0,0,[2],[[2,"3N2 3N3 5N3 5N4"],[3,"3N4 3N5"]],[]]]],
+["BM33C","Botânica Morfológica",5,0,0,[["3CB1",22,0,0,0,0,[3],[[4,"4N4 4N5"],[0,"5N1 5N2 5N3"]],[]],["3CB2",22,0,0,0,0,[3],[[4,"4N2 4N3"],[0,"5N1 5N2 5N3"]],[]]]],
+["BT34C","Botânica Taxonômica 1",3,0,0,[["4CB1",22,0,0,0,0,[4,3],[[5,"2N4"],[6,"4N1 4N2"]],[]]]],
+["BT35C","Botânica Taxonômica 2",4,0,0,[["5CB1",44,0,0,0,0,[5],[[2,"6N1 6N2 6N3 6N4"]],[]]]],
+["EE35C","Ecologia De Ecossistemas",3,0,0,[["5CB1",44,0,0,0,0,[6],[[2,"4N1 4N2 4N3"]],[]]]],
+["FH34C","Fisiologia Humana",6,0,0,[["4CB1",22,0,0,0,0,[3,1],[[6,"3N4 3N5 5N4 5N5"],[7,"6N3 6N4"],[8,"6N3 6N4"]],["21"]]]],
+["FA33C","Física Aplicada Às Ciências Biológicas",3,0,0,[["3CB1",44,0,0,0,0,[7],[[0,"2N1 3N3 3N4"]],[]]]],
+["MA32C","Matemática",2,0,0,[["2CB1E",44,0,0,0,0,[8,9],[[9,"4N4 4N5"]],[]]]],
+["MI33C","Microbiologia",4,0,0,[["3CB1",16,0,0,0,0,[10],[[10,"2N4 2N5"],[0,"5N4 5N5"]],[]],["3CB2",22,0,0,0,0,[10],[[10,"2N2 2N3"],[0,"5N4 5N5"]],[]]]],
+["ZO33C","Zoologia 1",4,0,0,[["3CB1",22,0,0,0,0,[11],[[7,"2N2 2N3"],[0,"6N4 6N5"]],[]],["3CB2",22,0,0,0,0,[11],[[7,"2N4 2N5"],[0,"6N4 6N5"]],[]]]],
+["ZO34C","Zoologia 2",5,0,0,[["4CB1",22,0,0,0,0,[12,13],[[6,"5N1 5N2 5N3"],[7,"6N1 6N2"]],[]]]]
+]}

@@ -1,0 +1,16 @@
+{"curso":"EDUCAÇÃO DO CAMPO",
+"semestre":"2021-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Sidemar Presotto Nunes","Fernando Mazetto Brizola","Everton Marcos Batistela","Leandro Turmena","Jucelaine Haas","Gabriela Libardoni"],
+"salas":[["EDUCREMOTO","Centro"],["BIOLREMOTO","Centro"]],
+"prioridades":[[],[[1,"Ciências Biológicas"]]],
+"enquadramentos":["C - Remota.",""],
+"reservas":["Sem Reserva","Aberta"],
+"disciplinas":[
+["EE21E","Escola E Educação Do Campo 1",2,0,0,[["ECESP",44,0,0,0,0,[0],[[0,"5T4 5T5"]],[]]]],
+["FM29E","Fundamentos De Matemática Elementar",3,0,0,[["ECESP",44,0,0,0,0,[1],[[0,"4N1 4N2 4N3"]],["38","19"]]]],
+["MO27E","Métodos De Organização E Educação Comunitária 3",1,0,0,[["ECESP",44,0,0,0,0,[2],[[0,"3T5"]],[]]]],
+["TP24E","Teoria E Prática Pedagógica 3",2,0,0,[["ECESP",44,0,0,0,0,[3],[[0,"4T4 4T5"]],[]]]],
+["TR28E","Trabalho De Conclusão De Curso 2",2,0,0,[["ECESP",50,0,0,1,0,[2],[],[]]]],
+["ZO34C","Zoologia 2",5,0,0,[["4CB1",44,0,1,0,1,[4,5],[[1,"5N3 5N4 5N5 6N1 6N2"]],[]]]]
+]}

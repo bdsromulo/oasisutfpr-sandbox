@@ -1,0 +1,12 @@
+{"curso":"TECNOL. ALIMENTOS",
+"semestre":"2023-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Luiz Andre Brito Coelho","Jose Mauro Giroto"],
+"salas":[["L001","Centro"]],
+"prioridades":[[]],
+"enquadramentos":["Presencial"],
+"reservas":["Sem Reserva"],
+"disciplinas":[
+["LIBRAS1","Libras1",2,0,0,[["OPTHA",30,0,0,0,0,[0],[[0,"2N1 2N2"]],["843","844","819","826","827","824","814","821","820","822"]],["OPTHB",30,0,0,0,0,[0],[[0,"3T2 3T3"]],["843","844","819","826","827","824","814","821","820","822"]],["OPTHC",32,0,0,0,0,[0],[[0,"4M4 4M5"]],["843","844","819","826","827","824","814","821","820","822"]]]],
+["TA37A","Trabalho De Conclusão De Curso",12,0,0,[["AT631",6,0,0,0,0,[1],[],[]]]]
+]}

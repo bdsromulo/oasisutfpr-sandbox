@@ -1,0 +1,15 @@
+{"curso":"TECNOL.ANÁL.DES.SIS.",
+"semestre":"2019-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Dayse Grassi Bernardon","Maykon Jhonatan Schrenk","Joao Augusto Navarro Cossich","Flavia Konowalenko","Cleverson Goncalves Dos Santos","Vanessa Hlenka","Ivone Teresinha Carletto De Lima","Claudimara Cassoli Bortoloto","Tasia Hickmann","Neusa Idick Scherpinski","Samuel Bellido Rodrigues"],
+"salas":[["I15","Centro"],["L22","Centro"],["L21","Centro"],["L23","Centro"],["L44","Centro"],["L41","Centro"],[null,"Centro"],["L42","Centro"],["L27","Centro"],["I21","Centro"],["J47","Centro"],["I25","Centro"],["I26","Centro"],["L12A","Centro"]],
+"prioridades":[[[1,"Tecnol.Manut.Indl."]],[[1,"Tecnol Em Alimentos"],[2,"Tecnol Em Gestão Amb"],[2,"Tecnol.Manut.Indl."]],[[1,"Engenharia Alimentos"]],[[1,"Ciência Computação"]],[[1,"Engenharia Elétrica"]],[],[[1,"Engenharia Ambiental"]],[[1,"Eng.Produção"]]],
+"enquadramentos":[""],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["HLA112","Comunicação Oral E Escrita",2,0,0,[["TE13",36,30,0,0,0,[0],[[0,"4N1 4N2"]],["641"]]]],
+["TECN52B","Cálculo B",3,0,0,[["TA23",48,0,0,0,1,[1],[[1,"5N3 6N1 6N2"]],[]]]],
+["PP51A","Cálculo Diferencial E Integral 1",6,0,0,[["A11",56,44,0,0,2,[2],[[2,"3T1 3T2 3T3 4T1 4T2 4T3"]],[]],["C12",50,44,0,0,3,[3],[[3,"2T1 2T2 2T3 3T1 3T2 3T3"]],[]],["E11",50,44,0,0,4,[4],[[4,"4T1 4T2 4T3"],[5,"6T1 6T2 6T3"]],[]],["EAD1",100,0,1,0,5,[5],[[6,"3T3 3T4 3T5"],[5,"4T3 4T4 4T5"]],[]],["EAD2",100,0,1,0,5,[5],[[7,"5N1 5N2 5N3"],[6,"6N1 6N2 6N3"]],[]],["M11",60,44,0,0,6,[2],[[7,"3M1 3M2 3M3"],[5,"4M1 4M2 4M3"]],[]],["Y11",47,44,0,0,7,[3],[[8,"2M3 2M4 2M5 3M3 3M4 3M5"]],[]]]],
+["PP52E","Metodologia Da Pesquisa",2,0,0,[["A31",40,0,0,0,2,[6],[[9,"3T2 3T3"]],[]],["C21",42,0,0,0,3,[7],[[10,"4M4 4M5"]],[]],["E81",36,0,0,0,4,[7],[[11,"4T1 4T2"]],[]],["M31",40,0,0,0,6,[7],[[9,"4T4 4T5"]],[]],["Y21",36,0,0,0,7,[6],[[12,"4T4 4T5"]],[]]]],
+["PP53E","Probabilidade E Estatística",4,0,0,[["A31",44,0,0,0,2,[8],[[9,"3T4 3T5 4T1 4T2"]],[]],["E21",44,0,0,0,4,[9],[[13,"2M2 2M3 3T2 3T3"]],[]],["M31",36,0,0,0,6,[10],[[12,"2M1 2M2 4M1 4M2"]],[]],["Y31",36,0,0,0,7,[9],[[12,"2T2 2T3"],[13,"4M4 4M5"]],[]]]]
+]}

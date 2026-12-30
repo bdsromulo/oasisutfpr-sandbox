@@ -1,0 +1,17 @@
+{"curso":"TECNOL SEGURANÇA CIBER",
+"semestre":"2020-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Silvana Mendonca Lopes Valentin","Dayse Grassi Bernardon","Luciano Da Costa Barzotto","Carlos Laercio Wrasse","Claudimara Cassoli Bortoloto"],
+"salas":[["L21","Centro"],["L27","Centro"],["I11","Centro"],["I15","Centro"],["I43","Centro"],["I16","Centro"],["H37","Centro"]],
+"prioridades":[[[1,"Licenc.Química"]],[],[[1,"Engenharia Ambiental"]],[[1,"Tecnol Em Alimentos"]],[[1,"Tecnol.Manut.Indl."]],[[1,"Ciência Computação"]],[[1,"Engenharia Elétrica"]],[[1,"Eng.Produção"]]],
+"enquadramentos":[""],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["HLA101","Comunicação Linguística",2,0,0,[["LQ13",48,44,0,0,0,[0],[[0,"2N2 2N3"]],["641"]],["LQ13_PRES",48,44,0,0,1,[0],[[0,"2N2 2N3"]],["641"]]]],
+["PP51H","Comunicação Linguística",2,0,0,[["M21",44,0,0,0,2,[1],[[1,"4T2 4T3"]],[]],["M21_PRES",44,0,0,0,1,[1],[[1,"4T2 4T3"]],[]]]],
+["TECN51G","Comunicação Linguística",2,0,0,[["TA13",34,30,0,0,3,[0],[[2,"3N1 3N2"]],["641"]],["TA13_PRES",34,30,0,0,1,[0],[[2,"3N1 3N2"]],["641"]]]],
+["HLA112","Comunicação Oral E Escrita",2,0,0,[["TE13",34,30,0,0,4,[0],[[3,"4N1 4N2"]],["641"]],["TE13_PRES",34,30,0,0,1,[0],[[3,"4N1 4N2"]],["641"]]]],
+["PP58A","Empreendedorismo",2,0,0,[["C72",40,0,0,0,5,[2],[[4,"4T2 4T3"]],[]],["E81",40,0,0,0,6,[3],[[5,"2T2 2T3"]],[]],["E81_PRES",40,0,0,0,1,[3],[[5,"2T2 2T3"]],[]],["Y81",35,0,0,0,7,[3],[[2,"3M4 3M5"]],[]],["Y81_PRES",35,0,0,0,1,[3],[[2,"3M4 3M5"]],[]]]],
+["HLA104","Estudos Culturais E Relações Étnico-Raciais",2,0,0,[["LQ13",58,44,0,0,0,[4],[[0,"5N4 5N5"]],["641"]]]],
+["CH52Q","Língua Brasileira De Sinais 2",2,0,0,[["OPCH1",30,0,1,0,1,[1],[[6,"2M4 2M5"]],["571","548","518","641","639"]]]]
+]}

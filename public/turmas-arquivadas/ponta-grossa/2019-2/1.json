@@ -1,0 +1,22 @@
+{"curso":"TECNOL. ALIMENTOS",
+"semestre":"2019-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Simone Bowles","Sabrina Avila Rodrigues","Jose Mauro Giroto","Luis Alberto Chavez Ayala","Marcos Tadeu Andrade Cordeiro","Maria Carolina De Oliveira Ribeiro","Safi Amaro Monteiro","Eliane Fernandes"],
+"salas":[["H103","Centro"],["L004","Centro"],["Z001","Centro"],["H104","Centro"]],
+"prioridades":[[],[[1,"Tecnol. Alimentos"]]],
+"enquadramentos":[""],
+"reservas":["Sem Reserva","Fechada"],
+"disciplinas":[
+["TA32M","Análise De Alimentos I",5,0,0,[["TSPO",1,0,0,0,0,[0],[],[]]]],
+["TA34M","Bioquímica De Alimentos De Origem Vegetal",2,0,0,[["RE",44,0,1,0,1,[1],[[0,"5N1 5N2"]],[]]]],
+["TA36B","Desenvolvimento De Embalagens",3,0,0,[["RE",44,0,1,0,1,[2],[[0,"4N3 4N4 4N5"]],[]]]],
+["TA35G","Embalagens Para Produtos De Origem Animal",2,0,0,[["RE",44,0,1,0,1,[2],[[0,"4N1 4N2"]],[]]]],
+["TA34H","Embalagens Para Produtos De Origem Vegetal",2,0,0,[["RE",44,0,1,0,1,[3],[[1,"3N1 3N2"]],[]]]],
+["TA33D","Estatística Aplicada À Qualidade",4,0,0,[["RE",2,0,0,0,0,[4],[[2,"6N1 6N2 6N3 6N4"]],[]]]],
+["TA34L","Métodos De Conservação De Alimentos De Origem Vegetal",5,0,0,[["RE",44,0,1,0,1,[5],[[0,"2N1 2N2 2N3 2N4 2N5"]],[]]]],
+["TA32A","Nutrição Ii",2,0,0,[["TSPO",2,0,0,0,0,[1],[],[]]]],
+["TA34F","Operações Unitárias No Processamento De Produtos De Origem Vegetal",4,0,0,[["RE",44,0,1,0,1,[2],[[3,"3N1 3N2 3N3 3N4"]],[]]]],
+["TA35D","Produtos Lácteos Ii",5,0,0,[["RE",44,0,1,0,1,[6],[[3,"5N1 5N2 5N3 5N4 5N5"]],[]]]],
+["TA36D","Psicologia Organizacional",2,0,0,[["TSPO",1,0,0,0,0,[7],[],[]]]],
+["TA37A","Trabalho De Conclusão De Curso",12,0,0,[["AT631",99,0,0,0,0,[2],[],[]]]]
+]}

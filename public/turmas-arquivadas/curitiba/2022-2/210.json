@@ -1,0 +1,16 @@
+{"curso":"TÉC INT ELETRÔNICA",
+"semestre":"2022-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Cristovao Renato Morais Rincoski","Jacqueline Andreucci Lindstron","Adriana Cabral Dos Santos","Danielle Durski Figueiredo","Arilson Pereira Do Vale"],
+"salas":[["D-PTO","Centro"]],
+"prioridades":[[]],
+"enquadramentos":["Presencial","EaD"],
+"reservas":["Sem Reserva"],
+"disciplinas":[
+["FI08A","Física 8",2,0,0,[["E15",5,0,0,0,0,[0],[[0,"2T1 2T2"]],[]]]],
+["CL08A","Inglês 6",2,0,0,[["E15",5,0,0,0,0,[1],[[0,"2T5 2T6"]],[]]]],
+["CE08A","Língua Portuguesa 8",2,0,0,[["E15",5,0,0,0,0,[2],[[0,"2T3 2T4"]],[]]]],
+["MA08A","Matemática 8",3,0,0,[["E15",5,0,0,1,0,[3],[[0,"4T4 4T5 4T6"]],[]]]],
+["ES07A","Sociologia 1",2,0,0,[["E15",1,0,0,0,0,[4],[[0,"6M2 6M3"]],[]]]],
+["ES08A","Sociologia 2",2,0,0,[["E15",5,0,0,1,0,[4],[[0,"6T1 6T2"]],[]]]]
+]}

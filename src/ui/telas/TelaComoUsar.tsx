@@ -104,6 +104,18 @@ const TELAS: Tela[] = [
       "As turmas que você marcou, os horários da oferta e, com histórico, as regras de integralização da sua matriz.",
   },
   {
+    nome: "Semestres arquivados",
+    mostra:
+      "As turmas que o seu curso abriu desde 2018.1, com horários, vagas e professor. É só consulta, e nada daqui entra na grade nem nas projeções.",
+    interacoes: [
+      "Escolher o semestre e, se quiser, outro curso do mesmo câmpus",
+      "Buscar por matéria, código ou professor e filtrar por horário",
+      "Ver a qual matéria da matriz atual corresponde um código antigo",
+    ],
+    alimenta:
+      "As Turmas Abertas de cada semestre no Portal. Nos cursos com matriz, as equivalências dela ligam os códigos antigos aos de hoje.",
+  },
+  {
     nome: "Simulador de Formatura",
     exige: "historico",
     mostra:
@@ -486,7 +498,7 @@ export function TelaComoUsar(props: { onVerTutorial?: () => void }) {
         </Card>
         <div className="grid gap-3.5 sm:grid-cols-3">
           <Card>
-            <Badge tom="ok">Planejamento</Badge>
+            <Badge tom="ok">Simulação</Badge>
             <p className="mt-2.5 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
               O próximo semestre, o que você está montando. A UTFPR ainda não publicou o
               PDF de Turmas Abertas dele, então a lista de matérias e horários é a{" "}
@@ -498,7 +510,7 @@ export function TelaComoUsar(props: { onVerTutorial?: () => void }) {
             </p>
           </Card>
           <Card>
-            <Badge tom="aviso">Semestre corrente</Badge>
+            <Badge tom="aviso">Semestre em curso</Badge>
             <p className="mt-2.5 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
               O que está acontecendo agora. Oferta oficial já consolidada, vinda do Portal
               e validada linha a linha contra o PDF de origem. A matrícula dele já passou.
@@ -507,10 +519,11 @@ export function TelaComoUsar(props: { onVerTutorial?: () => void }) {
           <Card>
             <Badge tom="neutro">Semestres anteriores</Badge>
             <p className="mt-2.5 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-              Os semestres passados vêm do{" "}
-              <strong className="text-zinc-800 dark:text-zinc-200">Grade na Hora</strong>,
-              e não do Portal, que não guarda a oferta antiga. Eles servem de referência
-              e ajudam a estimar o que costuma abrir.
+              Os dois mais recentes ficam no seletor do Planejamento. Eles vêm do Portal ou do
+              Grade na Hora, conforme o curso, e ajudam a estimar o que costuma abrir. Os
+              outros, desde 2018.1, estão em{" "}
+              <strong className="text-zinc-800 dark:text-zinc-200">Semestres arquivados</strong>,
+              só para consulta.
             </p>
           </Card>
         </div>

@@ -1,0 +1,17 @@
+{"curso":"SISTEMAS DE INFORMAÇÃO",
+"semestre":"2025-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Mauricio Correia Lemes Neto","Adriana Herden","Fernanda Di Flora Garcia","Fernando Henrique Campos","Mirian Ruffini","Givan Jose Ferreira Dos Santos","Roberto Antonio Alves"],
+"salas":[["K109","Centro"],["K303","Centro"],["K307","Centro"]],
+"prioridades":[[[1,"Sistemas De Informação"]],[],[[1,"Eng De Materiais"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Fechada","Sem Reserva","Aberta"],
+"disciplinas":[
+["EEC008","Algoritmos E Lógica De Programação",6,0,0,[["SI13",40,40,0,0,0,[0],[[0,"3N4 3N5 5N4 5N5 6N4 6N5"]],[]]]],
+["EEC010","Engenharia De Software",4,0,0,[["SI13",40,40,0,0,0,[1],[[0,"4N4 4N5 6N2 6N3"]],[]]]],
+["CHS11P","Estudos Políticos E Sociais Contemporâneos",2,0,0,[["SH23",5,0,1,0,1,[2],[],["61"]]]],
+["EEC009","Fundamentos De Sistemas De Informação",2,0,0,[["SI13",40,40,0,0,0,[3],[[0,"4N2 4N3"]],[]]]],
+["CHS031","Inglês Instrumental",4,0,0,[["SI13",40,40,0,0,0,[4],[[1,"2N4 2N5 5N2 5N3"]],[]]]],
+["CHS032","Interpretação E Produção De Textos Científicos E Profissionais",2,0,0,[["SI13",40,40,0,0,0,[5],[[1,"2N2 2N3"]],[]]]],
+["CHS05T","Libras 1",2,0,0,[["EM21",44,0,2,0,2,[6],[[2,"3N1 3N2"]],["64"]]]]
+]}

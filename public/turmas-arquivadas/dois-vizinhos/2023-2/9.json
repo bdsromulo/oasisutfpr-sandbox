@@ -1,0 +1,13 @@
+{"curso":"EDUCAÇÃO DO CAMPO",
+"semestre":"2023-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Leandro Turmena","Everton Marcos Batistela","Gustavo Sene Silva"],
+"salas":[["B3-S4","Centro"],["B5-S4","Centro"],["LABZOOLOGI","Centro"]],
+"prioridades":[[[1,"Educação Do Campo"]],[],[[1,"Ciências Biológicas"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Fechada","Sem Reserva","Aberta"],
+"disciplinas":[
+["PE24E","Psicologia Da Educação",3,0,0,[["ECE",5,0,0,0,0,[0],[[0,"4T3 4T4 4T5"]],[]]]],
+["TR28E","Trabalho De Conclusão De Curso 2",2,0,0,[["ECESP",100,0,1,0,1,[1],[],[]]]],
+["ZO34C","Zoologia 2",5,0,0,[["4CB1",22,0,2,0,2,[2],[[1,"4N3 4N4 4N5"],[2,"5N1 5N2"]],[]]]]
+]}

@@ -1,0 +1,21 @@
+{"curso":"ENGENHARIA MECATRÔNICA",
+"semestre":"2021-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Isabel Ribeiro Gravonski","Ana Paula Milanez","Jose Carlos Alberto De Pontes","Yara De Souza Tadano","Fernanda Tavares Treinta","Rafael Ribaski Borges","Edilson Giffhorn","Maria Selia Blonski","Shih Yung Chin","Marcos Andre Bechlin","Ciro Mauricio Zimmermann"],
+"salas":[["L003","Centro"],["L006","Centro"],["L005","Centro"],["L008","Centro"],["C202","Centro"],["L004","Centro"],["LABOSP1","Centro"],["K102","Centro"],["L111","Centro"],["L101","Centro"],["L110","Centro"],["L-013","Centro"],["H001","Centro"]],
+"prioridades":[[[1,"Eng Bioproc E Biotec"]],[[1,"Eng Bioproc E Biotec"],[2,"Engenharia Química"],[2,"Engenharia Mecânica"],[2,"Ciência Da Computação"],[2,"Engenharia Eletrônica"],[2,"Engenharia De Produção"]],[[1,"Eng Bioproc E Biotec"],[2,"Engenharia Química"],[2,"Engenharia Mecânica"],[2,"Ciência Da Computação"],[2,"Engenharia De Produção"],[2,"Engenharia Elétrica"]],[[1,"Eng Bioproc E Biotec"],[2,"Engenharia Elétrica"]],[[1,"Eng Bioproc E Biotec"],[2,"Engenharia Química"],[2,"Engenharia Mecânica"],[2,"Engenharia Eletrônica"],[2,"Engenharia De Produção"],[2,"Engenharia Elétrica"]],[[1,"Eng Bioproc E Biotec"],[2,"Engenharia Química"],[2,"Engenharia Mecânica"],[2,"Engenharia Eletrônica"],[2,"Engenharia De Produção"]],[[1,"Eng Bioproc E Biotec"],[2,"Engenharia Química"],[2,"Engenharia De Produção"]]],
+"enquadramentos":[""],
+"reservas":["Sem Reserva"],
+"disciplinas":[
+["BP31B","Comunicação Linguística",2,0,0,[["BP11",51,44,0,0,0,[0],[[0,"3T4 3T5"]],[]]]],
+["BP31A","Cálculo Diferencial E Integral 1",6,0,0,[["BP11",50,44,0,0,1,[1],[[1,"3M3 3M4 3M5 5M3 5M4 5M5"]],[]]]],
+["BP32A","Cálculo Diferencial E Integral 2",4,0,0,[["BP21",90,0,0,0,2,[2],[[2,"4M4 4M5 5T2 5T3"]],[]]]],
+["BP34A","Cálculo Numérico",4,0,0,[["BP41",44,0,0,0,3,[3],[[3,"3T2 3T3"],[4,"4T2 4T3"],[5,"4T2 4T3"]],[]]]],
+["BP35D","Engenharia Econômica",4,0,0,[["BP51",44,0,0,0,0,[4],[[6,"3T4 3T5"],[7,"4T2 4T3"]],[]]]],
+["BP33A","Equações Diferenciais Ordinárias",4,0,0,[["BP31",44,0,0,0,4,[5],[[8,"2T4 2T5 6T4 6T5"]],[]]]],
+["BP36E","Fundamentos De Engenharia E Segurança Do Trabalho",3,0,0,[["BP61",44,0,0,0,0,[6],[[3,"2T1 2T2 2T3"]],[]]]],
+["BP32C","Física 1",3,0,0,[["BP21",54,0,0,0,5,[7],[[9,"6M1 6M2 6M3"]],[]]]],
+["BP37C","Gestão Da Qualidade",4,0,0,[["BP71",44,0,0,0,0,[8],[[10,"3T2 3T3 5T4 5T5"]],[]]]],
+["BP31D","Química Geral",4,0,0,[["BP11",50,44,0,0,6,[9],[[11,"4T4 4T5 6M4 6M5"]],[]]]],
+["BP31E","Química Geral Experimental",2,0,0,[["BP11A",30,22,0,0,6,[10],[[12,"2T1 2T2"]],[]],["BP11B",23,22,0,0,6,[10],[[12,"2T3 2T4"]],[]]]]
+]}

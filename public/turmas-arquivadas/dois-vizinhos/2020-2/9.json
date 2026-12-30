@@ -1,0 +1,21 @@
+{"curso":"EDUCAÇÃO DO CAMPO",
+"semestre":"2020-2",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Luciana Boemer Cesar Pereira","Thiago Dias","Everton Marcos Batistela","Leandro Turmena","Sidemar Presotto Nunes","Gustavo Sene Silva","Gabriela Libardoni"],
+"salas":[["EDUCREMOTO","Centro"],["BIOLREMOTO","Centro"]],
+"prioridades":[[[1,"Educação Do Campo"]],[],[[1,"Ciências Biológicas"]]],
+"enquadramentos":[""],
+"reservas":["Aberta","Sem Reserva"],
+"disciplinas":[
+["ED29E","Equações Diferenciais Aplicadas",3,0,0,[["ECESP",44,0,0,0,0,[0],[[0,"3M3 3M4 3M5"]],["38","19"]]]],
+["FO29E","Fisica Teórica 4",4,0,0,[["ECESP",44,0,0,0,0,[1],[[0,"4T3 4T4 4T5 4T6"]],["38","19"]]]],
+["IR29E","Introdução À Análise Real",3,0,0,[["ECESP",44,0,0,0,0,[0],[[0,"4N1 4N2 4N3"]],["38","19"]]]],
+["MO26E","Métodos De Organização E Educação Comunitária 2",1,0,0,[["ECESP",44,0,0,0,0,[2],[[0,"6M2"]],[]]]],
+["MO27E","Métodos De Organização E Educação Comunitária 3",1,0,0,[["ECESP",44,0,0,0,0,[2],[[0,"6M3"]],[]]]],
+["OE26E","Organização Escolar E Método De Trabalho Pedagógico 2",2,0,0,[["ECESP",44,0,0,0,0,[3],[[0,"5T1 5T2"]],[]]]],
+["PD27E","Projeto De Desenvolvimento Do Campo",2,0,0,[["ECESP",44,0,0,0,0,[4],[[0,"5T3 5T4"]],[]]]],
+["TP24E","Teoria E Prática Pedagógica 3",2,0,0,[["ECESP",44,0,0,0,0,[3],[[0,"3T1 3T2"]],[]]]],
+["TC27E","Trabalho De Conclusão De Curso 1",2,0,0,[["ECESP",44,0,0,0,0,[2],[[0,"6M4 6M5"]],[]]]],
+["TR28E","Trabalho De Conclusão De Curso 2",2,0,0,[["8EC1",0,0,1,0,1,[],[],[]]]],
+["ZO34C","Zoologia 2",5,0,0,[["4CB1",44,0,0,0,2,[5,6],[[1,"5N3 5N4 5N5 6N1 6N2"]],[]]]]
+]}

@@ -1,0 +1,11 @@
+{"curso":"TEC INT MECÂNICA",
+"semestre":"2023-1",
+"fonte":"Turmas Abertas - Portal do Aluno (HTML)",
+"professores":["Celso Salamon"],
+"salas":[["EK-003","Ecoville"]],
+"prioridades":[[[1,"Tec Int Mecânica"]]],
+"enquadramentos":["Presencial"],
+"reservas":["Fechada"],
+"disciplinas":[
+["ME08E","Hidráulica",3,0,0,[["E51",1,0,0,0,0,[0],[[0,"4T3 4T4 4T5"]],[]]]]
+]}
