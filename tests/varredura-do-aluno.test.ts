@@ -14,6 +14,13 @@ import type { Matriz, PerfilAluno } from "../src/domain/tipos";
 
 const RITMO = 6;
 
+/**
+ * Cursos em que o plano reserva horas de Humanidades sem dizer a matéria. Na 173 quase toda
+ * turma é da versão presencial, que o Portal põe num conjunto à parte, de 0h, sem dizer se ela
+ * vale pela outra (docs/FONTES-CURSOS.md).
+ */
+const HUMANIDADES_A_ESCOLHER = new Set(["cornelio-procopio-41-m173"]);
+
 /** Primeiro dia de aula, com o Quadro Resumo que o Portal imprimiria. */
 function calouro(matriz: Matriz): PerfilAluno {
   const { obrigatorias, optativas, extensao } = matriz.cargas as Matriz["cargas"] & { optativas: number };
@@ -80,7 +87,13 @@ describe("aluno fictício do começo ao fim do curso", () => {
       )!;
       const painel = montarPainel(formado, matriz);
       expect(painel.obrigatorias?.faltante, "obrigatórias").toBe(0);
-      for (const bloco of [painel.humanidades, painel.segundoEstrato, painel.blocoOptativo, painel.opcoes]) {
+      const reservadas = plano.semestres.flatMap((s) => s.disciplinas)
+        .reduce((t, d) => t + Number(/^PLACEHOLDER_humanidades_(\d+)$/.exec(d.codigo)?.[1] ?? 0), 0);
+      if (!HUMANIDADES_A_ESCOLHER.has(c.id)) expect(reservadas, "humanidades sem matéria").toBe(0);
+      if (painel.humanidades) {
+        expect(painel.humanidades.cumprido + reservadas, "humanidades").toBeGreaterThanOrEqual(painel.humanidades.exigido);
+      }
+      for (const bloco of [painel.segundoEstrato, painel.blocoOptativo, painel.opcoes]) {
         if (bloco) expect(bloco.cumprido, JSON.stringify(bloco).slice(0, 120)).toBeGreaterThanOrEqual(bloco.exigido);
       }
       expect(painel.trilhasValidadas, "trilhas").toBeGreaterThanOrEqual(plano.trilhasExigidas);

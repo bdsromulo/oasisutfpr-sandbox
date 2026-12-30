@@ -88,9 +88,10 @@ describe("assíncronas descontadas em dobro", () => {
 
   // Aqui a aula da oferta e a carga da matriz já saem diferentes do Portal (TASK-116). A
   // EEL5005 tem 2,93 presenciais e 0,07 assíncrona, a EE47CV tem uma aula a mais, a ELT75E e
-  // as GEE mudaram de carga entre semestres. O app mostra a da matriz.
+  // as GEE mudaram de carga entre semestres. A EC42F tem 2 aulas presenciais e 2 assíncronas, e a
+  // turma abre com 4 horários. O app mostra a da matriz.
   const DIVERGEM_NA_FONTE = new Set([
-    "EEL5005", "EEL5006", "EEL7001", "ELT75E", "GEE71D", "GEE73E", "GEE76F", "EE47CV", "EMPINV01H",
+    "EEL5005", "EEL5006", "EEL7001", "ELT75E", "GEE71D", "GEE73E", "GEE76F", "EE47CV", "EMPINV01H", "EC42F",
   ]);
 
   it("toda disciplina com assíncrona fecha com a carga da matriz do curso", () => {

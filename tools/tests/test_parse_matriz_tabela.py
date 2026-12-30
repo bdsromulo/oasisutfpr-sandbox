@@ -2,7 +2,7 @@
 """Leitor de matriz pelas bordas da tabela (TASK-116), com linhas montadas à mão."""
 import pytest
 
-from parse_matriz_tabela import COLUNAS, MatrizIlegivel, TabelaComPalavras, disciplina, juntar_pedacos
+from parse_matriz_tabela import COLUNAS, MatrizIlegivel, TabelaComPalavras, alturas_das_linhas, disciplina, juntar_pedacos, sem_margens
 
 NUMEROS = {"teoricas": "2", "praticas": "2", "total": "4", "aps": "0", "apcc": "0",
            "ad": "0", "chext": "0", "chead": "0", "ch": "60 horas"}
@@ -79,3 +79,29 @@ def test_celula_de_pdf_sem_texto_vem_das_palavras_dentro_dela():
     palavra = lambda t, x, y: {"text": t, "x0": x, "x1": x + 8, "top": y, "bottom": y + 5}
     palavras = [palavra("PRODUÇÃO", 12, 10), palavra("DA", 2, 10), palavra("GESTÃO", 2, 2), palavra("EP51A", 60, 2)]
     assert TabelaComPalavras(Tabela(), palavras).extract() == [["GESTÃO\nDA PRODUÇÃO", None, "EP51A"]]
+
+
+def test_tira_a_data_do_rodape_e_guarda_a_da_tabela():
+    """Firefox em A4, com o rodapé na altura da última linha da matriz 173."""
+    palavra = lambda t, topo: {"text": t, "top": topo}
+    rodape = [palavra(t, 832) for t in ("1", "of", "7", "12/30/26,", "09:00")]
+    tabela = [palavra("EC42I", 828), palavra("12/30/26,", 400)]
+    assert sem_margens(tabela + rodape, 842) == tabela
+
+
+def test_recorte_do_firefox_nao_vale_como_borda():
+    """Na 173, a célula da EC42E invadia a linha de baixo e a EC42F ficava com a OPH70."""
+    class Tabela:
+        bbox = (36, 577, 560, 676)
+
+    class Pagina:
+        page_number, lines = 1, []
+        rects = [{"top": t, "height": 0.3, "width": 524} for t in (585.3, 634.8, 676.6)]
+
+    oph70 = {"text": "OPH70", "x0": 494, "x1": 510, "top": 626.9, "bottom": 633.2}
+    celulas = [(36, a, 63, b) for a, b in ((577, 585.3), (585.3, 630), (630, 635), (635, 676.6))]
+    assert alturas_das_linhas(Tabela, celulas, Pagina, [oph70]) == [
+        (577, 585.3), (585.3, 634.8), (634.8, 676.6)]
+
+    Pagina.rects = []
+    assert alturas_das_linhas(Tabela, celulas, Pagina, [oph70]) == [(c[1], c[3]) for c in celulas]
