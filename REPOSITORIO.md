@@ -23,7 +23,7 @@ Este documento é o **contrato de trabalho e manual canônico de arquitetura** p
 
 ## 1. O que é o projeto e Metodologia de Desenvolvimento
 
-O **Oásis UTFPR** é uma plataforma web moderna, local-first e independente para estudantes da UTFPR. Todos os câmpus têm as turmas para planejar a grade, e 45 cursos de 12 câmpus têm também a matriz (a lista está no `README.md`, e a fonte dela é `src/domain/matrizesAtendidas.ts`). As categorias curriculares, trilhas, estágios e extensão são parametrizados pela matriz ativa; não presuma que uma regra de um curso se aplica a outro — na 968 quase todo o currículo são grupos de escolha, a 978 exige separadamente 135h em cada uma de cinco trilhas de formação, e a 823 traz 264 equivalências para a nomenclatura atual de disciplinas.
+O **Oásis UTFPR** é uma plataforma web moderna, local-first e independente para estudantes da UTFPR. Todos os câmpus têm as turmas para planejar a grade, e 46 cursos de 12 câmpus têm também a matriz (a lista está no `README.md`, e a fonte dela é `src/domain/matrizesAtendidas.ts`). As categorias curriculares, trilhas, estágios e extensão são parametrizados pela matriz ativa; não presuma que uma regra de um curso se aplica a outro — na 968 quase todo o currículo são grupos de escolha, a 978 exige separadamente 135h em cada uma de cinco trilhas de formação, e a 823 traz 264 equivalências para a nomenclatura atual de disciplinas.
 
 ### Metodologia e Escalação de Trabalho
 Atualmente, o projeto adota uma metodologia de **Desenvolvimento Ágil Individual com Vibe Coding / IA Assistida (Antigravity & Claude Code)**. Para garantir escalabilidade e transição suave para **trabalho grupal de mantenedores no futuro**, a documentação é dividida em **três documentos canônicos especializados**:
@@ -249,6 +249,8 @@ python tools/gerar_turmas_arquivadas.py
 # JSON, falta uma linha em src/domain/cursosDosCampus.ts. As anomalias da fonte ficam em
 # AUDITADAS, no validador. O protocolo completo está em docs/PROTOCOLO-CURSO-NOVO.md
 python tools/parse_matriz_tabela.py "Matriz.pdf" data/matrizes/<campus>/matriz-<n>.json
+# PDF sem texto (Microsoft Print to PDF): antes, npx tsx tools/palavras_sem_texto.ts "Matriz.pdf"
+# palavras.json, e depois o leitor com --palavras=palavras.json
 python tools/validate_matrizes_campus.py
 npx vitest run tests/cursos-dos-campus.test.ts tests/bateria-logica.test.ts
 

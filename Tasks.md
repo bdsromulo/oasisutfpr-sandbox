@@ -181,16 +181,16 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Testado.** Suíte, `tools/tests`, build e Chrome sem interface em 390 e 1366 pixels, claro e escuro, no BSI 981 e na Engenharia Mecatrônica de Ponta Grossa, com semestre sem turmas, curso extinto, rede fora e teclado.
   - **Falta.** Validação do dono no sandbox, promoção à produção e item em Novidades.
 
-- **TASK-116 — Lote de 36 matrizes enviadas pelo formulário:**
+- **TASK-116 — Lote de 37 matrizes enviadas pelo formulário:**
   - **Pedido do dono (30/12/2026).** Pôr no sandbox todo curso cuja matriz chegou completa.
-  - **Feito.** 36 matrizes de 12 câmpus. Com as 13 anteriores, o Oásis atende 49 matrizes de 45 cursos. Santa Helena é o câmpus que ainda não tem nenhuma.
+  - **Feito.** 37 matrizes de 12 câmpus. Com as 13 anteriores, o Oásis atende 50 matrizes de 46 cursos. Santa Helena é o câmpus que ainda não tem nenhuma.
   - **Registro.** Curso novo é um JSON em `data/matrizes/<câmpus>/` e uma linha em `src/domain/cursosDosCampus.ts`. O passo a passo está no §0 do `docs/PROTOCOLO-CURSO-NOVO.md`.
-  - **Leitor.** `tools/parse_matriz_tabela.py` lê pelas bordas da tabela. Nas matrizes 985, 89, 76, 976 e 978 a saída é idêntica à publicada.
+  - **Leitor.** `tools/parse_matriz_tabela.py` lê pelas bordas da tabela. Nas matrizes 985, 89, 76, 976 e 978 a saída é idêntica à publicada. A 819 veio sem texto e foi lida pelo contorno das letras, com `--palavras=`.
   - **Validação.** `tools/validate_matrizes_campus.py` com 0 erros. As 24 anomalias que vêm do próprio Portal estão listadas no script, cada uma com o motivo. A coluna Optativa das turmas dos câmpus (751 marcas) bate com as matrizes nos dois sentidos.
   - **Conferência com históricos.** Nos 14 históricos com texto do lote, as horas de obrigatórias e optativas aprovadas são as mesmas do Quadro Resumo.
   - **Matrizes antigas.** A 867 de Arquitetura e a 130 de Mecânica de Cornélio Procópio só abrem pelo histórico. O catálogo segue com a visão por turmas.
-  - **Avaliações.** Desligadas nos 36 cursos, à espera de decisão do dono.
-  - **Faltam 13 envios.** Vieram cortados ou no documento errado. A lista está com o dono, fora do repositório.
+  - **Avaliações.** Desligadas nos 36 cursos novos, à espera de decisão do dono.
+  - **Faltam 12 matrizes.** Os envios vieram cortados ou no documento errado. A lista está com o dono, fora do repositório.
   - **Limite.** O leitor de histórico em imagem (TASK-107) ainda procura códigos no formato de Curitiba. Histórico com texto, que é o que o Portal gera, não tem esse limite.
 
 - **TASK-114 — Três cursos enviados por alunos, matrizes 985, 89 e 76:**

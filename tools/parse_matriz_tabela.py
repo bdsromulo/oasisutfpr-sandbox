@@ -9,7 +9,10 @@ então o mesmo código lê A4, A3, A2, carta, retrato e paisagem.
 O JSON tem o formato do parser antigo. `tools/tests/test_parse_matriz_tabela.py` cobre
 as regras, e a saída foi comparada com as matrizes já validadas (veja REPOSITORIO.md).
 
-Uso: python tools/parse_matriz_tabela.py matriz.pdf saida.json
+Uso: python tools/parse_matriz_tabela.py matriz.pdf saida.json [--palavras=palavras.json]
+
+PDF sem texto (Microsoft Print to PDF) desenha cada letra. Gere as palavras antes com
+`npx tsx tools/palavras_sem_texto.ts matriz.pdf palavras.json`. As bordas seguem vindo do PDF.
 
 O programa termina com erro, sem gravar, quando:
 - falta a coluna Equivalentes inteira (Disciplina, CHT e Grupo), sinal de PDF cortado
@@ -95,6 +98,40 @@ def linhas_de_texto(palavras, tolerancia=1.5):
         else:
             linhas.append([p["top"], [p]])
     return [(topo, " ".join(p["text"] for p in sorted(ps, key=lambda p: p["x0"]))) for topo, ps in linhas]
+
+
+class PaginaComPalavras:
+    """Página sem texto, com as palavras lidas pelo contorno das letras."""
+
+    def __init__(self, pagina, palavras):
+        self.pagina, self.palavras = pagina, palavras
+
+    def extract_words(self, **_):
+        return self.palavras
+
+    def extract_text(self):
+        return "\n".join(texto for _, texto in linhas_de_texto(self.palavras))
+
+    def find_tables(self):
+        # O contorno de cada letra também conta como borda. Só os retângulos são da tabela.
+        bordas = self.pagina.filter(lambda o: o["object_type"] == "rect")
+        return [TabelaComPalavras(t, self.palavras) for t in bordas.find_tables()]
+
+
+class TabelaComPalavras:
+    def __init__(self, tabela, palavras):
+        self.rows, self.bbox, self.palavras = tabela.rows, tabela.bbox, palavras
+
+    def extract(self, **_):
+        return [[self.texto(c) if c else None for c in linha.cells] for linha in self.rows]
+
+    def texto(self, celula):
+        x0, topo, x1, base = celula
+        dentro = [
+            p for p in self.palavras
+            if x0 <= (p["x0"] + p["x1"]) / 2 < x1 and topo <= (p["top"] + p["bottom"]) / 2 < base
+        ]
+        return "\n".join(texto for _, texto in linhas_de_texto(dentro))
 
 
 def faixas_da_pagina(pagina, limites_anteriores):
@@ -271,11 +308,12 @@ def disciplina(faixa):
     }
 
 
-def ler_pdf(caminho):
+def ler_pdf(caminho, palavras=None):
     paginas, limites, texto = [], None, []
     with pdfplumber.open(caminho) as pdf:
-        cabecalho = pdf.pages[0].extract_text() or ""
-        for pagina in pdf.pages:
+        folhas = [PaginaComPalavras(p, ps) for p, ps in zip(pdf.pages, palavras)] if palavras else pdf.pages
+        cabecalho = folhas[0].extract_text() or ""
+        for pagina in folhas:
             faixas, limites = faixas_da_pagina(pagina, limites)
             paginas.append(faixas)
             texto.append(pagina.extract_text() or "")
@@ -302,8 +340,13 @@ def ler_pdf(caminho):
 
 if __name__ == "__main__":
     logging.getLogger("pdfminer").setLevel(logging.ERROR)
+    arquivo = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--palavras=")), None)
+    palavras = None
+    if arquivo:
+        with open(arquivo, encoding="utf-8") as entrada:
+            palavras = json.load(entrada)
     try:
-        dados = ler_pdf(sys.argv[1])
+        dados = ler_pdf(sys.argv[1], palavras)
     except MatrizIlegivel as erro:
         sys.exit(f"ERRO: {erro}")
     os.makedirs(os.path.dirname(os.path.abspath(sys.argv[2])), exist_ok=True)

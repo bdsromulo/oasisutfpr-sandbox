@@ -1,8 +1,8 @@
 # Oásis UTFPR
 
 Plataforma para estudantes da UTFPR acompanharem sua situação
-curricular, o que podem cursar e a grade do semestre. Hoje cobre 49
-matrizes de 45 cursos em 12 câmpus, preservando as exigências próprias de cada uma.
+curricular, o que podem cursar e a grade do semestre. Hoje cobre 50
+matrizes de 46 cursos em 12 câmpus, preservando as exigências próprias de cada uma.
 
 | Câmpus | Cursos e matrizes |
 | --- | --- |
@@ -16,7 +16,7 @@ matrizes de 45 cursos em 12 câmpus, preservando as exigências próprias de cad
 | Londrina | Engenharia Ambiental e Sanitária (60), Engenharia Mecânica (63), Engenharia Química (73 e 62) |
 | Medianeira | Ciência da Computação (654), Engenharia Elétrica (656) |
 | Pato Branco | Engenharia Civil (636), Engenharia Mecânica (642) |
-| Ponta Grossa | Ciência da Computação (826), Engenharia de Bioprocessos e Biotecnologia (827), Engenharia Elétrica (820), Engenharia Mecânica (822) |
+| Ponta Grossa | Ciência da Computação (826), Engenharia de Bioprocessos e Biotecnologia (827), Engenharia de Produção (819), Engenharia Elétrica (820), Engenharia Mecânica (822) |
 | Toledo | Engenharia de Computação (55) |
 
 Princípios:
