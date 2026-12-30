@@ -1137,6 +1137,12 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - Publicado em `main` (merge de `fix/mobile-gating-pre-checkin`).
 
 ### Em Revisão
+- **BUG-34 — Histórico coberto pelo Oásis perdia o texto selecionável:**
+  - **Causa.** O PDF enviado era montado só com as imagens das páginas, para nada ficar por baixo da tarja.
+  - **Correção.** `src/domain/historico/camadaDeTexto.ts` escreve por cima da imagem, invisível, só o texto que ficou à mostra. Cada letra é conferida também no desenho pronto, então texto tapado antes no PDF original não entra.
+  - **Limite.** Histórico coberto que chegou antes desta correção continua sem texto.
+  - **Teste.** `tests/camada-de-texto.test.ts`.
+
 - **TASK-117 — Matrizes publicadas com erro de leitura:**
   - **Origem (30/12/2026).** O leitor por bordas da TASK-116, rodado sobre os PDFs do acervo, mostrou erros nas matrizes que saíram do leitor antigo.
   - **Corrigido.** Pré-requisitos de 48 matérias na 823 e de quatro na 968. Nomes ou modelos na 806, 823, 844, 962 e 968, e na 981 só ICSA42, ICSA46 e ICSX50. LICOM7AA e LICOM7AB entraram na 973. A curadoria da 962 e da 981 e o complemento da 968 continuam iguais.
