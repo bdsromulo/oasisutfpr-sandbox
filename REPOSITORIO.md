@@ -68,7 +68,7 @@ oasis-utfpr/
 ├── tools/                    # Pipeline de extração e validação de dados em Python 3
 │   ├── parse_matriz.py       # Extrai Lista de Matérias PDF -> matriz-<n>.json
 │   ├── parse_matriz_tabela.py # Mesma saída, lendo pelas bordas da tabela. Serve para qualquer curso
-│   ├── validate_matrizes_campus.py # Invariantes M1 a M7 de todas as matrizes de data/matrizes
+│   ├── validate_matrizes_campus.py # Invariantes M1 a M8 de todas as matrizes de data/matrizes
 │   ├── aplicar_anotacoes.py  # Soma a curadoria (anotacoes-981.json) ao parse do PDF, com "origem": "curadoria"
 │   ├── validate_matriz.py    # Valida invariantes M1 a M7 da matriz 981
 │   ├── validate_matriz_806.py / _823.py / _968.py / _973.py / _978.py # Invariantes por matriz

@@ -186,7 +186,7 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Feito.** 36 matrizes de 12 câmpus. Com as 13 anteriores, o Oásis atende 49 matrizes de 45 cursos. Santa Helena é o câmpus que ainda não tem nenhuma.
   - **Registro.** Curso novo é um JSON em `data/matrizes/<câmpus>/` e uma linha em `src/domain/cursosDosCampus.ts`. O passo a passo está no §0 do `docs/PROTOCOLO-CURSO-NOVO.md`.
   - **Leitor.** `tools/parse_matriz_tabela.py` lê pelas bordas da tabela. Nas matrizes 985, 89, 76, 976 e 978 a saída é idêntica à publicada.
-  - **Validação.** `tools/validate_matrizes_campus.py` com 0 erros. As 24 anomalias que vêm do próprio Portal estão listadas no script, cada uma com o motivo.
+  - **Validação.** `tools/validate_matrizes_campus.py` com 0 erros. As 24 anomalias que vêm do próprio Portal estão listadas no script, cada uma com o motivo. A coluna Optativa das turmas dos câmpus (751 marcas) bate com as matrizes nos dois sentidos.
   - **Conferência com históricos.** Nos 14 históricos com texto do lote, as horas de obrigatórias e optativas aprovadas são as mesmas do Quadro Resumo.
   - **Matrizes antigas.** A 867 de Arquitetura e a 130 de Mecânica de Cornélio Procópio só abrem pelo histórico. O catálogo segue com a visão por turmas.
   - **Avaliações.** Desligadas nos 36 cursos, à espera de decisão do dono.

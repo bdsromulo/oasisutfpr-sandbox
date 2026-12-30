@@ -35,3 +35,11 @@ def test_acusa_materia_perdida_requisito_e_nome():
 
     codigo = obrigatoria["codigo"]
     assert any(c == f"M7 {codigo}" for c, _ in v.conferir(certa, {codigo: "Outro Nome"}))
+
+
+def test_m8_acusa_optativa_perdida_e_optativa_a_mais():
+    m = matriz()
+    assert v.conferir_optativas(m, "ponta-grossa") == []
+    marcada = next(d for d in m["disciplinas"] if d["codigo"] == "MEC01D")
+    marcada["conjunto"] = None
+    assert v.conferir_optativas(m, "ponta-grossa") == [("M8 MEC01D", "marcada como optativa nas turmas, e na matriz não é")]

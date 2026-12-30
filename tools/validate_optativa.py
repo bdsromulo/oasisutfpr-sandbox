@@ -66,8 +66,13 @@ def eh_eletiva(disciplina, matriz):
 
 
 def matrizes_servidas():
+    """Só as de Curitiba, que é o câmpus das ofertas de `turmas/`.
+
+    O número da matriz e o código da matéria se repetem entre câmpus. A 826 de Curitiba, por
+    exemplo, não é a 826 de Ponta Grossa, e a comparação acusaria erro que não existe.
+    """
     caminhos = sorted(glob.glob(os.path.join(DATA, "**", "matriz-*.json"), recursive=True))
-    return {str(m["matriz"]): m for m in map(carregar, caminhos)}
+    return {str(m["matriz"]): m for m in map(carregar, caminhos) if m["campus"] == "Curitiba"}
 
 
 def ofertas_servidas():

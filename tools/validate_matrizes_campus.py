@@ -10,12 +10,15 @@ um arquivo por curso. O rodapé dá os totais e as linhas têm de fechar com ele
 - M4 conjuntos da legenda, com pai existente e matérias suficientes, somando as optativas.
 - M5 CHEXT das matérias igual à do rodapé.
 - M7 nome da matéria igual ao das turmas abertas do câmpus.
+- M8 coluna Optativa das turmas do câmpus. Quem ela marca com a matriz é optativa na matriz, e
+  toda optativa da matriz que abriu turma vem marcada.
 
 O que a fonte publica fora da regra fica em `AUDITADAS`, com o motivo. Exceção que deixar de
 acontecer também é erro, para a lista não guardar coisa velha.
 
 Uso: python tools/validate_matrizes_campus.py
 """
+import functools
 import glob
 import json
 import os
@@ -128,6 +131,29 @@ def conferir(m, nomes_na_oferta):
     return erros
 
 
+def conferir_optativas(m, campus):
+    """M8, com todas as turmas do câmpus em todos os semestres coletados."""
+    por_codigo = {d["codigo"]: d for d in m["disciplinas"]}
+    marcadas, ofertadas = set(), set()
+    for d in disciplinas_ofertadas(campus):
+        ofertadas.add(d["codigo"])
+        if any(str(m["matriz"]) in map(str, t.get("optativa_matrizes") or []) for t in d["turmas"]):
+            marcadas.add(d["codigo"])
+    optativas = {c for c, d in por_codigo.items() if d["conjunto"] is not None}
+    return [(f"M8 {c}", "marcada como optativa nas turmas, e na matriz não é") for c in sorted(marcadas - optativas)] + [
+        (f"M8 {c}", "optativa da matriz sem a marca nas turmas") for c in sorted((optativas & ofertadas) - marcadas)
+    ]
+
+
+@functools.lru_cache(maxsize=None)
+def disciplinas_ofertadas(campus):
+    saida = []
+    for caminho in glob.glob(os.path.join(RAIZ, "ofertas", campus, "*", "[0-9]*.json")):
+        with open(caminho, encoding="utf-8") as f:
+            saida += json.load(f)["disciplinas"]
+    return saida
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     total, arquivos = 0, sorted(glob.glob(os.path.join(RAIZ, "matrizes", "*", "matriz-*.json")))
@@ -139,7 +165,7 @@ def main():
         with open(os.path.join(RAIZ, "ofertas", campus, "2026-2", f"{portal}.json"), encoding="utf-8") as f:
             nomes = {d["codigo"]: d["nome"] for d in json.load(f)["disciplinas"]}
         esperadas = AUDITADAS.get(m["matriz"], {})
-        achados = conferir(m, nomes)
+        achados = conferir(m, nomes) + conferir_optativas(m, campus)
         novos = [(c, t) for c, t in achados if c not in esperadas]
         velhas = [c for c in esperadas if c not in {c for c, _ in achados}]
         total += len(novos) + len(velhas)
