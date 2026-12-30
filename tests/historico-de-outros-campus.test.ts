@@ -96,3 +96,22 @@ describe("código pela posição na linha", () => {
     expect(p.cursadas.map((c) => c.codigo)).toEqual(["MAT131"]);
   });
 });
+
+describe("resumo das optativas", () => {
+  it("lê o conjunto de dois dígitos, que só Toledo usa", () => {
+    const { resumoConjuntos } = parseHistorico([
+      "Aluno: 0000000 - ALUNO FICTÍCIO Identidade-UF: 0-PR",
+      "Curso: 20 - Eng. Computação Período: 6",
+      "Turno: Integral Matriz: 55 - Matriz 55 Situação: Regular",
+      "Resumo Optativas (Carga horária total)",
+      "Optativa Nome do Conjunto Período inicial Período final CHS CH Obrigatória CH Cursada e Aprovada CH Faltante CH Validada",
+      "61 Optativas Profissionalizantes 5 10 12 165 90 75 0",
+      "62 Optativas Humanidades 2 9 6 90 45 45 0",
+      "Detalhes das Optativas Cursadas e Aprovadas",
+    ]);
+    expect(resumoConjuntos.map((r) => [r.conjunto, r.chObrigatoria, r.chCursadaAprovada])).toEqual([
+      ["61", 165, 90],
+      ["62", 90, 45],
+    ]);
+  });
+});

@@ -16,6 +16,9 @@ const CONECTIVOS = new Set([
   "pelas", "pelo", "pelos", "por", "sem", "sob",
 ]);
 
+/** O Portal grava "Estágio Curricular Supervisionado Ii". */
+const NUMERAL_ROMANO = /^(?:I{2,3}|Iv|Vi{0,3}|Ix)[:,]?$/i;
+
 /**
  * Devolve o nome com os conectivos em minúscula, como em
  * "Análise e Projeto de Sistemas" ou "Fulano de Tal".
@@ -32,6 +35,7 @@ export function nomeLegivel(nome: string | null | undefined): string {
   const ultima = palavras.length - 1;
   return palavras
     .map((p, i) => {
+      if (i > 0 && NUMERAL_ROMANO.test(p)) return p.toUpperCase();
       if (i === 0 || i === ultima) return p;
       const minuscula = p.toLocaleLowerCase("pt-BR");
       if (!CONECTIVOS.has(minuscula)) return p;

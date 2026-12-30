@@ -1156,6 +1156,11 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Causa.** A expressão aceitava um dígito só. Nenhuma matriz atual tem esse caso.
   - **Correção.** `src/domain/motor/elegiveis.ts`, com teste.
 
+- **BUG-30 — Optativas zeradas no painel de Toledo:**
+  - **Sintoma (30/12/2026).** O histórico da matriz 55 tinha 135h de optativas aprovadas e o painel mostrava 0h.
+  - **Causa.** Toledo numera os conjuntos com dois dígitos, 61 e 62, e o leitor só aceitava três ou quatro.
+  - **Correção.** `src/domain/historico/parser.ts`, com teste em `tests/historico-de-outros-campus.test.ts`.
+
 - **BUG-21 — Matéria aprovada por nota sem frequência sumia do histórico:**
   - **Sintoma (29/12/2026).** O TCC 2 aprovado por nota não aparecia nas cursadas quando o Portal deixava a frequência em branco.
   - **Causa.** O leitor exigia a frequência em toda linha de matéria.

@@ -346,7 +346,7 @@ export function parseHistorico(linhasIn: string[]): PerfilAluno {
       case "resumoOptativas": {
         // BSI: "1159 Segundo Estrato 3 6 24 360 225 135 0"
         // Eng. Comp.: "959 (*) Optativas 8 10 18 270 180 Faltantes 90"
-        // O identificador tem 3 ou 4 dígitos e o período final chega a 10.
+        // O identificador tem 3 ou 4 dígitos, 2 em Toledo, e o período final chega a 10.
         //
         // A última coluna (CH Validada) é opcional porque nem sempre chega junto
         // da linha: em alguns PDFs ela é renderizada com um deslocamento vertical
@@ -357,7 +357,7 @@ export function parseHistorico(linhasIn: string[]): PerfilAluno {
         // nunca começa por dígito, e sem essa trava "1135 4 5 2 30 0 30 0" lia o
         // período como nome e deslocava todas as horas uma coluna.
         const m = l.match(
-          /^(\d{3,4})\s+(?:\(\*\)\s+)?(?:(\D.*?)\s+)?(\d{1,2})\s+(\d{1,2})\s+([\d,]+)\s+(\d+)\s+(\d+)\s+(Faltantes|\d+)(?:\s+(\d+))?$/,
+          /^(\d{2,4})\s+(?:\(\*\)\s+)?(?:(\D.*?)\s+)?(\d{1,2})\s+(\d{1,2})\s+([\d,]+)\s+(\d+)\s+(\d+)\s+(Faltantes|\d+)(?:\s+(\d+))?$/,
         );
         if (m) {
           const chObrigatoria = parseInt(m[6]);

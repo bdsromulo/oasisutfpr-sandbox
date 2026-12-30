@@ -23,3 +23,11 @@ describe("nomeLegivel", () => {
     expect(nomeLegivel("")).toBe("");
   });
 });
+
+describe("numeral romano no nome da matéria (TASK-116)", () => {
+  it.each([
+    ["Estágio Curricular Supervisionado Ii", "Estágio Curricular Supervisionado II"],
+    ["Projeto Integrador Iii: Tecnologia E Mundo Do Trabalho", "Projeto Integrador III: Tecnologia e Mundo do Trabalho"],
+    ["Língua Inglesa Vi", "Língua Inglesa VI"],
+  ])("%s", (nome, esperado) => expect(nomeLegivel(nome)).toBe(esperado));
+});

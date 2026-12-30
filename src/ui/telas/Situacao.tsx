@@ -472,14 +472,18 @@ export function TelaSituacao(props: {
             onAbrirCatalogo={onAbrirCatalogo}
             rodape={
               painel.opcoes.gruposCumpridos === painel.opcoes.grupos.length
-                ? "Todos os grupos de escolha foram cumpridos"
+                ? painel.opcoes.grupos.length > 1
+                  ? "Todos os grupos de escolha foram cumpridos"
+                  : "Grupo de optativas cumprido"
                 : (() => {
                     const abertos = painel.opcoes!.grupos.filter((g) => g.cumprido < g.exigido);
                     return (
                       <span>
-                        <span className="font-medium text-zinc-700 dark:text-zinc-300">
-                          {painel.opcoes!.gruposCumpridos} de {painel.opcoes!.grupos.length} grupos cumpridos.
-                        </span>{" "}
+                        {painel.opcoes!.grupos.length > 1 && (
+                          <span className="font-medium text-zinc-700 dark:text-zinc-300">
+                            {painel.opcoes!.gruposCumpridos} de {painel.opcoes!.grupos.length} grupos cumpridos.{" "}
+                          </span>
+                        )}
                         <span>
                           Em aberto {abertos.slice(0, 2).map((g) => nomeLegivel(g.nome)).join(", ")}
                           {abertos.length > 2 && ` … e mais ${abertos.length - 2}`}
