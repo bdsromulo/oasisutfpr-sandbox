@@ -88,3 +88,622 @@ incluídos antes dessa data ainda não têm seção aqui.
 - Secretaria das coordenações: seccoord-cp@utfpr.edu.br
 - Departamento Acadêmico de Elétrica, responsável pelo curso: e-mail não encontrado em página oficial
 - DIRGRAD: dirgrad-cp@utfpr.edu.br
+
+# Lote de 30/12/2026, cursos fora de Curitiba
+
+As 27 seções abaixo foram consultadas em 30/12/2026. As observações a seguir valem para todas.
+
+- O portal `www.utfpr.edu.br` ficou fora do ar em quase toda a consulta. A maior parte dos documentos veio do portal antigo, dos sites das coordenações e do SEI. Um PPC dado como não encontrado pode estar no portal novo.
+- Os contatos foram lidos no portal antigo, em páginas modificadas entre 2019 e 2023. Confira no portal novo antes de escrever para alguém.
+- A vigência foi conferida nas ofertas de 2025/1 a 2026/2. Fora os casos anotados na seção do curso, a matriz abre turmas desde o 1º período e é a atual.
+- A [Resolução COGEP 168/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3086442&id_orgao_publicacao=0) criou três optativas de Francês para Fins Acadêmicos em cursos com dupla diplomação na França. Elas não aparecem no Portal do Aluno nas matrizes 130, 172, 179, 60, 63, 820, 822 e 827, que são de cursos citados na resolução. Quase todas essas matrizes são de 2023, posteriores à resolução, e o PPC novo pode ter deixado as optativas de fora.
+- Onde o Portal e o documento discordam, o Oásis mantém o dado do Portal.
+
+## Engenharia Química, Apucarana (36)
+
+**Fontes**
+
+- [PPC de 2022](https://antigo.utfpr.edu.br/cursos/coordenacoes/graduacao/apucarana/ap-engenharia-quimica/documentos/projeto-politico-pedagogico/ppc_eq_2022_pos-cogep_22-11-3.pdf), da própria 36
+- [Resolução COGEP 207/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3486810&id_orgao_publicacao=0), que aprovou o PPC com 4200h a partir de 2023/1
+- Resoluções [556/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4820002&id_orgao_publicacao=0), [708/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5526595&id_orgao_publicacao=0) e [709/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5531049&id_orgao_publicacao=0), que incluíram optativas
+
+**Conferido**
+
+- Total de 4200h igual ao da resolução e ao do PPC.
+- As obrigatórias do PPC estão na matriz. As diferenças que sobraram são de escrita do nome.
+- O PPC pede 30h de optativas de Humanidades, do 2º ao 4º período, e 75h de optativas específicas, do 7º ao 9º.
+- Estágio de 360h, atividades complementares de 45h, TCC de 120h e extensão de 420h, que pode ser feita em unidades curriculares ou em projetos.
+- As optativas criadas pelas três resoluções estão na matriz.
+
+**Divergência:** a 556/2024 exige o 7º período para a optativa Design de Soluções para Problemas Reais (DPR01MEIU). O Portal do Aluno não traz esse pré-requisito.
+
+**Contatos**
+
+- Coordenação: coenq-ap@utfpr.edu.br, (43) 3162-1249
+- Secretaria: (43) 3162-1292
+- DIRGRAD: dirgrad-ap@utfpr.edu.br
+
+## Engenharia Civil, Apucarana (35)
+
+**Fontes**
+
+- [PPC do curso](https://antigo.utfpr.edu.br/cursos/coordenacoes/graduacao/apucarana/ap-engenharia-civil/documentos/projetos-pedagogicos-do-curso-de-engenharia-civil/projeto-pedagogico-engenharia-civil-versao-e-mec-atualizado-1.pdf), com 4320h. O portal antigo troca os rótulos dos dois PPC do curso, e o conteúdo deste é o da 35
+- [Resolução COGEP 215/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3504012&id_orgao_publicacao=0), que aprovou o PPC com 4320h a partir de 2023/1
+- Resoluções [572/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4786565&id_orgao_publicacao=0), [685/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5486307&id_orgao_publicacao=0), [750/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5917238&id_orgao_publicacao=0) e [810/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6341019&id_orgao_publicacao=0), que alteraram a matriz 35
+
+**Conferido**
+
+- Total de 4320h igual ao da resolução e ao do PPC.
+- O PPC pede 90h de optativas de Humanidades e 180h de optativas específicas.
+- A extensão soma 435h. Pelo menos 60h vêm de unidades optativas de extensão e outras 60h de componentes optativos.
+- Estágio de 360h, atividades complementares de 45h e TCC de 90h.
+- As unidades criadas pelas quatro resoluções estão na matriz.
+
+**Divergência:** a 572/2024 exige o 4º período para Problemas Reais em Gestão de Processos (PRGP4O) e a matéria Projeto Geométrico de Estradas para Ferrovias (FEEC8O). O Portal do Aluno não traz nenhum dos dois pré-requisitos.
+
+**Contatos**
+
+- Coordenação: coeci-ap@utfpr.edu.br, (43) 3162-1244 ou (43) 3162-1276
+- DIRGRAD: dirgrad-ap@utfpr.edu.br
+
+## Engenharia de Computação, Apucarana (32)
+
+**Fontes**
+
+- [PPC do curso](https://antigo.utfpr.edu.br/cursos/coordenacoes/graduacao/apucarana/ap-engenharia-de-computacao/documentos/PPC_EngComp.pdf), com 4195h
+- [Resolução COGEP 58/2021](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=2071043&id_orgao_publicacao=0), que aprovou o PPC
+- [Resolução COGEP 335/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3814556&id_orgao_publicacao=0), que refez a divisão entre estágio e atividades complementares
+- Resoluções [538/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4727306&id_orgao_publicacao=0) e [764/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5939287&id_orgao_publicacao=0), que alteraram optativas
+
+**Conferido**
+
+- Total de 4195h igual ao do PPC.
+- O PPC pedia 400h de estágio. A 335/2023 trocou por 360h de estágio e 40h de atividades complementares, e o Portal já está assim.
+- O PPC pede 150h de optativas de Humanidades e 180h de optativas específicas.
+- A extensão soma 420h, com 150h em disciplinas e 270h em atividades. O Portal também marca 150h em obrigatórias.
+
+**Contatos**
+
+- Coordenação: coenc-ap@utfpr.edu.br, (43) 3162-1246
+- DIRGRAD: dirgrad-ap@utfpr.edu.br
+
+## Engenharia Eletrônica, Campo Mourão (88)
+
+**Fontes**
+
+- [PPC de 2023](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/campo-mourao/cm-engenharia-eletronica/documentos/ppc_eletronica_cm_2023_18-04-2023-1.pdf), da própria 88. A cópia que o servidor entregou veio cortada. Só as páginas 1 a 69 têm texto, e faltam os quadros de carga das páginas 90 a 98
+- [Resolução COGEP 367/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3896328&id_orgao_publicacao=0), que aprovou o PPC com 3600h e turno noturno, no lugar da 206/2022
+- [Resolução COGEP 758/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5920649&id_orgao_publicacao=0), que alterou unidades da matriz 88 a partir de 2026/1
+
+**Conferido**
+
+- Total de 3600h igual ao da resolução.
+- O PPC pede três optativas de Humanidades, que somam 90h, como o conjunto 669.
+- A extensão de 360h fecha com 270h em obrigatórias e 90h do conjunto 670.
+
+**Trilhas de aprofundamento (conjunto 665):** no 7º período o aluno pode misturar as áreas. No 8º ele segue uma só. A página 36 do PPC diz "O discente elege 02 disciplinas das trilhas oferecidas no 7º período, cursando um total de 120 horas. No 8º período, o discente dará continuidade somente na trilha elegida, cursando 120 horas."
+
+**Conjunto 670:** as 90h contam como extensão. A página 42 do PPC diz que a extensão é feita "por disciplinas extensionistas (obrigatórias e optativas)", e o documento tem um quadro só de optativas de extensão. O PPC também aceita projeto de extensão para validar essas optativas.
+
+**Divergência:** a 758/2025 põe Controle Inteligente (OPT036) no 8º período e no grupo 667. O Portal do Aluno traz a matéria no 8º período e no conjunto 675, que é o da mesma área no 8º.
+
+**Não encontrado:** os quadros de carga do PPC de 2023, que estão na parte cortada do arquivo.
+
+**Contatos**
+
+- Coordenação: coele-cm@utfpr.edu.br, (44) 3518-1444
+- Departamento de Eletrônica (DAELN): daeln-cm@utfpr.edu.br, (44) 3518-1443
+- DIRGRAD: dirgrad-cm@utfpr.edu.br
+
+## Ciência da Computação, Campo Mourão (84)
+
+**Fontes**
+
+- [Resolução COGEP 218/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3512517&id_orgao_publicacao=0), que aprovou o PPC com 3225h a partir de 2023/1
+- [Resolução COGEP 364/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3892909&id_orgao_publicacao=0), que incluiu optativas na 84
+- [Resolução COGEP 835/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6449614&id_orgao_publicacao=0), que muda pré-requisitos da 84 a partir de 2027/1
+
+**Conferido**
+
+- Total de 3225h igual ao da resolução.
+- As optativas da 364/2023 estão na matriz.
+
+**Mudança em 2027/1:** a 835/2026 cria pré-requisitos para obrigatórias do 2º ao 6º período e passa a exigir o 6º período nas optativas do curso. Só 4 das 104 matérias do nosso arquivo têm pré-requisito. A matriz precisa ser lida outra vez no Portal quando 2027/1 abrir.
+
+**Não encontrado:** o PPC de 2023. O portal antigo só tem o projeto da matriz anterior.
+
+**Contatos**
+
+- Coordenação: cocic-cm@utfpr.edu.br, (44) 3518-1448
+- Departamento de Computação (DACOM): dacom-cm@utfpr.edu.br, (44) 3518-1535
+- DIRGRAD: dirgrad-cm@utfpr.edu.br
+
+## Engenharia Elétrica, Cornélio Procópio (178)
+
+**Fontes**
+
+- [Resolução COGEP 280/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3567558&id_orgao_publicacao=0), que aprovou o PPC com 3934h a partir de 2023/1
+- [Resolução COGEP 801/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6331537&id_orgao_publicacao=0), que incluiu as optativas Extensão 1 a 4 na 178 a partir de 2026/2
+
+**Conferido**
+
+- As quatro optativas de extensão da 801/2026 estão na matriz, com 60h cada.
+
+**Divergência:** a resolução fala em 3934h e o Portal do Aluno em 3930h.
+
+**Humanidades:** o Portal traz um conjunto de 120h com dois subconjuntos de 60h, 1032 e 1033. Nenhum documento público que encontramos diz se são 60h em cada um ou 120h livres. A dúvida continua aberta.
+
+**Não encontrado:** o PPC de 2023, que está no SEI com o número 3186951 e não foi publicado. O portal antigo só tem documentos da matriz anterior.
+
+**Contatos**
+
+- Coordenação: coelt-cp@utfpr.edu.br, (43) 3133-3800
+- Secretaria das coordenações: seccoord-cp@utfpr.edu.br, (43) 3520-4064
+- DIRGRAD: dirgrad-cp@utfpr.edu.br
+
+## Engenharia Mecânica, Cornélio Procópio (130)
+
+**Fontes**
+
+- [Resolução COGEP 305/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3603449&id_orgao_publicacao=0), que incluiu seis optativas na matriz 130
+- [Resolução COGEP 495/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4364565&id_orgao_publicacao=0), que aprovou o PPC novo, com 4200h e turno integral, a partir de 2024/1
+- [Resolução COGEP 769/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5946940&id_orgao_publicacao=0), que alterou o PPC novo a partir de 2026/1
+
+**Conferido**
+
+- A 130 é a matriz antiga. O curso tem PPC novo desde 2024/1.
+- As ofertas mostram o mesmo. A 130 só abre turmas do 5º período em diante e caiu de 43 ofertas em 2025/1 para 10 em 2026/2.
+
+**Matriz atual:** é a aprovada pela 495/2024, com 4200h. O número dela não aparece em nenhum documento que lemos. A 769/2025 cita os conjuntos 1049, de Ciências Sociais Aplicadas, e 1053, de Aprofundamento em Projetos de Máquinas. Isso ajuda a reconhecer a matriz no Portal.
+
+**Divergência:** as seis optativas da 305/2023 não estão no Portal. São Dinâmica de Máquinas Rotativas, Introdução ao Projeto Aeronáutico, Introdução ao Método dos Elementos Finitos, Modelagem e Simulação de Conjuntos Mecânicos Auxiliada por Computador, Pensamento Sistêmico e Métodos Numéricos em Ciências Térmicas.
+
+**Não encontrado:** o PPC de 2024 e um documento com o total de 3982h da 130. Esse número vem só do Portal do Aluno.
+
+**Contatos**
+
+- Coordenação: coeme-cp@utfpr.edu.br, (43) 3520-4041
+- Secretaria das coordenações: seccoord-cp@utfpr.edu.br, (43) 3520-4064
+- DIRGRAD: dirgrad-cp@utfpr.edu.br
+
+## Licenciatura em Matemática, Cornélio Procópio (189)
+
+**Fontes**
+
+- [Resolução COGEP 779/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6027211&id_orgao_publicacao=0), que somou 360h de extensão ao PPC e levou o total a 3600h
+- [PPC de 2018](https://antigo.utfpr.edu.br/cursos/coordenacoes/graduacao/cornelio-procopio/cp-licenciatura-em-matematica/documentos/projeto-pedagogico-do-curso/ppc-novo-vf_formatado-1.pdf), anterior à 189, que serve só de contexto
+
+**Conferido**
+
+- Total de 3600h e extensão de 360h iguais aos da resolução.
+- A 189 abre turmas só a partir de 2026/1, o que combina com a data da resolução.
+
+**Não encontrado:** o PPC com o adendo de 2026.
+
+**Contatos**
+
+- Coordenação: (43) 3133-3804, sem e-mail de setor na página do curso
+- Secretaria das coordenações: seccoord-cp@utfpr.edu.br, (43) 3520-4064
+- Departamento de Educação (DEPED): deped-cp@utfpr.edu.br, (43) 3133-3774
+- DIRGRAD: dirgrad-cp@utfpr.edu.br
+
+## Engenharia de Controle e Automação, Cornélio Procópio (179)
+
+**Fontes**
+
+- [Resolução COGEP 368/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3900569&id_orgao_publicacao=0), que aprovou o PPC com 3700h a partir de 2023/2
+- [Resolução COGEP 800/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6330013&id_orgao_publicacao=0), que alterou a 179 a partir de 2026/2
+- [PPC a partir de 2023](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/cornelio-procopio/cp-engenharia-de-controle-e-automacao/documentos/anexo-3-ppc_eca-versao-final.pdf), que não abriu na consulta
+
+**Conferido**
+
+- As três certificadoras excluídas pela 800/2026 já não estão na matriz.
+- A 179 é a matriz seguinte à 88 do mesmo curso.
+
+**Divergência:** a resolução fala em 3700h e o Portal do Aluno em 3705h.
+
+**Humanidades:** o Portal traz um conjunto de 120h com dois subconjuntos de 60h, 1039 e 1040. Nenhum documento que conseguimos abrir diz se são 60h em cada um ou 120h livres. O PPC deve responder, e precisa ser lido quando o portal voltar.
+
+**Não encontrado:** a leitura do PPC de 2023, porque o portal estava fora do ar.
+
+**Contatos**
+
+- Coordenação: coeau-cp@utfpr.edu.br, (43) 3133-3935
+- Secretaria das coordenações: seccoord-cp@utfpr.edu.br, (43) 3520-4064
+- DIRGRAD: dirgrad-cp@utfpr.edu.br
+
+## Engenharia Eletrônica, Cornélio Procópio (172)
+
+**Fontes**
+
+- [PPC de 2023](https://antigo.utfpr.edu.br/cursos/coordenacoes/graduacao/cornelio-procopio/cp-engenharia-eletronica/documentos/documentos-do-curso-de-engenharia-eletronica/ppc_eng-eletronica-2023.pdf), da própria 172
+- [Resolução COGEP 289/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3569334&id_orgao_publicacao=0), que aprovou o PPC com 3900h a partir de 2023/1
+
+**Conferido**
+
+- Total de 3900h igual ao da resolução.
+- Das 118 matérias, 114 batem com o PPC em nome e carga.
+- O PPC pede 60h de Humanidades, num núcleo único que reúne humanas, linguística e sociais aplicadas.
+- As 240h de aprofundamento são livres entre as quatro áreas, como no conjunto 1014.
+- A extensão soma 390h, com 180h dentro de obrigatórias e 210h à parte. TCC de 150h e estágio de 360h.
+
+**Contatos**
+
+- Coordenação: coele-cp@utfpr.edu.br, (43) 3133-3800
+- Secretaria das coordenações: seccoord-cp@utfpr.edu.br, (43) 3520-4064
+- DIRGRAD: dirgrad-cp@utfpr.edu.br
+
+## Engenharia de Software, Cornélio Procópio (175)
+
+**Fontes**
+
+- [PPC do curso](https://antigo.utfpr.edu.br/cursos/coordenacoes/graduacao/cornelio-procopio/cp-bacharelado-em-engenharia-de-software/documentos/ppc_engenharia_de_software_utfpr_cp.pdf), da própria 175
+- [Resolução COGEP 369/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3900993&id_orgao_publicacao=0), que aprovou o PPC com 3210h a partir de 2023/2
+- Resoluções [570/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4786546&id_orgao_publicacao=0) e [665/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5402321&id_orgao_publicacao=0), que incluíram optativas
+
+**Conferido**
+
+- Total de 3210h igual ao da resolução.
+- O PPC pede 180h de optativas, 360h de estágio e 180h de atividades complementares.
+- As 330h de extensão ficam dentro das obrigatórias e não somam ao total.
+- As quatro optativas da 570/2024 estão na matriz.
+
+**Divergência:** a optativa Compiladores, de 60h e a distância, criada pela 665/2025 a partir de 2025/2, não está no Portal do Aluno. A 570/2024 exige o 6º período para ES48S, ES48T, ES48U e ES48V, e o Portal não traz esse pré-requisito.
+
+**Contatos**
+
+- Coordenação: coens-cp@utfpr.edu.br, (43) 3133-3806
+- Secretaria das coordenações: seccoord-cp@utfpr.edu.br, (43) 3520-4064
+- DIRGRAD: dirgrad-cp@utfpr.edu.br
+
+## Engenharia de Software, Dois Vizinhos (56)
+
+**Fontes**
+
+- [Resolução COGEP 224/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3514626&id_orgao_publicacao=0), que aprovou o PPC com 3200h a partir de 2023/1
+- [PPC de 2022](https://coens.dv.utfpr.edu.br/site/wp-content/uploads/2023/03/PPC_COENS_2022.pdf), no site da coordenação, que estava fora do ar na consulta
+
+**Conferido**
+
+- Total de 3200h igual ao da resolução.
+- A 374/2023 mexe só na matriz 29.
+
+**Não encontrado:** a leitura do PPC de 2022. A divisão entre optativas, estágio e extensão ficou sem conferência.
+
+**Contatos**
+
+- Coordenação: coens-dv@utfpr.edu.br, (46) 3536-8947
+- DIRGRAD: dirgrad-dv@utfpr.edu.br
+
+## Engenharia Química, Francisco Beltrão (37)
+
+**Fontes**
+
+- [Resolução COGEP 288/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3567919&id_orgao_publicacao=0), que aprovou o PPC com 4245h
+- Resoluções [544/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4746640&id_orgao_publicacao=0), [566/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4815940&id_orgao_publicacao=0), [663/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5300413&id_orgao_publicacao=0) e [840/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6495567&id_orgao_publicacao=0), que alteraram optativas da 37
+
+**Conferido**
+
+- Total de 4245h igual ao da resolução.
+- As optativas das quatro resoluções estão na matriz.
+- A 848/2026 mexe só na matriz 24.
+
+**Ponto a observar:** a ALI119, criada pela 840/2026 sem carga de extensão, tem o mesmo nome da ALI081, que tem 45h de extensão. As duas aparecem na matriz. A resolução não mandou excluir a antiga.
+
+**Não encontrado:** o PPC de 2023. O portal antigo só tem regulamentos e formulários do curso.
+
+**Contatos**
+
+- Coordenação: coenq-fb@utfpr.edu.br, (46) 3520-2649
+- DIRGRAD: dirgrad-fb@utfpr.edu.br
+
+## Engenharia Mecatrônica, Guarapuava (19)
+
+**Fontes**
+
+- [Resolução COGEP 235/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3516886&id_orgao_publicacao=0), que aprovou a abertura do curso com 3795h e turno integral
+- Resoluções [453/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4290702&id_orgao_publicacao=0), [551/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4764386&id_orgao_publicacao=0) e [653/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5223453&id_orgao_publicacao=0), que alteraram a 19
+- [Resolução COGEP 859/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6672635&id_orgao_publicacao=0), que muda o curso para 3715h e turno noturno a partir de 2027/1
+
+**Conferido**
+
+- Total de 3795h igual ao da 235/2022.
+- A mudança de carga da optativa Indústria 4.0, feita pela 551/2024, está na matriz.
+
+**Mudança em 2027/1:** a 859/2026 revoga a carga e o turno antigos. Ela não diz se a 19 será ajustada ou se haverá matriz nova. Vale ler o Portal outra vez quando 2027/1 abrir.
+
+**Não encontrado:** o projeto do curso, que está no SEI com o número 3204869, e o texto da alteração de 2027, com o número 6092583. As resoluções 453/2023 e 653/2025 não detalham o que mudou.
+
+**Contatos**
+
+- Coordenação: coemt-gp@utfpr.edu.br, (42) 3035-8079
+- DIRGRAD: dirgrad-gp@utfpr.edu.br
+
+## Engenharia Ambiental e Sanitária, Londrina (60)
+
+**Fontes**
+
+- [PPC de 2023](https://antigo.utfpr.edu.br/cursos/coordenacoes/graduacao/londrina/ld-engenharia-ambiental/documentos/projeto-de-abertura-e-projetos-pedagogicos-do-curso/ppc_2023_matriz-60-eng_ambiental_e_sanitaria_2023-atual.pdf), da própria 60
+- [Resolução COGEP 268/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4163059&id_orgao_publicacao=0), na versão retificada, que aprovou o PPC com 4185h a partir de 2023/1
+- [Resolução COGEP 729/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5794633&id_orgao_publicacao=0), que mudou o turno para matutino a partir de 2026/1
+
+**Conferido**
+
+- Total de 4185h igual ao da resolução retificada. A primeira versão dizia 4165h.
+- As obrigatórias do PPC estão na matriz. As diferenças são de escrita do nome.
+- O PPC pede 90h de optativas e 120h de eletivas.
+- A extensão soma 420h, com 195h em disciplinas e 225h em projetos. O Portal também marca 195h em obrigatórias.
+- Estágio de 360h, atividades complementares de 30h e TCC 2 de 60h.
+
+**Não encontrado:** o texto da alteração aprovada pela 498/2024, que só cita um documento interno do SEI.
+
+**Contatos**
+
+- Coordenação: coeam-ld@utfpr.edu.br, (43) 3315-6102
+- Secretaria das coordenações: sec-dirgrad-ld@utfpr.edu.br, (43) 3315-6133
+- DIRGRAD: dirgrad-ld@utfpr.edu.br
+
+## Engenharia Mecânica, Londrina (63)
+
+**Fontes**
+
+- [Resolução COGEP 237/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3518364&id_orgao_publicacao=0), que aprovou o PPC com 3810h a partir de 2023/1
+- Resoluções [519/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4655252&id_orgao_publicacao=0), [612/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5078526&id_orgao_publicacao=0) e [780/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6027765&id_orgao_publicacao=0), que alteraram o PPC
+
+**Conferido**
+
+- As unidades da 612/2024 e as optativas da 780/2026 estão na matriz.
+
+**Divergência na carga:** a resolução fala em 3810h e o Portal do Aluno em 3870h. A 519/2024 aprovou alterações sem dizer quais, e a diferença de 60h pode vir dela.
+
+**Divergência em pré-requisitos:** a 780/2026 exige Física Experimental 3 para a OPME19, o 9º período para a OPME20 e a EEC037 e Usinagem CNC para a OPME21. O Portal não traz nenhum deles.
+
+**Não encontrado:** o PPC de 2023. O que está no portal antigo é da matriz anterior.
+
+**Contatos**
+
+- Coordenação: coeme-ld@utfpr.edu.br, (43) 3315-6104
+- Secretaria das coordenações: sec-dirgrad-ld@utfpr.edu.br, (43) 3315-6133
+- DIRGRAD: dirgrad-ld@utfpr.edu.br
+
+## Engenharia Química, Londrina (73)
+
+**Fontes**
+
+- [Resolução COGEP 821/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6366722&id_orgao_publicacao=0), que alterou a 73 a partir de 2026/2
+- [PPC da matriz 62](https://antigo.utfpr.edu.br/cursos/coordenacoes/graduacao/londrina/ld-engenharia-quimica/documentos/projeto-pedagogico-de-engenharia-quimica/projeto-pedagogico-do-curso-matriz-62.pdf), que tem as mesmas matérias com outros códigos
+
+**Conferido**
+
+- As mudanças da 821/2026 estão na matriz, como Termodinâmica de Misturas (ENQ108) com 90h e a saída das unidades excluídas.
+
+**Vigência:** as ofertas indicam que a 73 é a matriz de quem entra em 2026. Em 2026/2 ela abriu quase todas as matérias do 1º e do 2º período, e antes disso não aparecia. A 62 abriu do 3º ao 8º no mesmo semestre. É uma inferência nossa, porque nenhum documento público diz isso.
+
+**Página do curso desatualizada:** a [página de documentos](https://antigo.utfpr.edu.br/cursos/coordenacoes/graduacao/londrina/ld-engenharia-quimica/documentos) ainda manda para a 62 quem entrou a partir de 2023. Ela é de 07/11/2023, anterior à 73.
+
+**Não encontrado:** a resolução que criou a 73, o PPC dela e um documento com o total de 4140h. Esse número vem só do Portal do Aluno.
+
+**Contatos**
+
+- Coordenação: coenq-ld@utfpr.edu.br, (43) 3315-6107
+- Departamento de Engenharia Química (DAENQ): daenq-ld@utfpr.edu.br, (43) 3315-6117
+- Secretaria das coordenações: sec-dirgrad-ld@utfpr.edu.br, (43) 3315-6133
+- DIRGRAD: dirgrad-ld@utfpr.edu.br
+
+## Engenharia Química, Londrina (62)
+
+**Fontes**
+
+- [PPC da matriz 62](https://antigo.utfpr.edu.br/cursos/coordenacoes/graduacao/londrina/ld-engenharia-quimica/documentos/projeto-pedagogico-de-engenharia-quimica/projeto-pedagogico-do-curso-matriz-62.pdf)
+- [Resolução COGEP 274/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3564050&id_orgao_publicacao=0), que aprovou o PPC com 4125h a partir de 2023/1
+- [Resolução COGEP 824/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6366739&id_orgao_publicacao=0), que alterou a 62 a partir de 2026/2
+- [Página de documentos do curso](https://antigo.utfpr.edu.br/cursos/coordenacoes/graduacao/londrina/ld-engenharia-quimica/documentos), que indica a 62 para quem entrou a partir de 2023
+
+**Conferido**
+
+- Total de 4125h igual ao da resolução.
+- O PPC pede 75h de optativas de Humanidades e 120h de eletivas. As eletivas valem a partir do 2º período, em qualquer curso, desde que não repitam conteúdo das obrigatórias.
+- O PPC tinha um TCC único de 90h. A 824/2026 dividiu em TCC 1, de 30h, e Certificadora 5 com TCC 2, de 60h. O Portal já está assim.
+
+**Vigência:** a 62 vale para quem entrou de 2023 a 2025. O fim em 2025 é uma inferência pelas ofertas, explicada na seção da 73.
+
+**Contatos**
+
+- Coordenação: coenq-ld@utfpr.edu.br, (43) 3315-6107
+- Departamento de Engenharia Química (DAENQ): daenq-ld@utfpr.edu.br, (43) 3315-6117
+- Secretaria das coordenações: sec-dirgrad-ld@utfpr.edu.br, (43) 3315-6133
+- DIRGRAD: dirgrad-ld@utfpr.edu.br
+
+## Ciência da Computação, Medianeira (654)
+
+**Fontes**
+
+- [Resolução COGEP 294/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3572733&id_orgao_publicacao=0), que aprovou o PPC com 3300h a partir de 2023/1
+- [Resolução COGEP 377/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3915728&id_orgao_publicacao=0), que alterou a 654 a partir de 2023/2
+
+**Conferido**
+
+- Total de 3300h igual ao da resolução.
+- As unidades citadas na 377/2023 estão na matriz.
+
+**Não encontrado:** o PPC de 2023. O portal antigo só tem o de 2013, de outra matriz.
+
+**Contatos**
+
+- Coordenação: cocic-md@utfpr.edu.br, (45) 3240-8118
+- DIRGRAD: dirgrad-md@utfpr.edu.br
+
+## Engenharia Elétrica, Medianeira (656)
+
+**Fontes**
+
+- [Resolução COGEP 295/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3572804&id_orgao_publicacao=0), que aprovou o PPC com 3705h a partir de 2023/1
+- Resoluções [388/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3917703&id_orgao_publicacao=0), [525/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4668735&id_orgao_publicacao=0) e [751/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5918459&id_orgao_publicacao=0), que alteraram o PPC
+
+**Conferido**
+
+- Total de 3705h igual ao da resolução.
+- As unidades criadas e alteradas pela 751/2025 estão na matriz. A ELE1020 tem só o nome escrito de outro jeito.
+
+**Não encontrado:** o PPC de 2023. O portal antigo só tem o de 2014, de outra matriz. As resoluções 388/2023 e 525/2024 não detalham o que mudou.
+
+**Contatos**
+
+- Coordenação: coelt-md@utfpr.edu.br, (45) 3240-8063
+- DIRGRAD: dirgrad-md@utfpr.edu.br
+
+## Engenharia Civil, Pato Branco (636)
+
+**Fontes**
+
+- [PPC da matriz 636](https://antigo.utfpr.edu.br/cursos/coordenacoes/graduacao/pato-branco/pb-engenharia-civil/documentos/projeto-pedagogico-do-curso-de-engenharia-civil-matriz-636/ppc-eng-civil-2.pdf)
+- [Matriz gráfica da 636](https://antigo.utfpr.edu.br/cursos/coordenacoes/graduacao/pato-branco/pb-engenharia-civil/documentos/projeto-pedagogico-do-curso-de-engenharia-civil-matriz-636/engenharia-civil-matriz-curricular-636-utfpr-pb.pdf)
+- [Resolução COGEP 216/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3508088&id_orgao_publicacao=0), que aprovou o PPC com 4334h a partir de 2023/1
+- Resoluções [509/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4574021&id_orgao_publicacao=0), [648/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5581851&id_orgao_publicacao=0) e [836/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6449652&id_orgao_publicacao=0), que alteraram a 636
+
+**Conferido**
+
+- O PPC pede 240h de optativas, sendo 180h profissionais e 60h de Humanidades.
+- Estágio de 360h, atividades complementares de 60h e TCC 2 de 60h.
+- A optativa de dança excluída pela 509/2024 já não está na matriz. A carga de extensão das unidades da 648/2025 segue a versão retificada.
+
+**Divergência:** a resolução e o PPC falam em 4334h, com 434h de extensão. O Portal do Aluno informa 4300h de total, e a soma dos componentes dá 4330h, com 430h de extensão.
+
+**Extensão:** o PPC separa 304h dentro do curso e 130h externas. Dentro do curso, exige 30h no Projeto Integrador e 40h no Escritório Modelo.
+
+**Matriz nova:** a 836/2026 cita Física Teórica 1 e 2 para uma matriz que chama de nova, sem dar o número.
+
+**Contatos**
+
+- Coordenação: coeci-pb@utfpr.edu.br, (46) 3220-2561
+- Departamento de Construção Civil (DACOC): dacoc-pb@utfpr.edu.br
+- DIRGRAD: dirgrad-pb@utfpr.edu.br
+
+## Engenharia Mecânica, Pato Branco (642)
+
+**Fontes**
+
+- [Resolução COGEP 254/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3518400&id_orgao_publicacao=0), que aprovou o PPC com 4185h a partir de 2023/1
+- Resoluções [474/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4293181&id_orgao_publicacao=0) e [530/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4668844&id_orgao_publicacao=0), que alteraram o PPC
+- [Matriz gráfica da 642](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/pato-branco/pb-engenharia-mecanica/documentos/consulta-as-matrizes-curriculares-642.pdf), que não abriu na consulta
+
+**Conferido**
+
+- Total de 4185h igual ao da resolução.
+
+**Não encontrado:** o PPC de 2023. O que está no portal antigo é da matriz anterior. A 530/2024 não detalha o que mudou.
+
+**Contatos**
+
+- Coordenação: coeme-pb@utfpr.edu.br, (46) 3220-2584
+- Departamento de Mecânica (DAMEC): damec-pb@utfpr.edu.br
+- DIRGRAD: dirgrad-pb@utfpr.edu.br
+
+## Engenharia Mecânica, Ponta Grossa (822)
+
+**Fontes**
+
+- [Resolução COGEP 229/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3515548&id_orgao_publicacao=0), que aprovou o PPC com 4065h a partir de 2023/1
+- Resoluções [359/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3875865&id_orgao_publicacao=0), [561/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4785387&id_orgao_publicacao=0), [613/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5080260&id_orgao_publicacao=0), [638/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5212898&id_orgao_publicacao=0), [660/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5254523&id_orgao_publicacao=0), [675/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5416458&id_orgao_publicacao=0), [761/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5934505&id_orgao_publicacao=0) e [805/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6331614&id_orgao_publicacao=0), que alteraram a 822
+
+**Conferido**
+
+- Total de 4065h igual ao da resolução.
+- As optativas criadas pelas resoluções estão na matriz. MEC01O, PG0177 e MEC02F têm só o nome escrito de outro jeito.
+
+**Não encontrado:** o PPC de 2023 e a página de documentos do curso. As resoluções 359/2023 e 805/2026 não detalham o que mudou.
+
+**Contatos**
+
+- Coordenação: (42) 3220-7082, sem e-mail de setor na página do curso
+- DIRGRAD: dirgrad-pg@utfpr.edu.br
+
+## Ciência da Computação, Ponta Grossa (826)
+
+**Fontes**
+
+- [PPC de 2022](https://dainf.pg.utfpr.edu.br/sites/default/files/PPC_BCC_2022_matriz_826.pdf), da própria 826
+- [Matriz gráfica da 826](https://dainf.pg.utfpr.edu.br/sites/default/files/Matriz_826_0.pdf)
+- [Resolução COGEP 208/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3487093&id_orgao_publicacao=0), que aprovou o PPC com 3255h a partir de 2023/1
+- Resoluções [471/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4293162&id_orgao_publicacao=0), [667/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5402326&id_orgao_publicacao=0) e [806/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6331620&id_orgao_publicacao=0), que incluíram optativas
+
+**Conferido**
+
+- Das 158 matérias, 148 batem com o PPC. As outras são optativas criadas depois.
+- O PPC pede 150h de optativas de Humanidades e 600h de optativas do curso.
+- Estágio de 360h, atividades complementares de 180h e TCC de 120h.
+
+**Divergência na carga:** a resolução e o PPC falam em 3255h. O Portal do Aluno informa 3585h, porque soma as 330h de extensão. No PPC essa extensão não entra no total. Ela pode ser cumprida em projetos ou em optativas extensionistas, e as optativas já contam nas 750h.
+
+**Divergência em pré-requisitos:** a 471/2023 exige Algoritmos para AD00R, AD00S e AD00Z e o 4º período para a DEPRORE. O Portal não traz nenhum deles.
+
+**Contatos**
+
+- Coordenação: cocic-pg@utfpr.edu.br, (42) 3220-4827
+- DIRGRAD: dirgrad-pg@utfpr.edu.br
+
+## Engenharia de Bioprocessos e Biotecnologia, Ponta Grossa (827)
+
+**Fontes**
+
+- [Resolução COGEP 209/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3488168&id_orgao_publicacao=0), que aprovou o PPC com 3630h a partir de 2023/1
+- Resoluções [548/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4753960&id_orgao_publicacao=0), [711/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5550582&id_orgao_publicacao=0) e [804/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6331606&id_orgao_publicacao=0), que alteraram a 827
+
+**Conferido**
+
+- Total de 3630h igual ao da resolução.
+- As unidades das três resoluções estão na matriz.
+
+**Não encontrado:** o PPC de 2023. O que está publicado é de 2020, da matriz anterior.
+
+**Contatos**
+
+- Coordenação: coebb-pg@utfpr.edu.br, (42) 3220-4858
+- DIRGRAD: dirgrad-pg@utfpr.edu.br
+
+## Engenharia Elétrica, Ponta Grossa (820)
+
+**Fontes**
+
+- [PPC de 23/12/2022](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/ponta-grossa/pg-engenharia-eletrica/documentos/projeto-pedagogico-de-curso/ppc_engenharia_eletrica_versao_2022-12-23_final_aprov_cogep.pdf), da própria 820. A cópia veio cortada do servidor, mas o texto pôde ser lido
+- [Resolução COGEP 297/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3573330&id_orgao_publicacao=0), que aprovou o PPC com 3600h a partir de 2023/1
+- Resoluções [360/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3875877&id_orgao_publicacao=0), [488/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4323114&id_orgao_publicacao=0), [658/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5244663&id_orgao_publicacao=0) e [691/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5494229&id_orgao_publicacao=0), que alteraram a matriz
+
+**Conferido**
+
+- As matérias do PPC estão na matriz. As diferenças são de escrita do nome.
+- O PPC pede três optativas de Humanidades de 30h, no 2º, no 4º e no 5º período, como o conjunto 785.
+- Estágio de 360h, atividades complementares de 15h e TCC de 30h.
+
+**Conjunto 790:** as 180h são livres entre as oito áreas. O item 5.3.5 do PPC diz "O seguimento das trilhas não é obrigatório ao aluno, que ainda pode realizar livremente suas escolhas de optativas". A matriz do PPC tem três optativas de formação específica de 60h, no 7º, no 8º e no 9º período, sem exigir área.
+
+**Divergência na carga:** a resolução fala em 3600h e o Portal do Aluno em 3615h. A 360/2023 alterou a matriz sem dizer o quê, e a diferença pode vir dela.
+
+**Divergência em pré-requisitos:** a 488/2024 exige o 5º período para IND01A, EDP e DEPRORE, e a 691/2025 faz o mesmo para a EE60AB. O Portal não traz esses pré-requisitos.
+
+**Contatos**
+
+- Coordenação: (42) 3220-4825, sem e-mail de setor na página do curso
+- DIRGRAD: dirgrad-pg@utfpr.edu.br
+
+## Engenharia de Computação, Toledo (55)
+
+**Fontes**
+
+- [PPC de março de 2023](https://coenc.td.utfpr.edu.br/Legislacao/PPC_COENC_FINAL_MAR_2023.pdf), no site da coordenação
+- [Resolução COGEP 258/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3518404&id_orgao_publicacao=0), que aprovou o PPC com 3510h a partir de 2023/1
+- [Resolução COGEP 586/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4818558&id_orgao_publicacao=0), que incluiu optativas na 55
+
+**Conferido**
+
+- Total de 3510h igual ao da resolução.
+- Todas as obrigatórias da matriz estão no PPC.
+- O PPC pede 135h de optativas de Humanidades e duas optativas de Engenharia, que somam 120h.
+- As 360h de extensão ficam em seis disciplinas obrigatórias. Atividades Extensionistas 1 e 2 podem ser convalidadas com projetos.
+- O estágio de 360h tem três trilhas, que são Ciência, Indústria e Empreendedorismo.
+- As resoluções 687/2025 e 767/2025 mexem só na matriz 21.
+
+**Contatos**
+
+- Coordenação: coenc-td@utfpr.edu.br, (45) 3379-6837
+- DIRGRAD: dirgrad-td@utfpr.edu.br
