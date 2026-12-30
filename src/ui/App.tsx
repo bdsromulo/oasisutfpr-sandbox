@@ -14,6 +14,7 @@ import { motivoDaRecusa } from "../domain/historico/recusa";
 import { carregarCargasDoCampus, codigosForaDaMatriz, type CargasDoCampus } from "../domain/cargasDoCampus";
 import { campusDoCurso } from "../domain/ofertas/turmasDoCampus";
 import { semAproveitamentoDuplicado } from "../domain/motor/aproveitamento";
+import { comSubareasDoQuadro } from "../domain/motor/subareasDoQuadro";
 import { matriculadasPresumiveis, perfilComPresuncao, perfilComRegistros } from "../domain/motor/presuncao";
 import { perfilComEquivalenciasAutomaticas } from "../domain/motor/equivalenciaAutomatica";
 import {
@@ -395,7 +396,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
   // ela. Com a matriz já baixada, o `use` devolve na hora e nada pisca.
   use(carregarMatrizDoCurso(dadosCurso));
   const perfil = useMemo(
-    () => semAproveitamentoDuplicado(perfilDoHistorico, dadosCurso.matriz),
+    () => semAproveitamentoDuplicado(comSubareasDoQuadro(perfilDoHistorico, dadosCurso.matriz), dadosCurso.matriz),
     [perfilDoHistorico, dadosCurso],
   );
 

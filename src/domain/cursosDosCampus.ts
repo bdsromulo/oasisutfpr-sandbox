@@ -22,7 +22,10 @@ export interface CursoDoCampus {
   horas: [number, number, number, number];
   /** conjunto do Ciclo de Humanidades, quando o curso tem um */
   humanidades?: number;
-  /** conjuntos com carga própria a cumprir, fora o de humanidades */
+  /**
+   * Conjuntos com carga própria a cumprir, fora o de humanidades. Quando as subáreas têm
+   * carga e somam a do pai, o aluno cumpre uma a uma, então entram elas no lugar do pai.
+   */
   grupos: number[];
   /** conjunto pai e os conjuntos dentro dele, como na legenda da matriz */
   subareas?: Record<number, number[]>;
@@ -50,10 +53,10 @@ export const CURSOS_DOS_CAMPUS: CursoDoCampus[] = [
   { campus: "apucarana", portal: "22", matriz: 32, nome: "Engenharia de Computação", curto: "Eng. de Computação", horas: [3595, 330, 420, 0], humanidades: 834, grupos: [835], estagios: [["EACO7A", 360]] },
   { campus: "campo-mourao", portal: "31", matriz: 88, nome: "Engenharia Eletrônica", curto: "Eng. Eletrônica", horas: [3180, 330, 360, 0], humanidades: 669, grupos: [665, 670], subareas: { 665: [666, 667, 668, 674, 675, 676] }, estagios: [["EEL7003", 360]] },
   { campus: "campo-mourao", portal: "35", matriz: 84, nome: "Ciência da Computação", curto: "Ciência da Computação", horas: [2265, 630, 330, 0], humanidades: 657, grupos: [658], estagios: [["BCC4006", 360]] },
-  { campus: "cornelio-procopio", portal: "42", matriz: 178, nome: "Engenharia Elétrica", curto: "Eng. Elétrica", horas: [3240, 300, 390, 0], humanidades: 1031, grupos: [1034], subareas: { 1031: [1032, 1033], 1034: [1035, 1036, 1037] }, estagios: [["E10ECS", 360]] },
+  { campus: "cornelio-procopio", portal: "42", matriz: 178, nome: "Engenharia Elétrica", curto: "Eng. Elétrica", horas: [3240, 300, 390, 0], grupos: [1032, 1033, 1034], subareas: { 1031: [1032, 1033], 1034: [1035, 1036, 1037] }, estagios: [["E10ECS", 360]] },
   { campus: "cornelio-procopio", portal: "43", matriz: 130, nome: "Engenharia Mecânica", curto: "Eng. Mecânica", horas: [3671, 311, 0, 0], humanidades: 986, grupos: [987], estagios: [["EM38H", 400]], antiga: true },
   { campus: "cornelio-procopio", portal: "46", matriz: 189, nome: "Licenciatura em Matemática", curto: "Lic. Matemática", horas: [3090, 150, 360, 0], grupos: [1066], estagios: [["LM15G", 100], ["LM16G", 100], ["LM17E", 100], ["LM18D", 100]] },
-  { campus: "cornelio-procopio", portal: "49", matriz: 179, nome: "Engenharia de Controle e Automação", curto: "Eng. de Controle e Automação", horas: [2970, 360, 375, 0], humanidades: 1038, grupos: [1041], subareas: { 1038: [1039, 1040], 1041: [1042, 1043, 1044, 1045] }, estagios: [["A8ESC", 360]] },
+  { campus: "cornelio-procopio", portal: "49", matriz: 179, nome: "Engenharia de Controle e Automação", curto: "Eng. de Controle e Automação", horas: [2970, 360, 375, 0], grupos: [1039, 1040, 1041], subareas: { 1038: [1039, 1040], 1041: [1042, 1043, 1044, 1045] }, estagios: [["A8ESC", 360]] },
   { campus: "cornelio-procopio", portal: "49", matriz: 88, nome: "Engenharia de Controle e Automação", curto: "Eng. de Controle e Automação", horas: [3835, 540, 0, 0], humanidades: 132, grupos: [122, 989], estagios: [["ET61X", 400]] },
   { campus: "cornelio-procopio", portal: "62", matriz: 172, nome: "Engenharia Eletrônica", curto: "Eng. Eletrônica", horas: [3390, 300, 390, 0], humanidades: 1013, grupos: [1014], subareas: { 1014: [1015, 1016, 1017, 1018] }, estagios: [["EL101", 360]] },
   { campus: "cornelio-procopio", portal: "65", matriz: 175, nome: "Bacharelado em Engenharia de Software", curto: "Eng. de Software", horas: [3030, 180, 330, 0], grupos: [1021], estagios: [["ES46G", 360]], extensaoSoObrigatorias: true },

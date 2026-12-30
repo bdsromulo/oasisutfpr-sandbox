@@ -188,6 +188,8 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Leitor.** `tools/parse_matriz_tabela.py` lê pelas bordas da tabela. Nas matrizes 985, 89, 76, 976 e 978 a saída é idêntica à publicada. A 819 veio sem texto e foi lida pelo contorno das letras, com `--palavras=`.
   - **Validação.** `tools/validate_matrizes_campus.py` com 0 erros. As 24 anomalias que vêm do próprio Portal estão listadas no script, cada uma com o motivo. A coluna Optativa das turmas dos câmpus (751 marcas) bate com as matrizes nos dois sentidos.
   - **Conferência com históricos.** Nos 14 históricos com texto do lote, as horas de obrigatórias e optativas aprovadas são as mesmas do Quadro Resumo.
+  - **Subáreas.** Na 178 e na 179 de Cornélio Procópio, Humanidades pede 60h em cada uma das duas áreas. O Portal imprime só o total, e `motor/subareasDoQuadro.ts` monta a linha de cada área. Um teste cobra essa regra de todo curso do registro.
+  - **Em aberto nas fontes.** Faltam os PPCs da 178, 979, 963, 867 e 980.
   - **Número repetido.** A 88 existe em Campo Mourão e em Cornélio Procópio. `descricaoDoCurso` e a escolha do check-in desempatam pelo código do Portal.
   - **Matrizes antigas.** A 867 de Arquitetura e a 130 de Mecânica de Cornélio Procópio só abrem pelo histórico. O catálogo segue com a visão por turmas.
   - **Fontes oficiais.** Estão em `docs/FONTES-CURSOS.md`. Nenhuma pediu mudança no registro. Na 826 o PPC fala em 3255h e o Portal soma 3585h, com a extensão. O app segue o Portal.

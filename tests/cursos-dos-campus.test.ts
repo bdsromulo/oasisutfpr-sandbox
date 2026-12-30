@@ -51,6 +51,16 @@ describe("registro contra a matriz", () => {
     }
   });
 
+  it.each(linhas)("%s cobra uma a uma as subáreas que somam a carga do pai", (_n, c) => {
+    const { conjuntos } = dados(c).matriz;
+    for (const cod of Object.keys(conjuntos)) {
+      const filhos = Object.entries(conjuntos).filter(([, v]) => String(v.pai) === cod);
+      if (filhos.length === 0 || filhos.some(([, v]) => !v.ch)) continue;
+      if (filhos.reduce((t, [, v]) => t + v.ch, 0) !== conjuntos[cod].ch) continue;
+      expect(c.grupos, cod).toEqual(expect.arrayContaining(filhos.map(([f]) => Number(f))));
+    }
+  });
+
   it.each(linhas)("%s declara todo estágio sem aula semanal", (_n, c) => {
     const daMatriz = dados(c).matriz.disciplinas
       .filter((d) => d.modelo === "Estágio" && d.aulas_semanais.total === 0)
