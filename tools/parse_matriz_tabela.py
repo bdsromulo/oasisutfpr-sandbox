@@ -249,17 +249,25 @@ def disciplina(faixa):
     ruins = [r for r in requisitos if not (RE_COD.match(r) or re.fullmatch(r"Período:\d{1,2}", r))]
     if ruins:
         raise MatrizIlegivel(f"{codigo}: pré-requisito {requisitos}")
+    equivalentes = equivalentes_da_faixa(codigo, faixa)
+    modelo = " ".join(t for _, t in faixa["modelo"]).title()
+    # Guarapuava dá código comum ao ENADE (MCT11J). O histórico traz esse código, que fica
+    # como equivalente para o casamento continuar valendo.
+    prova = re.match(r"Enade (Ingressante|Concluinte)", modelo)
+    if prova and not re.match(r"(AP)?ENADE", codigo):
+        equivalentes = [{"codigo": codigo, "cht": 0, "grupo": None}]
+        codigo = f"ENADE{prova[1][0]}"
     return {
         "codigo": codigo,
         "nome": " ".join(t for _, t in faixa["nome"]).title(),
         "periodo": int(periodo) if periodo.isdigit() else None,
         "conjunto": int(conjunto[1]) if conjunto else None,
-        "modelo": " ".join(t for _, t in faixa["modelo"]).title(),
+        "modelo": modelo,
         "aulas_semanais": {c: numeros[c] for c in ("teoricas", "praticas", "total", "aps", "apcc")},
         "horas": {"ad": numeros["ad"], "chext": numeros["chext"], "chead": numeros["chead"],
                   "total": numeros["ch"]},
         "prerequisitos": requisitos,
-        "equivalentes": equivalentes_da_faixa(codigo, faixa),
+        "equivalentes": equivalentes,
     }
 
 

@@ -1,0 +1,3348 @@
+{
+ "matriz": 62,
+ "curso": "ENG QUÍMICA (28)",
+ "campus": "Londrina",
+ "fonte": "Consulta Curso e Matriz Curricular - Portal do Aluno UTFPR",
+ "cargas": {
+  "obrigatorias": 3885,
+  "optativas": 75,
+  "extensao": 420,
+  "eletiva": 120,
+  "soma": 4500,
+  "soma_sem_ext": 4080,
+  "chext_disc_obrigatorias": 375,
+  "chext_disc_optativas": 0,
+  "ch_total_ppc": 4125
+ },
+ "conjuntos": {
+  "908": {
+   "nome": "Optativa A",
+   "pai": null,
+   "periodo_inicial": 2,
+   "periodo_final": 10,
+   "ch": 75,
+   "ch_semanal": 5
+  }
+ },
+ "eletiva": null,
+ "disciplinas": [
+  {
+   "codigo": "CHS002",
+   "nome": "Interpretação E Produção De Textos Científicos E Profissionais Na Engenharia",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CE12A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CE62B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS001",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS016",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS032",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS110",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS32C",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENADEI",
+   "nome": "Enade Ingressante",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Enade Ingressante",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ENQ001",
+   "nome": "Princípios De Engenharia Química",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 3,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENQ100",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ002",
+   "nome": "Introdução Ao Laboratório De Química",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EMA001",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENQ201",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QUI006",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QUI008",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QUI011",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ003",
+   "nome": "Desenho Técnico Para Engenharia Química",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 4,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENQ301",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS002",
+   "nome": "Fenômenos Físicos",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FIS201",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT002",
+   "nome": "Fundamentos De Cálculo Para Engenharia",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MAT001",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT004",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT019",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT201",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT003",
+   "nome": "Geometria Analítica",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MAT03M",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT03P",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT03T",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT301",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI007",
+   "nome": "Química Da Matéria",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "QUI001",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "QUI004",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QUI005",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QUI701",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CHS04Q",
+   "nome": "Comunicação Oral E Estratégica",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CHS041Q",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EEC007",
+   "nome": "Introdução A Lógica De Programação",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 4,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EEC001",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EEC071",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ004",
+   "nome": "Processos Industriais",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENQ001",
+    "ENQ003"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ401",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS012",
+   "nome": "Fundamentos De Cinemática E Dinâmica Para Engenharia",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "MAT003"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FIS003",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS009",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS03M",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS03S",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS121",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS013",
+   "nome": "Experimentos E Aplicações De Cinemática E Dinâmica",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS002"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FIS004",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS04M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS04P",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS04S",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS131",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT015",
+   "nome": "Matemática Da Variação",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT002"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MAT006",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT06M",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT06P",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT06S",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT151",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT07Q",
+   "nome": "Álgebra Linear",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "MAT003"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MAT007",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT07M",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT07P",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT07S",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT71Q",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI019",
+   "nome": "Química Dos Compostos Orgânicos",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 5,
+    "praticas": 0,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "QUI007"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "QUI191",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CHS05Q",
+   "nome": "Libras 1",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CHS005",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS05B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS05M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS05P",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS05T",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS051Q",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CHS06Q",
+   "nome": "Libras 2",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CHS006",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS06B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS06M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS06P",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS061Q",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CHS07Q",
+   "nome": "Estudos Étnicos E Raciais",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CHS007",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS07B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS07M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS07P",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS07T",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS071Q",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CHS09Q",
+   "nome": "Estudos Sociais Da Ciência E Tecnologia",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CHS009",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS09B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS09M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS09P",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS091Q",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CHS10Q",
+   "nome": "Meio Ambiente E Sociedade",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AMB003",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS010",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS10B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS10M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS10P",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS101Q",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CHS11Q",
+   "nome": "Estudos Políticos E Sociais Contemporâneos",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CHS011",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS11B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS11M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS11P",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS11T",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CHS111Q",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CHS12Q",
+   "nome": "Francês Para Fins Acadêmicos Dd1",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CHS012",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CHS13Q",
+   "nome": "Francês Para Fins Acadêmicos Dd2",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CHS013",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CHS14Q",
+   "nome": "Francês Para Fins Acadêmicos Dd3",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CHS014",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP04Q",
+   "nome": "Gestão Da Produção E Da Qualidade",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP004",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP04T",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP10Q",
+   "nome": "Macroeconomia",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP010",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP10T",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP101Q",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP11Q",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP11Q",
+   "nome": "Gestão Da Qualidade",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP004",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP11B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP11S",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP11T",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP111Q",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP16Q",
+   "nome": "Planejamento E Controle Da Produção 1",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP16S",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP16T",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP21Q",
+   "nome": "Gestão Da Manutenção",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP007",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP21S",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP21T",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP22Q",
+   "nome": "Gestão De Pessoas",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP22B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP22S",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP22T",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP221Q",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP23Q",
+   "nome": "Engenharia Econômica",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP035",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP23S",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP231Q",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP26Q",
+   "nome": "Projeto De Produto",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP24S",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP26T",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP261Q",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP29Q",
+   "nome": "Gestão De Projetos",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP29B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP29S",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP29T",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP291Q",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP34Q",
+   "nome": "Economia E Meio Ambiente",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP034",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP34B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP34S",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP341Q",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEP17",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP36Q",
+   "nome": "Gestão E Inovação Tecnológica",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP036",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP05A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP36B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP36S",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP361Q",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEP22",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP37Q",
+   "nome": "Gestão Da Qualidade De Vida No Trabalho",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 3,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP037",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP37S",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP371Q",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEP23",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP39Q",
+   "nome": "Planejamento Estratégico",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP039",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP39S",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP391Q",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEP27",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP40Q",
+   "nome": "Tópicos Em Finanças",
+   "periodo": 2,
+   "conjunto": 908,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENP040",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP40S",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ENP401Q",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "OPEP18",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ005",
+   "nome": "Propriedades Físico-Químicas E Biológicas Da Matéria",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 3,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 75,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "ENQ004",
+    "QUI019"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ051",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ006",
+   "nome": "Balanços Materiais Aplicados À Indústria",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "EEC007",
+    "ENQ004"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ061",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS014",
+   "nome": "Fundamentos De Ondas, Fluidos E Termodinâmica Para Engenharia",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FIS012",
+    "MAT015"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FIS005",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS010",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS05M",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS05S",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS141",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS015",
+   "nome": "Experimentos De Ondas, Fluidos E Termologia",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS013"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FIS006",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS06M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS06P",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS06S",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS151",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT016",
+   "nome": "Matemática Multivariada",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT015"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MAT008",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT014",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT08M",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT08S",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT161",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI020",
+   "nome": "Química Orgânica Dos Compostos Carbonilados E Nitrogenados",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "QUI019"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "QUI201",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI021",
+   "nome": "Preparação De Produtos Orgânicos",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 3,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "QUI019"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "QUI211",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI022",
+   "nome": "Fundamentos De Físico-Química",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "QUI007"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "QUI221",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ007",
+   "nome": "Termodinâmica De Substâncias Puras",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 2,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [
+    "ENQ005",
+    "ENQ006",
+    "FIS014",
+    "QUI022"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN071",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS016",
+   "nome": "Fundamentos De Eletromagnetismo Para Engenharia",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FIS012",
+    "MAT016"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FIS007",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS011",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS07M",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS07S",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS161",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS017",
+   "nome": "Experimentos De Fenômenos Eletromagnéticos",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS015"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FIS008",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS08M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS08P",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS08S",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS117",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT017",
+   "nome": "Cálculo Multivariado E Vetorial De Funções",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT016"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MAT117",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT018",
+   "nome": "Equações Diferenciais Para Engenharia",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 1,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "MAT016"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MAT118",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT10Q",
+   "nome": "Estatística Aplicada À Engenharia",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT015"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MAT005",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT010",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT013",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT05L",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT10M",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT10S",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT110Q",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI023",
+   "nome": "Métodos Clássicos De Análise Química",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 3,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "QUI022"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "QUI014",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QUI016",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QUI231",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI024",
+   "nome": "Fundamentos De Química Analítica",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "QUI022"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "QUI013",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "QUI241",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ008",
+   "nome": "Termodinâmica De Misturas",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENQ007"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ118",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ009",
+   "nome": "Cálculo Numérico Computacional",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 2,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [
+    "ENQ007"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ091",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ010",
+   "nome": "Fenômeno De Transferência De Momento",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENQ007",
+    "MAT018"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ110",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ011",
+   "nome": "Comportamento Mecânico Dos Sólidos",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 1,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "FIS012"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ111",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ012",
+   "nome": "Bioengenharia",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "QUI019"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ112",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ013",
+   "nome": "Certificadora 1: Estudos De Caso De Engenharia",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FIS016"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ113",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ014",
+   "nome": "Equilíbrio De Fases Em Sistemas Multicomponentes",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 3,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ENQ008"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ114",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ015",
+   "nome": "Fenômeno De Transferência De Calor",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENQ010"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ115",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ016",
+   "nome": "Laboratório Integrado De Fenômenos E Operações Unitárias",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 3,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ENQ010"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ116",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ017",
+   "nome": "Operações Unitárias Para Separação Mecânica",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENQ010"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ117",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ018",
+   "nome": "Catálise E Cinética De Processos Industriais",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 4,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [
+    "ENQ008",
+    "ENQ009"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ181",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ019",
+   "nome": "Eletrotécnica Aplicada À Engenharia",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS017"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ119",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI025",
+   "nome": "Certificadora 2: Métodos Instrumentais De Análise Química",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 3,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "QUI023",
+    "QUI024"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "QUI251",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ020",
+   "nome": "Fenômeno De Transferência De Massa",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENQ015"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ120",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ021",
+   "nome": "Operações Unitárias Para Transferência De Calor",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ENQ015"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ121",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ022",
+   "nome": "Reatores Químicos",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENQ018"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ122",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ023",
+   "nome": "Reatores Bioquímicos",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ENQ012"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ123",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ024",
+   "nome": "Laboratório Integrado De Reatores Químicos E Bioquímicos",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 3,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ENQ018"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ124",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ025",
+   "nome": "Gerenciamento De Resíduos Industriais",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENQ017"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ125",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ026",
+   "nome": "Certificadora 3: Projetos De Equipamentos Na Indústria",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "ENQ017"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ126",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP033",
+   "nome": "Empreendedorismo",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:8"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENP133",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ027",
+   "nome": "Operações Unitárias Para Transferência De Massa",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 3,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "ENQ020"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ127",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ028",
+   "nome": "Operações Unitárias Para Transferência De Calor E Massa",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENQ020",
+    "ENQ021"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ128",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ029",
+   "nome": "Laboratório Integrado De Operações Unitárias E Simulação",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 3,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ENQ024"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ129",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ030",
+   "nome": "Modelagem, Simulação E Otimização De Processos",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENQ022"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ130",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ031",
+   "nome": "Projetos De Instalações Industriais",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENQ021"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ131",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ032",
+   "nome": "Certificadora 4: Desafios Da Engenharia",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 4,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 90,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [
+    "ENQ022"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ132",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENP041",
+   "nome": "Fundamentos De Engenharia Econômica Para Projetos Industriais",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENQ030"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENP411",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ033",
+   "nome": "Síntese De Processos",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENQ030"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ331",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ034",
+   "nome": "Projeto Da Indústria Química",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 5,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "ENQ030"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ341",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENQ035",
+   "nome": "Controle E Automação De Processos",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 4,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENQ030"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ENQ351",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ESTEQ1",
+   "nome": "Estágio Supervisionado Obrigatório",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Estágio",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 360
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TCCEQ2",
+   "nome": "Trabalho De Conclusão De Curso 1",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 30,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ATCEQ1",
+   "nome": "Atividades Complementares",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Atividades Complementares",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ENADEC",
+   "nome": "Enade Concluinte",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Enade Concluinte",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TCCEQ3",
+   "nome": "Certificadora 5: Trabalho De Conclusão De Curso 2",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Trabalho De Conclusão",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 4,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  }
+ ]
+}

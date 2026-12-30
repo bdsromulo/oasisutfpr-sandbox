@@ -12,7 +12,7 @@
 // ICSX50 na 981, CSX53 na 844, ICSXG3 na 962 e ELS03 na 968), mas o modelo e o
 // nome da disciplina dizem o que ela é.
 import type { Matriz, PerfilAluno } from "../tipos";
-import { exigeExtensao } from "../cursos";
+import { exigeExtensao, ehEnade } from "../cursos";
 import { cumpre } from "./elegiveis";
 import { criarMapaIdentidade } from "./identidade";
 
@@ -36,6 +36,7 @@ const RE_COMPLEMENTARES = /atividades?\s+complementares/i;
 function rotuloDoEnade(texto: string): string {
   if (/concluinte/i.test(texto)) return "Enade concluinte";
   if (/ingressante/i.test(texto)) return "Enade ingressante";
+  if (/pr[áa]tica/i.test(texto)) return "Enade, avaliação da prática";
   return "Enade";
 }
 
@@ -53,7 +54,7 @@ export function componentesDeRegistro(matriz: Matriz): ComponenteRegistro[] {
 
   for (const d of matriz.disciplinas) {
     const texto = `${d.nome} ${d.modelo ?? ""}`;
-    if (d.codigo.toUpperCase().startsWith("ENADE")) {
+    if (ehEnade(d.codigo)) {
       enade.push({
         codigo: d.codigo,
         nome: d.nome,

@@ -1,0 +1,3713 @@
+{
+ "matriz": 820,
+ "curso": "ENGENHARIA ELÉTRICA (85)",
+ "campus": "Ponta Grossa",
+ "fonte": "Consulta Curso e Matriz Curricular - Portal do Aluno UTFPR",
+ "cargas": {
+  "obrigatorias": 2985,
+  "optativas": 270,
+  "extensao": 360,
+  "eletiva": 0,
+  "soma": 3615,
+  "soma_sem_ext": 3255,
+  "chext_disc_obrigatorias": 0,
+  "chext_disc_optativas": 480,
+  "ch_total_ppc": 3615
+ },
+ "conjuntos": {
+  "785": {
+   "nome": "Humanidades",
+   "pai": null,
+   "periodo_inicial": 2,
+   "periodo_final": 5,
+   "ch": 90,
+   "ch_semanal": 5
+  },
+  "790": {
+   "nome": "Profissionalizantes",
+   "pai": null,
+   "periodo_inicial": 7,
+   "periodo_final": 9,
+   "ch": 180,
+   "ch_semanal": 10
+  },
+  "791": {
+   "nome": "Eletrônica Industrial",
+   "pai": "790",
+   "periodo_inicial": 7,
+   "periodo_final": 9,
+   "ch": 60,
+   "ch_semanal": null
+  },
+  "792": {
+   "nome": "Automação Industrial",
+   "pai": "790",
+   "periodo_inicial": 7,
+   "periodo_final": 9,
+   "ch": 60,
+   "ch_semanal": null
+  },
+  "793": {
+   "nome": "Sistemas De Controle",
+   "pai": "790",
+   "periodo_inicial": 7,
+   "periodo_final": 9,
+   "ch": 60,
+   "ch_semanal": null
+  },
+  "794": {
+   "nome": "Sistemas Elétricos De Potência",
+   "pai": "790",
+   "periodo_inicial": 7,
+   "periodo_final": 9,
+   "ch": 60,
+   "ch_semanal": null
+  },
+  "795": {
+   "nome": "Sistemas Inteligentes",
+   "pai": "790",
+   "periodo_inicial": 7,
+   "periodo_final": 9,
+   "ch": 60,
+   "ch_semanal": null
+  },
+  "796": {
+   "nome": "Telecomunicações",
+   "pai": "790",
+   "periodo_inicial": 7,
+   "periodo_final": 9,
+   "ch": 60,
+   "ch_semanal": null
+  },
+  "797": {
+   "nome": "Sistemas Embarcados",
+   "pai": "790",
+   "periodo_inicial": 7,
+   "periodo_final": 9,
+   "ch": 60,
+   "ch_semanal": null
+  },
+  "798": {
+   "nome": "Engenharia Biomédica",
+   "pai": "790",
+   "periodo_inicial": 7,
+   "periodo_final": 9,
+   "ch": 60,
+   "ch_semanal": null
+  }
+ },
+ "eletiva": null,
+ "disciplinas": [
+  {
+   "codigo": "ATIV01H",
+   "nome": "Atividade Física E Qualidade De Vida",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EP05K",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QM01I",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CL101",
+   "nome": "Comunicação Linguística",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS31G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "BP31B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CC51E",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN32H",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP31B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0011",
+     "cht": 28,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0119",
+     "cht": 33,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31D",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE61A",
+   "nome": "Introdução À Engenharia Elétrica",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EN31G",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS101",
+   "nome": "Fundamentos De Física",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP32C",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31B",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EP32B",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31A",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT101",
+   "nome": "Pré-Cálculo",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP31A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EP31A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0001",
+     "cht": 85,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0115",
+     "cht": 64,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31E",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT121",
+   "nome": "Matrizes E Vetores",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP32F",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "CC51D",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31D",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EP31D",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0002",
+     "cht": 85,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31B",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI101",
+   "nome": "Química Geral 1",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP31D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CB32D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EP31E",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31H",
+     "cht": 105,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI121",
+   "nome": "Química Experimental",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP31E",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP31E",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31H",
+     "cht": 105,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE62A",
+   "nome": "Materiais Elétricos",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS101",
+    "MAT101",
+    "QUI101"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN32G",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENADEI",
+   "nome": "Enade Ingressante - Engenharia",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Enade Ingressante",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "FIS121",
+   "nome": "Física 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FIS101",
+    "MAT101"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP32C",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31B",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EP32B",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31A",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS131",
+   "nome": "Física Experimental 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS101",
+    "MAT101"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP32D",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP32B",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31A",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT122",
+   "nome": "Álgebra Linear",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT101",
+    "MAT121"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AS01M",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "BP32F",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "CC51D",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31D",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EP31D",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0002",
+     "cht": 85,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31B",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT131",
+   "nome": "Cálculo 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT101",
+    "MAT121"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP31A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EP31A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0001",
+     "cht": 85,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0123",
+     "cht": 64,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31E",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ATIV02H",
+   "nome": "Qualidade De Vida",
+   "periodo": 2,
+   "conjunto": 785,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP05C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CC38F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN05I",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QM01K",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "DIREITO00H",
+   "nome": "Direito Aplicado Ao Trabalho",
+   "periodo": 2,
+   "conjunto": 785,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ETICAPC00H",
+   "nome": "Ética, Profissão E Cidadania",
+   "periodo": 2,
+   "conjunto": 785,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS01E",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP05C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0167",
+     "cht": 33,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FCT00H",
+   "nome": "Filosofia Da Ciência E Da Tecnologia",
+   "periodo": 2,
+   "conjunto": 785,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP05F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CC38D",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EM05A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN05B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP05A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ET05E",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QM01C",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FEP00H",
+   "nome": "Fundamentos Da Ética Profissional",
+   "periodo": 2,
+   "conjunto": 785,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS01E",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "BP05G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "BP05H",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CC32G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CC53F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EM37D",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN05C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0039",
+     "cht": 28,
+     "grupo": null
+    },
+    {
+     "codigo": "QM01B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FRINS00H",
+   "nome": "Francês Instrumental",
+   "periodo": 2,
+   "conjunto": 785,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CC38K",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EM05E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EP05E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GESAMO00H",
+   "nome": "Gestão Ambiental Organizacional",
+   "periodo": 2,
+   "conjunto": 785,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS01D",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN33G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0058",
+     "cht": 28,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0163",
+     "cht": 33,
+     "grupo": null
+    },
+    {
+     "codigo": "QM38E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HICAFI00H",
+   "nome": "História E Cultura Afro-Brasileira E Indígena",
+   "periodo": 2,
+   "conjunto": 785,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS01B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "BP05J",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CC38P",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP05L",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0164",
+     "cht": 33,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HITT00H",
+   "nome": "Tecnologia E Desenvolvimento",
+   "periodo": 2,
+   "conjunto": 785,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CC38E",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LIBRAS1",
+   "nome": "Libras1",
+   "periodo": 2,
+   "conjunto": 785,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS01C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "BP05D",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CC38L",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EM05J",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN05F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP05H",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ET05L",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0072",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0165",
+     "cht": 33,
+     "grupo": null
+    },
+    {
+     "codigo": "QM02O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LIBRAS2",
+   "nome": "Libras2",
+   "periodo": 2,
+   "conjunto": 785,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "LIBRAS1"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP05E",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CB33G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CC38R",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN05G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP05I",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ET05M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI02A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0073",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QM02P",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LIDER00H",
+   "nome": "Liderança E Gerenciamento",
+   "periodo": 2,
+   "conjunto": 785,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EN05H",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TECD00H",
+   "nome": "Tecnologia E Desenvolvimento",
+   "periodo": 2,
+   "conjunto": 785,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EP32F",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE63A",
+   "nome": "Eletrônica Digital 1",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT131"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN34E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS122",
+   "nome": "Física 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS121",
+    "MAT131"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP33B",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EN32B",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EP33B",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS122A",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0012",
+     "cht": 43,
+     "grupo": null
+    },
+    {
+     "codigo": "QM32A",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS123",
+   "nome": "Física 3",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FIS121",
+    "MAT131"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP34F",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EN33B",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EP34B",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0019",
+     "cht": 43,
+     "grupo": null
+    },
+    {
+     "codigo": "QM33A",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS132",
+   "nome": "Física Experimental 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS121",
+    "FIS131"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP33C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN32C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP33B",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0013",
+     "cht": 28,
+     "grupo": null
+    },
+    {
+     "codigo": "QM32A",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS133",
+   "nome": "Física Experimental 3",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS121",
+    "FIS131",
+    "MAT131"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP34G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN33C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP34B",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0020",
+     "cht": 28,
+     "grupo": null
+    },
+    {
+     "codigo": "QM33A",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS143",
+   "nome": "Mecânica Geral 1",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FIS121",
+    "MAT121"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN32D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EP33C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0021",
+     "cht": 57,
+     "grupo": null
+    },
+    {
+     "codigo": "QM32F",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "INF101",
+   "nome": "Computação 1",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT121"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN32F",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EP31C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0015",
+     "cht": 57,
+     "grupo": null
+    },
+    {
+     "codigo": "QM32G",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT132",
+   "nome": "Cálculo 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT122",
+    "MAT131"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP32A",
+     "cht": 60,
+     "grupo": "5"
+    },
+    {
+     "codigo": "BP33A",
+     "cht": 60,
+     "grupo": "5"
+    },
+    {
+     "codigo": "CC52E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EN32A",
+     "cht": 60,
+     "grupo": "12"
+    },
+    {
+     "codigo": "EN33D",
+     "cht": 60,
+     "grupo": "12"
+    },
+    {
+     "codigo": "EP32A",
+     "cht": 60,
+     "grupo": "66"
+    },
+    {
+     "codigo": "EP33A",
+     "cht": 60,
+     "grupo": "66"
+    },
+    {
+     "codigo": "PG0008",
+     "cht": 57,
+     "grupo": "11"
+    },
+    {
+     "codigo": "PG0017",
+     "cht": 57,
+     "grupo": "11"
+    }
+   ]
+  },
+  {
+   "codigo": "EE64A",
+   "nome": "Análise De Circuitos 1",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT132"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN33E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE64B",
+   "nome": "Princípios De Medidas Elétricas",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS123",
+    "MAT132"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN33F",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE64C",
+   "nome": "Eletrônica Digital 2",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EE63A",
+    "FIS133"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN35E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FT101",
+   "nome": "Fenômenos De Transporte",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FIS121",
+    "MAT131"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN36G",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EP34D",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT133",
+   "nome": "Cálculo 3",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT132"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN33A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0016",
+     "cht": 57,
+     "grupo": null
+    },
+    {
+     "codigo": "QM33B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT141",
+   "nome": "Cálculo Numérico",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "INF101",
+    "MAT132"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP34A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CC33D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CC53E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EM33D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EN35A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EP35A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ET35B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0025",
+     "cht": 57,
+     "grupo": null
+    },
+    {
+     "codigo": "QM34A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE65A",
+   "nome": "Análise De Circuitos 2",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EE64A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN34F",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE65B",
+   "nome": "Microcontroladores",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EE63A",
+    "INF101"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN36E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EST121",
+   "nome": "Probabilidade E Estatística",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "INF101",
+    "MAT132"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP33G",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CC63E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EN32E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EP32D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0009",
+     "cht": 57,
+     "grupo": null
+    },
+    {
+     "codigo": "QM35E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT134",
+   "nome": "Cálculo 4",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT132",
+    "MAT133"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN34A",
+     "cht": 60,
+     "grupo": "13"
+    },
+    {
+     "codigo": "EN34C",
+     "cht": 60,
+     "grupo": "13"
+    },
+    {
+     "codigo": "PG0024",
+     "cht": 57,
+     "grupo": null
+    },
+    {
+     "codigo": "QM35B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SESAT00H",
+   "nome": "Segurança E Saúde Do Trabalho",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS121",
+    "QUI101",
+    "QUI121"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP36E",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EN35F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0057",
+     "cht": 28,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0121",
+     "cht": 48,
+     "grupo": null
+    },
+    {
+     "codigo": "QM37G",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE66A",
+   "nome": "Eletromagnetismo",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FIS123",
+    "MAT132"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN35B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE66B",
+   "nome": "Eletrônica 1",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EE65A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN34D",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE66C",
+   "nome": "Fundamentos De Processamento Digital De Sinais",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT122",
+    "MAT134"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN37D",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE66D",
+   "nome": "Teoria De Controle 1",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FIS143",
+    "MAT134"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN35C",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "INTEECO00H",
+   "nome": "Introdução À Engenharia Econômica",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "EST121"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP35D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EN39C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PF36J",
+     "cht": 64,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0056",
+     "cht": 28,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0158",
+     "cht": 33,
+     "grupo": null
+    },
+    {
+     "codigo": "QM36G",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUALIG00H",
+   "nome": "Gestão Da Qualidade",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "EST121"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AS01J",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "BP37C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EN39B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0050",
+     "cht": 57,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0153",
+     "cht": 64,
+     "grupo": null
+    },
+    {
+     "codigo": "QM35F",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE67A",
+   "nome": "Conversão De Energia",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EE66A",
+    "EE66B",
+    "FIS123"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN36D",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE67B",
+   "nome": "Desenho Técnico",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "INF101",
+    "MAT101"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN36B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE67C",
+   "nome": "Eletrônica 2",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EE66B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN35D",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE67D",
+   "nome": "Equipamentos Elétricos",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "EE62A",
+    "EE64A",
+    "EE64B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN36F",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE67E",
+   "nome": "Instrumentação",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EE66D",
+    "FIS123",
+    "FT101",
+    "INF101"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN36A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE67F",
+   "nome": "Teoria De Controle 2",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "EE66D",
+    "MAT134"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN36C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE60AC",
+   "nome": "Modelagem E Controle De Conversores Estáticos",
+   "periodo": 7,
+   "conjunto": 791,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60AH",
+   "nome": "Projeto De Fontes Chaveadas",
+   "periodo": 7,
+   "conjunto": 791,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60N",
+   "nome": "Conversores Estáticos Monofásicos",
+   "periodo": 7,
+   "conjunto": 791,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60O",
+   "nome": "Conversores Estáticos Trifásicos",
+   "periodo": 7,
+   "conjunto": 791,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60P",
+   "nome": "Correção De Fator De Potência",
+   "periodo": 7,
+   "conjunto": 791,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AUT55D",
+   "nome": "Redes Industriais",
+   "periodo": 7,
+   "conjunto": 792,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PG0147",
+     "cht": 48,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "DEPRORE",
+   "nome": "Design De Soluções Para Problemas Reais",
+   "periodo": 7,
+   "conjunto": 792,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 8,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 120,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "DESIGN",
+     "cht": 120,
+     "grupo": null
+    },
+    {
+     "codigo": "MEC02A",
+     "cht": 120,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EDP",
+   "nome": "Engineering Design Process",
+   "periodo": 7,
+   "conjunto": 792,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 7,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 120,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60AB",
+   "nome": "Engenharia Colaborativa",
+   "periodo": 7,
+   "conjunto": 792,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 6,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 120,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60AD",
+   "nome": "Princípios De Robótica",
+   "periodo": 7,
+   "conjunto": 792,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60AP",
+   "nome": "Sistemas De Supervisão E Controle",
+   "periodo": 7,
+   "conjunto": 792,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "IND01A",
+   "nome": "Industry 4.0 E 5.0",
+   "periodo": 7,
+   "conjunto": 792,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 7,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 120,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENG01C",
+     "cht": 120,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MEC66A",
+   "nome": "Dispositivos De Programação",
+   "periodo": 7,
+   "conjunto": 792,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PG0040",
+     "cht": 57,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE60AF",
+   "nome": "Processos Estocásticos",
+   "periodo": 7,
+   "conjunto": 793,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60AO",
+   "nome": "Sistemas De Controle Fuzzy",
+   "periodo": 7,
+   "conjunto": 793,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60J",
+   "nome": "Controle Digital Aplicado",
+   "periodo": 7,
+   "conjunto": 793,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60K",
+   "nome": "Controle Ótimo",
+   "periodo": 7,
+   "conjunto": 793,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60V",
+   "nome": "Fundamentos De Energia Eólica",
+   "periodo": 7,
+   "conjunto": 794,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60X",
+   "nome": "Fundamentos De Redes Neurais",
+   "periodo": 7,
+   "conjunto": 794,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EN03G",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE60Y",
+   "nome": "Geração, Transmissão E Distribuição De Energia 2",
+   "periodo": 7,
+   "conjunto": 794,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60AA",
+   "nome": "Inteligência Computacional Aplicada A Controle E Automação",
+   "periodo": 7,
+   "conjunto": 795,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60B",
+   "nome": "Artificial Intelligence",
+   "periodo": 7,
+   "conjunto": 795,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EN03R",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE60C",
+   "nome": "Metahuerísitca De Otimizações Bioinspiradas",
+   "periodo": 7,
+   "conjunto": 795,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60AK",
+   "nome": "Redes Industriais",
+   "periodo": 7,
+   "conjunto": 796,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60AN",
+   "nome": "Sistemas De Comunicação",
+   "periodo": 7,
+   "conjunto": 796,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60E",
+   "nome": "Comunicação De Dados",
+   "periodo": 7,
+   "conjunto": 796,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60H",
+   "nome": "Comunicações Sem Fio",
+   "periodo": 7,
+   "conjunto": 796,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60AI",
+   "nome": "Reconfigurable Logic Devices",
+   "periodo": 7,
+   "conjunto": 797,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60AQ",
+   "nome": "Sistemas Embarcados",
+   "periodo": 7,
+   "conjunto": 797,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60AE",
+   "nome": "Processamento De Sinais",
+   "periodo": 7,
+   "conjunto": 798,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE60Z",
+   "nome": "Instrumentação 2",
+   "periodo": 7,
+   "conjunto": 798,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EE67E"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE68A",
+   "nome": "Eletrônica De Potência",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 2,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [
+    "EE65A",
+    "EE67C"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AUT54F",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "EN37A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE68B",
+   "nome": "Máquinas Elétricas",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EE65A",
+    "EE67A",
+    "FIS143"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN37C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE68C",
+   "nome": "Projetos De Instalações Elétricas",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EE65A",
+    "EE67A",
+    "EE67B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN37B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE68D",
+   "nome": "Sistemas Elétricos De Potência",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EE65A",
+    "EE67D"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN37E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GEPRD00H",
+   "nome": "Gestão Da Produção",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "EST121"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP36D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PF36M",
+     "cht": 64,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0049",
+     "cht": 57,
+     "grupo": null
+    },
+    {
+     "codigo": "QM38B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE69A",
+   "nome": "Acionamentos Eletroeletrônicos",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EE65A",
+    "EE66D",
+    "EE67C",
+    "EE68B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN38C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE69B",
+   "nome": "Energia E Eficiência Energética",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "EE64B",
+    "EE68B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN37F",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE69C",
+   "nome": "Geração, Transmissão E Distribuição De Energia Elétrica 1",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EE68B",
+    "EE68D"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN38E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE69D",
+   "nome": "Projetos De Instalações Elétricas Industriais",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EE68C",
+    "EE68D",
+    "MAT141"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EN38B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EE10A",
+   "nome": "Trabalho De Conclusão De Curso",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Trabalho De Conclusão",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE10B",
+   "nome": "Atividades Complementares",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Atividades Complementares",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 15
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EE10C",
+   "nome": "Estágio Obrigatório",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Estágio",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 360
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ENADEC",
+   "nome": "Enade Concluinte - Engenharia",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Enade Concluinte",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  }
+ ]
+}

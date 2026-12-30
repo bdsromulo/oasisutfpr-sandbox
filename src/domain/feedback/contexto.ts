@@ -96,7 +96,8 @@ export function resumoDaMateria(
       : undefined);
   if (!daOferta) return null;
   return {
-    codigo,
+    // Campo Mourão publica a turma "TCC II" com espaço, e o Apps Script recusa.
+    codigo: codigo.replace(/\s+/g, ""),
     nome: daOferta.nome,
     naMatriz: false,
     categoria: null,

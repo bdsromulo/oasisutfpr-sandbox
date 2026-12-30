@@ -66,6 +66,8 @@ const RE_VALIDADO = /\b(Sim|Não)\s*$/;
 // o código raramente cai na linha-núcleo; costuma vir num fragmento "CODIGO - Nome",
 // às vezes com o nome quebrado para a linha seguinte (daí o fim de linha aceito)
 const RE_CODIGO_ELETIVA = /\b([A-Z]{2,5}[0-9][A-Z0-9]{0,3})\s*-(?:\s|$)/;
+// Forma dos outros câmpus, tentada só quando a de cima não acha nada: E1COE, PROJETOS00H.
+const RE_CODIGO_ELETIVA_LARGO = /\b([A-Z]+\d[A-Z0-9]*)\s*-(?:\s|$)/;
 
 function ehCodigo(tok: string): boolean {
   return (
@@ -77,6 +79,34 @@ function ehCodigo(tok: string): boolean {
     RE_CODIGO.test(tok)
   );
 }
+
+/**
+ * Forma larga, que só vale onde a posição já diz que ali vem um código. Em Cornélio
+ * Procópio há códigos de três letras (COE, GAL) e com dígito no meio (E1COE). Em Ponta
+ * Grossa eles chegam a onze caracteres (PROJETOS00H).
+ */
+const CODIGO_POR_POSICAO = "[A-Z][A-Z0-9]{2,10}";
+const RE_LINHA_COM_CODIGO = new RegExp(`^\\d{1,2}\\s+(${CODIGO_POR_POSICAO})\\s+(?!(?:[A-Z]\\s+)?\\d)`);
+
+function ehCodigoPorPosicao(tok: string): boolean {
+  return new RegExp(`^${CODIGO_POR_POSICAO}$`).test(tok) && !RE_TURMA.test(tok) && !/^(AP)?ENADE/.test(tok);
+}
+
+/**
+ * Código da linha-núcleo, que começa por período e código. Quando o código saiu em outra
+ * linha, o que vem depois do período é a turma, seguida do tipo e das horas ("3 ET31 R 4").
+ */
+function codigoPorPosicao(linhaNucleo: string): string | null {
+  const tok = RE_LINHA_COM_CODIGO.exec(linhaNucleo)?.[1];
+  return tok && ehCodigoPorPosicao(tok) ? tok : null;
+}
+
+/** Situação que fecha a linha da tabela de matriculadas. */
+const RE_MATRICULADA = new RegExp(
+  `^(${CODIGO_POR_POSICAO})\\s+(.+?)\\s+([A-Z0-9]{2,10})\\s+((?:Aprovad|Reprovad|Cancelad|Cursando|Matriculad|Consignad|Crédito|Dispensad|Trancad).*)$`,
+);
+/** Sem situação impressa, só o formato da turma separa o nome dela. */
+const RE_MATRICULADA_SEM_SITUACAO = new RegExp(`^(${CODIGO_POR_POSICAO})\\s+(.+?)\\s+([A-Z]{1,6}\\d{1,2}[A-Z]?)()$`);
 
 function acharCodigo(linhas: string[]): string | null {
   for (const l of linhas) {
@@ -132,9 +162,9 @@ function situacaoDoTexto(txt: string): Situacao | null {
  */
 function acharCodigoOriginal(linhas: string[]): string | undefined {
   for (const linha of linhas) {
-    const m = linha.match(/\[disciplina\s+([A-Z]{2,5}[0-9][A-Z0-9]{0,3})\b/i);
+    const m = linha.match(/\[disciplina\s+([A-Z][A-Z0-9]{2,10})\b/i);
     const codigo = m?.[1]?.toUpperCase();
-    if (codigo && ehCodigo(codigo)) return codigo;
+    if (codigo && ehCodigoPorPosicao(codigo)) return codigo;
   }
   return undefined;
 }
@@ -370,20 +400,25 @@ export function parseHistorico(linhasIn: string[]): PerfilAluno {
       case "faltantes": {
         // Engenharia de Computação chega ao 10º período. O padrão antigo de um
         // único dígito descartava silenciosamente as faltantes desse período.
-        const m = l.match(/^(\d{1,2})\s+([A-Z0-9]{4,8})\s+(.+)$/);
-        if (m && ehCodigo(m[2])) {
+        const m = l.match(/^(\d{1,2})\s+([A-Z0-9]{3,11})\s+(.+)$/);
+        if (m && ehCodigoPorPosicao(m[2])) {
           perfil.obrigatoriasFaltantes.push({ periodo: parseInt(m[1]), codigo: m[2], nome: m[3].trim() });
         }
         break;
       }
       case "dependencias": {
-        const m = l.match(/^([A-Z0-9]{4,8})\s+(.+)$/);
-        if (m && ehCodigo(m[1])) perfil.dependencias.push({ codigo: m[1], nome: m[2].trim() });
+        const m = l.match(/^([A-Z0-9]{3,11})\s+(.+)$/);
+        if (m && ehCodigoPorPosicao(m[1])) perfil.dependencias.push({ codigo: m[1], nome: m[2].trim() });
         break;
       }
       case "matriculadas": {
-        const m = l.match(/^([A-Z0-9]{4,8})\s+(.+?)\s+([A-Z]\d{2})\s*(.*)$/);
-        if (m && ehCodigo(m[1])) {
+        // Em Curitiba a turma é sempre "S73". Nos outros câmpus ela vem como EM41, EMRE,
+        // 5G ou DPCOM1A, e quem marca o fim dela é a situação.
+        const m =
+          l.match(/^([A-Z0-9]{4,8})\s+(.+?)\s+([A-Z]\d{2})\s*(.*)$/) ??
+          l.match(RE_MATRICULADA) ??
+          l.match(RE_MATRICULADA_SEM_SITUACAO);
+        if (m && ehCodigoPorPosicao(m[1])) {
           perfil.matriculadas.push({
             codigo: m[1],
             nome: m[2].trim(),
@@ -437,9 +472,11 @@ export function parseHistorico(linhasIn: string[]): PerfilAluno {
     const linhaNucleo = cursadasLinhas[idx].texto;
     const m = casarNucleo(linhaNucleo)!;
 
-    const codigo = acharCodigo([linhaNucleo, ...antes, ...depois]);
+    const codigo = codigoPorPosicao(linhaNucleo) ?? acharCodigo([linhaNucleo, ...antes, ...depois]);
     const situacao =
       acharSituacao([linhaNucleo]) ?? acharSituacaoAcima(antes) ?? acharSituacao(depois);
+    // O ENADE dispensado sai com ano e zeros, no formato de uma matéria.
+    if (!codigo && /\benade\b/i.test(linhaNucleo)) return;
     if (!codigo) {
       avisos.push(`cursadas: linha-núcleo sem código identificável: "${linhaNucleo.slice(0, 80)}"`);
       return;
@@ -490,6 +527,13 @@ export function parseHistorico(linhasIn: string[]): PerfilAluno {
     for (const linha of [linhaNucleo, ...antes]) {
       const mc = linha.match(RE_CODIGO_ELETIVA);
       if (mc && ehCodigo(mc[1])) {
+        codigo = mc[1];
+        break;
+      }
+    }
+    for (const linha of codigo ? [] : [linhaNucleo, ...antes]) {
+      const mc = linha.match(RE_CODIGO_ELETIVA_LARGO);
+      if (mc && ehCodigoPorPosicao(mc[1])) {
         codigo = mc[1];
         break;
       }

@@ -1,0 +1,3796 @@
+{
+ "matriz": 827,
+ "curso": "ENG BIOPROC E BIOTEC (82)",
+ "campus": "Ponta Grossa",
+ "fonte": "Consulta Curso e Matriz Curricular - Portal do Aluno UTFPR",
+ "cargas": {
+  "obrigatorias": 3225,
+  "optativas": 270,
+  "extensao": 375,
+  "eletiva": 0,
+  "soma": 3870,
+  "soma_sem_ext": 3495,
+  "chext_disc_obrigatorias": 240,
+  "chext_disc_optativas": 480,
+  "ch_total_ppc": 3630
+ },
+ "conjuntos": {
+  "783": {
+   "nome": "Humanidades",
+   "pai": null,
+   "periodo_inicial": 2,
+   "periodo_final": 4,
+   "ch": 90,
+   "ch_semanal": 5
+  },
+  "784": {
+   "nome": "Profissionalizantes",
+   "pai": null,
+   "periodo_inicial": 6,
+   "periodo_final": 9,
+   "ch": 180,
+   "ch_semanal": 15
+  }
+ },
+ "eletiva": null,
+ "disciplinas": [
+  {
+   "codigo": "BP61A",
+   "nome": "Biologia Celular",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP31C",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP61B",
+   "nome": "Introdução À Engenharia De Bioprocessos E Biotecnologia",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP31G",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CL101",
+   "nome": "Comunicação Linguística",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS31G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "BP31B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CC51E",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN32H",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP31B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0011",
+     "cht": 28,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0119",
+     "cht": 33,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31D",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS101",
+   "nome": "Fundamentos De Física",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP32C",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31B",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EP32B",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31A",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT101",
+   "nome": "Pré-Cálculo",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP31A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EP31A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0001",
+     "cht": 85,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0115",
+     "cht": 64,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31E",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT121",
+   "nome": "Matrizes E Vetores",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP32F",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "CC51D",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31D",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EP31D",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0002",
+     "cht": 85,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31B",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI101",
+   "nome": "Química Geral 1",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP31D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CB32D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EP31E",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31H",
+     "cht": 105,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI121",
+   "nome": "Química Experimental",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP31E",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP31E",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31H",
+     "cht": 105,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SUS01H",
+   "nome": "Introdução A Sustentabilidade",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 0,
+    "total": 1,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 15
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EP36A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP62A",
+   "nome": "Microbiologia",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "BP61A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP32G",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP62F",
+   "nome": "Química Orgânica",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "QUI101"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP31F",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS121",
+   "nome": "Física 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FIS101",
+    "MAT101"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP32C",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31B",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EP32B",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31A",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS131",
+   "nome": "Física Experimental 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS101",
+    "MAT101"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP32D",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP32B",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31A",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT122",
+   "nome": "Álgebra Linear",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT121"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AS01M",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "BP32F",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "CC51D",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31D",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EP31D",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0002",
+     "cht": 85,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31B",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT131",
+   "nome": "Cálculo 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT101"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP31A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EN31A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "EP31A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0001",
+     "cht": 85,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0123",
+     "cht": 64,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31E",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUI202",
+   "nome": "Química Analítica",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "QUI101",
+    "QUI121"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP33F",
+     "cht": 45,
+     "grupo": "56"
+    },
+    {
+     "codigo": "QM32D",
+     "cht": 75,
+     "grupo": "771"
+    },
+    {
+     "codigo": "QM33D",
+     "cht": 60,
+     "grupo": "771"
+    }
+   ]
+  },
+  {
+   "codigo": "QUI212",
+   "nome": "Química Analítica Experimental",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 3,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "QUI101",
+    "QUI121"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP33F",
+     "cht": 45,
+     "grupo": "56"
+    },
+    {
+     "codigo": "QM32D",
+     "cht": 75,
+     "grupo": "772"
+    },
+    {
+     "codigo": "QM33D",
+     "cht": 60,
+     "grupo": "772"
+    }
+   ]
+  },
+  {
+   "codigo": "ASTRO00H",
+   "nome": "Introdução À Astronomia",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ATIV01H",
+   "nome": "Atividade Física E Qualidade De Vida",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EP05K",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QM01I",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ATIV02H",
+   "nome": "Qualidade De Vida",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP05C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CC38F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN05I",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QM01K",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ATIV03H",
+   "nome": "Práticas Esportivas Individuais, Esportes De Aventura E Qualidade De Vida",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENG01A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CUSTOS00H",
+   "nome": "Gestão De Custos",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ECON00H",
+   "nome": "Economia",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CC37C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN38D",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP33H",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0047",
+     "cht": 28,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FCT00H",
+   "nome": "Filosofia Da Ciência E Da Tecnologia",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP05F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CC38D",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EM05A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN05B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP05A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ET05E",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QM01C",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FEP00H",
+   "nome": "Fundamentos Da Ética Profissional",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS01E",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "BP05G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "BP05H",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CC32G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CC53F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EM37D",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN05C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0039",
+     "cht": 28,
+     "grupo": null
+    },
+    {
+     "codigo": "QM01B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FG00H",
+   "nome": "Filosofia Geral",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP05F",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GEMA00H",
+   "nome": "Gestão Da Manutenção",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EP35F",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0159",
+     "cht": 33,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HICAFI00H",
+   "nome": "História E Cultura Afro-Brasileira E Indígena",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS01B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "BP05J",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CC38P",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP05L",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0164",
+     "cht": 33,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "INGIN00H",
+   "nome": "Inglês Instrumental",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS01A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CC38J",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EP05D",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LIBRAS1",
+   "nome": "Libras1",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS01C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "BP05D",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CC38L",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EM05J",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN05F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP05H",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ET05L",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0072",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0165",
+     "cht": 33,
+     "grupo": null
+    },
+    {
+     "codigo": "QM02O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LIBRAS2",
+   "nome": "Libras2",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "LIBRAS1"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP05E",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CB33G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CC38R",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN05G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP05I",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ET05M",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI02A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0073",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QM02P",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SESAT00H",
+   "nome": "Segurança E Saúde Do Trabalho",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP36E",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EN35F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0057",
+     "cht": 28,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0121",
+     "cht": 48,
+     "grupo": null
+    },
+    {
+     "codigo": "QM37G",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SGE00H",
+   "nome": "Sociologia Geral",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP05B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TEADM00H",
+   "nome": "Teoria Da Administração",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "QM31C",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TECSO00H",
+   "nome": "Tecnologias Sociais",
+   "periodo": 2,
+   "conjunto": 783,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BP63A",
+   "nome": "Físico-Química",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "MAT131",
+    "QUI101"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP32B",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP63B",
+   "nome": "Físico-Química Experimental",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 3,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "QUI101"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP32H",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP63C",
+   "nome": "Bioquímica",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP33D",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP63D",
+   "nome": "Bioquímica Experimental",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP33E",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP63E",
+   "nome": "Biologia Molecular",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP33H",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP63F",
+   "nome": "Química Orgânica Experimental",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 3,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "BP62F"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP32E",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS122",
+   "nome": "Física 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS121",
+    "MAT131"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP33B",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EN32B",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EP33B",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "FIS122A",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0012",
+     "cht": 43,
+     "grupo": null
+    },
+    {
+     "codigo": "QM32A",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS132",
+   "nome": "Física Experimental 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS121",
+    "MAT131"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP33C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN32C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP33B",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0013",
+     "cht": 28,
+     "grupo": null
+    },
+    {
+     "codigo": "QM32A",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT132",
+   "nome": "Cálculo 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT131"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP32A",
+     "cht": 60,
+     "grupo": "5"
+    },
+    {
+     "codigo": "BP33A",
+     "cht": 60,
+     "grupo": "5"
+    },
+    {
+     "codigo": "CC52E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EN32A",
+     "cht": 60,
+     "grupo": "12"
+    },
+    {
+     "codigo": "EN33D",
+     "cht": 60,
+     "grupo": "12"
+    },
+    {
+     "codigo": "EP32A",
+     "cht": 60,
+     "grupo": "66"
+    },
+    {
+     "codigo": "EP33A",
+     "cht": 60,
+     "grupo": "66"
+    },
+    {
+     "codigo": "PG0008",
+     "cht": 57,
+     "grupo": "11"
+    },
+    {
+     "codigo": "PG0017",
+     "cht": 57,
+     "grupo": "11"
+    }
+   ]
+  },
+  {
+   "codigo": "BP64A",
+   "nome": "Métodos Analíticos De Bioprocessos",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP34C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP64B",
+   "nome": "Bioquímica De Micro-Organismos",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "BP62A",
+    "BP63C"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP34B",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP64C",
+   "nome": "Fenômenos De Transporte",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FIS122",
+    "MAT132"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP34D",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP64D",
+   "nome": "Práticas Extensionistas E Divulgação Científica",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 30,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "DESENHO1",
+   "nome": "Desenho Técnico 1",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP34E",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EP32H",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0014",
+     "cht": 43,
+     "grupo": null
+    },
+    {
+     "codigo": "QM31F",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS123",
+   "nome": "Física 3",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FIS121",
+    "MAT131"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP34F",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EN33B",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EP34B",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0019",
+     "cht": 43,
+     "grupo": null
+    },
+    {
+     "codigo": "QM33A",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS133",
+   "nome": "Física Experimental 3",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FIS121",
+    "MAT131"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP34G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN33C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP34B",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0020",
+     "cht": 28,
+     "grupo": null
+    },
+    {
+     "codigo": "QM33A",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "INTEECO00H",
+   "nome": "Introdução À Engenharia Econômica",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "MAT101"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP35D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EN39C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PF36J",
+     "cht": 64,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0056",
+     "cht": 28,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0158",
+     "cht": 33,
+     "grupo": null
+    },
+    {
+     "codigo": "QM36G",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP65A",
+   "nome": "Termodinâmica",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FIS122"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP34H",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP65B",
+   "nome": "Compostos Bioativos",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "BP62F"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP35B",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP65C",
+   "nome": "Genética De Micro- Organismos",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "BP62A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP35A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP65D",
+   "nome": "Processos Fermentativos Industriais",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 3,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "BP64B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP35C",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP65E",
+   "nome": "Métodos Instrumentais De Análise 1",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "QUI202"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP35E",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT141",
+   "nome": "Cálculo Numérico",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MAT132"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP34A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CC33D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CC53E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EM33D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EN35A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EP35A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ET35B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0025",
+     "cht": 57,
+     "grupo": null
+    },
+    {
+     "codigo": "QM34A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "METOD101",
+   "nome": "Metodologia Da Pesquisa",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS34F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "BP35H",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP33G",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP66A",
+   "nome": "Engenharia Enzimática",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "BP63C"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP36A",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP66B",
+   "nome": "Bioengenharia",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 8,
+    "praticas": 0,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [
+    "BP64C",
+    "BP65A",
+    "BP65D"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP36C",
+     "cht": 127,
+     "grupo": "9"
+    },
+    {
+     "codigo": "BP37A",
+     "cht": 142,
+     "grupo": "9"
+    }
+   ]
+  },
+  {
+   "codigo": "BP66C",
+   "nome": "Biomateriais",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP35G",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP66D",
+   "nome": "Imunologia Geral",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 45,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "GEPRD00H",
+   "nome": "Gestão Da Produção",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP36D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PF36M",
+     "cht": 64,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0049",
+     "cht": 57,
+     "grupo": null
+    },
+    {
+     "codigo": "QM38B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GESAMO00H",
+   "nome": "Gestão Ambiental Organizacional",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS01D",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EN33G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0058",
+     "cht": 28,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0163",
+     "cht": 33,
+     "grupo": null
+    },
+    {
+     "codigo": "QM38E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS60A",
+   "nome": "Análise Sensorial",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP06O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP60A",
+   "nome": "Marcadores Moleculares",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BP60B",
+   "nome": "Digestão Anaeróbica",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP06J",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP60C",
+   "nome": "Empreendedorismo",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP06G",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP60D",
+   "nome": "Engenharia Multidisciplinar",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 30,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:6"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP06N",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP60E",
+   "nome": "Bioinformática",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP06H",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP60F",
+   "nome": "Fundamentos De Enologia",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP06B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP60G",
+   "nome": "Fundamentos De Produtos Lácteos Fermentados",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP06C",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP60H",
+   "nome": "Métodos Instrumentais De Análise 2",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP06R",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP60I",
+   "nome": "Microbiologia Aplicada À Alimentos",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "BP62A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BP60J",
+   "nome": "Patentes Em Biotecnologia",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP06F",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP60K",
+   "nome": "Planejamento De Experimentos",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "EST121"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP37B",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP60L",
+   "nome": "Probióticos, Prebióticos E Simbióticos",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP06A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP60N",
+   "nome": "Sistemas Agroindustriais",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP06D",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP60O",
+   "nome": "Tecnologia Da Produção De Cervejas Artesanais",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP06Q",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP60P",
+   "nome": "Tecnologia Cosmética Aplicada À Biotecnologia",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "QUI202"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP06I",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP60Q",
+   "nome": "Tópicos Especiais Em Biotecnologia",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BP60R",
+   "nome": "Toxicologia",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP36B",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP60T",
+   "nome": "Tópicos Gerais De Biodegradação Ou Biotransformação",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:6"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BP60U",
+   "nome": "Projeto De Agitadores Em Sistema Gás- Líquido 1",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "BP64C"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BP60V",
+   "nome": "Projeto De Agitadores Em Sistema Gás- Líquido 2",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "BP60U"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BP60W",
+   "nome": "Biorrefinarias",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BP60X",
+   "nome": "Tópicos Em Engenharia Multidisciplinar",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 30,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:6"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BP60Y",
+   "nome": "Recuperação De Bioprodutos",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BP60Z",
+   "nome": "Tratamento De Efluentes",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "DEPRORE",
+   "nome": "Design De Soluções Para Problemas Reais",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 8,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 120,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "DESIGN",
+     "cht": 120,
+     "grupo": null
+    },
+    {
+     "codigo": "MEC02A",
+     "cht": 120,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EDP",
+   "nome": "Engineering Design Process",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 7,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 120,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "IND01A",
+   "nome": "Industry 4.0 E 5.0",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 7,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 120,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENG01C",
+     "cht": 120,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PROJOPTP",
+   "nome": "Gestão De Projetos",
+   "periodo": 6,
+   "conjunto": 784,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PROJETOS00H",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP67A",
+   "nome": "Bioprocessos 1",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 8,
+    "praticas": 0,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [
+    "BP66B",
+    "DESENHO1",
+    "MAT141"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP36C",
+     "cht": 127,
+     "grupo": "10"
+    },
+    {
+     "codigo": "BP37A",
+     "cht": 142,
+     "grupo": "10"
+    }
+   ]
+  },
+  {
+   "codigo": "BP67B",
+   "nome": "Laboratório De Bioprocessos",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 3,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 45,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EST121",
+   "nome": "Probabilidade E Estatística",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP33G",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CC63E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EN32E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EP32D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0009",
+     "cht": 57,
+     "grupo": null
+    },
+    {
+     "codigo": "QM35E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "INF101",
+   "nome": "Computação 1",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EN32F",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EP31C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0015",
+     "cht": 57,
+     "grupo": null
+    },
+    {
+     "codigo": "QM32G",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QUALIG00H",
+   "nome": "Gestão Da Qualidade",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS01J",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "BP37C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EN39B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0050",
+     "cht": 57,
+     "grupo": null
+    },
+    {
+     "codigo": "PG0153",
+     "cht": 64,
+     "grupo": null
+    },
+    {
+     "codigo": "QM35F",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP68A",
+   "nome": "Bioprocessos 2",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 8,
+    "praticas": 0,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 120,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [
+    "BP65D"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BP68B",
+   "nome": "Biotecnologia Vegetal",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "BP61A",
+    "BP62A",
+    "BP63C"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BP68C",
+   "nome": "Modelagem E Simulação De Bioprocessos",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "BP66A",
+    "BP66B",
+    "EST121",
+    "MAT122",
+    "MAT141"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP38C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP68D",
+   "nome": "Projeto De Indústria De Bioprocessos",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 8,
+    "praticas": 0,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [
+    "BP65D",
+    "BP67A",
+    "INTEECO00H"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BP38A",
+     "cht": 127,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BP67C",
+   "nome": "Estágio Curricular Obrigatório",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Estágio",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 360
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BP10A",
+   "nome": "Trabalho De Conclusão De Curso",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Trabalho De Conclusão",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BP10B",
+   "nome": "Atividades Complementares",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Atividades Complementares",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  }
+ ]
+}

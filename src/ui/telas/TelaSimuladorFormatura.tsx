@@ -31,6 +31,7 @@ import {
   ehGrupoOpcao,
   ehTrilha,
   TETO_CH_SEMESTRE,
+  ehEnade,
 } from "../../domain/cursos";
 import { progressoGlobalDoCurso } from "../../domain/motor/situacao";
 import { buscarOfertaParaPlanejamento } from "../../domain/motor/elegiveis";
@@ -544,7 +545,7 @@ export function TelaSimuladorFormatura(props: {
       if (req.id === "extensao") continue;
       const disciplinas = matriz.disciplinas.filter(
         (d) =>
-          !d.codigo.startsWith("ENADE") &&
+          !ehEnade(d.codigo) &&
           !cumpridas(d) &&
           !perfil?.aprovadas.has(d.codigo) &&
           categoriaDaDisciplina(d) === req.id,

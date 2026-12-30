@@ -90,7 +90,7 @@ describe("descrição de curso", () => {
  * continuam sendo disciplinas com turma.
  */
 describe("componentes cumpridos fora da grade", () => {
-  const matrizes = import.meta.glob(["../data/matriz-*.json", "../data/*/matriz-*.json"], {
+  const matrizes = import.meta.glob(["../data/matriz-*.json", "../data/*/matriz-*.json", "../data/matrizes/*/matriz-*.json"], {
     eager: true,
     import: "default",
   }) as Record<string, Matriz>;

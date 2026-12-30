@@ -1,3 +1,4 @@
+import { TOTAL_ATENDIDO } from "../src/domain/matrizesAtendidas";
 import { describe, expect, it } from "vitest";
 import matrizJson from "../data/matriz-981.json";
 import { descricaoDoCurso } from "../src/domain/cursos";
@@ -135,15 +136,13 @@ describe("progresso global do curso", () => {
  * matriz ficaria abaixo de 100%.
  */
 describe("o curso inteiro cumprido fecha 100% em toda matriz", () => {
-  const matrizes = import.meta.glob(["../data/matriz-*.json", "../data/*/matriz-*.json"], {
+  const matrizes = import.meta.glob(["../data/matriz-*.json", "../data/*/matriz-*.json", "../data/matrizes/*/matriz-*.json"], {
     eager: true,
     import: "default",
   }) as Record<string, Matriz>;
 
-  it("cobre as treze matrizes", () => {
-    expect(Object.values(matrizes).map((m) => m.matriz).sort((a, b) => a - b)).toEqual(
-      [76, 89, 806, 823, 844, 962, 968, 970, 973, 976, 978, 981, 985],
-    );
+  it("cobre todas as matrizes", () => {
+    expect(Object.values(matrizes)).toHaveLength(TOTAL_ATENDIDO.matrizes);
   });
 
   for (const [arquivo, m] of Object.entries(matrizes)) {
