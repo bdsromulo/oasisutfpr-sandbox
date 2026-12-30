@@ -41,7 +41,8 @@ import { buscarOfertaParaPlanejamento, cumpre } from "./elegiveis";
 import { estagiosDaMatriz } from "./componentesRegistro";
 import { obterCargaHoraria } from "./progressoGrade";
 import { desempatarPorExtensao } from "./desempateExtensao";
-import { filtroDeArea } from "./umaSoArea";
+import { tccAnterior } from "./tcc";
+import { filtroDeArea, horasForaDaArea } from "./umaSoArea";
 import { liberadoPorDesempenho } from "./prerequisitos";
 import { turmaViolaJanela } from "./grade-magica";
 import { haveriaConflito, itensDaSelecao, type ItemGrade } from "./grade";
@@ -581,11 +582,52 @@ export interface OpcoesSimulacao {
  * Projeta a trajetória até a formatura.
  */
 export function simularFormatura(
-  perfilOriginal: PerfilAluno | null,
+  perfil: PerfilAluno | null,
   matriz: Matriz,
   ofertas: OfertaSemestre[],
   opcoes: OpcoesSimulacao,
 ): ResultadoSimulacao {
+  // O plano escolhe uma matéria por vez, e nenhuma ordem de escolha é a melhor em todos os
+  // cursos. A da época certa é a padrão. Outra só a substitui se atender mais pedidos do
+  // aluno, formar antes ou poupar duas matérias. Uma a mais é efeito das cargas desiguais.
+  const materias = (r: ResultadoSimulacao) => r.semestres.reduce((t, s) => t + s.disciplinas.length, 0);
+  const melhor = (a: ResultadoSimulacao, b: ResultadoSimulacao, folga: number) => {
+    const fecha = (r: ResultadoSimulacao) => (r.semestreFormatura !== null || r.disciplinasIntegralizadas ? 0 : 1);
+    const diferenca =
+      fecha(a) - fecha(b) ||
+      a.exclusoesImpossiveis.length - b.exclusoesImpossiveis.length ||
+      a.semestres.length - b.semestres.length;
+    return diferenca > 0 || (diferenca === 0 && materias(a) - materias(b) >= folga) ? b : a;
+  };
+  const projeta = (cortadas: ReadonlySet<string>) =>
+    ORDENS.map((ordem) => projetar(perfil, matriz, ofertas, opcoes, ordem, cortadas));
+  const escolhido = projeta(new Set()).reduce((a, b) => (melhor(a.resultado, b.resultado, 2) === a.resultado ? a : b));
+  if (escolhido.sobram.length === 0) return escolhido.resultado;
+  // A matéria escolhida cedo pode ficar sobrando quando entra outra maior depois. O plano é
+  // refeito sem ela, e só vale se não atrasar a formatura nem deixar pedido de fora.
+  return projeta(new Set(escolhido.sobram))
+    .map((x) => x.resultado)
+    .reduce((a, b) => melhor(a, b, 1), escolhido.resultado);
+}
+
+/**
+ * Como o plano prioriza as matérias de cada semestre.
+ *
+ * - `epoca`: obrigatórias e grupos de escolha juntos, pela cadeia e pelo período da matriz.
+ * - `cadeia`: todas as categorias juntas, pela cadeia de pré-requisitos e pela oferta rara.
+ * - `obrigatorias`: as obrigatórias antes de qualquer optativa.
+ */
+const ORDENS = ["epoca", "cadeia", "obrigatorias"] as const;
+
+function projetar(
+  perfilOriginal: PerfilAluno | null,
+  matriz: Matriz,
+  ofertas: OfertaSemestre[],
+  opcoes: OpcoesSimulacao,
+  ordem: (typeof ORDENS)[number],
+  /** Optativas que ficam fora por sobrarem numa projeção anterior. */
+  cortadas: ReadonlySet<string>,
+): { resultado: ResultadoSimulacao; sobram: string[] } {
   let perfil = perfilOriginal
     ? { ...perfilOriginal, aprovadas: new Set(perfilOriginal.aprovadas) }
     : null;
@@ -841,6 +883,7 @@ export function simularFormatura(
 
   const candidatas = elegiveisAoPlano.filter((d) => {
     const cat = categoriaDe(d, matriz)!;
+    if (cortadas.has(d.codigo)) return false;
     // obrigatória e restaurada seguem no pool; as demais exclusões valem
     if (cat === "obrigatorias" || excluidasRestauradas.has(d.codigo)) return true;
     return !excluidaPeloAluno(d);
@@ -868,9 +911,11 @@ export function simularFormatura(
    * cadeia longa (Fund. Programação → TC2) empurra a formatura inteira.
    */
   const alturaMemo = new Map<string, number>();
+  const tccAntes = tccAnterior(matriz);
   const dependentesDe = new Map<string, DisciplinaMatriz[]>();
   for (const d of matriz.disciplinas) {
-    for (const p of d.prerequisitos) {
+    const tcc1 = tccAntes.get(d.codigo);
+    for (const p of tcc1 ? [...d.prerequisitos, tcc1] : d.prerequisitos) {
       if (periodoExigido(p) !== null) continue;
       if (!dependentesDe.has(p)) dependentesDe.set(p, []);
       dependentesDe.get(p)!.push(d);
@@ -881,7 +926,9 @@ export function simularFormatura(
     if (memo !== undefined) return memo;
     if (visitando.has(codigo)) return 0;
     visitando.add(codigo);
-    const filhos = (dependentesDe.get(codigo) ?? []).filter((f) => !cumpre(f.codigo, perfil, mapa));
+    const filhos = (dependentesDe.get(codigo) ?? []).filter(
+      (f) => (ordem === "obrigatorias" || f.conjunto === null || desejadas.has(f.codigo)) && !cumpre(f.codigo, perfil, mapa),
+    );
     const h = filhos.length ? Math.max(...filhos.map((f) => altura(f.codigo, visitando))) + 1 : 0;
     visitando.delete(codigo);
     alturaMemo.set(codigo, h);
@@ -935,6 +982,9 @@ export function simularFormatura(
   /** Horas que ainda faltam para o grupo de escolha cumprir a carga dele. */
   const faltaNoGrupo = (g: number) =>
     Math.max(0, (matriz.conjuntos[String(g)]?.ch ?? 0) - (horasPorGrupo.get(g) ?? 0));
+
+  /** Horas que a matéria soma ao grupo dela. Fora da área que o plano segue, nenhuma. */
+  const horasNoGrupo = (d: DisciplinaMatriz) => (cabeNaArea(d.conjunto) ? d.horas.total : 0);
 
   /**
    * O bloco de opções só fecha quando TODO grupo fecha. A carga agregada não
@@ -1005,12 +1055,91 @@ export function simularFormatura(
     });
 
   const naGradeFixada = new Set((gradeFixada?.itens ?? []).map((i) => i.codigoMatriz));
+  const feitas = perfil ? matriz.disciplinas.filter((d) => cumpre(d.codigo, perfil, mapa)) : [];
   const cabeNaArea = filtroDeArea(
     cursoDesc,
-    perfil ? matriz.disciplinas.filter((d) => cumpre(d.codigo, perfil, mapa)) : [],
+    feitas,
     matriz.disciplinas.filter((d) => fixadasPeloAluno.has(d.codigo) || naGradeFixada.has(d.codigo)),
     candidatas.filter((d) => saz.de(d.codigo) !== "sem_oferta" && alcancavel(d)),
   );
+  // Hora feita fora da área que o plano segue não ajuda a fechar o grupo.
+  for (const [g, horas] of horasForaDaArea(cursoDesc, feitas, cabeNaArea)) {
+    horasPorGrupo.set(g, Math.max(0, (horasPorGrupo.get(g) ?? 0) - horas));
+  }
+
+  const pendentes = new Set(candidatas.map((d) => d.codigo));
+  const porCodigo = new Map(matriz.disciplinas.map((d) => [d.codigo, d]));
+
+  /** Pré-requisitos ainda pendentes de `d`, ou null se algum não tem como ser cursado. */
+  const cadeiaDe = (d: DisciplinaMatriz, vistos = new Set<string>()): Set<string> | null => {
+    for (const p of d.prerequisitos) {
+      if (periodoExigido(p) !== null) continue;
+      if (cumpre(p, perfil, mapa) || liberadoPorDesempenho(p, perfil, mapa)) continue;
+      const codigo = porCodigo.has(p) ? p : mapa.resolver(p);
+      if (vistos.has(codigo)) continue;
+      const pre = porCodigo.get(codigo);
+      if (!pre || !pendentes.has(codigo)) return null;
+      // Obrigatória sem oferta conhecida o plano assume que abre, como no resto do motor.
+      if (pre.conjunto !== null && saz.de(codigo) === "sem_oferta") return null;
+      vistos.add(codigo);
+      if (!cadeiaDe(pre, vistos)) return null;
+    }
+    return vistos;
+  };
+
+  /**
+   * O que cursar numa trilha para fechar as horas dela, quando parte das matérias depende
+   * de optativa de fora. `destravam` são essas optativas, e `extra` são as horas delas que
+   * não servem a nenhuma outra exigência em aberto. Devolve null se a trilha não fecha.
+   */
+  const planoDaTrilha = (conj: number, restante: number) => {
+    const opcoesDaTrilha = [...pendentes]
+      .map((c) => porCodigo.get(c)!)
+      .filter((d) => d.conjunto === conj)
+      .flatMap((d) => {
+        const cadeia = cadeiaDe(d);
+        return cadeia ? [{ d, cadeia: [...cadeia].map((c) => porCodigo.get(c)!) }] : [];
+      });
+    const cursadas = new Set<string>();
+    const destravam = new Set<string>();
+    let horas = 0;
+    let extra = 0;
+    let encadeadas = 0;
+    const aproveitada = (d: DisciplinaMatriz) => {
+      const cat = categoriaDe(d, matriz);
+      if (cat === "opcoes") return faltaNoGrupo(grupoOpcaoDe(cursoDesc, d.conjunto) ?? -1) > 0;
+      return cat !== null && cat !== "trilhas" && falta(cat) > 0;
+    };
+    while (horas < restante) {
+      const passos = opcoesDaTrilha
+        .filter(({ d }) => !cursadas.has(d.codigo))
+        .map(({ d, cadeia }) => {
+          const novas = cadeia.filter((x) => x.conjunto !== null && !cursadas.has(x.codigo) && !destravam.has(x.codigo));
+          const daTrilha = [d, ...novas.filter((x) => x.conjunto === conj)];
+          const deFora = novas.filter((x) => x.conjunto !== conj);
+          return {
+            daTrilha,
+            deFora,
+            encadeadas: cadeia.filter((x) => x.conjunto !== null).length,
+            ganho: daTrilha.reduce((a, x) => a + x.horas.total, 0),
+            custo: deFora.filter((x) => !aproveitada(x)).reduce((a, x) => a + x.horas.total, 0),
+          };
+        })
+        .filter((x) => x.ganho > 0)
+        .sort((a, b) => a.custo - b.custo || a.deFora.length - b.deFora.length || a.encadeadas - b.encadeadas || b.ganho - a.ganho);
+      if (passos.length === 0) return null;
+      const [melhor] = passos;
+      for (const x of melhor.daTrilha) cursadas.add(x.codigo);
+      for (const x of melhor.deFora) destravam.add(x.codigo);
+      horas += melhor.ganho;
+      extra += melhor.custo;
+      encadeadas += melhor.encadeadas;
+    }
+    return { destravam, extra, encadeadas, horas };
+  };
+
+  /** Optativas que entram só para liberar matéria de uma trilha-alvo. */
+  const destravamTrilha = new Set<string>();
 
   /**
    * Escolhe, ANTES de montar os semestres, em quais trilhas o aluno vai investir.
@@ -1025,19 +1154,17 @@ export function simularFormatura(
    * com a oferta conhecida é descartada.
    */
   function escolherTrilhasAlvo(): Set<number> {
-    // Só conta a disciplina que o aluno realmente vai conseguir cursar: com
-    // pré-requisito já aprovado ou que seja obrigatória (o plano cursa todas).
-    // Uma disciplina de trilha travada atrás de uma optativa que o plano não
-    // inclui — caso de quem depende de Gestão da Informação, do 2º estrato, que
-    // não entra quando o estrato já fecha sem ela — deixa a trilha inalcançável,
-    // e escolhê-la como alvo faz a projeção nunca fechar.
-    const disponiveisPorTrilha = new Map<number, number>();
-    for (const d of candidatas) {
-      if (categoriaDe(d, matriz) !== "trilhas" || !alcancavel(d)) continue;
-      const c = d.conjunto!;
-      disponiveisPorTrilha.set(c, (disponiveisPorTrilha.get(c) ?? 0) + d.horas.total);
-    }
-
+    const motivoDaRecusa = (conj: number) => {
+      const horas = candidatas
+        .filter((d) => d.conjunto === conj && cadeiaDe(d) !== null)
+        .reduce((a, d) => a + d.horas.total, 0);
+      return horas === 0
+        ? "nenhuma matéria dela apareceu nas turmas conhecidas."
+        : `as turmas conhecidas somam ${horas}h das ${chDaTrilha(conj)}h que ela exige.`;
+    };
+    // Só conta a disciplina que o aluno consegue cursar. A que depende de optativa
+    // de fora da trilha também vale, desde que essa optativa tenha oferta, e entra
+    // no plano junto. Sem isso, Telecomunicações da 968 era dada como impossível.
     const conjuntosTrilha = Object.keys(matriz.conjuntos)
       .map(Number)
       .filter((n) => ehTrilha(cursoDesc, n));
@@ -1046,16 +1173,17 @@ export function simularFormatura(
       .map((conj) => {
         const jaTem = horasPorTrilha.get(conj) ?? 0;
         const restante = Math.max(0, chDaTrilha(conj) - jaTem);
-        const disponivel = disponiveisPorTrilha.get(conj) ?? 0;
-        return { conj, jaTem, restante, podeFechar: restante === 0 || disponivel >= restante };
+        const plano = planoDaTrilha(conj, restante);
+        return { conj, jaTem, restante, plano, custo: restante + (plano?.extra ?? 0) };
       })
-      .filter((t) => t.podeFechar)
+      .filter((t) => t.plano !== null)
       // trilha já escolhida no Planejamento primeiro; depois a já validada e a
-      // que exige menos horas para fechar
+      // que exige menos horas para fechar, contando as optativas que a destravam
       .sort(
         (a, b) =>
           Number(conjuntosFixados.has(b.conj)) - Number(conjuntosFixados.has(a.conj)) ||
-          a.restante - b.restante ||
+          a.custo - b.custo ||
+          a.plano!.encadeadas - b.plano!.encadeadas ||
           b.jaTem - a.jaTem,
       );
 
@@ -1077,7 +1205,7 @@ export function simularFormatura(
         pedida,
         nome ?? `Trilha ${pedida}`,
         nome
-          ? "não há disciplinas suficientes na oferta conhecida para ela fechar as horas exigidas."
+          ? motivoDaRecusa(Number(pedida))
           : "não é uma trilha deste curso.",
       );
     }
@@ -1106,6 +1234,12 @@ export function simularFormatura(
       }
     }
 
+    for (const t of escolhidasAlvo) {
+      for (const codigo of t.plano!.destravam) {
+        desejadas.add(codigo);
+        destravamTrilha.add(codigo);
+      }
+    }
     return new Set(escolhidasAlvo.map((t) => t.conj));
   }
 
@@ -1116,9 +1250,6 @@ export function simularFormatura(
         `o curso exige ${trilhasExigidas}. A projeção segue, mas confira a oferta no Portal.`,
     );
   }
-
-  const pendentes = new Set(candidatas.map((d) => d.codigo));
-  const porCodigo = new Map(matriz.disciplinas.map((d) => [d.codigo, d]));
 
   /**
    * Horas que as matérias pedidas e ainda não planejadas vão entregar à categoria.
@@ -1140,6 +1271,16 @@ export function simularFormatura(
   };
   /** O que falta na categoria depois de contar as pedidas que ainda vão entrar. */
   const faltaSemPedidas = (cat: IdCategoria) => Math.max(0, falta(cat) - reservadoParaPedidas(cat));
+  /** O que falta no grupo de escolha depois de contar as pedidas dele que ainda vão entrar. */
+  const faltaNoGrupoSemPedidas = (g: number) => {
+    let horas = faltaNoGrupo(g);
+    for (const codigo of desejadas) {
+      const d = porCodigo.get(codigo);
+      if (!d || !pendentes.has(codigo) || grupoOpcaoDe(cursoDesc, d.conjunto) !== g) continue;
+      if (saz.de(codigo) !== "sem_oferta") horas -= horasNoGrupo(d);
+    }
+    return Math.max(0, horas);
+  };
   const periodoAluno = perfil?.periodo ?? 1;
   /**
    * O período que o histórico declara, sem o `?? 1` acima.
@@ -1165,13 +1306,7 @@ export function simularFormatura(
   const custoParaValidar = (conj: number) => {
     const restante = faltaNaTrilha(conj);
     if (restante === 0) return 0;
-    let menor = Infinity;
-    for (const cod of pendentes) {
-      const d = porCodigo.get(cod);
-      if (d?.conjunto === conj) menor = Math.min(menor, d.horas.total);
-    }
-    if (!Number.isFinite(menor) || menor <= 0) return restante;
-    return Math.ceil(restante / menor) * menor;
+    return planoDaTrilha(conj, restante)?.horas ?? restante;
   };
 
   /**
@@ -1230,18 +1365,6 @@ export function simularFormatura(
    * entra mesmo com o grupo dela já fechado.
    */
   const destravarGrupos = () => {
-    /** Pré-requisitos ainda pendentes de `d`, ou null se algum não tem como ser cursado. */
-    const cadeiaDe = (d: DisciplinaMatriz, vistos = new Set<string>()): Set<string> | null => {
-      for (const p of d.prerequisitos) {
-        if (periodoExigido(p) !== null || vistos.has(p)) continue;
-        if (cumpre(p, perfil, mapa) || liberadoPorDesempenho(p, perfil, mapa)) continue;
-        const pre = porCodigo.get(p);
-        if (!pre || !pendentes.has(p) || saz.de(p) === "sem_oferta") return null;
-        vistos.add(p);
-        if (!cadeiaDe(pre, vistos)) return null;
-      }
-      return vistos;
-    };
     /** O plano já cursaria esta matéria sem ajuda? */
     const entraSozinha = (codigo: string) => {
       const d = porCodigo.get(codigo)!;
@@ -1250,16 +1373,27 @@ export function simularFormatura(
     };
     for (const g of cursoDesc.gruposOpcao ?? []) {
       if (faltaNoGrupo(g) === 0) continue;
-      const cadeias = [...pendentes]
+      const caminhos = [...pendentes]
         .map((c) => porCodigo.get(c)!)
         .filter((d) => grupoOpcaoDe(cursoDesc, d.conjunto) === g && saz.de(d.codigo) !== "sem_oferta")
-        .map((d) => cadeiaDe(d))
-        .filter((c) => c !== null)
-        .map((c) => [...c].filter((x) => !entraSozinha(x)));
-      if (cadeias.length === 0 || cadeias.some((c) => c.length === 0)) continue;
-      cadeias.sort((a, b) => a.length - b.length);
-      for (const codigo of cadeias[0]) desejadas.add(codigo);
+        .flatMap((d) => {
+          const cadeia = cadeiaDe(d);
+          return cadeia ? [{ codigo: d.codigo, cadeia }] : [];
+        });
+      if (caminhos.length === 0) continue;
+      const cadeias = caminhos.map((c) => c.cadeia);
+      if (caminhos.length === 1) desejadas.add(caminhos[0].codigo);
+      // A optativa que todos os caminhos pedem é escolhida já, mesmo com o grupo dela
+      // aberto. Na 819 o Projeto 3 pede o Projeto 2, e o plano cursava antes o Projeto E2.
+      for (const codigo of cadeias[0]) {
+        if (porCodigo.get(codigo)!.conjunto !== null && cadeias.every((c) => c.has(codigo))) desejadas.add(codigo);
+      }
+      const faltando = cadeias.map((c) => [...c].filter((x) => !entraSozinha(x)));
+      if (faltando.some((c) => c.length === 0)) continue;
+      faltando.sort((a, b) => a.length - b.length);
+      for (const codigo of faltando[0]) desejadas.add(codigo);
     }
+    alturaMemo.clear();
   };
   /** Maior período da matriz: depois dele, nenhuma matéria está só esperando a vez. */
   const ultimoPeriodo = Math.max(...matriz.disciplinas.map((d) => d.periodo));
@@ -1304,10 +1438,10 @@ export function simularFormatura(
         const pedida = desejadas.has(d.codigo);
         if (cat === "trilhas") {
           if (!faltaTerceiroEstrato() && !pedida) return false;
-          if (ehTrilha(cursoDesc, d.conjunto) && !trilhasAlvo.has(d.conjunto!)) return false;
+          if (ehTrilha(cursoDesc, d.conjunto) && !trilhasAlvo.has(d.conjunto!) && !destravamTrilha.has(d.codigo)) return false;
         } else if (cat === "opcoes") {
           const grupo = grupoOpcaoDe(cursoDesc, d.conjunto);
-          if (grupo === null || (faltaNoGrupo(grupo) === 0 && !pedida)) return false;
+          if (grupo === null || (faltaNoGrupoSemPedidas(grupo) === 0 && !pedida)) return false;
           if (!pedida && !cabeNaArea(d.conjunto)) return false;
         } else if (cat !== "obrigatorias" && faltaSemPedidas(cat) === 0 && !pedida) {
           return false;
@@ -1324,6 +1458,10 @@ export function simularFormatura(
         if (periodoDeclarado !== null && foraDaJanelaDePeriodo(d.periodo, periodoNoSemestre)) {
           return false;
         }
+
+        // TCC 2 espera o semestre seguinte ao do TCC 1, mesmo sem pré-requisito na matriz
+        const tcc1 = tccAntes.get(d.codigo);
+        if (tcc1 && pendentes.has(tcc1)) return false;
 
         return d.prerequisitos.every((p) => {
           const per = periodoExigido(p);
@@ -1365,10 +1503,16 @@ export function simularFormatura(
       const presaA = presaEm(a.codigo, semestreAtual) ? 1 : 0;
       const presaB = presaEm(b.codigo, semestreAtual) ? 1 : 0;
       if (presaA !== presaB) return presaB - presaA;
-      // 1. obrigatórias primeiro: são todas exigidas e destravam o resto
-      const obrA = catA === "obrigatorias" ? 1 : 0;
-      const obrB = catB === "obrigatorias" ? 1 : 0;
-      if (obrA !== obrB) return obrB - obrA;
+      // 1. o que o curso exige na época certa primeiro. O grupo de escolha entra aqui
+      //    com a obrigatória: na 968 ele é quase todo o currículo, e na 819 os três
+      //    Projetos formam uma cadeia de semestres. Por último, eles atrasam a formatura.
+      const exigidaA = catA === "obrigatorias" || catA === "opcoes" ? 1 : 0;
+      const exigidaB = catB === "obrigatorias" || catB === "opcoes" ? 1 : 0;
+      if (ordem !== "cadeia" && exigidaA !== exigidaB) return exigidaB - exigidaA;
+      if (ordem === "obrigatorias" && catA !== catB) {
+        if (catA === "obrigatorias") return -1;
+        if (catB === "obrigatorias") return 1;
+      }
       // 2. o que o aluno pediu (TASK-47) vem antes do que o motor escolheria.
       //    Não é carga a mais: a categoria fecha com a escolha dele no lugar da
       //    substituta que entraria sozinha.
@@ -1379,6 +1523,7 @@ export function simularFormatura(
       const hA = altura(a.codigo);
       const hB = altura(b.codigo);
       if (hA !== hB) return hB - hA;
+      if (ordem === "epoca" && exigidaA && exigidaB && a.periodo !== b.periodo) return a.periodo - b.periodo;
       // 4. Entre optativas, enquanto faltarem trilhas validadas, prioriza a que
       //    está mais perto de fechar as próprias 90h.
       if (catA === "trilhas" && catB === "trilhas") {
@@ -1463,7 +1608,7 @@ export function simularFormatura(
         }
         if (cat === "opcoes") {
           const grupo = grupoOpcaoDe(cursoDesc, dMatriz?.conjunto ?? null);
-          if (grupo !== null) horasPorGrupo.set(grupo, (horasPorGrupo.get(grupo) ?? 0) + horas);
+          if (grupo !== null) horasPorGrupo.set(grupo, (horasPorGrupo.get(grupo) ?? 0) + horasNoGrupo(dMatriz!));
         }
         if (dMatriz) {
           if (perfil) perfil.aprovadas.add(dMatriz.codigo);
@@ -1494,7 +1639,7 @@ export function simularFormatura(
       if (consome && chAula + d.horas.total > TETO_CH_SEMESTRE) continue;
       const grupoDaOpcao = cat === "opcoes" ? grupoOpcaoDe(cursoDesc, d.conjunto) : null;
       const pedida = desejadas.has(d.codigo);
-      if (cat === "opcoes" && (grupoDaOpcao === null || (faltaNoGrupo(grupoDaOpcao) === 0 && !pedida))) continue;
+      if (cat === "opcoes" && (grupoDaOpcao === null || (faltaNoGrupoSemPedidas(grupoDaOpcao) === 0 && !pedida))) continue;
       if (cat !== "obrigatorias" && cat !== "trilhas" && cat !== "opcoes" && faltaSemPedidas(cat) === 0 && !pedida) continue;
 
       // ---- filtro realista para o semestre atual ---------------------------
@@ -1604,7 +1749,7 @@ export function simularFormatura(
 
         if (ehTrilha(cursoDesc, conj)) {
           // fora das trilhas-alvo o estudo não aproxima de validar o piso exigido
-          if (!trilhasAlvo.has(conj)) continue;
+          if (!trilhasAlvo.has(conj) && !destravamTrilha.has(d.codigo)) continue;
 
           const horasNaTrilha = horasPorTrilha.get(conj) ?? 0;
           // Trilha já validada não recebe mais nada enquanto alguma trilha-alvo
@@ -1633,7 +1778,7 @@ export function simularFormatura(
       }
 
       if (grupoDaOpcao !== null) {
-        horasPorGrupo.set(grupoDaOpcao, (horasPorGrupo.get(grupoDaOpcao) ?? 0) + d.horas.total);
+        horasPorGrupo.set(grupoDaOpcao, (horasPorGrupo.get(grupoDaOpcao) ?? 0) + horasNoGrupo(d));
       }
 
       if (turmaEscolhida && ofertaDaDisciplina) {
@@ -1947,8 +2092,45 @@ export function simularFormatura(
       horas,
     }));
 
+  /** Optativas do plano que podem sair sem abrir nenhuma exigência, da última para a primeira. */
+  const sobram: string[] = [];
+  if (fechou) {
+    const noPlano = semestres
+      .flatMap((s) => (s.fixadoPeloPlanejamento ? [] : s.disciplinas))
+      .flatMap((d) => porCodigo.get(d.codigo) ?? []);
+    const saldo = { ...planejado };
+    for (const d of [...noPlano].reverse()) {
+      const cat = categoriaDe(d, matriz);
+      const h = d.horas.total;
+      if (cat === null || cat === "obrigatorias" || h === 0) continue;
+      if (fixadasPeloAluno.has(d.codigo) || semestreFixadoDe.has(d.codigo)) continue;
+      const dependente = [...codigosNoPlano].some(
+        (c) => !sobram.includes(c) && porCodigo.get(c)?.prerequisitos.some((p) => mapa.resolver(p) === d.codigo),
+      );
+      if (dependente) continue;
+      if (cat === "opcoes") {
+        const grupo = grupoOpcaoDe(cursoDesc, d.conjunto)!;
+        const resta = (horasPorGrupo.get(grupo) ?? 0) - horasNoGrupo(d);
+        if (resta < (matriz.conjuntos[String(grupo)]?.ch ?? 0)) continue;
+        horasPorGrupo.set(grupo, resta);
+      } else {
+        if (cumprido[cat] + saldo[cat] - h < exigido[cat]) continue;
+        if (cat === "trilhas" && ehTrilha(cursoDesc, d.conjunto)) {
+          const horas = horasPorTrilha.get(d.conjunto!) ?? 0;
+          horasPorTrilha.set(d.conjunto!, horas - h);
+          if (trilhasValidadas() < trilhasExigidas) {
+            horasPorTrilha.set(d.conjunto!, horas);
+            continue;
+          }
+        }
+        saldo[cat] -= h;
+      }
+      sobram.push(d.codigo);
+    }
+  }
+
   const disciplinasIntegralizadas = fechou && semestres.length === 0;
-  return {
+  const resultado: ResultadoSimulacao = {
     semestres,
     semestreFormatura: fechou ? semestres[semestres.length - 1]?.semestre ?? null : null,
     cursoIntegralizado:
@@ -1962,4 +2144,5 @@ export function simularFormatura(
     trilhasExigidas,
     exclusoesImpossiveis,
   };
+  return { resultado, sobram };
 }

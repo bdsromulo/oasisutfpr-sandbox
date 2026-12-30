@@ -1137,6 +1137,18 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - Publicado em `main` (merge de `fix/mobile-gating-pre-checkin`).
 
 ### Em Revisão
+- **BUG-35 — Simulador recusava trilha possível e montava plano fora de ordem:**
+  - *Trilha:* a que depende de optativa de fora era dada como impossível, caso de
+    Telecomunicações na 968 e de Inteligência Artificial na 981. A optativa agora entra no plano
+    junto, e a recusa diz quantas horas as turmas conhecidas somam.
+  - *978:* o conjunto 1140 passa a valer uma área só (`umaSoArea`), no simulador e na sugestão.
+    A fonte é o histórico, que detalha o 1140 sem a observação de carga parcial.
+  - *Ordem:* o grupo de escolha entra na época dele, junto das obrigatórias. O motor projeta três
+    ordens e fica com a que atende mais pedidos e forma antes. A optativa que sobra inteira sai.
+  - *TCC:* o TCC 2 espera o TCC 1 nas onze matrizes que não declaram o pré-requisito
+    (`src/domain/motor/tcc.ts`).
+  - *Medição:* 513 planos nos 57 cursos. 53 formam antes, 3 um semestre depois, e os com duas ou
+    mais matérias sobrando caem de 21 para 1. Contrato em `tests/simulador-trilhas-e-optativas.test.ts`.
 - **BUG-34 — Histórico coberto pelo Oásis perdia o texto selecionável:**
   - **Causa.** O PDF enviado era montado só com as imagens das páginas, para nada ficar por baixo da tarja.
   - **Correção.** `src/domain/historico/camadaDeTexto.ts` escreve por cima da imagem, invisível, só o texto que ficou à mostra. Cada letra é conferida também no desenho pronto, então texto tapado antes no PDF original não entra.
@@ -1180,7 +1192,7 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Sintoma.** Na 979 a Trilha de Formação Complementar juntava matérias de áreas diferentes e trocava a área que o aluno já tinha começado. Na 88 o aluno que misturasse trilhas no 7º período travava no 8º, por pré-requisito.
   - **Correção.** `umaSoArea` na descrição do curso, com a escolha em `src/domain/motor/umaSoArea.ts`. Simulador e sugestão de grade seguem a área já começada, depois a das matérias pedidas, depois a de maior oferta.
   - **Teste.** `tests/uma-so-area.test.ts`.
-  - **Em aberto.** A 978 tem o mesmo desenho no conjunto 1140, mas o PPC dela não está publicado. Fica sem a regra até haver confirmação.
+  - **Em aberto.** A 978 tem o mesmo desenho no conjunto 1140, mas o PPC dela não está publicado. A regra entrou no BUG-35, pelo que o histórico mostra.
 
 - **BUG-32 — IF69D aprovada não valia como ICSV30 nem como eletiva:**
   - **Causa.** Depois da nota, o Portal mostra a IF69D aprovada na tabela de matriculadas e nas eletivas com Validado "Não", e só mais tarde lança a ICSV30. O leitor descartava a linha não validada, e a regra da TASK-110 só olhava eletiva validada. As 60h sumiam dos dois lados.

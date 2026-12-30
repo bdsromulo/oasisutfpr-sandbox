@@ -141,7 +141,9 @@ export interface DescricaoCurso {
   hierarquia?: Record<number, number>;
   /**
    * Áreas de um mesmo grupo entre as quais o aluno segue uma só (TASK-116). Cada item da
-   * lista é uma área, com os conjuntos que a formam. Só entra aqui o que o PPC escreve.
+   * lista é uma área, com os conjuntos que a formam. Só entra aqui o que o PPC escreve ou o
+   * que o Histórico Escolar mostra: o detalhamento do conjunto sem a observação "validar
+   * Carga Horária Parcial em suas subáreas" só valida a subárea inteira.
    */
   umaSoArea?: number[][];
 }
@@ -339,6 +341,9 @@ export const ENG_CONTROLE_978: DescricaoCurso = {
   rotuloOpcoes: "Trilhas de Formação",
   extensaoSoObrigatorias: true,
   hierarquia: { 1146: 1140, 1147: 1140, 1148: 1140, 1149: 1140 },
+  // O histórico da 978 detalha o 1140 sem a observação de carga parcial, então só vale uma
+  // subárea inteira. A 979 tem o mesmo desenho, e o PPC dela confirma.
+  umaSoArea: [[1146], [1147], [1148], [1149]],
 };
 
 /**

@@ -1,8 +1,8 @@
-import type { DescricaoCurso } from "../cursos";
+import { grupoOpcaoDe, type DescricaoCurso } from "../cursos";
 import type { DisciplinaMatriz } from "../tipos";
 
 /**
- * Escolhe a área que o plano segue nos grupos em que o PPC aceita uma só (`umaSoArea`), e
+ * Escolhe a área que o plano segue nos grupos em que o curso aceita uma só (`umaSoArea`), e
  * devolve o teste que diz se um conjunto cabe no plano.
  *
  * A área é decidida antes do plano. A que o aluno já começou vem primeiro, depois a das
@@ -26,4 +26,18 @@ export function filtroDeArea(
     return (conjunto) => conjunto === null || melhor.includes(conjunto) || !areas.flat().includes(conjunto);
   }
   return () => true;
+}
+
+/** Horas feitas que o grupo não aproveita, por estarem numa área diferente da que o plano segue. */
+export function horasForaDaArea(
+  curso: DescricaoCurso,
+  feitas: DisciplinaMatriz[],
+  cabeNaArea: (conjunto: number | null) => boolean,
+): Map<number, number> {
+  const fora = new Map<number, number>();
+  for (const d of feitas) {
+    const grupo = grupoOpcaoDe(curso, d.conjunto);
+    if (grupo !== null && !cabeNaArea(d.conjunto)) fora.set(grupo, (fora.get(grupo) ?? 0) + d.horas.total);
+  }
+  return fora;
 }
