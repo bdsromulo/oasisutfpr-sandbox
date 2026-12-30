@@ -91,12 +91,12 @@ incluídos antes dessa data ainda não têm seção aqui.
 
 # Lote de 30/12/2026, cursos fora de Curitiba
 
-As 27 seções abaixo foram consultadas em 30/12/2026. As observações a seguir valem para todas.
+As 28 seções abaixo foram consultadas em 30/12/2026. As observações a seguir valem para todas.
 
 - O portal `www.utfpr.edu.br` ficou fora do ar em quase toda a consulta. A maior parte dos documentos veio do portal antigo, dos sites das coordenações e do SEI. Um PPC dado como não encontrado pode estar no portal novo.
-- Os contatos foram lidos no portal antigo, em páginas modificadas entre 2019 e 2023. Confira no portal novo antes de escrever para alguém.
+- Os contatos foram lidos no portal antigo, em páginas modificadas entre 2019 e 2024. Confira no portal novo antes de escrever para alguém.
 - A vigência foi conferida nas ofertas de 2025/1 a 2026/2. Fora os casos anotados na seção do curso, a matriz abre turmas desde o 1º período e é a atual.
-- A [Resolução COGEP 168/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3086442&id_orgao_publicacao=0) criou três optativas de Francês para Fins Acadêmicos em cursos com dupla diplomação na França. Elas não aparecem no Portal do Aluno nas matrizes 130, 172, 179, 60, 63, 820, 822 e 827, que são de cursos citados na resolução. Quase todas essas matrizes são de 2023, posteriores à resolução, e o PPC novo pode ter deixado as optativas de fora.
+- A [Resolução COGEP 168/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3086442&id_orgao_publicacao=0) criou três optativas de Francês para Fins Acadêmicos em cursos com dupla diplomação na França. Elas não aparecem no Portal do Aluno nas matrizes 130, 172, 179, 60, 63, 819, 820, 822 e 827, que são de cursos citados na resolução. Quase todas essas matrizes são de 2023, posteriores à resolução, e o PPC novo pode ter deixado as optativas de fora.
 - Onde o Portal e o documento discordam, o Oásis mantém o dado do Portal.
 
 ## Engenharia Química, Apucarana (36)
@@ -282,7 +282,7 @@ As 27 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 **Contatos**
 
-- Coordenação: (43) 3133-3804, sem e-mail de setor na página do curso
+- Coordenação: comat-cp@utfpr.edu.br, (43) 3133-3804
 - Secretaria das coordenações: seccoord-cp@utfpr.edu.br, (43) 3520-4064
 - Departamento de Educação (DEPED): deped-cp@utfpr.edu.br, (43) 3133-3774
 - DIRGRAD: dirgrad-cp@utfpr.edu.br
@@ -615,7 +615,7 @@ As 27 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 **Contatos**
 
-- Coordenação: (42) 3220-7082, sem e-mail de setor na página do curso
+- Coordenação: coeme-pg@utfpr.edu.br, (42) 3220-7082
 - DIRGRAD: dirgrad-pg@utfpr.edu.br
 
 ## Ciência da Computação, Ponta Grossa (826)
@@ -683,7 +683,41 @@ As 27 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 **Contatos**
 
-- Coordenação: (42) 3220-4825, sem e-mail de setor na página do curso
+- Coordenação: coelt-pg@utfpr.edu.br, (42) 3220-4825
+- DIRGRAD: dirgrad-pg@utfpr.edu.br
+
+## Engenharia de Produção, Ponta Grossa (819)
+
+**Fontes**
+
+- [Resolução COGEP 296/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3573329&id_orgao_publicacao=0), que aprovou o PPC com 4290h a partir de 2023/1
+- [Resolução COGEP 659/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5245043&id_orgao_publicacao=0), que criou as versões de extensão dos Projetos Interdisciplinares a partir de 2025/1
+- Resoluções [357/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3868712&id_orgao_publicacao=0), [699/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5497621&id_orgao_publicacao=0), [777/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6027196&id_orgao_publicacao=0) e [807/2026](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=6337250&id_orgao_publicacao=0), que alteraram a 819
+- [PPC de 2014](https://antigo.utfpr.edu.br/cursos/coordenacoes/graduacao/ponta-grossa/pg-engenharia-de-producao/documentos/documentos-do-curso-de-engenharia-de-producao/ppe-ep-versao-final-1.pdf) e [tabela de equivalentes da matriz 77](https://antigo.utfpr.edu.br/cursos/coordenacoes/graduacao/ponta-grossa/pg-engenharia-de-producao/documentos/documentos-do-curso-de-engenharia-de-producao/equivalencias.pdf), anteriores à 819, que servem só de contexto
+
+**Conferido**
+
+- Total de 4290h igual ao da resolução.
+- As unidades incluídas pela 357/2023, pela 777/2026 e pela 807/2026 estão na matriz, com a mesma carga. As duas que a 777/2026 excluiu já saíram.
+- Os pré-requisitos alterados pela 699/2025 e pela 807/2026 estão na matriz.
+- A 383/2023 mexe só na matriz 77.
+
+**Projetos Interdisciplinares (conjuntos 805, 806 e 807):** o aluno faz uma das duas versões em cada período. Nenhum documento diz isso com essas palavras, mas três dados apontam para o mesmo lado.
+
+- A 659/2025 criou a versão de extensão dos três projetos com a mesma carga da comum. As duas são da mesma etapa do curso.
+- O total de 4290h só fecha com uma versão por conjunto. As optativas somam 555h, com 120h, 120h e 135h dos projetos, 120h profissionalizantes e 60h de Humanidades.
+- Em 2025/2 e em 2026/2, EP55G e EP55GE abriram no mesmo horário e na mesma sala, com vagas separadas. EP57G e EP57GE fizeram o mesmo em 2026/2.
+
+**Troca de versão no meio do curso:** no Portal do Aluno, EP57GE pede EP55GE e EP59BE pede EP57GE, enquanto a versão comum pede a comum. A resolução cita só "Projeto Interdisciplinar 1" e "Projeto Interdisciplinar 2". Não achamos documento que diga se quem fez uma versão pode seguir na outra.
+
+**Divergência:** a 659/2025 dá 135h de extensão ao Projeto Interdisciplinar 3 Extensão. O Portal do Aluno traz a EP59BE com 135h de total e 120h de extensão.
+
+**Não encontrado:** o PPC de 2023, que está no SEI com o número 3205327 e não foi publicado. Sem ele, ficou sem conferência se as horas da versão de extensão abatem as 435h de extensão do curso.
+
+**Contatos**
+
+- Coordenação: coenp-pg@utfpr.edu.br, (42) 3220-4893
+- Secretaria do curso: (42) 3220-4872
 - DIRGRAD: dirgrad-pg@utfpr.edu.br
 
 ## Engenharia de Computação, Toledo (55)
