@@ -7,6 +7,7 @@ import {
   grupoOpcaoDe,
   ehEnade,
 } from "../cursos";
+import { nomeLegivel } from "../nomeLegivel";
 import { criarMapaIdentidade } from "./identidade";
 
 /**
@@ -429,7 +430,8 @@ function montarBoardRaias(
     arestas,
     faixas,
     colunas: [],
-    largura: xDaColuna(maxColunas - 1) + LARGURA_NO + PADDING,
+    // Com uma coluna só, o título quebrava e o subtítulo sumia atrás do primeiro bloco.
+    largura: xDaColuna(Math.max(maxColunas, 3) - 1) + LARGURA_NO + PADDING,
     altura: yAtual + PADDING,
   };
 }
@@ -488,6 +490,8 @@ export function montarBoardOpcoes(matriz: Matriz, codigosAbertos: Set<string>): 
     ...(curso.gruposOpcao ?? []),
     ...curso.categorias.filter((c) => c.id !== "eletivas" && c.id !== "segundoEstrato").map((c) => c.conjunto),
   ];
+  /** Grupo de cada raia que é só uma parte dele. */
+  const grupoDaParte = new Map<number, number>();
   const raias: Raia[] = conjuntos
     .map((g) => {
       const conj = matriz.conjuntos[String(g)];
@@ -504,13 +508,34 @@ export function montarBoardOpcoes(matriz: Matriz, codigosAbertos: Set<string>): 
         ),
       };
     })
-    .sort((a, b) => a.nome.localeCompare(b.nome, "pt-BR"));
+    .sort((a, b) => a.nome.localeCompare(b.nome, "pt-BR"))
+    .flatMap((raia) => {
+      // Grupo dividido em trilhas ou áreas ganha uma raia para cada uma. Numa raia só, quem
+      // cursa a 961 não via quais matérias são da Trilha Projetar e quais da Gerenciar.
+      if (!curso.mostraAreas || !(curso.gruposOpcao ?? []).includes(raia.id)) return [raia];
+      const partes = [...new Set(raia.disciplinas.map((d) => d.conjunto!))].sort((a, b) => a - b);
+      if (partes.length < 2) return [raia];
+      return partes.map((id): Raia => {
+        if (id !== raia.id) grupoDaParte.set(id, raia.id);
+        return {
+          id,
+          nome: matriz.conjuntos[String(id)]?.nome ?? raia.nome,
+          ch: raia.ch,
+          disciplinas: raia.disciplinas.filter((d) => d.conjunto === id),
+        };
+      });
+    });
 
+  const materias = (r: Raia) => `${r.disciplinas.length} ${r.disciplinas.length === 1 ? "disciplina" : "disciplinas"}`;
   return montarBoardRaias(matriz, raias, "opcao", (r) => {
+    const grupo = grupoDaParte.get(r.id);
+    if (grupo !== undefined) {
+      const abertas = r.disciplinas.reduce((a, d) => a + (d.horas.total || d.horas.chead), 0);
+      const umaSo = curso.umaSoArea?.some((area) => area.includes(r.id)) ? " numa só área" : "";
+      return `parte de ${nomeLegivel(matriz.conjuntos[String(grupo)]?.nome)}, que pede ${r.ch}h${umaSo} · ${abertas}h abertas · ${materias(r)}`;
+    }
     const ofertadas = r.disciplinas.reduce((a, d) => a + (d.horas.total || d.horas.chead), 0);
-    return `escolher ${r.ch}h de ${ofertadas}h abertas · ${r.disciplinas.length} ${
-      r.disciplinas.length === 1 ? "disciplina" : "disciplinas"
-    }`;
+    return `escolher ${r.ch}h de ${ofertadas}h abertas · ${materias(r)}`;
   });
 }
 

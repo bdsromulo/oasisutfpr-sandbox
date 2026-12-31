@@ -64,7 +64,7 @@ export function rotulosClassificacaoCatalogo(
   matriz: Matriz,
   disciplina: DisciplinaMatriz,
   categoria: Exclude<CategoriaCatalogo, "todas">,
-): { categoria: string; trilha: string | null } {
+): { categoria: string; trilha: string | null; grupo?: string } {
   const curso = descricaoDoCurso(matriz);
   let conjunto = disciplina.conjunto;
 
@@ -82,9 +82,23 @@ export function rotulosClassificacaoCatalogo(
     nomeConjunto !== null &&
     (categoria === "trilhas" || /^trilha\b/i.test(nomeConjunto));
 
+  // O grupo ou a área de onde a matéria sai. "Opção curricular" sozinha não dizia qual das
+  // cargas ela fecha, e a 959 tem três grupos de optativas.
+  const nomeProprio = disciplina.conjunto === null ? null : matriz.conjuntos[String(disciplina.conjunto)]?.nome ?? null;
+  const mostraGrupo =
+    (categoria === "opcoes" || categoria === "eletivas") &&
+    nomeProprio !== null &&
+    !/^(optativas|disciplinas eletivas)$/i.test(nomeProprio.trim()) &&
+    (!ehTrilhaNomeada || (!!curso.mostraAreas && nomeProprio !== nomeConjunto));
+
   return {
-    categoria: ROTULOS_CLASSIFICACAO[categoria],
+    // Conjunto de 0h, como o das turmas presenciais da 173, é optativa que nenhuma carga pede.
+    categoria:
+      categoria === "eletivas" && matriz.cargas.eletiva === 0 && disciplina.conjunto !== null
+        ? "Optativa sem carga exigida"
+        : ROTULOS_CLASSIFICACAO[categoria],
     trilha: ehTrilhaNomeada ? nomeConjunto : null,
+    ...(mostraGrupo ? { grupo: nomeProprio } : {}),
   };
 }
 
@@ -425,7 +439,9 @@ export function TelaCatalogo(props: {
     ...(temBlocoTrilhas
       ? [["trilhas", curso.matriz === 981 ? "Trilhas em Computação (3º Estrato)" : "Optativas em Trilhas"] as [CategoriaCatalogo, string]]
       : []),
-    ["eletivas", "Eletivas"],
+    ...(matriz.cargas.eletiva > 0 || itensDisciplinas.some((item) => item.categoria === "eletivas")
+      ? [["eletivas", matriz.cargas.eletiva > 0 ? "Eletivas" : "Eletivas e optativas sem carga exigida"] as [CategoriaCatalogo, string]]
+      : []),
     ...(exigeExtensao(matriz) ? [["extensao", "Extensão"] as [CategoriaCatalogo, string]] : []),
   ];
 
@@ -821,6 +837,7 @@ export function TelaCatalogo(props: {
                     {classificacao.trilha && (
                       <Badge tom="acento">{nomeLegivel(classificacao.trilha)}</Badge>
                     )}
+                    {classificacao.grupo && <Badge tom="neutro">{nomeLegivel(classificacao.grupo)}</Badge>}
                   </div>
 
                   {/* Detalhes do cumprimento ou pré-requisitos */}
@@ -841,7 +858,10 @@ export function TelaCatalogo(props: {
                           <div className="flex flex-wrap items-center gap-1">
                             <span className="font-semibold text-zinc-500">Pré-requisito:</span>
                             <span className="font-mono text-zinc-700 dark:text-zinc-300 font-semibold">
-                              {renderizarTextoComCodigos(d.prerequisitos.join(", "), matriz)}
+                              {renderizarTextoComCodigos(
+                                d.prerequisitos.map((p) => p.replace(/^Per[ií]odo:(\d+)$/i, "$1º período")).join(", "),
+                                matriz,
+                              )}
                             </span>
                           </div>
                         ) : (
@@ -872,7 +892,7 @@ export function TelaCatalogo(props: {
                         : curso.naoValidaveis.includes(Number(item.disciplina.conjunto))
                           ? "Optativa Isolada"
                           : "Trilha")}
-                    {item.categoria === "eletivas" && "Eletiva"}
+                    {item.categoria === "eletivas" && classificacao.categoria === "Eletiva" && "Eletiva"}
                     {item.categoria === "extensao" && "Extensão"}
                   </span>
                 </div>

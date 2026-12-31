@@ -181,6 +181,18 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Testado.** Suíte, `tools/tests`, build e Chrome sem interface em 390 e 1366 pixels, claro e escuro, no BSI 981 e na Engenharia Mecatrônica de Ponta Grossa, com semestre sem turmas, curso extinto, rede fora e teclado.
   - **Falta.** Validação do dono no sandbox, promoção à produção e item em Novidades.
 
+- **TASK-120 — Revisão dos cursos enviados pelos alunos:**
+  - **Pedido do dono (31/12/2026).** Testar todos os cursos novos antes de avisar quem enviou, com prints, simulação de formatura, trilhas e PPCs. O que ficar sem resposta nas fontes vira pergunta à coordenação.
+  - **Conferido.** As 72 matrizes novas, com calouro e com aluno fictício de quatro semestres. A formatura fecha em todas, sem matéria adiantada mais de dois períodos. No Chrome, 1366 pixels no claro e 390 no escuro, sem erro no console nem página que role de lado.
+  - **Mapa de optativas.** Grupo dividido em trilhas ou áreas ganha uma raia para cada uma (`mostraAreas`). Antes, na 961, as trilhas Projetar, Planejar e Gerenciar vinham misturadas. A raia tem largura mínima, porque com uma coluna o título quebrava e o subtítulo sumia.
+  - **Catálogo.** Mostra o grupo da optativa e o pré-requisito de período por extenso. Optativa de conjunto com 0h não é mais chamada de eletiva, e a categoria Eletivas some de curso que não pede nenhuma.
+  - **Simulador e Situação.** A etiqueta da matéria traz o nome do grupo. Na 74 de Londrina a Situação avisa que o Portal ainda não lista as optativas. A linha Optativas abre a lista certa.
+  - **Nomes.** `src/domain/nomeLegivel.ts` corrige na tela as siglas e os erros de digitação do Portal, como "Suoervisionado" e "Cnc". Os JSON seguem como a fonte.
+  - **Celular.** A aba Obrigatórias do mapa não corta mais o nome.
+  - **Em aberto com as coordenações.** 961, 173 e 191, 74 e 819. As perguntas estão em `docs/FONTES-CURSOS.md`, e os e-mails esperam o aval do dono.
+  - **Testado.** `tests/revisao-cursos-novos.test.ts`, suíte inteira e build.
+  - **Falta.** Validação do dono no sandbox.
+
 - **TASK-119 — Cursos dos outros câmpus enviados pelos alunos:**
   - **Pedido do dono (31/12/2026).** Incluir no sandbox as 21 matrizes prontas dos outros câmpus.
   - **Feito.** Entraram 20 matrizes. Apucarana (34 e 37), Campo Mourão (86), Cornélio Procópio (171 e 191), Dois Vizinhos (52, 61 e 66), Guarapuava (22 e 27), Londrina (59, 70 e 74), Medianeira (655), Pato Branco (639), Ponta Grossa (821), Santa Helena (11 e 14) e Toledo (58 e 61). O Oásis passa a atender 82 matrizes de 75 cursos, nos 13 câmpus.

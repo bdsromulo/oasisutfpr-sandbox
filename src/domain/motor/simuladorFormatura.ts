@@ -1882,7 +1882,7 @@ function projetar(
             const horas = Math.min(faltaNoGrupo(g), 60, TETO_CH_SEMESTRE - chAula);
             escolhidas.push({
               codigo: `PLACEHOLDER_opcoes_${g}_${faltaNoGrupo(g)}`,
-              nome: `Optativa de ${matriz.conjuntos[String(g)]?.nome ?? "Opções"} (${horas}h)`,
+              nome: `${matriz.conjuntos[String(g)]?.nome ?? "Optativas"}, ${horas}h a escolher`,
               horas,
               categoria: "opcoes",
               sazonalidade: "ambos",

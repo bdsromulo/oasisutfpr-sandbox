@@ -379,7 +379,7 @@ export function TelaFluxograma(props: {
                   : "bg-zinc-50/90 text-zinc-700 hover:bg-utfpr-50 dark:bg-zinc-800/60 dark:text-zinc-300"
               }`}
             >
-              <span>{op.icone}</span>
+              <span className="max-sm:hidden">{op.icone}</span>
               <span className="truncate">{op.rotulo}</span>
               <span
                 className={`shrink-0 rounded-full px-2 py-0.5 font-mono text-[11px] font-bold ${
@@ -513,7 +513,7 @@ export function TelaFluxograma(props: {
             >
               <div className="px-4 pt-3">
                 <div className="font-display text-sm font-bold tracking-tight text-zinc-800 dark:text-zinc-200">
-                  {f.rotulo}
+                  {nomeLegivel(f.rotulo)}
                 </div>
                 {f.subrotulo && (
                   <div className="text-[11px] font-medium text-zinc-500 dark:text-zinc-500">

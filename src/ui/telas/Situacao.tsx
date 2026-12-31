@@ -468,7 +468,7 @@ export function TelaSituacao(props: {
             cumprido={painel.opcoes.cumprido}
             exigido={painel.opcoes.exigido}
             concluidas={concluidasMapa.opcoes}
-            categoria="todas"
+            categoria="opcoes"
             onAbrirCatalogo={onAbrirCatalogo}
             rodape={
               painel.opcoes.gruposCumpridos === painel.opcoes.grupos.length
@@ -488,6 +488,9 @@ export function TelaSituacao(props: {
                           Em aberto {abertos.slice(0, 2).map((g) => nomeLegivel(g.nome)).join(", ")}
                           {abertos.length > 2 && ` … e mais ${abertos.length - 2}`}
                         </span>
+                        {!matriz.disciplinas.some((d) => ehGrupoOpcao(cursoDesc, d.conjunto)) && (
+                          <span className="block">A matriz do Portal ainda não traz as matérias. Consulte a coordenação.</span>
+                        )}
                       </span>
                     );
                   })()
