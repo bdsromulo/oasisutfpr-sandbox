@@ -140,11 +140,19 @@ import { ModalNovidades } from "./telas/ModalNovidades";
 import { AvisoMedicao } from "./telas/AvisoMedicao";
 import { analytics } from "./analytics";
 import { MenuComandos } from "./MenuComandos";
+import { BarraDoApp } from "./app/BarraDoApp";
+import { CartaoInstalar, useInstalarApp } from "./app/ConviteInstalacao";
+import { entregarArquivo } from "./app/entregarArquivo";
+import { useModoApp } from "./app/modoApp";
+import { lerAtalho, rolarAoTopo, TITULO_DA_ABA, useRolagemPorTela } from "./app/navegacao";
+import { vigiarVersao } from "./app/servico";
+import { TelaMais } from "./app/TelaMais";
 import { atalhoAbreMenu, GRUPO_DISCIPLINAS, type Comando, comandosDosGuias } from "./comandos";
 import { nomeLegivel } from "./textos";
 import { comTransicao } from "./transicao";
 import { linkDeEnvio } from "./rotaDeEnvio";
 import { AvisoBeta } from "./telas/AvisoBeta";
+import type { EtapaEntrada } from "./telas/Checkin";
 import type { ConsultaArquivada } from "./telas/SemestresArquivados";
 import { TelaTurmasDoCurso } from "./telas/TurmasDoCurso";
 import { preverOferta, VOLTARAM, type OfertaPrevista } from "../domain/motor/previsaoOferta";
@@ -334,6 +342,7 @@ function rolarDepoisDoHistorico(rolar: () => void) {
 
 function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
   const toasts = useToasts();
+  const { publicarUmaVez } = toasts;
   // Como saiu do PDF. É o que se guarda e exporta; as telas leem `perfil`, abaixo.
   const [perfilDoHistorico, setPerfil] = useState<PerfilAluno | null>(lerPerfil);
   const [checkinConcluido, setCheckinConcluido] = useState<boolean>(
@@ -341,11 +350,18 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
   );
   const [saiu, setSaiu] = useState(() => localStorage.getItem(CHAVE_SAIU) === "true");
   const [modalSairAberto, setModalSairAberto] = useState(false);
-  const [abaEscolhida, setAba] = useState<AbaPrincipal>(() => (lerPerfil() ? "situacao" : "planejamento"));
+  // Aplicativo instalado (TASK-122): moldura própria em volta das mesmas telas.
+  const modoApp = useModoApp();
+  const [maisAberto, setMaisAberto] = useState(false);
+  const [etapaEntrada, setEtapaEntrada] = useState<EtapaEntrada>("inicio");
+  const [atalho] = useState(() => lerAtalho(window.location.search));
+  const [abaEscolhida, setAba] = useState<AbaPrincipal>(() =>
+    lerPerfil() ? (atalho?.aba ?? "situacao") : "planejamento",
+  );
   const [abaSituacao, setAbaSituacao] = useState<AbaSituacao>("painel");
   // Menu "Avalie os professores do semestre" em Minha Situação, recolhido por padrão.
   const [menuAvaliacaoAberto, setMenuAvaliacaoAberto] = useState(false);
-  const [abaPlanejamento, setAbaPlanejamento] = useState<AbaPlanejamento>("cursar");
+  const [abaPlanejamento, setAbaPlanejamento] = useState<AbaPlanejamento>(atalho?.planejamento ?? "cursar");
   const [categoriaCatalogo, setCategoriaCatalogo] = useState<CategoriaCatalogo>("todas");
   const [layout, setLayout] = useState<Layout>(
     () => (localStorage.getItem(CHAVE_LAYOUT) as Layout) ?? "oasis",
@@ -866,7 +882,8 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
   // alcança ficar sem os parâmetros e um recarregar não reabrir o guia.
   useEffect(() => {
     const endereco = new URL(window.location.href);
-    if (!endereco.searchParams.has("guia")) return;
+    if (!endereco.searchParams.has("guia") && !endereco.searchParams.has("ir")) return;
+    endereco.searchParams.delete("ir");
     endereco.searchParams.delete("guia");
     endereco.searchParams.delete("matriz");
     window.history.replaceState(window.history.state, "", endereco.pathname + endereco.search + endereco.hash);
@@ -882,23 +899,60 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
   useCamadaModal(mobileGradeDrawerAberto, () => setMobileGradeDrawerAberto(false), "mobileGradeDrawerAberto");
   useCamadaHistorico(menuComandosAberto, () => setMenuComandosAberto(false), "menuComandosAberto");
 
-  // Medição no GoatCounter (TASK-92). O endereço não muda ao trocar de tela,
-  // então cada tela vai como caminho virtual e o curso como evento.
+  // No aplicativo o voltar passa pela aba inicial antes de sair. Semestres arquivados abre a
+  // partir de Mais e volta para lá.
+  const abaInicial: AbaPrincipal = perfil ? "situacao" : "planejamento";
+  const voltarDaAba = () =>
+    comTransicao(() => {
+      if (aba === "arquivados" && !soOferta) setMaisAberto(true);
+      setAba(abaInicial);
+    });
+  useCamadaHistorico(modoApp && dentroDaPlataforma && aba !== abaInicial, voltarDaAba, "abaDoApp");
+  useCamadaHistorico(modoApp && maisAberto, () => setMaisAberto(false), "maisDoApp");
+  useCamadaHistorico(modoApp && !dentroDaPlataforma && etapaEntrada !== "inicio", () => setEtapaEntrada("inicio"), "etapaEntrada");
   useEffect(() => {
-    telemetria.tela(
-      caminhoDaTela({
-        checkinVisivel: !dentroDaPlataforma,
-        comoUsarAberta,
-        sobreAberta,
-        giAberta,
-        guia: guiaAberto?.tipo ?? null,
-        naoMapeadoAberto: naoMapeado !== null,
-        aba,
-        abaSituacao,
-        abaPlanejamento,
+    // Entrou ou saiu da plataforma: a moldura recomeça do início.
+    setMaisAberto(false);
+    setEtapaEntrada("inicio");
+  }, [dentroDaPlataforma]);
+  useEffect(() => {
+    if (!modoApp) return;
+    return vigiarVersao(() =>
+      publicarUmaVez({
+        chave: "versao-nova",
+        tom: "info",
+        titulo: "Há uma versão nova do Oásis",
+        descricao: "Seus dados continuam neste aparelho.",
+        acao: { rotulo: "Atualizar", executar: () => window.location.reload() },
+        duracaoMs: 0,
       }),
     );
-  }, [dentroDaPlataforma, comoUsarAberta, sobreAberta, giAberta, guiaAberto, naoMapeado, aba, abaSituacao, abaPlanejamento]);
+  }, [modoApp, publicarUmaVez]);
+  const instalarApp = useInstalarApp(dentroDaPlataforma ? exportarSavefile : null);
+
+  // Medição no GoatCounter (TASK-92). O endereço não muda ao trocar de tela,
+  // então cada tela vai como caminho virtual e o curso como evento.
+  const caminho = caminhoDaTela({
+    checkinVisivel: !dentroDaPlataforma,
+    comoUsarAberta,
+    sobreAberta,
+    giAberta,
+    guia: guiaAberto?.tipo ?? null,
+    naoMapeadoAberto: naoMapeado !== null,
+    aba,
+    abaSituacao,
+    abaPlanejamento,
+  });
+  const telaInterna = !!guiaAberto || comoUsarAberta || sobreAberta || giAberta || naoMapeado !== null;
+  const maisVisivel = modoApp && maisAberto && !telaInterna;
+  useRolagemPorTela(
+    modoApp,
+    maisVisivel ? "/mais" : dentroDaPlataforma ? caminho : `${caminho}/${etapaEntrada}`,
+    (tela) => tela === "/mais" || /^\/(situacao|planejamento|simulador|match|arquivados|completar)/.test(tela),
+  );
+  useEffect(() => {
+    telemetria.tela(caminho);
+  }, [caminho]);
   const medidas = medidasDeEntrada({
     temPerfil: !!perfil,
     checkinConcluido,
@@ -937,6 +991,11 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
       }
     }
     aplicarTema(preferencias.tema);
+    // A barra do sistema acompanha o tema escolhido, que pode ser o contrário do aparelho.
+    document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]').forEach((meta) => {
+      const escuro = preferencias.tema === "sistema" ? meta.media.includes("dark") : preferencias.tema === "escuro";
+      meta.content = escuro ? "#09090b" : "#fafafa";
+    });
 
     if (preferencias.tema === "sistema") {
       const media = window.matchMedia("(prefers-color-scheme: dark)");
@@ -1076,13 +1135,8 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
 
   function exportarSavefile() {
     const savefile = montarSavefileAtual();
-    const blob = new Blob([JSON.stringify(savefile, null, 2)], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement("a");
-    link.href = url;
-    link.download = `oasis-utfpr-${new Date().toISOString().slice(0, 10)}.oasis.json`;
-    link.click();
-    URL.revokeObjectURL(url);
+    const nome = `oasis-utfpr-${new Date().toISOString().slice(0, 10)}.oasis.json`;
+    void entregarArquivo(new File([JSON.stringify(savefile, null, 2)], nome, { type: "application/json" }));
   }
 
   async function analisarSavefile(arquivo: File): Promise<SavefileOasis> {
@@ -1454,6 +1508,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
       setGiAberta(false);
       setNaoMapeado(null);
       setModalConfigAberto(false);
+      setMaisAberto(false);
       fn();
     };
     const abrirCatalogo = (busca: string) =>
@@ -1630,7 +1685,8 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
     !giAberta &&
     !comoUsarAberta &&
     !guiaAberto &&
-    !naoMapeado;
+    !naoMapeado &&
+    !maisVisivel;
 
   /** Contexto do reporte geral, montado quando o formulário abre. Só dado público da tela. */
   function contextoDaTela(): ContextoReporte {
@@ -1656,9 +1712,100 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
     });
   }
 
+  const abrirComoUsar = () => {
+    setGuiaAberto(null);
+    setGiAberta(false);
+    setSobreAberta(false);
+    setComoUsarAberta(true);
+  };
+  const abrirSobre = () => {
+    setGuiaAberto(null);
+    setGiAberta(false);
+    setComoUsarAberta(false);
+    setSobreAberta(true);
+  };
+
+  /** Título e volta da barra do aplicativo, na mesma ordem em que as telas são escolhidas abaixo. */
+  function barraDoApp(): { titulo: string; subtitulo?: string; onVoltar?: () => void } {
+    if (guiaAberto) return { titulo: TITULO_GUIA[guiaAberto.tipo], onVoltar: () => setGuiaAberto(null) };
+    if (comoUsarAberta) return { titulo: "Como usar", onVoltar: () => setComoUsarAberta(false) };
+    if (sobreAberta) return { titulo: "Sobre o projeto", onVoltar: () => setSobreAberta(false) };
+    if (giAberta) return { titulo: "Gestão da Informação", onVoltar: () => setGiAberta(false) };
+    if (naoMapeado) return { titulo: "Curso não mapeado", onVoltar: () => setNaoMapeado(null) };
+    if (maisVisivel) return { titulo: "Mais", onVoltar: dentroDaPlataforma ? undefined : () => setMaisAberto(false) };
+    if (!dentroDaPlataforma) {
+      if (etapaEntrada === "inicio") return { titulo: "Oásis UTFPR" };
+      return {
+        titulo: etapaEntrada === "curso" ? "Entrar sem histórico" : "Cursos atendidos",
+        onVoltar: () => setEtapaEntrada("inicio"),
+      };
+    }
+    return {
+      titulo: TITULO_DA_ABA[aba],
+      subtitulo: `${dadosCurso.rotuloCurto} · ${soOferta ? matriz.campus : `Matriz ${matriz.matriz}`}${perfil ? ` · ${perfil.periodo}º período` : ""}`,
+      onVoltar: aba === "arquivados" && !soOferta ? voltarDaAba : undefined,
+    };
+  }
+
+  const telaMais = maisVisivel && (
+    <TelaMais
+      conta={
+        dentroDaPlataforma
+          ? {
+              nome: perfil?.nome ?? dadosCurso.rotuloCurto,
+              detalhe: `${dadosCurso.rotulo}${soOferta ? "" : `, matriz ${matriz.matriz}`}`,
+            }
+          : null
+      }
+      tema={preferencias.tema}
+      onMudarTema={(tema) => setPreferencias({ ...preferencias, tema })}
+      novidadePorLer={!novidadesLidas}
+      onAbrirArquivados={
+        soOferta
+          ? undefined
+          : () =>
+              comTransicao(() => {
+                setMaisAberto(false);
+                setAba("arquivados");
+              })
+      }
+      onAbrirConfiguracoes={() => setModalConfigAberto(true)}
+      onAbrirNovidades={abrirNovidades}
+      onAbrirComoUsar={() => comTransicao(abrirComoUsar)}
+      onAbrirSobre={() => comTransicao(abrirSobre)}
+      onSair={() => setModalSairAberto(true)}
+      reporte={
+        <PilulaFaleConosco
+          linhaDoApp
+          contextoDaTela={contextoDaTela}
+          gerarSavefile={dentroDaPlataforma ? montarSavefileAtual : null}
+          identidade={identidadeReporte}
+        />
+      }
+      avisoDeTeste={
+        __OASIS_BETA__ ? (
+          <AvisoBeta
+            contextoDaTela={contextoDaTela}
+            gerarSavefile={dentroDaPlataforma ? montarSavefileAtual : null}
+            identidade={identidadeReporte}
+          />
+        ) : null
+      }
+    />
+  );
+
   return (
     <ProvedorFicha abrir={abrirFicha}>
-    <div className={`mx-auto max-w-6xl px-4 pt-4 sm:pt-6 lg:pb-20 ${navMobileVisivel ? "pb-[calc(9rem+env(safe-area-inset-bottom))]" : "pb-[calc(5rem+env(safe-area-inset-bottom))]"}`}>
+    <div className={`mx-auto max-w-6xl px-4 pt-4 app:pt-0 sm:pt-6 lg:pb-20 ${navMobileVisivel ? "pb-[calc(9rem+env(safe-area-inset-bottom))]" : "pb-[calc(5rem+env(safe-area-inset-bottom))]"}`}>
+      {modoApp ? (
+        <BarraDoApp
+          {...barraDoApp()}
+          teste={__OASIS_BETA__}
+          onBuscar={() => setMenuComandosAberto(true)}
+          onNovidades={dentroDaPlataforma && !novidadesLidas && !telaInterna ? abrirNovidades : undefined}
+          onMais={!dentroDaPlataforma && !telaInterna && !maisVisivel ? () => setMaisAberto(true) : undefined}
+        />
+      ) : (
       <header className="mb-6 flex items-center justify-between gap-3 border-b border-zinc-200 pb-4 sm:mb-8 sm:pb-6 dark:border-zinc-800">
         <div className="flex min-w-0 items-center gap-3">
           <LogoUTFPR className="h-9 w-9 shrink-0" />
@@ -1823,10 +1970,18 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
           )}
         </div>
       </header>
+      )}
+
+      {!modoApp && instalarApp.convidar && !telaInterna && (
+        <CartaoInstalar onInstalar={() => void instalarApp.instalar()} />
+      )}
+      {instalarApp.guia}
 
       {/* Antes de qualquer outro aviso e em qualquer tela, inclusive as de
           material do projeto: o beta é o mesmo código do site, e quem chega por
           um link não teria como saber que está numa cópia de teste. */}
+      {/* No aplicativo a barra mostra "Teste", e a faixa inteira fica na tela Mais. */}
+      <div className="app:hidden">
       {__OASIS_BETA__ && (
         <AvisoBeta
           contextoDaTela={contextoDaTela}
@@ -1834,6 +1989,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
           identidade={identidadeReporte}
         />
       )}
+      </div>
 
       {/* Banner do período escolhido. Fica fora do "Sobre", que é material do
           projeto e não do semestre.
@@ -1845,7 +2001,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
       {/* Uma linha só, com o detalhe sob demanda. A versão anterior ocupava
           um quarto da tela do celular antes de qualquer conteúdo. O essencial
           (planejamento, turmas prováveis, vão mudar) continua sempre visível. */}
-      {dentroDaPlataforma && aba !== "arquivados" && descritorSemestre.estado === "planejamento" && !sobreAberta && !comoUsarAberta && !guiaAberto && !naoMapeado && (
+      {dentroDaPlataforma && !maisVisivel && (!modoApp || aba === "planejamento") && aba !== "arquivados" && descritorSemestre.estado === "planejamento" && !sobreAberta && !comoUsarAberta && !guiaAberto && !naoMapeado && (
         <details className="group mb-5 rounded-xl border border-zinc-200 bg-white text-sm text-zinc-800 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200">
           <summary className="flex min-h-11 cursor-pointer list-none items-center gap-2.5 px-3.5 py-2.5 [&::-webkit-details-marker]:hidden">
             <IconClipboard className="h-4 w-4 shrink-0 text-emerald-700 dark:text-emerald-400" />
@@ -1875,7 +2031,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
         </details>
       )}
 
-      {dentroDaPlataforma && descritorSemestre.estado === "corrente" && !sobreAberta && !comoUsarAberta && !guiaAberto && !naoMapeado && (
+      {dentroDaPlataforma && !maisVisivel && (!modoApp || aba === "planejamento") && descritorSemestre.estado === "corrente" && !sobreAberta && !comoUsarAberta && !guiaAberto && !naoMapeado && (
         <div className="mb-5 flex items-start gap-2.5 rounded-xl border border-zinc-200 bg-white px-3.5 py-2.5 text-sm text-zinc-800 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-200">
           <IconClipboard className="mt-0.5 h-4 w-4 shrink-0 text-orange-700 dark:text-orange-400" />
           <p className="leading-relaxed">
@@ -1890,7 +2046,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
           aluno: abrem em qualquer ambiente, sem exigir histórico nem sessão. */}
       {guiaAberto ? (
         <div className="space-y-5">
-          <Botao variante="sutil" onClick={() => setGuiaAberto(null)} classe="min-h-11">
+          <Botao variante="sutil" onClick={() => setGuiaAberto(null)} classe="min-h-11 app:hidden">
             <Chevron aberto={false} classe="rotate-90" />
             <span>Voltar</span>
           </Botao>
@@ -1898,7 +2054,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
         </div>
       ) : comoUsarAberta ? (
         <div className="space-y-5">
-          <Botao variante="sutil" onClick={() => setComoUsarAberta(false)}>
+          <Botao variante="sutil" onClick={() => setComoUsarAberta(false)} classe="app:hidden">
             <Chevron aberto={false} classe="rotate-90" />
             <span>Voltar</span>
           </Botao>
@@ -1906,7 +2062,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
         </div>
       ) : sobreAberta ? (
         <div className="space-y-5">
-          <Botao variante="sutil" onClick={() => setSobreAberta(false)}>
+          <Botao variante="sutil" onClick={() => setSobreAberta(false)} classe="app:hidden">
             <Chevron aberto={false} classe="rotate-90" />
             <span>Voltar</span>
           </Botao>
@@ -1919,7 +2075,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
         </div>
       ) : giAberta ? (
         <div className="space-y-5">
-          <Botao variante="sutil" onClick={() => setGiAberta(false)}>
+          <Botao variante="sutil" onClick={() => setGiAberta(false)} classe="app:hidden">
             <Chevron aberto={false} classe="rotate-90" />
             <span>Voltar ao início</span>
           </Botao>
@@ -1934,11 +2090,15 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
             onVoltar={() => setNaoMapeado(null)}
           />
         </Suspense>
+      ) : maisVisivel && !dentroDaPlataforma ? (
+        telaMais
       ) : temSessao && saiu ? (
         <TelaSaida onContinuar={handleContinuarSessao} onApagar={() => setModalSairAberto(true)} />
       ) : !temSessao ? (
         /* Se não tem perfil nem fez checkin (ou trocou de usuário), mostra Checkin */
         <TelaCheckin
+          etapa={modoApp ? etapaEntrada : null}
+          onMudarEtapa={(e) => comTransicao(() => setEtapaEntrada(e))}
           onProcessarArquivo={processarArquivo}
           onAnalisarSavefile={analisarSavefile}
           onConfirmarSavefile={confirmarSavefile}
@@ -1960,16 +2120,35 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
             onSelecionarAba={(novaAba) =>
               comTransicao(() => {
                 if (novaAba === "situacao" && !perfil) setAbaSituacao("catalogo");
+                setMaisAberto(false);
                 setAba(novaAba);
               })
             }
             temPerfil={!!perfil}
             qtdTurmasSelecao={selecao.length}
             soOferta={soOferta}
+            app={
+              modoApp
+                ? {
+                    maisAtivo: maisVisivel,
+                    onMais: () => comTransicao(() => setMaisAberto(true)),
+                    onReativar: rolarAoTopo,
+                    onBloqueado: () =>
+                      toasts.publicar({
+                        chave: "exige-historico",
+                        tom: "info",
+                        titulo: "A previsão de formatura usa o seu histórico",
+                        acao: { rotulo: "Importar histórico", executar: () => setModalConfigAberto(true) },
+                        duracaoMs: 6000,
+                      }),
+                  }
+                : undefined
+            }
           />
 
           {/* coluna principal */}
           <div className="min-w-0 flex-1 w-full">
+            {telaMais || (<>
             {perfil && perfil.avisos.length > 0 && (
               <div className="mb-6 flex items-start gap-2.5 rounded-xl border border-zinc-200 bg-white p-3.5 text-sm text-zinc-700 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300">
                 <IconWarning className="mt-0.5 h-4 w-4 shrink-0 text-amber-600 dark:text-amber-400" />
@@ -2321,6 +2500,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
             )}
             </>
             )}
+            </>)}
           </div>
 
           {/* sidebar de feedback contínuo: visível na aba de Planejamento/Posso Cursar */}
@@ -2455,8 +2635,8 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
           de grade não pode ficar flutuando por cima delas. */}
       {barraGradeMobileVisivel && (
         <>
-          <div className="fixed bottom-[calc(4.5rem+env(safe-area-inset-bottom))] left-3 right-3 z-40 lg:hidden">
-            <div className="flex items-center justify-between rounded-2xl border border-zinc-200/80 bg-zinc-900 p-3.5 px-5 shadow-2xl dark:border-zinc-700 dark:bg-zinc-950 text-white">
+          <div className="fixed bottom-[calc(4.5rem+env(safe-area-inset-bottom))] left-3 right-3 z-40 app:bottom-[calc(3.5rem+env(safe-area-inset-bottom))] app:inset-x-0 lg:hidden">
+            <div className="flex items-center justify-between rounded-2xl border border-zinc-200/80 bg-zinc-900 p-3.5 px-5 shadow-2xl app:rounded-none app:border-0 app:px-4 app:py-2 app:shadow-none dark:border-zinc-700 dark:bg-zinc-950 app:dark:bg-zinc-800 text-white">
               <div className="flex flex-col min-w-0">
                 <div className="flex items-center gap-2">
                   <span className="font-display text-sm font-bold">Grade {gradeAtiva}</span>
@@ -2493,11 +2673,11 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
                   if (preview) setPreview(null);
                 }}
               />
-              <div className="relative z-10 flex max-h-[85dvh] flex-col overflow-y-auto rounded-t-3xl border-t border-zinc-200/80 bg-white p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] shadow-2xl dark:border-zinc-800 dark:bg-zinc-900">
+              <div className="gaveta-app relative z-10 flex max-h-[85dvh] flex-col overflow-y-auto rounded-t-3xl border-t border-zinc-200/80 bg-white p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom))] shadow-2xl dark:border-zinc-800 dark:bg-zinc-900">
                 <div className="flex items-center justify-between border-b border-zinc-200/80 pb-4 mb-4 dark:border-zinc-800">
                   <div className="flex items-center gap-2">
                     <h3 className="font-display text-lg font-bold text-zinc-900 dark:text-white">
-                      Mini-Grade no Celular
+                      {modoApp ? `Grade ${gradeAtiva}` : "Mini-Grade no Celular"}
                     </h3>
                     {preview && (
                       <span className="rounded-full bg-amber-500/20 px-2.5 py-0.5 text-xs font-bold text-amber-500">
@@ -2547,7 +2727,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
         </>
       )}
 
-      <footer className="mt-20 border-t border-zinc-200/80 pt-6 pb-24 text-center text-xs text-zinc-400 dark:border-zinc-800/80 dark:text-zinc-500">
+      <footer className="app:hidden mt-20 border-t border-zinc-200/80 pt-6 pb-24 text-center text-xs text-zinc-400 dark:border-zinc-800/80 dark:text-zinc-500">
         Projeto acadêmico independente, feito por e para estudantes da UTFPR. Não é um site oficial, então confira seus dados no Portal do Aluno.
         <div className="mt-1">
           <a href={linkDeEnvio()} className="inline-flex min-h-11 items-center px-2 text-zinc-600 underline underline-offset-2 dark:text-zinc-300">
@@ -2558,13 +2738,13 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
       </footer>
 
       {/* contato sempre à mão, em qualquer tela da plataforma */}
-      <PilulaFaleConosco
+      {!modoApp && <PilulaFaleConosco
         barraGradeMobileAtiva={barraGradeMobileVisivel}
         navMobileAtiva={navMobileVisivel}
         contextoDaTela={contextoDaTela}
         gerarSavefile={dentroDaPlataforma ? montarSavefileAtual : null}
         identidade={identidadeReporte}
-      />
+      />}
 
       <PainelMenuMobile
         aberto={menuMobileAberto}
@@ -2575,18 +2755,9 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
         mostrarConfiguracoes={dentroDaPlataforma}
         onAbrirConfiguracoes={() => setModalConfigAberto(true)}
         onSair={() => setModalSairAberto(true)}
-        onAbrirComoUsar={() => {
-          setGuiaAberto(null);
-          setGiAberta(false);
-          setSobreAberta(false);
-          setComoUsarAberta(true);
-        }}
-        onAbrirSobre={() => {
-          setGuiaAberto(null);
-          setGiAberta(false);
-          setComoUsarAberta(false);
-          setSobreAberta(true);
-        }}
+        onAbrirComoUsar={abrirComoUsar}
+        onAbrirSobre={abrirSobre}
+        onInstalar={instalarApp.disponivel ? () => void instalarApp.instalar() : undefined}
       />
 
       {fichaAberta && (

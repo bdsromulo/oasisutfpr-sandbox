@@ -288,7 +288,7 @@ export function TelaSemestresArquivados(props: {
   return (
     <div className="space-y-4">
       <div>
-        <h2 className="font-display text-xl font-bold text-zinc-900 dark:text-zinc-100">Semestres arquivados</h2>
+        <h2 className="font-display text-xl font-bold text-zinc-900 app:hidden dark:text-zinc-100">Semestres arquivados</h2>
         <p className="mt-1 text-sm text-zinc-600 dark:text-zinc-400">
           Turmas que já abriram, só para consulta. Elas não entram na sua grade nem nas projeções.
         </p>

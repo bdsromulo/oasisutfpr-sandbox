@@ -58,14 +58,14 @@ function PainelComandos(props: { onFechar: () => void; comandos: Comando[] }) {
 
   return (
     <div
-      className="fixed inset-0 z-[80] flex animate-in items-start justify-center bg-black/50 p-4 pt-[12vh] fade-in duration-100"
+      className="fixed inset-0 z-[80] flex animate-in items-start justify-center bg-black/50 p-4 pt-[12vh] app:p-0 fade-in duration-100"
       onClick={onFechar}
     >
       <div
         role="dialog"
         aria-modal="true"
         aria-label="Menu de comandos"
-        className="flex max-h-[70vh] w-full max-w-xl flex-col overflow-hidden rounded-xl border border-zinc-200 bg-white shadow-2xl dark:border-zinc-800 dark:bg-zinc-900"
+        className="flex max-h-[70vh] app:h-dvh app:max-h-none app:max-w-none app:rounded-none app:border-0 app:pt-[env(safe-area-inset-top)] w-full max-w-xl flex-col overflow-hidden rounded-xl border border-zinc-200 bg-white shadow-2xl dark:border-zinc-800 dark:bg-zinc-900"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex items-center gap-2.5 border-b border-zinc-200 px-4 dark:border-zinc-800">
@@ -92,6 +92,13 @@ function PainelComandos(props: { onFechar: () => void; comandos: Comando[] }) {
           <kbd className="hidden shrink-0 rounded border border-zinc-200 px-1.5 py-0.5 text-[11px] text-zinc-500 sm:inline dark:border-zinc-700 dark:text-zinc-400">
             Esc
           </kbd>
+          <button
+            type="button"
+            onClick={onFechar}
+            className="hidden min-h-11 shrink-0 cursor-pointer px-1 text-sm font-medium text-zinc-700 app:block dark:text-zinc-200"
+          >
+            Cancelar
+          </button>
         </div>
 
         <ul id="menu-comandos-lista" ref={listaRef} role="listbox" className="overflow-y-auto p-1.5">

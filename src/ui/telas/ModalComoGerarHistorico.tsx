@@ -57,7 +57,7 @@ export function ModalComoGerarHistorico(props: { aberto: boolean; onFechar: () =
 
   return (
     <div
-      className="fixed inset-0 z-50 flex animate-in items-center justify-center bg-black/60 p-4 fade-in duration-150"
+      className="janela-app fixed inset-0 z-50 flex animate-in items-center justify-center bg-black/60 p-4 fade-in duration-150"
       role="dialog"
       aria-modal="true"
       aria-labelledby="titulo-como-gerar-historico"

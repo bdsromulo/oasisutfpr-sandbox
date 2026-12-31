@@ -5,6 +5,7 @@ import {
   IconGraduationCap,
   IconHandshake,
   IconLock,
+  IconMenu,
   IconUser,
 } from "./icons";
 
@@ -17,6 +18,8 @@ interface SidebarNavegacaoProps {
   qtdTurmasSelecao: number;
   /** curso da Tier 3: Planejamento, semestres arquivados e a página de completar o curso (TASK-96) */
   soOferta?: boolean;
+  /** Aplicativo instalado (TASK-122). Troca Semestres arquivados pela aba Mais. */
+  app?: { maisAtivo: boolean; onMais: () => void; onReativar: () => void; onBloqueado: () => void };
 }
 
 /** Mensagem única para tudo que depende do Histórico Escolar. */
@@ -29,6 +32,7 @@ export function SidebarNavegacao({
   temPerfil,
   qtdTurmasSelecao,
   soOferta = false,
+  app,
 }: SidebarNavegacaoProps) {
   const [colapsado, setColapsado] = useState(false);
 
@@ -108,6 +112,12 @@ export function SidebarNavegacao({
     },
     arquivados,
   ];
+
+  // Cinco abas no máximo. Na Tier 3 sobra lugar, e os arquivados continuam na barra.
+  const itensDaBarra = app && !soOferta ? itens.filter((i) => i.id !== "arquivados") : itens;
+  const colunas = itensDaBarra.length + (app ? 1 : 0);
+  // Semestres arquivados abre a partir de Mais, então é ela que fica marcada.
+  const maisMarcado = !!app && (app.maisAtivo || (!soOferta && abaAtiva === "arquivados"));
 
   return (
     <>
@@ -192,18 +202,22 @@ export function SidebarNavegacao({
         aria-label="Navegação principal"
         className="fixed inset-x-0 bottom-0 z-40 border-t border-zinc-200 bg-white pb-[env(safe-area-inset-bottom)] lg:hidden dark:border-zinc-800 dark:bg-zinc-950"
       >
-        <div className={`mx-auto grid max-w-lg ${soOferta ? "grid-cols-3" : "grid-cols-5"}`}>
-          {itens.map((item) => {
-            const ativo = abaAtiva === item.id;
+        <div className={`mx-auto grid max-w-lg ${colunas === 3 ? "grid-cols-3" : colunas === 4 ? "grid-cols-4" : "grid-cols-5"}`}>
+          {itensDaBarra.map((item) => {
+            const ativo = abaAtiva === item.id && !maisMarcado;
             return (
               <button
                 key={item.id}
                 type="button"
-                disabled={item.bloqueado}
+                // No aplicativo o toque explica o bloqueio. A dica do site depende do mouse.
+                disabled={item.bloqueado && !app}
+                aria-disabled={item.bloqueado || undefined}
                 aria-current={ativo ? "page" : undefined}
                 title={item.bloqueado ? item.motivoBloqueio : item.rotulo}
                 onClick={() => {
-                  if (!item.bloqueado) onSelecionarAba(item.id);
+                  if (item.bloqueado) app?.onBloqueado();
+                  else if (ativo && app) app.onReativar();
+                  else onSelecionarAba(item.id);
                 }}
                 className={`relative flex min-h-14 flex-col items-center justify-center gap-0.5 px-1 pt-1.5 pb-1 text-[11px] font-medium ${
                   item.bloqueado
@@ -231,6 +245,25 @@ export function SidebarNavegacao({
               </button>
             );
           })}
+          {app && (
+            <button
+              type="button"
+              aria-current={maisMarcado ? "page" : undefined}
+              onClick={app.maisAtivo ? app.onReativar : app.onMais}
+              className={`flex min-h-14 cursor-pointer flex-col items-center justify-center gap-0.5 px-1 pt-1.5 pb-1 text-[11px] font-medium ${
+                maisMarcado ? "text-zinc-950 dark:text-white" : "text-zinc-500 dark:text-zinc-400"
+              }`}
+            >
+              <span
+                className={`flex h-7 w-12 items-center justify-center rounded-full transition-colors ${
+                  maisMarcado ? "bg-utfpr-500/25 text-zinc-950 dark:bg-utfpr-500/20 dark:text-utfpr-300" : ""
+                }`}
+              >
+                <IconMenu className="h-5 w-5 shrink-0" />
+              </span>
+              <span className="truncate">Mais</span>
+            </button>
+          )}
         </div>
       </nav>
     </>

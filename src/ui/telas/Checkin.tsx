@@ -4,6 +4,7 @@ import { chaveNoCatalogo, CURSOS_DOS_CAMPUS, type CursoDoCampus } from "../../do
 import { MATRIZES_ATENDIDAS } from "../../domain/matrizesAtendidas";
 import type { SavefileOasis } from "../../domain/savefile";
 import { Card, Botao, Badge, CarregadorPontos, Chevron, LinkBotao } from "../componentes";
+import { useCamadaHistorico } from "../hooks/useCamadaHistorico";
 import { linkDeEnvio } from "../rotaDeEnvio";
 import { ModalComoGerarHistorico } from "./ModalComoGerarHistorico";
 import {
@@ -12,6 +13,7 @@ import {
   IconShieldLock,
   IconUpload,
   IconWarning,
+  LogoUTFPR,
 } from "../icons";
 
 export interface DadosCheckin {
@@ -158,7 +160,13 @@ export function dadosParaEntrar(cursoId: string): DadosCheckin | null {
   return { campus: achado.campus.id, curso: chave ?? cursoId, matriz };
 }
 
+/** Passos da entrada no aplicativo (TASK-122). No site a página mostra tudo de uma vez. */
+export type EtapaEntrada = "inicio" | "curso" | "atendidos";
+
 interface Props {
+  /** Nulo no site. */
+  etapa?: EtapaEntrada | null;
+  onMudarEtapa?: (etapa: EtapaEntrada) => void;
   carregando: boolean;
   erro: string | null;
   onProcessarArquivo: (arquivo: File, dados?: DadosCheckin) => void;
@@ -182,6 +190,7 @@ export function TelaCheckin(props: Props) {
   const [erroSavefile, setErroSavefile] = useState<string | null>(null);
   const [processandoSavefile, setProcessandoSavefile] = useState(false);
   const idCampos = useId();
+  useCamadaHistorico(comoGerarAberto, () => setComoGerarAberto(false), "comoGerarHistorico");
 
   const campus = campusPorId(campusId) ?? CAMPI[0];
   const coletado = campus.semestres.length > 0;
@@ -209,12 +218,60 @@ export function TelaCheckin(props: Props) {
     });
   };
 
+  const etapa = props.etapa ?? null;
+  const atendidos = (
+            <div className="border-t border-zinc-200 pt-4 app:border-0 app:pt-0 dark:border-zinc-800">
+              <h3 className={ROTULO}>Cursos e matrizes disponíveis</h3>
+              <p className="mt-1 text-xs text-zinc-600 dark:text-zinc-400">
+                O histórico funciona para estes cursos. Abra o seu câmpus para ver a lista. Se o seu curso não
+                está nela,{" "}
+                <a href={linkDeEnvio()} className="underline underline-offset-2">envie o seu curso</a>.
+              </p>
+              <div className="mt-2 divide-y divide-zinc-200 rounded-lg border border-zinc-200 dark:divide-zinc-800 dark:border-zinc-800">
+                {MATRIZES_ATENDIDAS.map((c) => (
+                  <details key={c.id} className="group">
+                    <summary className="flex min-h-11 cursor-pointer list-none items-center gap-3 px-3 py-2 text-sm text-zinc-800 transition-colors hover:bg-zinc-50 dark:text-zinc-200 dark:hover:bg-zinc-800/50 [&::-webkit-details-marker]:hidden">
+                      <span className="min-w-0 flex-1">{c.campus}</span>
+                      <span className="shrink-0 text-xs text-zinc-600 dark:text-zinc-400">
+                        {c.cursos.length === 1 ? "1 curso" : `${c.cursos.length} cursos`}
+                      </span>
+                      <span className="group-open:hidden"><Chevron aberto={false} classe="text-zinc-500 dark:text-zinc-400" /></span>
+                      <span className="hidden group-open:inline"><Chevron aberto classe="text-zinc-500 dark:text-zinc-400" /></span>
+                    </summary>
+                    <ul className="space-y-1 px-3 pb-3 pt-1">
+                      {c.cursos.map((item) => (
+                        <li key={item.nome} className="flex items-baseline justify-between gap-3 text-sm text-zinc-700 dark:text-zinc-300">
+                          <span className="min-w-0">{item.nome}</span>
+                          <span className="flex shrink-0 gap-2 text-xs text-zinc-600 dark:text-zinc-400">
+                            {item.matrizes.map((numero) => (
+                              <span key={numero}>{numero}</span>
+                            ))}
+                          </span>
+                        </li>
+                      ))}
+                    </ul>
+                  </details>
+                ))}
+              </div>
+            </div>
+  );
+
   // Opção A (dono, 21/12/2026): histórico e curso lado a lado, com o histórico à
   // esquerda e no amarelo. Quando a maioria dos cursos da UTFPR tiver matriz no
   // Oásis, a página passa para a opção B, com o histórico ocupando o topo e o
   // curso numa faixa compacta abaixo. Ver TASK-96 em Tasks.md.
   return (
     <div className="mx-auto max-w-5xl space-y-6 pt-4">
+      {etapa === "inicio" && (
+        <div className="pt-6 text-center">
+          <LogoUTFPR className="mx-auto h-20 w-20" />
+          <h2 className="mt-5 font-display text-2xl font-bold text-zinc-900 dark:text-zinc-100">Monte sua grade</h2>
+          <p className="mx-auto mt-1 max-w-xs text-sm text-zinc-600 dark:text-zinc-400">
+            Com o histórico, o Oásis mostra o que falta cursar. Feito por estudantes, sem vínculo com a UTFPR.
+          </p>
+        </div>
+      )}
+      {!etapa && (
       <div className="flex flex-wrap items-start justify-between gap-3">
         <div className="min-w-0 max-w-2xl">
           <h2 className="font-display text-2xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100">
@@ -233,8 +290,12 @@ export function TelaCheckin(props: Props) {
         </Botao>
       </div>
 
+      )}
+
+      {etapa === "atendidos" && <Card>{atendidos}</Card>}
+
       <div className="grid items-start gap-6 lg:grid-cols-[6fr_5fr]">
-        <Card titulo="Com o seu histórico">
+        {(!etapa || etapa === "inicio") && <Card titulo="Com o seu histórico">
           <div className="space-y-4">
             <p className="text-sm text-zinc-700 dark:text-zinc-300">
               O Oásis lê o histórico em PDF do Portal do Aluno, reconhece seu curso e mostra as horas
@@ -270,44 +331,11 @@ export function TelaCheckin(props: Props) {
               </button>
               <p className="flex items-center gap-2 text-xs text-zinc-600 dark:text-zinc-400">
                 <IconShieldLock className="h-4 w-4 shrink-0" />
-                <span>O arquivo é lido no seu navegador e não sai dele.</span>
+                <span>{etapa ? "O arquivo é lido neste aparelho e não sai dele." : "O arquivo é lido no seu navegador e não sai dele."}</span>
               </p>
             </div>
 
-            <div className="border-t border-zinc-200 pt-4 dark:border-zinc-800">
-              <h3 className={ROTULO}>Cursos e matrizes disponíveis</h3>
-              <p className="mt-1 text-xs text-zinc-600 dark:text-zinc-400">
-                O histórico funciona para estes cursos. Abra o seu câmpus para ver a lista. Se o seu curso não
-                está nela,{" "}
-                <a href={linkDeEnvio()} className="underline underline-offset-2">envie o seu curso</a>.
-              </p>
-              <div className="mt-2 divide-y divide-zinc-200 rounded-lg border border-zinc-200 dark:divide-zinc-800 dark:border-zinc-800">
-                {MATRIZES_ATENDIDAS.map((c) => (
-                  <details key={c.id} className="group">
-                    <summary className="flex min-h-11 cursor-pointer list-none items-center gap-3 px-3 py-2 text-sm text-zinc-800 transition-colors hover:bg-zinc-50 dark:text-zinc-200 dark:hover:bg-zinc-800/50 [&::-webkit-details-marker]:hidden">
-                      <span className="min-w-0 flex-1">{c.campus}</span>
-                      <span className="shrink-0 text-xs text-zinc-600 dark:text-zinc-400">
-                        {c.cursos.length === 1 ? "1 curso" : `${c.cursos.length} cursos`}
-                      </span>
-                      <span className="group-open:hidden"><Chevron aberto={false} classe="text-zinc-500 dark:text-zinc-400" /></span>
-                      <span className="hidden group-open:inline"><Chevron aberto classe="text-zinc-500 dark:text-zinc-400" /></span>
-                    </summary>
-                    <ul className="space-y-1 px-3 pb-3 pt-1">
-                      {c.cursos.map((item) => (
-                        <li key={item.nome} className="flex items-baseline justify-between gap-3 text-sm text-zinc-700 dark:text-zinc-300">
-                          <span className="min-w-0">{item.nome}</span>
-                          <span className="flex shrink-0 gap-2 text-xs text-zinc-600 dark:text-zinc-400">
-                            {item.matrizes.map((numero) => (
-                              <span key={numero}>{numero}</span>
-                            ))}
-                          </span>
-                        </li>
-                      ))}
-                    </ul>
-                  </details>
-                ))}
-              </div>
-            </div>
+            {!props.etapa && atendidos}
 
             <div className="flex flex-wrap items-center justify-between gap-3 border-t border-zinc-200 pt-4 dark:border-zinc-800">
               <div className="min-w-0">
@@ -382,9 +410,20 @@ export function TelaCheckin(props: Props) {
               </div>
             )}
           </div>
-        </Card>
+        </Card>}
 
-        <Card titulo="Sem histórico">
+        {etapa === "inicio" && (
+          <div className="space-y-2">
+            <Botao variante="escuro" classe="w-full min-h-12" onClick={() => props.onMudarEtapa?.("curso")}>
+              Entrar sem histórico
+            </Botao>
+            <Botao variante="sutil" classe="w-full min-h-12" onClick={() => props.onMudarEtapa?.("atendidos")}>
+              Ver cursos com visão completa
+            </Botao>
+          </div>
+        )}
+
+        {(!etapa || etapa === "curso") && <Card titulo="Sem histórico">
           <div className="space-y-4">
             <p className="text-sm text-zinc-700 dark:text-zinc-300">
               Escolha o curso e monte a grade com as turmas abertas do Portal.
@@ -508,10 +547,10 @@ export function TelaCheckin(props: Props) {
               </div>
             )}
           </div>
-        </Card>
+        </Card>}
       </div>
 
-      <section
+      {etapa !== "inicio" && <section
         aria-label="Enviar um curso"
         className="flex flex-col gap-3 rounded-xl border border-zinc-200 bg-white p-4 sm:flex-row sm:items-center sm:justify-between sm:p-5 dark:border-zinc-800 dark:bg-zinc-900"
       >
@@ -522,7 +561,7 @@ export function TelaCheckin(props: Props) {
           </p>
         </div>
         <LinkBotao href={linkDeEnvio()}>Enviar meu curso</LinkBotao>
-      </section>
+      </section>}
 
       <ModalComoGerarHistorico aberto={comoGerarAberto} onFechar={() => setComoGerarAberto(false)} />
     </div>

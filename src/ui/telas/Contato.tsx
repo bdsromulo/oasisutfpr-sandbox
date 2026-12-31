@@ -3,6 +3,7 @@ import type { ContextoReporte } from "../../domain/feedback/contexto";
 import { receptorConfigurado } from "../../domain/feedback/receptor";
 import type { SavefileOasis } from "../../domain/savefile";
 import { Botao } from "../componentes";
+import { iconeDoReporte, LinhaDoApp } from "../app/TelaMais";
 import { ReporteGeralSobDemanda } from "../feedback/abrirReporte";
 import { IconCheck, IconCopy, IconMail } from "../icons";
 
@@ -42,6 +43,8 @@ type PosicaoPilula = {
    * mesmo formulário. É assim que ela aparece na faixa do sandbox (AvisoBeta.tsx).
    */
   emLinha?: boolean;
+  /** Linha da tela Mais do aplicativo (TASK-122), com o mesmo formulário. */
+  linhaDoApp?: boolean;
 };
 
 /**
@@ -83,6 +86,9 @@ export interface PropsReporteDaTela {
 
 export function PilulaFaleConosco(props: PosicaoPilula & PropsReporteDaTela) {
   const receptorAtivo = props.receptorAtivo ?? receptorConfigurado();
+  if (!receptorAtivo && props.linhaDoApp) {
+    return <LinhaDoApp icone={iconeDoReporte} rotulo="Fale conosco" detalhe={EMAIL_CONTATO} href={LINK_MAILTO} />;
+  }
   return receptorAtivo ? <PilulaReporte {...props} /> : <PilulaContato {...props} />;
 }
 
@@ -93,6 +99,9 @@ function PilulaReporte(props: PosicaoPilula & PropsReporteDaTela) {
 
   return (
     <>
+      {props.linhaDoApp ? (
+        <LinhaDoApp icone={iconeDoReporte} rotulo="Reportar ou sugerir" onClick={() => setContexto(props.contextoDaTela())} />
+      ) : (
       <div className={classePosicao(props)}>
         <button
           type="button"
@@ -107,6 +116,7 @@ function PilulaReporte(props: PosicaoPilula & PropsReporteDaTela) {
           <span className="max-sm:hidden">Reportar ou sugerir</span>
         </button>
       </div>
+      )}
       {/* Fora da div da pílula. Ela é fixed com z-30 e prenderia o painel abaixo da barra de abas. */}
       {contexto && (
         <ReporteGeralSobDemanda

@@ -5,6 +5,7 @@ import { createHash } from "node:crypto";
 import { execSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+import { pwa } from "./scripts/pwa";
 import { ajustarToleranciaDeEspaco } from "./scripts/worker-pdf";
 
 // Hash curto do commit, mostrado no reporte para o dono saber qual versão do site
@@ -250,7 +251,7 @@ export default defineConfig({
   // Fonte pequena não vira data: dentro do CSS. A CSP só aceita fonte do próprio
   // site, então as embutidas eram recusadas e enchiam o console de erro.
   build: { assetsInlineLimit: (arquivo: string) => (/\.woff2?$/.test(arquivo) ? false : undefined) },
-  plugins: [react(), tailwindcss(), metadadosPublicos(), csp(), beta(), workerPdf(), motorOcr(), paginaDeEnvio()],
+  plugins: [react(), tailwindcss(), metadadosPublicos(), csp(), beta(), workerPdf(), motorOcr(), paginaDeEnvio(), pwa({ beta: BETA })],
   // A interface precisa saber que está no beta para exibir o aviso de ambiente.
   // Constante trocada no build, e não variável de runtime: na produção o valor
   // vira `false` literal e o bloco inteiro sai do bundle.

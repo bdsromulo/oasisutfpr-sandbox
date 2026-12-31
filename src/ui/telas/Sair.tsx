@@ -42,7 +42,7 @@ export function ModalSair(props: {
   const dados = temHistorico ? "Seu histórico e suas grades" : "Suas grades";
   return (
     <div
-      className="fixed inset-0 z-[70] flex items-center justify-center bg-black/60 p-4"
+      className="janela-app fixed inset-0 z-[70] flex items-center justify-center bg-black/60 p-4"
       role="dialog"
       aria-modal="true"
       aria-labelledby="titulo-sair"

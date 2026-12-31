@@ -560,7 +560,7 @@ export function MiniGrade(props: {
       )}
 
       {modalCompletoAberto && (
-        <div role="dialog" aria-modal="true" aria-label="Grade ampliada" className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 sm:p-6 transition-colors">
+        <div role="dialog" aria-modal="true" aria-label="Grade ampliada" className="janela-app fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 sm:p-6 transition-colors">
           <div className="relative flex max-h-[90vh] w-full max-w-5xl flex-col rounded-2xl border border-zinc-200 bg-white p-6 shadow-2xl dark:border-zinc-800 dark:bg-zinc-900 overflow-hidden text-left">
             <div className="flex items-center justify-between border-b border-zinc-100 pb-4 dark:border-zinc-800 shrink-0">
               <div>

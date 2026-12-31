@@ -79,7 +79,7 @@ export function DialogoLeituraSemTexto(props: {
   );
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-center bg-black/60 sm:items-center sm:p-6">
+    <div className="janela-app fixed inset-0 z-50 flex items-end justify-center bg-black/60 sm:items-center sm:p-6">
       <div
         ref={painelRef}
         role="dialog"

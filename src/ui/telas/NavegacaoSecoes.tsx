@@ -57,7 +57,7 @@ export function MenuSecoes(props: {
   return (
     <nav
       aria-label={props.rotulo ?? "Seções desta página"}
-      className="sticky top-2 z-20 rounded-2xl border border-zinc-200/90 bg-white/85 p-2 shadow-xs dark:border-zinc-800/90 dark:bg-zinc-900/85"
+      className="sticky top-2 app:top-[calc(4rem+env(safe-area-inset-top))] z-20 rounded-2xl border border-zinc-200/90 bg-white/85 p-2 shadow-xs dark:border-zinc-800/90 dark:bg-zinc-900/85"
     >
       <ul className="flex flex-wrap items-center gap-1.5">
         <li className="hidden px-2 font-display text-xs font-medium text-zinc-400 sm:block">

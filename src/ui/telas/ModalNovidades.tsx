@@ -8,6 +8,7 @@ import {
   IconStar,
   IconWarning,
 } from "../icons";
+import { useCamadaHistorico } from "../hooks/useCamadaHistorico";
 import { NOVIDADES, type IconeNovidade } from "../novidades";
 
 /**
@@ -27,6 +28,7 @@ const ICONES: Record<IconeNovidade, (p: { className?: string }) => ReactNode> = 
 
 export function ModalNovidades(props: { aberto: boolean; onFechar: () => void; onVerTutorial?: () => void }) {
   const { aberto, onFechar } = props;
+  useCamadaHistorico(aberto, onFechar, "novidades");
 
   useEffect(() => {
     if (!aberto) return;
@@ -41,7 +43,7 @@ export function ModalNovidades(props: { aberto: boolean; onFechar: () => void; o
 
   return (
     <div
-      className="fixed inset-0 z-[70] flex items-end justify-center bg-black/50 p-0 sm:items-center sm:p-4"
+      className="janela-app fixed inset-0 z-[70] flex items-end justify-center bg-black/50 p-0 sm:items-center sm:p-4"
       role="dialog"
       aria-modal="true"
       aria-label="Novidades"
