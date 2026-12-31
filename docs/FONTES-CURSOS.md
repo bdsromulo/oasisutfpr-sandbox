@@ -310,6 +310,111 @@ atuais dos cursos ainda precisam ser lidas.
 - Departamentos responsáveis: Construção Civil (DACOC), dacoc-ct@utfpr.edu.br, e Química e Biologia (DAQBI)
 - DIRGRAD: dirgrad-ct@utfpr.edu.br
 
+## Comunicação Organizacional, Curitiba (982)
+
+Consulta desta seção e das quatro seguintes em 31/12/2026.
+
+**Fontes**
+
+- [Resolução COGEP 458/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4292260&id_orgao_publicacao=0), que aprovou o curso com 2700h a partir de 2024/1
+- [PPC da matriz 982](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/curitiba/ct-comunicacao-organizacional/documentos/ppc-matriz-982-comorg-2022.pdf)
+- [PPC da matriz 870](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/curitiba/ct-comunicacao-organizacional/documentos/ppc_matriz_870_comorg_2019.pdf), a anterior
+
+**Conferido**
+
+- Total de 2700h igual ao da resolução e ao do PPC, com 180h de optativas, 285h de extensão, 360h de estágio e nenhuma eletiva.
+- Das 36 obrigatórias, 30 estão no PPC com o mesmo nome e a mesma carga. Nas outras seis a busca automática não ligou nome e carga na mesma linha. A LICOM77D aparece no PPC como Avaliação de Projetos em Comunicação, com 30h nos dois.
+
+**Extensão:** as 285h não vêm das obrigatórias. O aluno cumpre em optativas extensionistas ou em atividades.
+
+**Contatos**
+
+- Coordenação: Valéria Oliveira Santos, comorg-ct@utfpr.edu.br, (41) 3310-4595
+- DIRGRAD: dirgrad-ct@utfpr.edu.br
+
+## Educação Física, Curitiba (945)
+
+**Fontes**
+
+- [Resolução COGEP 135/2022](https://nuvem.utfpr.edu.br/index.php/s/DeDTO9etOOytc1e), que aprovou a alteração do curso a partir de 2022/1
+- [PPC da matriz 945](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/curitiba/ct-bacharelado-em-educacao-fisica/documentos/regulamento-cafis-2019.pdf)
+- Resoluções [382/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3915829&id_orgao_publicacao=0), [468/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4293113&id_orgao_publicacao=0) e [682/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5486006&id_orgao_publicacao=0), que incluíram optativas
+
+**Conferido**
+
+- Total de 3220h igual ao do PPC, com 210h de optativas e 90h de eletivas. As 345h de extensão já estão dentro das obrigatórias.
+- Das 52 obrigatórias, 49 estão no PPC com o mesmo nome e a mesma carga.
+- A matriz anterior é a 541.
+
+**Divergências:** a EFI75D tem 30h no quadro do PPC e 45h no Portal. As optativas EFI7BL e EFI7BO têm 60h no PPC e 45h no Portal. A EFI72A aparece no PPC com 45h em um quadro e 30h em outro, e o Portal diz 45h. Fica o dado do Portal.
+
+**Turmas:** o Portal desconta a aula assíncrona das presenciais e ainda dá horário a ela, então o cabeçalho da turma soma 15h a menos que a matriz.
+
+**Contatos**
+
+- Coordenação: Anderson Caetano Paulo, coefi-ct@utfpr.edu.br, (41) 3310-4852
+- DIRGRAD: dirgrad-ct@utfpr.edu.br
+
+## Licenciatura em Física, Curitiba (995)
+
+**Fontes**
+
+- [Resolução COGEP 494/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4361474&id_orgao_publicacao=0), que aprovou o curso com 3855h a partir de 2024/1
+- [PPC da matriz 983](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/curitiba/ct-licenciatura-em-fisica/banco-de-ppcs-licenciatura-em-fisica-curitiba/ppc-da-licenciatura-em-fisica-matriz-983.pdf), que serve só de contexto
+
+**Conferido**
+
+- Total de 3855h igual ao da resolução, com 120h de optativas e 390h de extensão.
+- As resoluções 373/2023, 558/2024 e 559/2024 mexem só nas matrizes 826 e 983.
+
+**Não encontrado:** o PPC da 995. Ele está no SEI com o número 3984471 e pode ser pedido à coordenação.
+
+**Contatos**
+
+- Coordenação: Ângela Emília de Almeida Coral, cofis-ct@utfpr.edu.br, (41) 3310-4812
+- DIRGRAD: dirgrad-ct@utfpr.edu.br
+
+## Química Ambiental, Curitiba (948)
+
+**Fontes**
+
+- [Resolução COGEP 134/2022](https://nuvem.utfpr.edu.br/index.php/s/9xksNfApn4ckQ6R), que abriu o curso
+- [Resolução COGEP 241/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3518387&id_orgao_publicacao=0), que passou o total para 3660h a partir de 2023/1
+- [PPC do curso](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/curitiba/ct-bacharelado-em-quimica-ambiental/documentos/ppc_bqa_final.pdf)
+- Resoluções [701/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5548438&id_orgao_publicacao=0), que incluiu optativas, e [753/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5918726&id_orgao_publicacao=0), que pôs o 6º período como pré-requisito das Práticas Extensionistas
+
+**Conferido**
+
+- Total de 3660h igual ao da resolução e ao do PPC, com 375h de extensão e 360h de estágio.
+- As 180h de optativas são 90h do Ciclo de Humanidades e 90h livres, como no PPC. No Portal, Humanidades pede 60h de Ciências Sociais Aplicadas e 30h de Ciências Humanas.
+- Os códigos das obrigatórias estão no PPC. Só falta o do estágio.
+- O pré-requisito da resolução 753/2025 já está na matriz.
+
+**Contatos**
+
+- Coordenação: Lucila Adriani de Almeida Coral, cobquia-ct@utfpr.edu.br, (41) 3279-6893
+- DIRGRAD: dirgrad-ct@utfpr.edu.br
+
+## Tecnologia em Automação Industrial, Curitiba (977)
+
+**Fontes**
+
+- [Resolução COGEP 354/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3836850&id_orgao_publicacao=0), que aprovou o curso com 2790h a partir de 2024/1
+
+**Conferido**
+
+- Total de 2790h igual ao da resolução. As 285h de extensão já estão dentro das obrigatórias.
+- As 105h de Humanidades e Gestão se dividem em 75h e 30h, e o app cobra as duas partes.
+
+**Atenção:** a [Resolução COGEP 456/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4292053&id_orgao_publicacao=0) cita a matriz 977 em um texto sobre o curso de Design. O título publicado fala de Automação Industrial, então parece erro de cópia no texto.
+
+**Não encontrado:** o PPC da 977. Ele está no SEI com o número 3484673 e pode ser pedido à coordenação.
+
+**Contatos**
+
+- Coordenação: Celia Cristina Bojarczuk, coaut-ct@utfpr.edu.br, (41) 3310-4626
+- DIRGRAD: dirgrad-ct@utfpr.edu.br
+
 ## Engenharia Química, Campo Mourão (89)
 
 **Fontes**

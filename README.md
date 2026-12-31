@@ -1,15 +1,15 @@
 # Oásis UTFPR
 
 Plataforma para estudantes da UTFPR acompanharem sua situação
-curricular, o que podem cursar e a grade do semestre. Hoje cobre 57
-matrizes de 50 cursos em 12 câmpus, preservando as exigências próprias de cada uma.
+curricular, o que podem cursar e a grade do semestre. Hoje cobre 62
+matrizes de 55 cursos em 12 câmpus, preservando as exigências próprias de cada uma.
 
 | Câmpus | Cursos e matrizes |
 | --- | --- |
 | Apucarana | Engenharia Civil (35), Engenharia de Computação (32), Engenharia Química (36) |
 | Campo Mourão | Ciência da Computação (84), Engenharia Eletrônica (88), Engenharia Química (89), Licenciatura em Química (76) |
 | Cornélio Procópio | Engenharia de Computação (173), Engenharia de Controle e Automação (179 e 88), Engenharia de Software (175), Engenharia Elétrica (178), Engenharia Eletrônica (172), Engenharia Mecânica (130), Licenciatura em Matemática (189) |
-| Curitiba | Administração (967), Arquitetura e Urbanismo (961 e 867), Design (976), Design Gráfico (970), Engenharia Ambiental e Sanitária (980), Engenharia Civil (960), Engenharia de Computação (962 e 844), Engenharia de Controle e Automação (978), Engenharia Elétrica (979), Engenharia Eletrônica (968), Engenharia Mecânica (985), Engenharia Mecatrônica (973 e 823), Licenciatura em Letras Inglês (963), Licenciatura em Matemática (959), Química (972), Sistemas de Informação (981 e 806), Tecnologia em Radiologia (920) |
+| Curitiba | Administração (967), Arquitetura e Urbanismo (961 e 867), Comunicação Organizacional (982), Design (976), Design Gráfico (970), Educação Física (945), Engenharia Ambiental e Sanitária (980), Engenharia Civil (960), Engenharia de Computação (962 e 844), Engenharia de Controle e Automação (978), Engenharia Elétrica (979), Engenharia Eletrônica (968), Engenharia Mecânica (985), Engenharia Mecatrônica (973 e 823), Licenciatura em Física (995), Licenciatura em Letras Inglês (963), Licenciatura em Matemática (959), Química (972), Química Ambiental (948), Sistemas de Informação (981 e 806), Tecnologia em Automação Industrial (977), Tecnologia em Radiologia (920) |
 | Dois Vizinhos | Engenharia de Software (56) |
 | Francisco Beltrão | Engenharia Química (37) |
 | Guarapuava | Engenharia Mecatrônica (19) |

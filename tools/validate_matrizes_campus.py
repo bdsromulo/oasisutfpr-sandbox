@@ -58,6 +58,12 @@ AUDITADAS = {
         "M2 ARQ7DI": "90h, todas de extensão, com 2 aulas",
         "M2 DI6AK": "3 teóricas e 1 prática com total 5",
     },
+    945: {
+        "M2 EFI72A": "30h a distância e 2 aulas somam 60h, e a fonte imprime 45h",
+        "M2 EFI75D": "15h a distância e 1 aula somam 30h, como no PPC, e a fonte imprime 45h",
+        "M2 EFI7BL": "45h impressas com 4 aulas",
+        "M2 EFI7BO": "45h impressas com 4 aulas, 60h delas de extensão",
+    },
     961: {
         "M2 ARQ7DI": "as 90h são de extensão, e a fonte imprime 2 aulas semanais",
         "M4 1106": "Trilha do Estudante vem na legenda sem matéria nenhuma",

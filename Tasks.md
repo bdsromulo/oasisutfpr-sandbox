@@ -181,6 +181,15 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Testado.** Suíte, `tools/tests`, build e Chrome sem interface em 390 e 1366 pixels, claro e escuro, no BSI 981 e na Engenharia Mecatrônica de Ponta Grossa, com semestre sem turmas, curso extinto, rede fora e teclado.
   - **Falta.** Validação do dono no sandbox, promoção à produção e item em Novidades.
 
+- **TASK-118 — Cinco cursos de Curitiba enviados pelos alunos:**
+  - **Pedido do dono (31/12/2026).** Implementar mais cursos, com foco em Curitiba.
+  - **Feito.** Comunicação Organizacional (982), Educação Física (945), Licenciatura em Física (995), Química Ambiental (948) e Automação Industrial (977). O Oásis passa a atender 62 matrizes de 55 cursos.
+  - **Validação.** `tools/validate_matrizes_campus.py` com 0 erros. Quatro linhas da 945 têm carga que as aulas não explicam no próprio Portal, e estão em `AUDITADAS`. Os totais batem com as resoluções, e o da 945 com o PPC.
+  - **Fontes oficiais.** Em `docs/FONTES-CURSOS.md`. Não achei o PPC da 995 nem o da 977.
+  - **Falta.** Comparar com os históricos dos alunos. As avaliações seguem desligadas até o dono decidir.
+  - **Fica aberto.** Quem cursa matéria de Educação Física como eletiva em outro curso vê 15h a menos, porque o Portal desconta a aula assíncrona e ainda dá horário a ela na turma. Dentro do curso vale a carga da matriz.
+  - **Curitiba sem matriz inteira.** Licenciatura em Química (974), Telecomunicações (957) e Engenharia de Produção (990) só chegaram cortadas.
+
 - **TASK-116 — Lote de 44 matrizes enviadas pelos alunos:**
   - **Pedido do dono (30/12/2026).** Pôr no sandbox todo curso cuja matriz chegou completa.
   - **Feito.** 44 matrizes de 12 câmpus. Com as 13 anteriores, o Oásis atende 57 matrizes de 50 cursos. As cinco últimas (961, 640, 173, 52 e 802) foram reenviadas inteiras e entraram em 30/12/2026. A 638 de Pato Branco e a 88 de Cornélio Procópio chegaram por e-mail. Santa Helena é o câmpus que ainda não tem nenhuma.
