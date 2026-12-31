@@ -89,7 +89,7 @@ describe("tela", () => {
 
 describe("ligação com o site", () => {
   it("a grade abre no curso certo, com a matriz vigente quando ela existe", () => {
-    expect(dadosParaEntrar("curitiba-298")).toEqual({ campus: "curitiba", curso: "curitiba-298", matriz: "" });
+    expect(dadosParaEntrar("curitiba-215")).toEqual({ campus: "curitiba", curso: "curitiba-215", matriz: "" });
     expect(dadosParaEntrar("curitiba-236")).toEqual({ campus: "curitiba", curso: "bsi-981", matriz: "981" });
     expect(dadosParaEntrar("curitiba-39")).toEqual({ campus: "curitiba", curso: "curitiba-39", matriz: "920" });
     expect(dadosParaEntrar("nada-1")).toBeNull();

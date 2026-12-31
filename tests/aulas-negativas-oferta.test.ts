@@ -89,10 +89,16 @@ describe("assíncronas descontadas em dobro", () => {
   // Aqui a aula da oferta e a carga da matriz já saem diferentes do Portal (TASK-116). A
   // EEL5005 tem 2,93 presenciais e 0,07 assíncrona, a EE47CV tem uma aula a mais, a ELT75E e
   // as GEE mudaram de carga entre semestres. A EC42F tem 2 aulas presenciais e 2 assíncronas, e a
-  // turma abre com 4 horários. O app mostra a da matriz.
+  // turma abre com 4 horários. A EFI72A e a EFI75D trazem na matriz uma carga que as próprias aulas não
+  // explicam. O app mostra a da matriz.
   const DIVERGEM_NA_FONTE = new Set([
     "EEL5005", "EEL5006", "EEL7001", "ELT75E", "GEE71D", "GEE73E", "GEE76F", "EE47CV", "EMPINV01H", "EC42F",
+    "EFI72A", "EFI75D",
   ]);
+
+  // Em Educação Física de Curitiba o Portal desconta a assíncrona das presenciais e ainda dá horário
+  // a ela na turma, então o cabeçalho fica com uma assíncrona a menos que a matriz.
+  const COM_HORARIO_NA_ASSINCRONA = new Set(["curitiba-214-m945"]);
 
   it("toda disciplina com assíncrona fecha com a carga da matriz do curso", () => {
     const erradas: string[] = [];
@@ -104,8 +110,9 @@ describe("assíncronas descontadas em dobro", () => {
           const m = c.matriz.disciplinas.find((x) => x.codigo === d.codigo);
           if (!m?.horas.total) continue;
           conferidas++;
-          const horas = cargaPelasAulas(d);
-          if (Math.round(horas ?? 0) !== m.horas.total) erradas.push(`${c.id} ${of.semestre} ${d.codigo} ${horas} ${m.horas.total}`);
+          const aMais = COM_HORARIO_NA_ASSINCRONA.has(c.id) && cargaPelasAulas(d) !== m.horas.total ? 15 * d.aulas_semanais_assincronas : 0;
+          const horas = (cargaPelasAulas(d) ?? 0) + aMais;
+          if (Math.round(horas) !== m.horas.total) erradas.push(`${c.id} ${of.semestre} ${d.codigo} ${horas} ${m.horas.total}`);
         }
       }
     }

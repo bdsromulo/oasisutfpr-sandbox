@@ -69,7 +69,7 @@ describe("curso do arquivo diferente do escolhido", () => {
   it("marca o curso que o Oásis já tem completo", () => {
     expect(duvidaDeCurso(lerCabecalho(matriz("Design", "213")), curso("curitiba-274"))?.completo).toBe(true);
     expect(duvidaDeCurso(lerCabecalho(matriz("Adm", "274")), curso("curitiba-39"))?.completo).toBe(true);
-    expect(duvidaDeCurso(lerCabecalho(matriz("Comunicação Organizacional", "298")), curso("curitiba-39"))?.completo).toBe(false);
+    expect(duvidaDeCurso(lerCabecalho(matriz("Tecnologia em Sistemas de Telecomunicações", "215")), curso("curitiba-39"))?.completo).toBe(false);
   });
 
   it("curso fora do catálogo vira aviso sem sugestão, e leitura incerta fica calada", () => {
