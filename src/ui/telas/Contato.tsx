@@ -1,8 +1,10 @@
 import { useCallback, useState } from "react";
+import { createPortal } from "react-dom";
 import type { ContextoReporte } from "../../domain/feedback/contexto";
 import { receptorConfigurado } from "../../domain/feedback/receptor";
 import type { SavefileOasis } from "../../domain/savefile";
 import { Botao } from "../componentes";
+import { BOTAO_DA_BARRA } from "../app/BarraDoApp";
 import { iconeDoReporte, LinhaDoApp } from "../app/TelaMais";
 import { ReporteGeralSobDemanda } from "../feedback/abrirReporte";
 import { IconCheck, IconCopy, IconMail } from "../icons";
@@ -45,6 +47,8 @@ type PosicaoPilula = {
   emLinha?: boolean;
   /** Linha da tela Mais do aplicativo (TASK-122), com o mesmo formulário. */
   linhaDoApp?: boolean;
+  /** Envelope na barra do topo do aplicativo, à vista em todas as telas. */
+  naBarra?: boolean;
 };
 
 /**
@@ -89,6 +93,9 @@ export function PilulaFaleConosco(props: PosicaoPilula & PropsReporteDaTela) {
   if (!receptorAtivo && props.linhaDoApp) {
     return <LinhaDoApp icone={iconeDoReporte} rotulo="Fale conosco" detalhe={EMAIL_CONTATO} href={LINK_MAILTO} />;
   }
+  if (!receptorAtivo && props.naBarra) {
+    return <a href={LINK_MAILTO} aria-label="Fale conosco" className={BOTAO_DA_BARRA}><IconMail className="h-5 w-5" /></a>;
+  }
   return receptorAtivo ? <PilulaReporte {...props} /> : <PilulaContato {...props} />;
 }
 
@@ -96,16 +103,45 @@ function PilulaReporte(props: PosicaoPilula & PropsReporteDaTela) {
   // O contexto é montado no toque, com a tela daquele momento.
   const [contexto, setContexto] = useState<ContextoReporte | null>(null);
   const fechar = useCallback(() => setContexto(null), []);
+  const abrir = () => setContexto(props.contextoDaTela());
+  const painel = contexto && (
+    <ReporteGeralSobDemanda
+      contexto={contexto}
+      gerarSavefile={props.gerarSavefile}
+      identidade={props.identidade}
+      contato={<ContatoDireto />}
+      onFechar={fechar}
+    />
+  );
+
+  if (props.naBarra) {
+    return (
+      <>
+        <button
+          type="button"
+          onClick={abrir}
+          aria-haspopup="dialog"
+          aria-expanded={contexto !== null}
+          aria-label="Reportar ou sugerir"
+          className={BOTAO_DA_BARRA}
+        >
+          {iconeDoReporte}
+        </button>
+        {/* A barra tem z-30 e prenderia o painel abaixo das abas. */}
+        {painel && createPortal(painel, document.body)}
+      </>
+    );
+  }
 
   return (
     <>
       {props.linhaDoApp ? (
-        <LinhaDoApp icone={iconeDoReporte} rotulo="Reportar ou sugerir" onClick={() => setContexto(props.contextoDaTela())} />
+        <LinhaDoApp icone={iconeDoReporte} rotulo="Reportar ou sugerir" onClick={abrir} />
       ) : (
       <div className={classePosicao(props)}>
         <button
           type="button"
-          onClick={() => setContexto(props.contextoDaTela())}
+          onClick={abrir}
           aria-haspopup="dialog"
           aria-expanded={contexto !== null}
           aria-label="Reportar ou sugerir"
@@ -118,15 +154,7 @@ function PilulaReporte(props: PosicaoPilula & PropsReporteDaTela) {
       </div>
       )}
       {/* Fora da div da pílula. Ela é fixed com z-30 e prenderia o painel abaixo da barra de abas. */}
-      {contexto && (
-        <ReporteGeralSobDemanda
-          contexto={contexto}
-          gerarSavefile={props.gerarSavefile}
-          identidade={props.identidade}
-          contato={<ContatoDireto />}
-          onFechar={fechar}
-        />
-      )}
+      {painel}
     </>
   );
 }

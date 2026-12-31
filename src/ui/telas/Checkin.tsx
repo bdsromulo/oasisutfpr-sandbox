@@ -474,8 +474,11 @@ export function TelaCheckin(props: Props) {
               {cursos.map((c) => {
                 const conteudo = (
                   <>
-                    <span className="min-w-0 flex-1 text-sm text-zinc-800 dark:text-zinc-200">{c.nome}</span>
-                    {CURSOS_MAPEADOS[idDoCurso(campus.id, c.codigo)] && <Badge>Visão completa</Badge>}
+                    {/* No celular a etiqueta desce, porque ao lado ela invadia o nome do curso. */}
+                    <span className="flex min-w-0 flex-1 flex-col items-start gap-1 sm:flex-row sm:items-center sm:justify-between sm:gap-3">
+                      <span className="min-w-0 text-sm text-zinc-800 dark:text-zinc-200">{c.nome}</span>
+                      {CURSOS_MAPEADOS[idDoCurso(campus.id, c.codigo)] && <Badge>Visão completa</Badge>}
+                    </span>
                     <span className="shrink-0 text-xs text-zinc-500 dark:text-zinc-400">{c.codigo}</span>
                   </>
                 );

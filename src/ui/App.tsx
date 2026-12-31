@@ -1802,8 +1802,16 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
           {...barraDoApp()}
           teste={__OASIS_BETA__}
           onBuscar={() => setMenuComandosAberto(true)}
-          onNovidades={dentroDaPlataforma && !novidadesLidas && !telaInterna ? abrirNovidades : undefined}
-          onMais={!dentroDaPlataforma && !telaInterna && !maisVisivel ? () => setMaisAberto(true) : undefined}
+          reporte={
+            <PilulaFaleConosco
+              naBarra
+              contextoDaTela={contextoDaTela}
+              gerarSavefile={dentroDaPlataforma ? montarSavefileAtual : null}
+              identidade={identidadeReporte}
+            />
+          }
+          onNovidades={dentroDaPlataforma && !novidadesLidas && !telaInterna && aba !== "arquivados" ? abrirNovidades : undefined}
+          onMais={!dentroDaPlataforma && !telaInterna && !maisVisivel && etapaEntrada === "inicio" ? () => setMaisAberto(true) : undefined}
         />
       ) : (
       <header className="mb-6 flex items-center justify-between gap-3 border-b border-zinc-200 pb-4 sm:mb-8 sm:pb-6 dark:border-zinc-800">
