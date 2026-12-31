@@ -256,7 +256,9 @@ describe("roster sobre as ofertas reais", () => {
     // começa com o nome inteiro de OUTRO docente conhecido ainda é concatenação.
     const solo = rosterGlobal.unidades.filter((u) => u.nomes.length === 1).map((u) => u.nomes[0]);
     const naoPartidas = solo.filter((n) =>
-      solo.some((o) => o !== n && n.startsWith(o + " ") && n.slice(o.length + 1).split(/\s+/).length >= 2),
+      solo.some((o) => o !== n && n.startsWith(o + " ") && n.slice(o.length + 1).split(/\s+/).length >= 2
+        // "Mauricio Moreira", de Apucarana, e "Mauricio Moreira Dos Santos", de Londrina, são duas pessoas
+        && !/^d[aeo]s? \S+$/i.test(n.slice(o.length + 1))),
     );
     expect(naoPartidas, "concatenação não partida sobrando no roster").toEqual([]);
   });

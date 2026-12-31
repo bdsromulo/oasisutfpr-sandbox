@@ -1,0 +1,1785 @@
+{
+ "matriz": 58,
+ "curso": "TEC. PROC. QUÍM. (2)",
+ "campus": "Toledo",
+ "fonte": "Consulta Curso e Matriz Curricular - Portal do Aluno UTFPR",
+ "cargas": {
+  "obrigatorias": 2430,
+  "optativas": 135,
+  "extensao": 285,
+  "eletiva": 0,
+  "soma": 2850,
+  "soma_sem_ext": 2565,
+  "chext_disc_obrigatorias": 90,
+  "chext_disc_optativas": 0,
+  "ch_total_ppc": 2760
+ },
+ "conjuntos": {
+  "66": {
+   "nome": "Humanidades",
+   "pai": null,
+   "periodo_inicial": 3,
+   "periodo_final": 6,
+   "ch": 135,
+   "ch_semanal": 9
+  }
+ },
+ "eletiva": null,
+ "disciplinas": [
+  {
+   "codigo": "ENADEI",
+   "nome": "Enade Ingressante",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Enade Ingressante",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TPQ51A",
+   "nome": "Profissional Da Tecnologia Em Processos Químicos",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PQ51G",
+     "cht": 51,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ51B",
+   "nome": "Química Geral E Inorgânica 1",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 6,
+    "praticas": 0,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PQ51H",
+     "cht": 85,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ51C",
+   "nome": "Técnicas Laboratoriais Básicas",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PQ51I",
+     "cht": 34,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ51D",
+   "nome": "Gestão De Laboratórios E Segurança No Trabalho",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PQ54K",
+     "cht": 51,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ51E",
+   "nome": "Geometria E Álgebra De Vetores",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PQ51L",
+     "cht": 34,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ51F",
+   "nome": "Estatística",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PQ51M",
+     "cht": 51,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ51G",
+   "nome": "Cálculo 1",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PQ51K",
+     "cht": 51,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ51H",
+   "nome": "Desenho Técnico",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PQ52O",
+     "cht": 34,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ52A",
+   "nome": "Química Geral E Inorgânica 2",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TPQ51B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ52H",
+     "cht": 68,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ52B",
+   "nome": "Química Experimental",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "TPQ51B",
+    "TPQ51C"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TPQ52C",
+   "nome": "Físico-Química 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TPQ51B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ52M",
+     "cht": 68,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ52D",
+   "nome": "Química Orgânica 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TPQ51B",
+    "TPQ51C"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ52N",
+     "cht": 68,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ52E",
+   "nome": "Química Analítica 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TPQ51B",
+    "TPQ51C"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ52L",
+     "cht": 68,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ52F",
+   "nome": "Física Geral E Experimental 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PQ52K",
+     "cht": 68,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ52G",
+   "nome": "Cálculo 2",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "TPQ51G"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ52I",
+     "cht": 51,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ53A",
+   "nome": "Fenômenos De Transporte",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TPQ52G"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ54M",
+     "cht": 68,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ53B",
+   "nome": "Bioquímica",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 1,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "TPQ52D"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ53L",
+     "cht": 68,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ53C",
+   "nome": "Físico-Química 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TPQ51B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ53K",
+     "cht": 68,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ53D",
+   "nome": "Química Orgânica 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TPQ52D"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ53M",
+     "cht": 85,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ53E",
+   "nome": "Química Analítica 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TPQ52E"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ53J",
+     "cht": 68,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ53F",
+   "nome": "Física Geral E Experimental 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TPQ52F"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ53I",
+     "cht": 68,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ53G",
+   "nome": "Estágio Curricular Obrigatório",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Estágio",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 360
+   },
+   "prerequisitos": [
+    "Período:3"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ56J",
+     "cht": 400,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM001",
+   "nome": "Leitura E Escrita Acadêmica",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BP41D",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CP42A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CV41G",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EQ51B",
+     "cht": 32,
+     "grupo": null
+    },
+    {
+     "codigo": "ET42A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MAT51E",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MA1B",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "TSIN34G",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "TSI31F",
+     "cht": 48,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM002",
+   "nome": "Economia Contemporânea",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CP45F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "TSI36G",
+     "cht": 33,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM003",
+   "nome": "Economia Política",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HU40P",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM004",
+   "nome": "Engenharia E Gestão Financeira 1",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM005",
+   "nome": "Engenharia E Gestão Financeira 2",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "HUM004"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM006",
+   "nome": "Estudos Culturais E Relações Étnico- Raciais",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HU40I",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM007",
+   "nome": "Filosofia Da Tecnologia",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HU40D",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM008",
+   "nome": "Gestão Da Produção",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM009",
+   "nome": "Inglês 1",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:2"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM010",
+   "nome": "Inglês 2",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "HUM009",
+    "Período:2"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM011",
+   "nome": "Inglês 3",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "HUM010",
+    "Período:2"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM012",
+   "nome": "Inglês 4",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "HUM011",
+    "Período:2"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM013",
+   "nome": "Inglês 5",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "HUM012"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM014",
+   "nome": "Libras",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HU40M",
+     "cht": 30,
+     "grupo": "5"
+    },
+    {
+     "codigo": "HU40N",
+     "cht": 30,
+     "grupo": "5"
+    }
+   ]
+  },
+  {
+   "codigo": "HUM016",
+   "nome": "Historia Da Tecnologia",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HU40B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "TSIN33G",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM018",
+   "nome": "Gestão De Projetos",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ET46A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM019",
+   "nome": "Comunicação Organizacional",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HUM041",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "TSIN33F",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM020",
+   "nome": "Empreendedorismo",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:5"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CP48A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ET47A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "TSIN35G",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HUM035",
+   "nome": "Democracia E Cidadania No Brasil",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "HUM041",
+   "nome": "Soft Skills",
+   "periodo": 3,
+   "conjunto": 66,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "TSIN33F",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ54A",
+   "nome": "Introdução Aos Cálculos De Processos",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PQ54J",
+     "cht": 51,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ54B",
+   "nome": "Microbiologia",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PQ54N",
+     "cht": 68,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ54C",
+   "nome": "Físico-Química Dos Materiais",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "TPQ51B"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TPQ54D",
+   "nome": "Análise Orgânica",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TPQ53D"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ54H",
+     "cht": 68,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ54E",
+   "nome": "Métodos Cromatográficos",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "TPQ52D",
+    "TPQ52E"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ54I",
+     "cht": 34,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ54F",
+   "nome": "Análise Instrumental",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TPQ52E"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ53H",
+     "cht": 68,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ55A",
+   "nome": "Instalações Industriais",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "TPQ54A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ55K",
+     "cht": 51,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ55B",
+   "nome": "Tratamento De Água E Geração De Vapor",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PQ55M",
+     "cht": 34,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ55C",
+   "nome": "Cinética E Reatores",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TPQ54A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ55N",
+     "cht": 68,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ55D",
+   "nome": "Operações Unitárias",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 6,
+    "praticas": 0,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [
+    "TPQ54A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PQ55I",
+     "cht": 102,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ55E",
+   "nome": "Oficina De Investigação Técnico-Científica Em Análises Químicas",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 3,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 45,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ENADEC",
+   "nome": "Enade Concluinte",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Enade Concluinte",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TPQ56A",
+   "nome": "Tecnologia De Alimentos",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PQ56L",
+     "cht": 85,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ56B",
+   "nome": "Tecnologia Das Fermentações Industriais",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PQ56R",
+     "cht": 51,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ56C",
+   "nome": "Tecnologia Em Processamento Farmacêutico",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PQ56O",
+     "cht": 51,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ56D",
+   "nome": "Tecnologia De Processos Químicos",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 3,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PQ56M",
+     "cht": 102,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ56E",
+   "nome": "Controle E Tratamento De Resíduos",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 5,
+    "praticas": 0,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PQ55J",
+     "cht": 102,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TPQ56F",
+   "nome": "Oficina De Investigação Técnico-Científica Em Processos Químicos",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 3,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 45,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  }
+ ]
+}

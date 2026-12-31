@@ -32,7 +32,7 @@ RAIZ = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 DEZESSETE = "conta 17h por aula semanal, e não 14,17h como o resto da matriz"
 AUDITADAS = {
     19: {"M2 XMT12F": "optativa chamada Erro, com 0h, sobra de cadastro que o app tira da lista"},
-    37: {"M2 QUI086": "TCC 1 com 4 aulas teóricas e total 0"},
+    ("francisco-beltrao", 37): {"M2 QUI086": "TCC 1 com 4 aulas teóricas e total 0"},
     ("campo-mourao", 88): {
         "M2 EEL5005": "1h a distância impressa, onde as vizinhas trazem 15h",
         "M2 EEL5006": "1h a distância impressa, onde as vizinhas trazem 15h",
@@ -43,10 +43,24 @@ AUDITADAS = {
         "M2 OP81A": "2 aulas teóricas e total 0",
         **{f"M2 {c}": DEZESSETE for c in ("EM31B", *(f"MO39{x}" for x in "ABCDEFGHI"))},
     },
+    ("santa-helena", 14): {"M2 OP1460": "60h impressas com 3 aulas"},
+    22: {"M2 CIV26A": "75h impressas com 4 aulas"},
+    27: {"M2 HUM1T": "0h com 2 aulas. O app usa 15h por aula"},
+    ("dois-vizinhos", 52): {"M2 ER10AG": "0h com 3 aulas. O app usa 15h por aula"},
+    66: {"M2 ER10AG": "0h com 3 aulas. O app usa 15h por aula"},
+    74: {
+        **{f"M2 {c}": "a fonte traz só o total de aulas, sem separar teóricas e práticas"
+           for c in ("ENP06C", "ENP05C", "TCCIA1", "CHS034")},
+        **{f"M2 {c}": "60h impressas com 2 aulas, sem separar teóricas e práticas" for c in ("ENP045", "CDEEC22")},
+        "M4 916": "curso aberto em 2026, ainda sem optativas cadastradas no Portal",
+        "M4 917": "curso aberto em 2026, ainda sem optativas cadastradas no Portal",
+    },
+    171: {"M2 AS66A": "certificadora de 300h com 14 aulas"},
     189: {"M2 LM17B": "TCC 1 de 60h com 2 aulas", "M2 LM18B": "TCC 2 de 60h com 2 aulas"},
     642: {"M2 ES46MC": "0h com 4 aulas. O app usa 15h por aula"},
     638: {"M4 optativas": "o conjunto 776, de 75h de extensão, fica fora das 90h do rodapé"},
     654: {"M3 HLA1004": "equivalente TG57B com carga 0"},
+    655: {"M3 HLA1004": "equivalente TG57B com carga 0"},
     656: {"M3 HLA1004": "equivalente TG57B com carga 0"},
     802: {
         **{f"M2 {c}": "a maior parte da carga está nas APS, que a matriz soma ao total"

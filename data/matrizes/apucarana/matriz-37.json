@@ -1,0 +1,4410 @@
+{
+ "matriz": 37,
+ "curso": "ENGENHARIA ELÉTRICA (19)",
+ "campus": "Apucarana",
+ "fonte": "Consulta Curso e Matriz Curricular - Portal do Aluno UTFPR",
+ "cargas": {
+  "obrigatorias": 3585,
+  "optativas": 225,
+  "extensao": 420,
+  "eletiva": 0,
+  "soma": 4230,
+  "soma_sem_ext": 3810,
+  "chext_disc_obrigatorias": 60,
+  "chext_disc_optativas": 510,
+  "ch_total_ppc": 4170
+ },
+ "conjuntos": {
+  "836": {
+   "nome": "Optativas Específicas Eng Elétrica",
+   "pai": null,
+   "periodo_inicial": 6,
+   "periodo_final": 10,
+   "ch": 150,
+   "ch_semanal": null
+  },
+  "842": {
+   "nome": "Optativas Humanidades Eng Elétrica",
+   "pai": null,
+   "periodo_inicial": 1,
+   "periodo_final": 5,
+   "ch": 75,
+   "ch_semanal": null
+  },
+  "852": {
+   "nome": "Optativas Extensionistas Eng Elétrica",
+   "pai": null,
+   "periodo_inicial": 6,
+   "periodo_final": 10,
+   "ch": 0,
+   "ch_semanal": 0
+  }
+ },
+ "eletiva": null,
+ "disciplinas": [
+  {
+   "codigo": "CDEL1A",
+   "nome": "Cálculo Diferencial E Integral 1",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 6,
+    "praticas": 0,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CAEC1A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "CAEQ1A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "CFET1A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "CF61A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "CGCO1A",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENADEI",
+   "nome": "Enade Ingressante",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Enade Ingressante",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "GAEL1A",
+   "nome": "Geometria Analítica",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "GACO1A",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "GAEC1A",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "GAEQ1A",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "GAET1A",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GTEL1A",
+   "nome": "Gêneros Textuais Acadêmicos",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CM61A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GTDM4A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GTEC1A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GTET1A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "IEEL1A",
+   "nome": "Introdução À Engenharia Elétrica",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EE61A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QEEL1A",
+   "nome": "Química Geral Experimental",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "LQEC1A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LQET1A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QECO4A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QEEQ1A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QGEL1A",
+   "nome": "Química Geral",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "QGEC1A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QGEQ1A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QGET1A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QUCO4A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AFHU2O",
+   "nome": "Aptidão Física",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AFCO5O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AGHU2O",
+   "nome": "Administração Geral",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ASHU2O",
+   "nome": "Atividade Física E Saúde",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ADCO5O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CRHU2O",
+   "nome": "Carreira 360º",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CAET3O",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CREQ7O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "DPR01MEIU",
+   "nome": "Design De Soluções Para Problemas Reais",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 90,
+    "chext": 120,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ECHU2O",
+   "nome": "Economia",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ENCO8A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EC62O",
+   "nome": "Estudos Culturais E Relações Étnico Raciais",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 2,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ER62O",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ESHU2O",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "HC62O",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "IELQ1A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EDHU2O",
+   "nome": "Educação E Conscientização Ambiental: Ods E Práticas Extensionistas",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ECEQ7O",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EDET2O",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EEHU2O",
+   "nome": "Estratégia Empresarial",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EEET5A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GEHU2O",
+   "nome": "Gestão Estratégica De Negócios",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "GNCO5O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GMHU2O",
+   "nome": "Gestão De Marketing",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "GPHU2O",
+   "nome": "Gestão De Projetos",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "GPCO5O",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GQHU2O",
+   "nome": "Gestão Da Qualidade",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "GQ67O",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "IAHU2O",
+   "nome": "Inovação Aberta",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "EMEL4A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ITHU2O",
+   "nome": "Gestão Da Inovação E Tecnologia",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "GICO5O",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GI67O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LEM701AP",
+   "nome": "Francês Para Fins Acadêmicos Dd1",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "LEM702AP",
+   "nome": "Francês Para Fins Acadêmicos Dd2",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "LEM703AP",
+   "nome": "Francês Para Fins Acadêmicos Dd3",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "LICA1O",
+   "nome": "Língua Inglesa 1",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "LICA2O",
+   "nome": "Língua Inglesa 2",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "LICA3O",
+   "nome": "Língua Inglesa 3",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "LICA4O",
+   "nome": "Língua Inglesa 4",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "LO62A",
+   "nome": "Libras 1",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 2,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "LBLQ6A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LBO1B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI62A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LO62B",
+   "nome": "Libras 2",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 2,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "LO62A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "LBLQ7B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LBO2B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI62B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MA62O",
+   "nome": "Meio Ambiente E Sociedade",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 2,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "MDHU2O",
+   "nome": "Método De Apoio A Decisão Multicritério",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PRPG5O",
+   "nome": "Problemas Reais Em Gestão De Processos",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 4,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 30,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [
+    "Período:5"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PRGP4O",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "PRGP5O",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "PRPG3O",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PSHU2O",
+   "nome": "Gestão De Pessoas",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "GPCI2O",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QVHU2O",
+   "nome": "Promoção De Saúde E Qualidade De Vida: Ods E Práticas Extensionistas",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "QVEQ7O",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QVET2O",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QV62O",
+   "nome": "Qualidade De Vida",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 2,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "QA62O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "RH62O",
+   "nome": "Relações Humanas E Liderança",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 2,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "RHLQ1A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "RH61A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "RL62O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TSHU2O",
+   "nome": "Tecnologia Social",
+   "periodo": 1,
+   "conjunto": 842,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "TS62O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ACEL2A",
+   "nome": "Atividades Complementares",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Atividades Complementares",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ALEL2A",
+   "nome": "Álgebra Linear",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "GAEL1A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ALCO2A",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ALEC2A",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ALEQ2A",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CAEL2A",
+   "nome": "Ciências Do Ambiente",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CA68A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CDEL2B",
+   "nome": "Cálculo Diferencial E Integral 2",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CDEL1A",
+    "GAEL1A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CAEC2B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CAEQ2B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CFET2B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CF62B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CGCO2B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CPEL2A",
+   "nome": "Computação 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CO62A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "DTEL2A",
+   "nome": "Desenho Técnico",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "DE61A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FTEL2A",
+   "nome": "Física Teórica 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CDEL1A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FTCO2A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FTEC2A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FTEQ2A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FT61A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "IAEL2A",
+   "nome": "Inglês Para Fins Acadêmicos",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "IFHU2O",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "II62O",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "INCO2A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "IN62O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CDEL3C",
+   "nome": "Cálculo Diferencial E Integral 3",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CDEL2B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CAEC3C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CAEQ3C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CF63C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CGCO3C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CMET3C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EDEL3A",
+   "nome": "Equações Diferenciais Ordinárias",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ALEL2A",
+    "CDEL2B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "DO63A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EDEC4A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EDEQ4A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EFCO3A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FEEL3A",
+   "nome": "Física Experimental 1",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FTEL2A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FECO3A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FEEC3A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FSEQ3A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FX62A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FTEL3B",
+   "nome": "Física Teórica 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FTEL2A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FTCO3B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FTEC3B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FTEQ3B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FT62B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MEEL3A",
+   "nome": "Materiais Elétricos E Fundamentos De Eletricidade",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "QGEL1A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ME64A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PEEL3A",
+   "nome": "Probabilidade E Estatística",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CDEL1A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AEEC3A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "AEET5A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES62A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PBEQ2A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "POCO5A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ACEL4A",
+   "nome": "Análise De Circuitos Elétricos 1",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MEEL3A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AC64A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CNEL4A",
+   "nome": "Cálculo Numérico",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CDEL2B",
+    "CPEL2A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CLCO5A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CNEC4A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CNEQ4A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CN63A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CPEL4B",
+   "nome": "Computação 2",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 3,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "CPEL2A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EMEL4A",
+   "nome": "Empreendedorismo",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ED69A",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EOCO7A",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FEEL4B",
+   "nome": "Física Experimental 2",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FEEL3A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FECO4B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FEEC4B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FSEQ4B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "FX64B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FTEL4C",
+   "nome": "Física Teórica 3",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FTEL3B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FTCO4C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FTEC4C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FTEQ4C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FT63C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MPEL4A",
+   "nome": "Metodologia Da Pesquisa",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MD62A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MPDM3A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MPEQ3A",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PECO2A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "VCEL4A",
+   "nome": "Variáveis Complexas",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "CDEL2B"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ACEL5B",
+   "nome": "Análise De Circuitos Elétricos 2",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ACEL4A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AC65B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ALEL5A",
+   "nome": "Análise Linear De Sinais",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "VCEL4A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "SL64A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EMEL5A",
+   "nome": "Eletromagnetismo",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ACEL4A",
+    "CDEL3C"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EL64A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENEL5A",
+   "nome": "Eletrônica A",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ACEL4A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ET65A",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "IEEL5A",
+   "nome": "Instalações Elétricas Residenciais E Prediais",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:5"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "IE65A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MMEL5A",
+   "nome": "Mecânica Dos Materiais",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "CDEL3C",
+    "FTEL2A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PM63A",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OIEL5A",
+   "nome": "Oficina Integradora 1",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:5"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ASEL6A",
+   "nome": "Análise De Sistemas De Energia Elétrica 1",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ACEL5B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AS66A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EDEL6A",
+   "nome": "Eletrônica Digital",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 3,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "MEEL3A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CD64A",
+     "cht": 75,
+     "grupo": "82"
+    },
+    {
+     "codigo": "SD65A",
+     "cht": 60,
+     "grupo": "82"
+    }
+   ]
+  },
+  {
+   "codigo": "ENEL6B",
+   "nome": "Eletrônica B",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENEL5A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ET66B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "IIEL6A",
+   "nome": "Instalações Elétricas Industriais",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "IEEL5A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "IE66B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MEEL6A",
+   "nome": "Máquinas Elétricas 1",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "ACEL5B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ME65A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SAEL6A",
+   "nome": "Sistemas De Controle Analógico",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 2,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [
+    "ALEL5A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "SC65A",
+     "cht": 75,
+     "grupo": "83"
+    },
+    {
+     "codigo": "SC66B",
+     "cht": 60,
+     "grupo": "83"
+    }
+   ]
+  },
+  {
+   "codigo": "ACEL6O",
+   "nome": "Aplicações De Conversores Estáticos Em Sistemas Elétricos De Potência",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EPEL7A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AEEL6O",
+   "nome": "Automação De Edificações (Domótica)",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:6"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AHEL6O",
+   "nome": "Acionamentos Hidráulicos E Pneumáticos",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SAEL6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AMEL6O",
+   "nome": "Acionamento E Controle De Máquinas Elétricas",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "SAEL6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ANEL6O",
+   "nome": "Antenas",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "EMEL5A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AOEL6O",
+   "nome": "Arquitetura E Organização De Computadores",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EDEL6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AUEL6O",
+   "nome": "Tópicos Especiais Em Automação",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:8"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "CAEL6O",
+   "nome": "Controle Avançado",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SDEL7A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "CPEL6O",
+   "nome": "Tópicos Avançados Em Conversores De Potência Em Gd",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:6"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "DCEL6O",
+   "nome": "Dinâmica E Controle De Sistemas Elétricos De Potência",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ASEL7B"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EAEL6O",
+   "nome": "Eletromagnetismo Aplicado",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "EMEL5A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EBEL6O",
+   "nome": "Introdução À Engenharia Biomédica",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EPEL6O",
+   "nome": "Tópicos Avançados Em Eletrônica De Potência",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "EPEL7A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "FCEL6O",
+   "nome": "Fundamentos De Comunicação Digital",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:8"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "FEEL6O",
+   "nome": "Fenômenos Em Eletrodinâmica Computacional",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "EMEL5A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "FUEL6O",
+   "nome": "Fundamentos De Energia Eólica",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:6"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "IDEL6O",
+   "nome": "Introdução À Distribuição De Energia Elétrica",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ASEL6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "IEEL6O",
+   "nome": "Instrumentação Eletrônica 2",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ISEL8A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "IIEL6O",
+   "nome": "Introdução À Instrumentação Biomédica",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "ENEL5A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "LREL6O",
+   "nome": "Lógica Reconfigurável",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EDEL6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "MDEL6O",
+   "nome": "Modelagem Dinâmica De Máquinas Elétricas",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ALEL5A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "MEEL6O",
+   "nome": "Máquinas Elétricas Com Ímã Permanente",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "MEEL7B"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "MMEL6O",
+   "nome": "Métodos Matemáticos Aplicados Na Engenharia Elétrica",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "EMEL5A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "OIEL6O",
+   "nome": "Otimização Inteira Mista",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CNEL4A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PAEL6O",
+   "nome": "Processamento Analógico De Sinais",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:8"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PDEL6O",
+   "nome": "Processamento Digital De Sinais",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ALEL5A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PEEL6O",
+   "nome": "Painéis Elétricos Industriais",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "IIEL6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PIEL6O",
+   "nome": "Processamento Digital De Imagens",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "PDEL6O"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PLEL6O",
+   "nome": "Programação Linear",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:6"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PMEL6O",
+   "nome": "Projetos De Máquinas Elétricas Rotativas Em Corrente Alternada",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MEEL8C"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PSEL6O",
+   "nome": "Proteção De Sistemas Elétricos De Potência",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ASEL7B"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PTEL6O",
+   "nome": "Projetos De Transformadores De Potência",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "MEEL6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "QEEL6O",
+   "nome": "Qualidade Da Energia Elétrica",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:6"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "RCEL6O",
+   "nome": "Redes De Computadores",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "PSEL8A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "RDEL6O",
+   "nome": "Redes Ativas De Distribuição De Energia Elétrica",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ASEL6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "RMEL6O",
+   "nome": "Robótica Móvel",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SDEL7A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ROEL6O",
+   "nome": "Robótica",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SDEL7A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "RPEL6O",
+   "nome": "Radiopropagação",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "EMEL5A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "SAEL6O",
+   "nome": "Sistemas Automotivos Híbridos E Elétricos",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "MEEL7B"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "SCEL6O",
+   "nome": "Sistemas De Controle Fuzzy Takagi Sugeno Via Lmis",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SAEL6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "SEEL6O",
+   "nome": "Sistemas Elétricos Industriais",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ASEL6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "SFEL6O",
+   "nome": "Sistemas Fotovoltaicos",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:6"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "SIEL6O",
+   "nome": "Sistemas Embarcados",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SMEL7A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "SOEL6O",
+   "nome": "Sistemas Operacionais",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SMEL7A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "SSEL6O",
+   "nome": "Sistemas Inteligentes Aplicados",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CPEL4B"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TEEL6O",
+   "nome": "Tópicos Especiais Em Controle",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:8"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TEEL6O1",
+   "nome": "Tópicos Especiais Em Engenharia Elétrica 1",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TEEL6O2",
+   "nome": "Tópicos Especiais Em Engenharia Elétrica 2",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TEEL6O3",
+   "nome": "Tópicos Especiais Em Engenharia Elétrica 3",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TEEL6O4",
+   "nome": "Tópicos Especiais Em Engenharia Elétrica 4",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TMEL6O",
+   "nome": "Princípios De Instrumentação Em Imagens E Tratamento Médicos",
+   "periodo": 6,
+   "conjunto": 836,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TEEL6EX10",
+   "nome": "Tópicos Especiais Em Engenharia Elétrica 10",
+   "periodo": 6,
+   "conjunto": 852,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 30,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TEEL6EX5",
+   "nome": "Tópicos Especiais Em Engenharia Elétrica 5",
+   "periodo": 6,
+   "conjunto": 852,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TEEL6EX6",
+   "nome": "Tópicos Especiais Em Engenharia Elétrica 6",
+   "periodo": 6,
+   "conjunto": 852,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TEEL6EX7",
+   "nome": "Tópicos Especiais Em Engenharia Elétrica 7",
+   "periodo": 6,
+   "conjunto": 852,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 45,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TEEL6EX8",
+   "nome": "Tópicos Especiais Em Engenharia Elétrica 8",
+   "periodo": 6,
+   "conjunto": 852,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 45,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TEEL6EX9",
+   "nome": "Tópicos Especiais Em Engenharia Elétrica 9",
+   "periodo": 6,
+   "conjunto": 852,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 30,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ASEL7B",
+   "nome": "Análise De Sistemas De Energia Elétrica 2",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ASEL6A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AS67B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EPEL7A",
+   "nome": "Eletrônica De Potência",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "ENEL5A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EP67O",
+     "cht": 60,
+     "grupo": "84"
+    },
+    {
+     "codigo": "ET67C",
+     "cht": 60,
+     "grupo": "84"
+    }
+   ]
+  },
+  {
+   "codigo": "IAEL7A",
+   "nome": "Instalações De Alta Tensão E Subestações",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "IE67C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MEEL7B",
+   "nome": "Máquinas Elétricas 2",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "MEEL6A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ME66B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OIEL7B",
+   "nome": "Oficina Integradora 2",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "SDEL7A",
+   "nome": "Sistemas De Controle Digital",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SAEL6A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CD67A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SMEL7A",
+   "nome": "Sistemas Microcontrolados",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "EDEL6A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "SM66A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AIEL8A",
+   "nome": "Automação Industrial",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "SAEL6A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ECEL8A",
+   "nome": "Estágio Curricular Obrigatório",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Estágio",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 360
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EEEL8A",
+   "nome": "Engenharia Econômica E Finanças",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 0,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EFEC6A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EFEQ6A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EN67A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GEEL8A",
+   "nome": "Geração De Energia Elétrica",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EPEL7A",
+    "MEEL7B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "GE68A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ISEL8A",
+   "nome": "Instrumentação Eletrônica",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ENEL6B",
+    "SMEL7A"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "MEEL8C",
+   "nome": "Máquinas Elétricas 3",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "MEEL7B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ME67C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PFEL8A",
+   "nome": "Projeto Final De Curso",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Trabalho De Conclusão",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PSEL8A",
+   "nome": "Princípios De Sistemas De Comunicação",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ALEL5A",
+    "EMEL5A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PS68A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AEEL9A",
+   "nome": "Acionamentos Elétricos Industriais",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 3,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "EPEL7A",
+    "IIEL6A",
+    "MEEL7B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AE68A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CCEL9A",
+   "nome": "Comercialização E Conservação De Energia Elétrica",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "IIEL6A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CE69A",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ETEL9A",
+   "nome": "Ética, Profissão E Cidadania",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EC69A",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FSEL9A",
+   "nome": "Fundamentos De Engenharia De Segurança Do Trabalho",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ST62A",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GPEL9A",
+   "nome": "Gestão Da Produção",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Humanidades - Nova",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "GPEQ9A",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "GT68A",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "PRHU2O",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENADEC",
+   "nome": "Enade Concluinte",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Enade Concluinte",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  }
+ ]
+}

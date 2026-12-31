@@ -1,0 +1,5313 @@
+{
+ "matriz": 66,
+ "curso": "AGRONOMIA (11)",
+ "campus": "Dois Vizinhos",
+ "fonte": "Consulta Curso e Matriz Curricular - Portal do Aluno UTFPR",
+ "cargas": {
+  "obrigatorias": 4435,
+  "optativas": 165,
+  "extensao": 465,
+  "eletiva": 0,
+  "soma": 5065,
+  "soma_sem_ext": 4600,
+  "chext_disc_obrigatorias": 465,
+  "chext_disc_optativas": 240,
+  "ch_total_ppc": 4600
+ },
+ "conjuntos": {
+  "839": {
+   "nome": "Grupo De Humanidades (Letras)",
+   "pai": null,
+   "periodo_inicial": 2,
+   "periodo_final": 9,
+   "ch": 30,
+   "ch_semanal": null
+  },
+  "840": {
+   "nome": "Grupo De Profissionalizantes",
+   "pai": null,
+   "periodo_inicial": 8,
+   "periodo_final": 9,
+   "ch": 135,
+   "ch_semanal": null
+  }
+ },
+ "eletiva": null,
+ "disciplinas": [
+  {
+   "codigo": "AN11AG",
+   "nome": "Anatomia Vegetal",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AV10BB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "AV11FL",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "AV11R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "BM12CB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "BM33C",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "BTM12CB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MF31F",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EC11AG",
+   "nome": "Ecologia Agrícola",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ECE12CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EE12CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EE35C",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EG11R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EG13I",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "IE11BB",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EG21AG",
+   "nome": "Expressão Grafica",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "DT11R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EG11AG",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EG12BB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EG14FL",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENADEI",
+   "nome": "Enade Ingressante",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Enade Ingressante",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "IN11AG",
+   "nome": "Introdução À Agronomia",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "IA11R",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MB11AG",
+   "nome": "Microbiologia Agrícola",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MG11R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MG13BB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MG13FL",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MZ12ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MZ42B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MP11AG",
+   "nome": "Metodologia De Pesquisa",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MP11R",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MP12BB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MP13FL",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MP13I",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MP15ZO",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MP16SW",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MP25S",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MP32F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MP43B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MT11AG",
+   "nome": "Matemática Aplicada",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AL11R",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MA11FL",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QG11AG",
+   "nome": "Química Geral Aplicada",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FQ11BB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QGO11CB",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "QG11CB",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "QG11FL",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QG11R",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QG11ZO",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QG31C",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "QG41B",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AC12AG",
+   "nome": "Atividades Complementares",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Atividades Complementares",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BA12AG",
+   "nome": "Bioquímica Aplicada",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "QG11AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BA42B",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "BG12CB",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "BG32C",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "BI12R",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "BI12ZO",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "BQG12CB",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "BQ14BB",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "BV12FL",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "BV32F",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CA12AG",
+   "nome": "Cálculo Aplicado",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MT11AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CA12FL",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CA12R",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CA32F",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "CD11I",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "CD12BB",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FI12AG",
+   "nome": "Física Aplicada I",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MT11AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FI12FL",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FI13BB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FI13R",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MS12AG",
+   "nome": "Morfologia E Sistemática Vegetal",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "AN11AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MS12R",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PE12AG",
+   "nome": "Probabilidade E Estatística",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MT11AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BES16CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "BE16CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ES12FL",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ES12ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ES32F",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ES42B",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "PE12R",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PE14BB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PE14I",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PE16SW",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PE25S",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PO12AG",
+   "nome": "Pedologia",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MF13R",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "PD11FL",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PD13ZO",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QA12AG",
+   "nome": "Química Analítica E Instrumental",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "QG11AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "QA12BB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QA12I",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "QA12R",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "II10AG",
+   "nome": "Inglês Instrumental",
+   "periodo": 2,
+   "conjunto": 839,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "IIB19CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "II19SW",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "IN10BB",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LA10AG",
+   "nome": "Letramento Acadêmico",
+   "periodo": 2,
+   "conjunto": 839,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "LA11BB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LA11CB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LA11SW",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "LET11CB",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LB10AG",
+   "nome": "Libras Ii",
+   "periodo": 2,
+   "conjunto": 839,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "LI10AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "LA10R",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB10ZO",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB19SW",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB38C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LIB13CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "LI10I",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI13CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "LI29S",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI49B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LI10AG",
+   "nome": "Libras I",
+   "periodo": 2,
+   "conjunto": 839,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "LB10I",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB29S",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB37C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LB49B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LIB12CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "LI10BB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI10R",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI10ZO",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI12CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "LI19SW",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "RC10AG",
+   "nome": "Introdução À Redação Científica",
+   "periodo": 2,
+   "conjunto": 839,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "IR10R",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "RDC19CB",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EA13AG",
+   "nome": "Experimentação Agrícola",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "PE12AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EA13R",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EA13ZO",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EF14FL",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FA13AG",
+   "nome": "Física Aplicada Ii",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "CA12AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FI13FL",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FI13R",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "FI14BB",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FV13AG",
+   "nome": "Fisiologia Vegetal",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 1,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "BA12AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BF16CB",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "BF35C",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "BOF16CB",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "FF13FL",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FV13R",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FV33F",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GN13AG",
+   "nome": "Genética Aplicada",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "BA12AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "GA14ZO",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "GE13R",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "GE14FL",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "GN44B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "GT34F",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "NA23AG",
+   "nome": "Nutrição Animal",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "BA12AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "NA13AG",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "NA13R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "NA14ZO",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QF13AG",
+   "nome": "Química E Física Do Solo",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "PO12AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FS15R",
+     "cht": 75,
+     "grupo": "116"
+    },
+    {
+     "codigo": "MF13R",
+     "cht": 75,
+     "grupo": "116"
+    },
+    {
+     "codigo": "QF10FL",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SR23AG",
+   "nome": "Sociologia Rural",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "SR13AG",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "SR13R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "SR15FL",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "SR16ZO",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TP13AG",
+   "nome": "Topografia I",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MT11AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "TP12FL",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "TP13R",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "TP14ZO",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "TP45B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AM14AG",
+   "nome": "Agrometeorologia E Climatologia",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FA13AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AG14FL",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "AM14R",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AV24AG",
+   "nome": "Avicultura De Corte E Postura",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "NA23AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AV14AG",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "AV16ZO",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "GA14R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BI14AG",
+   "nome": "Biologia Do Solo",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MB11AG",
+    "QF13AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BS10FL",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MB12R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CR14AG",
+   "nome": "Construções Rurais",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FI12AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CR14R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CS14AG",
+   "nome": "Classificação De Solos",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "QF13AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CS10FL",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "CS14R",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EP24AG",
+   "nome": "Economia E Política Agrícola",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "SR23AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EP14AG",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "EP15R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ET14AG",
+   "nome": "Entomologia Agrícola",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EN15R",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MI24AG",
+   "nome": "Máquinas E Implementos Agrícolas",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FI12AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MI14AG",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MM14R",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "RG14AG",
+   "nome": "Recursos Genéticos",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "GN13AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "RG14R",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TG14AG",
+   "nome": "Topografia Ii",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TP13AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "TP14R",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AE25AG",
+   "nome": "Atividade Curricular De Extensão I",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 30,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:5"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AE15AG",
+     "cht": 15,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CC15AG",
+   "nome": "Cooperativismo E Comercialização Agropecuária",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "EP24AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CM18ZO",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EI25AG",
+   "nome": "Empreendedorismo E Inovação",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 3,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 45,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EI15AG",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FP15AG",
+   "nome": "Fitopatologia Básica",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MB11AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FT15R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FT33F",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FT15AG",
+   "nome": "Fertilidade Do Solo",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FV13AG",
+    "QF13AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FS15R",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "FT15FL",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GS15AG",
+   "nome": "Geoprocessamento E Sensoriamento Remoto",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TG14AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "GA18FL",
+     "cht": 45,
+     "grupo": "117"
+    },
+    {
+     "codigo": "GS15R",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "SR17FL",
+     "cht": 60,
+     "grupo": "117"
+    }
+   ]
+  },
+  {
+   "codigo": "HI15AG",
+   "nome": "Hidráulica E Irrigação",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "AM14AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "HI15FL",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "HI15R",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MA15AG",
+   "nome": "Gestão E Planejamento Em Mecanização Agrícola",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "MI24AG"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "MV15AG",
+   "nome": "Melhoramento Vegetal",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "RG14AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "RG14R",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SC25AG",
+   "nome": "Suinocultura",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "NA23AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "SC15AG",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "SU15R",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "SU18ZO",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AC26AG",
+   "nome": "Atividade Curricular De Extensão Ii",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 3,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 45,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:6"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BT16AG",
+   "nome": "Biotecnologia Agrícola",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FV13AG",
+    "GN13AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BA15R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "BT10ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "BV16BB",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "DP26AG",
+   "nome": "Doenças De Plantas Cultivadas",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FP15AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "DP16AG",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FT16R",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HD16AG",
+   "nome": "Hidrologia E Drenagem",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "HI15AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "HD16R",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MC16AG",
+   "nome": "Manejo E Conservação De Solos",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "FT15AG"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ME16AG",
+   "nome": "Mercados Agropecuários",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "EP24AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ME10ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ME18R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ME49B",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MI26AG",
+   "nome": "Manejo Integrado De Pragas",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ET14AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MI16R",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "PR16AG",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PD26AG",
+   "nome": "Plantas Daninhas",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MS12AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PD16AG",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PD16R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PF26AG",
+   "nome": "Plantas Forrageiras",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "MS12AG",
+    "NA23AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FR15ZO",
+     "cht": 45,
+     "grupo": "113"
+    },
+    {
+     "codigo": "MF16ZO",
+     "cht": 45,
+     "grupo": "113"
+    },
+    {
+     "codigo": "PF16AG",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "PF16R",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AC27AG",
+   "nome": "Atividade Curricular De Extensão Iii",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 30,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AG17AG",
+   "nome": "Agroecologia",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "EC11AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AG12R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "AG14ZO",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "AG44B",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AR17AG",
+   "nome": "Administração Rural",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ME16AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AD17R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "AR17ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "AR47B",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BC27AG",
+   "nome": "Bovinocultura De Corte E Leite",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "PF26AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BC17AG",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "BC17ZO",
+     "cht": 75,
+     "grupo": "114"
+    },
+    {
+     "codigo": "BL17ZO",
+     "cht": 75,
+     "grupo": "114"
+    },
+    {
+     "codigo": "BO17R",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CL27AG",
+   "nome": "Culturas De Lavoura I",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "DP26AG",
+    "MC16AG",
+    "MI26AG",
+    "PD26AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CL17AG",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "CL17R",
+     "cht": 60,
+     "grupo": "112"
+    },
+    {
+     "codigo": "CL18R",
+     "cht": 60,
+     "grupo": "112"
+    }
+   ]
+  },
+  {
+   "codigo": "FB17AG",
+   "nome": "Fruticultura Básica",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FT15AG",
+    "FV13AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FB16R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GM17AG",
+   "nome": "Gestão E Manejo Ambiental",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "EC11AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "GM17R",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "SG10ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "SG15I",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "SG39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OL27AG",
+   "nome": "Olericultura",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "DP26AG",
+    "FT15AG",
+    "MI26AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "OL17AG",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OL17R",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SI27AG",
+   "nome": "Silvicultura",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 45,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FT15AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "IC16FL",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "SI17AG",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TC17AG",
+   "nome": "Trabalho De Conclusão De Curso",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Trabalho De Conclusão",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AC28AG",
+   "nome": "Atividade Curricular De Extensão Iv",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 30,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:8"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AE28AG",
+   "nome": "Atividade Curricular De Extensão V",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 2,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 30,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:8"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "CT28AG",
+   "nome": "Culturas De Lavoura Ii",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "DP26AG",
+    "MC16AG",
+    "MI26AG",
+    "PD26AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CL17R",
+     "cht": 60,
+     "grupo": "115"
+    },
+    {
+     "codigo": "CL18R",
+     "cht": 60,
+     "grupo": "115"
+    },
+    {
+     "codigo": "CT18AG",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ER18AG",
+   "nome": "Extensão E Comunicação Rural",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "SR23AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC17ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ED14R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EF16FL",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FA28AG",
+   "nome": "Fruticultura Aplicada",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FB17AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FA17R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FR18AG",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FL28AG",
+   "nome": "Floricultura E Paisagismo",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "DP26AG",
+    "FT15AG",
+    "MI26AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FL18AG",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FP17R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PM18AG",
+   "nome": "Plantas Medicinais, Condimentares E Aromáticas",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FV13AG",
+    "OL27AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PL18R",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TO28AG",
+   "nome": "Tecnologias Para Agricultura Orgânica",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "AG17AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "TO18AG",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AB10AG",
+   "nome": "Experimentação Agrícola Aplicada A Análises Biométricas",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "EA13AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EA10R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AP10AG",
+   "nome": "Apicultura",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AP10FL",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "AP10R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "AP14ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "AP44B",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AR10AG",
+   "nome": "Tratamento De Águas Residuárias",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "QA12AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "TA18BB",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS10AG",
+   "nome": "Análise Sensorial De Alimentos",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AD10R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AT10AG",
+   "nome": "Antropologia E Direitos Humanos",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AD10FL",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "DH10ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "DH19SW",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "DH29S",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BB10AG",
+   "nome": "Biomassa E Bioenergia",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "BA12AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BB17BB",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BC10AG",
+   "nome": "Bovinocultura De Corte",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "PF26AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BO17R",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BH10AG",
+   "nome": "Manejo De Bacias Hidrográficas",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "GS15AG",
+    "HD16AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MB18FL",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MH10R",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BL10AG",
+   "nome": "Bovinocultura De Leite",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "PF26AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BL10R",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CG10AG",
+   "nome": "Cartografia",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "GS15AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CG10FL",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "CG10R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CL10AG",
+   "nome": "Climatologia Ambiental",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "AM14AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CA10R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CM10AG",
+   "nome": "Ecofisiologia E Manejo Da Cultura Do Milho",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:8"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EF10R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CP10AG",
+   "nome": "Computação",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CO10ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "CO11FL",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "CP10R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "CP49B",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CS10AG",
+   "nome": "Ecofisiologia E Manejo Da Cultura Da Soja",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:8"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EM10R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CT10AG",
+   "nome": "Culturas Alternativas E Promissoras",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:7"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PM10R",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "DG10AG",
+   "nome": "Design De Produtos E Serviços",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 7,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 120,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "DI10BB",
+     "cht": 120,
+     "grupo": null
+    },
+    {
+     "codigo": "DPS19CB",
+     "cht": 120,
+     "grupo": null
+    },
+    {
+     "codigo": "DP10R",
+     "cht": 120,
+     "grupo": null
+    },
+    {
+     "codigo": "DS10ZO",
+     "cht": 120,
+     "grupo": null
+    },
+    {
+     "codigo": "DS19SW",
+     "cht": 120,
+     "grupo": null
+    },
+    {
+     "codigo": "PS10FL",
+     "cht": 120,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "DP10AG",
+   "nome": "Design De Processos",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 6,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 120,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "DPC19CB",
+     "cht": 120,
+     "grupo": null
+    },
+    {
+     "codigo": "DP10I",
+     "cht": 120,
+     "grupo": null
+    },
+    {
+     "codigo": "DP10ZO",
+     "cht": 120,
+     "grupo": null
+    },
+    {
+     "codigo": "DP19SW",
+     "cht": 120,
+     "grupo": null
+    },
+    {
+     "codigo": "DR10BB",
+     "cht": 120,
+     "grupo": null
+    },
+    {
+     "codigo": "PR10FL",
+     "cht": 120,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "DT10AG",
+   "nome": "Design Thinking",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 3,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "DT10R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "DT10ZO",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EA10AG",
+   "nome": "Educação Ambiental",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EAM13CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EA10FL",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EA10ZO",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EA13CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ED49B",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EF10R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EC10AG",
+   "nome": "Ecologia De Populações E Comunidades",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EC11AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EPC15CB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EP15CB",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EM10AG",
+   "nome": "Empreendedorismo Aplicado Às Ciências Agrárias",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "AR17AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EM10ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EP10R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EP49B",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EQ10AG",
+   "nome": "Equinocultura",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "PF26AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EQ10R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EQ18ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EQ48B",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ER10AG",
+   "nome": "Estudos Culturais E Relações Étnicos- Raciais",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EC10ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EC19SW",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FF10AG",
+   "nome": "Fotogrametria E Fotointerpretação",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "TG14AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FF10R",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FF16FL",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FH10AG",
+   "nome": "Pós-Colheita De Frutas E Hortaliças",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FV13AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FH10R",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PC10ZO",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FM10AG",
+   "nome": "Formação Humana Para O Mundo Do Trabalho",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FH15ZO",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FN10AG",
+   "nome": "Fruticultura De Espécies Nativas",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FB17AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FN10R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FR10FL",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GM10AG",
+   "nome": "Tópicos Especiais Em Geomática",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "GS15AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "GE10FL",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GP10AG",
+   "nome": "Gestão De Pessoas",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "GP10ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "GP13SW",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GR10AG",
+   "nome": "Gerenciamento De Resíduos Sólidos",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "GM17AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "GR16BB",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HC10AG",
+   "nome": "História E Cultura Afro-Brasileira",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HCA19CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "HC10BB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "HC10R",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "HC19SW",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "IL10AG",
+   "nome": "Impacto E Licenciamento Ambiental",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "GM17AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ILA12CBB",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LG10AG",
+   "nome": "Logística E Pós- Colheita De Grãos",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:8"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "LO10ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "LP10R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MA10AG",
+   "nome": "Meio Ambiente E Sociedade",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MA10ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MA11BB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "SM19SW",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MB10AG",
+   "nome": "Microbiologia Ambiental",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MB11AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MI10BB",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MD10AG",
+   "nome": "Mapeamento Digital De Recursos Naturais",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "GS15AG"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "MF10AG",
+   "nome": "Tópicos De Matemática Financeira Aplicada",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "TM10FL",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "TM10ZO",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ML10AG",
+   "nome": "Melhoramento Animal I",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "GN13AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MA10R",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MA15ZO",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MI45B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MR10AG",
+   "nome": "Melhoramento Animal Ii",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ML10AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MA16ZO",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MI46B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ML10R",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OP10AG",
+   "nome": "Orientação E Planejamento De Carreira",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "OP10R",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OV10AG",
+   "nome": "Ovinocultura",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "PF26AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "OC10R",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OC47B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OV17ZO",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PA10AG",
+   "nome": "Inovação Tecnológica Aplicada À Produção Animal",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:8"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "IT18ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "IT49B",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PC10AG",
+   "nome": "Plantas De Cobertura",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "MC16AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PB10R",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PD10AG",
+   "nome": "Manejo Integrado De Plantas Daninhas",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "PD26AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MI10R",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MI10ZO",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PF10AG",
+   "nome": "Princípios De Filosofia Clínica Aplicados A Uma Educação Do Pensamento E Das Emoções",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PG10AG",
+   "nome": "Plantas Geneticamente Modificadas",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "BT16AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PG10R",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PJ10AG",
+   "nome": "Gestão De Projetos",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "GP16BB",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PM10AG",
+   "nome": "Métodos De Posicionamento De Medidas",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "TG14AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PM10FL",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PP10R",
+   "nome": "Propagação De Plantas E Manejo De Viveiros",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "FV13AG"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PS10AG",
+   "nome": "Piscicultura",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "NA23AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AQ48B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PI10R",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PS18ZO",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PT10AG",
+   "nome": "Patologia De Sementes",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "Período:8"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PS10R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QA10AG",
+   "nome": "Métodos Para Análise De Qualidade Da Água",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "QA12AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AQA19CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ME10BB",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QV10AG",
+   "nome": "Qualidade De Vida",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "QV10BB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QV10R",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QV10ZO",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QV19SW",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "QV49B",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "RF10AG",
+   "nome": "Restauração Florestal",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "EC11AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "DR10R",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "RE19FL",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "RI10AG",
+   "nome": "Gestão De Pessoas E Relacionamentos Interpessoais",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "GP15FL",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SB10AG",
+   "nome": "Agricultura E Sustentabilidade",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "AG17AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AS10R",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "AS10ZO",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "AS49B",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "SS10AG",
+   "nome": "Saúde E Segurança No Trabalho",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "SS12BB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "SS19SW",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ST10AG",
+   "nome": "Fundamentos Da Engenharia De Segurança Do Trabalho",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FE13FL",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TA10AG",
+   "nome": "Tecnologia E Automação Em Mecanização Agrícola",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TR10AG",
+   "nome": "Tecnologia Da Produção E Formulação De Rações",
+   "periodo": 8,
+   "conjunto": 840,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "NA23AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "TP17ZO",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AP19AG",
+   "nome": "Agricultura De Precisão",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "GS15AG",
+    "MC16AG"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PA19AG",
+   "nome": "Projetos, Avaliações E Perícias Rurais",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "AR17AG",
+    "GM17AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PA19R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PI19AG",
+   "nome": "Projeto Integrador Em Agronomia",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 5,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 75,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "AR17AG",
+    "Período:9"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PP19R",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TA29AG",
+   "nome": "Tecnologia De Alimentos",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 75,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "MB11AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "TA19AG",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TR19AG",
+   "nome": "Tecnologia De Aplicação E Receituário Agronômico",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "CL27AG",
+    "CT28AG",
+    "FA28AG",
+    "OL27AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "DF19R",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TS29AG",
+   "nome": "Tecnologia De Sementes",
+   "periodo": 9,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "CL27AG",
+    "CT28AG",
+    "OL27AG"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PS19R",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "TS19AG",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENADEC",
+   "nome": "Enade Concluinte",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Enade Concluinte",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ES10AG",
+   "nome": "Estágio Curricular Obrigatório",
+   "periodo": 10,
+   "conjunto": null,
+   "modelo": "Estágio",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 400
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  }
+ ]
+}

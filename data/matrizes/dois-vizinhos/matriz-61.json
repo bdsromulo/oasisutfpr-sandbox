@@ -1,0 +1,2755 @@
+{
+ "matriz": 61,
+ "curso": "BIOLOGIA BACHARELADO (40)",
+ "campus": "Dois Vizinhos",
+ "fonte": "Consulta Curso e Matriz Curricular - Portal do Aluno UTFPR",
+ "cargas": {
+  "obrigatorias": 3110,
+  "optativas": 180,
+  "extensao": 336,
+  "eletiva": 0,
+  "soma": 3626,
+  "soma_sem_ext": 3290,
+  "chext_disc_obrigatorias": 270,
+  "chext_disc_optativas": 240,
+  "ch_total_ppc": 3356
+ },
+ "conjuntos": {
+  "838": {
+   "nome": "Optativas Biológicas Bacharelado",
+   "pai": null,
+   "periodo_inicial": 7,
+   "periodo_final": 8,
+   "ch": 180,
+   "ch_semanal": null
+  }
+ },
+ "eletiva": null,
+ "disciplinas": [
+  {
+   "codigo": "BCE11CB",
+   "nome": "Biologia Celular",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BC11CB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "BC31C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BTL11CBB",
+   "nome": "Biossegurança E Técnicas De Laboratório",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ENADEI",
+   "nome": "Enade Ingressante",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Enade Ingressante",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ETC11CB",
+   "nome": "Ética E Cidadania Em Biologia",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ET11CB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ET31C",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIL11CB",
+   "nome": "Filosofia",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FI11CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FI31C",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LET11CB",
+   "nome": "Letramento Acadêmico",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CE11FL",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LA11BB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LA11CB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LA11SW",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "LA31C",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MES11CB",
+   "nome": "Macroevolução E Sistemática",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MS11CB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MS31C",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PCI11CB",
+   "nome": "Popularização Da Ciência",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 45,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PC11CB",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "QGO11CB",
+   "nome": "Química Geral E Orgânica",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 5,
+    "praticas": 1,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 90
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "QG11CB",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "QG31C",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ACO12CB",
+   "nome": "Atividades Complementares",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Atividades Complementares",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 50
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BQG12CB",
+   "nome": "Bioquímica Geral",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "QGO11CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BG12CB",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "BG32C",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "BQ14BB",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BTM12CB",
+   "nome": "Botânica Morfológica",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BM12CB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "BM33C",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECE12CB",
+   "nome": "Ecologia De Ecossistemas",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EE12CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EE35C",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "IE11BB",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HEM12CB",
+   "nome": "Histologia E Embriologia",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 1,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "BCE11CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "HE12CB",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "HE32C",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ILA12CBB",
+   "nome": "Impacto E Licenciamento Ambiental",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "LIB12CB",
+   "nome": "Libras 1",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "LB37C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI12CB",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MAT12CB",
+   "nome": "Matemática",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CA12AG",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "IC11BB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "MA12CB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MA32C",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ACT13CBB",
+   "nome": "Análise De Células E Tecidos",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 2,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "BTL11CBB",
+    "HEM12CB"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ANH13CB",
+   "nome": "Anatomia Humana",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "HEM12CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AH13CB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "AH33C",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EAM13CB",
+   "nome": "Educação Ambiental",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 45,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ECE12CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EA13CB",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIS13CB",
+   "nome": "Física Aplicada Às Ciências Biológicas",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FA13AG",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FA13CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FA33C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GGH13CB",
+   "nome": "Genética Geral E Humana",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "BCE11CB",
+    "BQG12CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "GG13CB",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LIB13CB",
+   "nome": "Libras 2",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "LIB12CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "LB38C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "LI13CB",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MBP13CB",
+   "nome": "Microbiologia De Procariotos",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "BCE11CB",
+    "BQG12CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MI33C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "MP13CB",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BFM14CBB",
+   "nome": "Bases Filosóficas E Metodológicas Da Pesquisa",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "MP12BB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MP13FL",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "MP14CB",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BOT14CB",
+   "nome": "Botânica Taxonômica 1",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "BTM12CB",
+    "MES11CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BT14CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "BT34C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ETX14CBB",
+   "nome": "Ecotoxicologia",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ACT13CBB",
+    "ECE12CB"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "FSH14CB",
+   "nome": "Fisiologia Humana",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "ANH13CB",
+    "BQG12CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FH14CB",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "FH34C",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GEO14CB",
+   "nome": "Geologia",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "GE14CB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "GP36C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MBE14CB",
+   "nome": "Microbiologia De Eucariotos",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "MBP13CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "DM32C",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "ME14CB",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ZOO14CB",
+   "nome": "Zoologia 1",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MES11CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ZO14CB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ZO33C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BMO15CB",
+   "nome": "Biologia Molecular",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "GGH13CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BM15CB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "BM36C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BOT15CB",
+   "nome": "Botânica Taxonômica 2",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "BOT14CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BT15CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "BT35C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "COB15CBB",
+   "nome": "Coleções Biológicas",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MES11CB"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EPC15CB",
+   "nome": "Ecologia De Populações E Comunidades",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ECE12CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EP15CB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "EP37C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LMF15CBB",
+   "nome": "Levantamento E Mapeamento Da Flora",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "BFM14CBB",
+    "BOT14CB"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ZOO15CB",
+   "nome": "Zoologia 2",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "MES11CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ZO15CB",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "ZO34C",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ACL16CBB",
+   "nome": "Análises Clínicas E Gestão De Laboratório",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ACT13CBB"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BES16CB",
+   "nome": "Bioestatística",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "MAT12CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BE16CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "BE36C",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "PE12AG",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PE14BB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "PE16SW",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BOF16CB",
+   "nome": "Botânica Fisiológica",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 2,
+    "total": 5,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 75
+   },
+   "prerequisitos": [
+    "BQG12CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BF16CB",
+     "cht": 75,
+     "grupo": null
+    },
+    {
+     "codigo": "BF35C",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "FF13FL",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "FV13AG",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "LPF16CBB",
+   "nome": "Levantamento E Mapeamento De Fauna",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 60,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "ZOO14CB",
+    "ZOO15CB"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "PSP16CB",
+   "nome": "Parasitologia E Saúde Pública",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "MBE14CB",
+    "ZOO14CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PS16CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "PS38C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TCC16CBB",
+   "nome": "Trabalho De Conclusão De Curso 1",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "BFM14CBB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "TC17ZO",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "TC18BB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "TC36C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "TR17FL",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ZOO16CB",
+   "nome": "Zoologia 3",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "MES11CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ZO16CB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ZO36C",
+     "cht": 75,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BFO17CBB",
+   "nome": "Biologia Forense",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "BMO15CB",
+    "ZOO15CB"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BIN17CBB",
+   "nome": "Bioinformática",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "GGH13CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BI16BB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "BN39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EMI17CBB",
+   "nome": "Empreendedorismo E Inovação",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "BFM14CBB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EI25AG",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "EL10FL",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FAC17CB",
+   "nome": "Fisiologia Animal Comparada",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ZOO15CB",
+    "ZOO16CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FA17CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "FA37C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "GAM17CBB",
+   "nome": "Gestão Ambiental",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ILA12CBB"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "IMU17CB",
+   "nome": "Imunologia",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [
+    "FSH14CB",
+    "GGH13CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "IB17BB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "IM17CB",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "IM36C",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PLT17CB",
+   "nome": "Paleontologia",
+   "periodo": 7,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "GEO14CB",
+    "ZOO16CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PL17CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "PL37C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AAD19CB",
+   "nome": "Fundamentos De Anatomia De Animais Domésticos",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FA39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AQA19CB",
+   "nome": "Métodos E Técnicas Para Análise De Qualidade Da Água",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "QGO11CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "MA39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "BCI19CB",
+   "nome": "Biologia E Cidadania",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "BC39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CCT19CB",
+   "nome": "Cultura De Células E Tecidos Vegetais",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "BOF16CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CC39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "COA19CB",
+   "nome": "Comportamento Animal",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "CP39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "CVP19CB",
+   "nome": "Controle Biológico De Vetores E Pragas",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ZOO15CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "CB39C",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "VP10FL",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "DPC19CB",
+   "nome": "Design De Processos",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 4,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 120,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "DPS19CB",
+   "nome": "Design De Produtos E Serviços",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 4,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 120,
+    "chead": 0,
+    "total": 120
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "EAC19CB",
+   "nome": "Ecologia De Águas Continentais",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ECE12CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EA39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EGE19CB",
+   "nome": "Engenharia Genética",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "BIN17CBB",
+    "BMO15CB"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ENS19CB",
+   "nome": "Entomologia Sanitária",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ZOO15CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ET39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "EOA19CB",
+   "nome": "Experimentação Em Ecologia De Organismos Aquáticos Fotossintetizantes",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "BES16CB",
+    "EPC15CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EX39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FCG19CB",
+   "nome": "Fundamentos De Citogenética",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "GGH13CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "FC39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "FIA19CB",
+   "nome": "Filogenia Animal",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ZOO14CB",
+    "ZOO15CB",
+    "ZOO16CB"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "FSA19CB",
+   "nome": "Fundamentos Sociológicos E Antropológicos Da Educação",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "FS39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "HCA19CB",
+   "nome": "História E Cultura Afro-Brasileira",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "HC39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ICD19CB",
+   "nome": "Interculturalidade E Diversidade Na Educação",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "ID39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ICT19CB",
+   "nome": "Ictiologia",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ZOO16CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "IC39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "IIB19CB",
+   "nome": "Inglês Instrumental Para Biologia",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "II39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MEP19CB",
+   "nome": "Métodos De Ensino E Pesquisa Em Anatomia E Fisiologia Humana",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ANH13CB",
+    "FSH14CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ME39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "MPE14CBL",
+   "nome": "Metodologia Da Pesquisa Em Educação",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 0,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "MZO19CB",
+   "nome": "Mastozoologia",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ZOO16CB"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "NAF19CB",
+   "nome": "Neuroanatomia Funcional",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ANH13CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "NF39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "NCA19CB",
+   "nome": "Neurociência Do Aprendizado",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "NA39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "OCE19CB",
+   "nome": "Oceanologia Elementar",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "MBE14CB",
+    "ZOO14CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "OC39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PLM19CB",
+   "nome": "Plantas Medicinais: Diálogo Dos Saberes",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "PL39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PQT19CB",
+   "nome": "Poliquetologia",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "ZOO14CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PO39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "PRV19CB",
+   "nome": "Propagação Vegetal",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "BOF16CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "PV39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "RDC19CB",
+   "nome": "Redação Científica",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "RC39C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TDE16CBL",
+   "nome": "Tecnologias Digitais Na Educação",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "BFM14CBB"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TED17CBL",
+   "nome": "Trabalho E Educação",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "TPA19CB",
+   "nome": "Tópicos Em Paleontologia",
+   "periodo": 7,
+   "conjunto": 838,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 1,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "PLT17CB"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "BGE18CB",
+   "nome": "Biogeografia",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 0,
+    "total": 3,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 45
+   },
+   "prerequisitos": [
+    "PLT17CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "BG18CB",
+     "cht": 45,
+     "grupo": null
+    },
+    {
+     "codigo": "BG38C",
+     "cht": 45,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ECS18CB",
+   "nome": "Estágio Curricular Supervisionado",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Estágio",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 360
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ENADEC",
+   "nome": "Enade Concluinte",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Enade Concluinte",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "GPE18CB",
+   "nome": "Genética De Populações E Evolução",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Formação Básica E Científica",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 1,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "GGH13CB"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "GP18CB",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "GP38C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "TCC18CB",
+   "nome": "Trabalho De Conclusão De Curso 2",
+   "periodo": 8,
+   "conjunto": null,
+   "modelo": "Trabalho De Conclusão",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  }
+ ]
+}

@@ -17,9 +17,15 @@ const RITMO = 6;
 /**
  * Cursos em que o plano reserva horas de Humanidades sem dizer a matéria. Na 173 quase toda
  * turma é da versão presencial, que o Portal põe num conjunto à parte, de 0h, sem dizer se ela
- * vale pela outra (docs/FONTES-CURSOS.md).
+ * vale pela outra (docs/FONTES-CURSOS.md). A 191 tem a mesma separação. A 22 só abriu 165h
+ * das 180h, e a 74 ainda não tem optativa cadastrada.
  */
-const HUMANIDADES_A_ESCOLHER = new Set(["cornelio-procopio-41-m173"]);
+const HUMANIDADES_A_ESCOLHER = new Set([
+  "cornelio-procopio-41-m173", "cornelio-procopio-96-m191", "guarapuava-5-m22", "londrina-45-m74",
+]);
+
+/** Cursos novos em que as optativas ofertadas até hoje não somam a carga pedida. */
+const OPTATIVAS_A_ESCOLHER = new Set(["dois-vizinhos-40-m61", "londrina-17-m70", "londrina-45-m74"]);
 
 /** Primeiro dia de aula, com o Quadro Resumo que o Portal imprimiria. */
 function calouro(matriz: Matriz): PerfilAluno {
@@ -93,8 +99,11 @@ describe("aluno fictício do começo ao fim do curso", () => {
       if (painel.humanidades) {
         expect(painel.humanidades.cumprido + reservadas, "humanidades").toBeGreaterThanOrEqual(painel.humanidades.exigido);
       }
+      const aEscolher = plano.semestres.flatMap((s) => s.disciplinas)
+        .reduce((t, d) => t + (/^PLACEHOLDER_(?!humanidades)/.test(d.codigo) ? d.horas : 0), 0);
+      if (!OPTATIVAS_A_ESCOLHER.has(c.id)) expect(aEscolher, "optativas sem matéria").toBe(0);
       for (const bloco of [painel.segundoEstrato, painel.blocoOptativo, painel.opcoes]) {
-        if (bloco) expect(bloco.cumprido, JSON.stringify(bloco).slice(0, 120)).toBeGreaterThanOrEqual(bloco.exigido);
+        if (bloco) expect(bloco.cumprido + aEscolher, JSON.stringify(bloco).slice(0, 120)).toBeGreaterThanOrEqual(bloco.exigido);
       }
       expect(painel.trilhasValidadas, "trilhas").toBeGreaterThanOrEqual(plano.trilhasExigidas);
       expect(painel.inconsistencias).toEqual([]);

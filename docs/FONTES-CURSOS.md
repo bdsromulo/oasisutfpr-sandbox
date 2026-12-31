@@ -1,7 +1,7 @@
 # Fontes oficiais e contatos por curso
 
-Registro pedido pelo `docs/PROTOCOLO-CURSO-NOVO.md`. Consulta feita em 29 e
-30/12/2026. Cursos incluídos antes dessa data ainda não têm seção aqui.
+Registro pedido pelo `docs/PROTOCOLO-CURSO-NOVO.md`. Consulta feita de 29 a
+31/12/2026. Cursos incluídos antes dessa data ainda não têm seção aqui.
 
 Em 30/12/2026 o portal principal da UTFPR ficou fora do ar quase o tempo todo. As fontes desse
 dia vieram da pesquisa pública do SEI, dos sites dos departamentos e do portal antigo. As páginas
@@ -1271,4 +1271,379 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 **Contatos**
 
 - Coordenação: coele-td@utfpr.edu.br
+- DIRGRAD: dirgrad-td@utfpr.edu.br
+
+## Engenharia Têxtil, Apucarana (34)
+
+**Fontes**
+
+- [PPC](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/apucarana/ap-engenharia-textil/documentos/ppc-233-2022-matriz-34-ingresso-a-partir-de-2023/ppc_engenharia_textil-1.pdf)
+- [Resolução COGEP 233/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3516884&id_orgao_publicacao=0), que aprovou o PPC com 4290h
+- [Resolução COGEP 700/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5525639&id_orgao_publicacao=0), que mudou ementas, pré-requisitos e optativas
+- [Resolução COGEP 752/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5918605&id_orgao_publicacao=0), que mudou pré-requisitos e optativas a partir de 2026/1
+
+**Conferido**
+
+- Total de 4290h igual ao da resolução e ao do PPC.
+- 65 das 66 obrigatórias aparecem no PPC com o mesmo nome.
+- Os pré-requisitos das resoluções 700 e 752 já estão na matriz.
+
+**Contatos**
+
+- Coordenação: coent-ap@utfpr.edu.br, (43) 3162-1248
+- Secretaria das coordenações: secretarios-ap@utfpr.edu.br
+- DIRGRAD: dirgrad-ap@utfpr.edu.br
+
+## Engenharia Elétrica, Apucarana (37)
+
+**Fontes**
+
+- [PPC de 2023](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/apucarana/ap-engenharia-eletrica/documentos/documentos-do-curso-de-engenharia-eletrica/2023-ppc_eng_eletrica_final-completo.pdf)
+- [Resolução COGEP 285/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4124604&id_orgao_publicacao=0), que aprovou o PPC com 4170h
+- [Resolução COGEP 760/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5934503&id_orgao_publicacao=0), que mudou pré-requisitos a partir de 2026/1
+
+**Conferido**
+
+- Total de 4170h igual ao da resolução e ao do PPC.
+- As 61 obrigatórias aparecem no PPC com o mesmo nome.
+- Os pré-requisitos da 760 já estão na matriz.
+
+**Contatos**
+
+- Coordenação: coelt-ap@utfpr.edu.br, (43) 3162-1245
+- DIRGRAD: dirgrad-ap@utfpr.edu.br
+
+## Engenharia Civil, Campo Mourão (86)
+
+**Fontes**
+
+- [PPC](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/campo-mourao/cm-engenharia-civil/area-academica/internacionalizacao-1/internacionalizacao-projeto-pedagogico-do-curso-ppc/file.pdf)
+- [Resolução COGEP 273/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3561274&id_orgao_publicacao=0), que aprovou o PPC com 4335h
+- [Resolução COGEP 624/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5165418&id_orgao_publicacao=0), que incluiu optativas
+
+**Conferido**
+
+- Total de 4335h igual ao da resolução e ao do PPC.
+- 63 das 64 obrigatórias aparecem no PPC com o mesmo nome.
+
+**Contatos**
+
+- Coordenação: coeci-cm@utfpr.edu.br, (44) 3518-1400
+- DIRGRAD: dirgrad-cm@utfpr.edu.br
+
+## Tecnologia em Análise e Desenvolvimento de Sistemas, Cornélio Procópio (171)
+
+**Fontes**
+
+- [PPC](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/cornelio-procopio/cp-tecnologia-em-analise-e-desenvolvimento-de-sistemas/banco-de-ppcs-tecnologia-em-analise-e-desenvolvimento-de-sistemas-cornelio-procopio/ppc_principal_versao_final.pdf)
+- [Resolução COGEP 227/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3514629&id_orgao_publicacao=0), que aprovou o PPC com 2370h
+
+**Conferido**
+
+- Total de 2370h igual ao da resolução.
+- AS66A tem 300h e só 14 aulas no Portal. Vale a carga impressa.
+
+**Contatos**
+
+- Secretaria das coordenações: seccoord-cp@utfpr.edu.br, (43) 3133-3792
+- DIRGRAD: dirgrad-cp@utfpr.edu.br
+
+## Engenharia de Computação, Cornélio Procópio (191)
+
+**Fontes**
+
+- [PPC](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/cornelio-procopio/cp-engenharia-de-computacao/documentos/projeto-pedagogico-do-curso-de-engenharia-de-computacao.pdf)
+- [Resolução COGEP 261/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3550133&id_orgao_publicacao=0), que aprovou o PPC com 3600h
+
+**Conferido**
+
+- Total de 3600h igual ao da resolução e ao do PPC.
+- As 55 obrigatórias aparecem no PPC com o mesmo nome.
+- **Em aberto:** vale o mesmo que na 173. As turmas presenciais usam o código com um B no fim, como EC42DB para EC42D, e nenhum documento diz que uma versão vale pela outra.
+
+**Contatos**
+
+- Secretaria: (43) 3133-3795
+- DIRGRAD: dirgrad-cp@utfpr.edu.br
+
+## Engenharia Florestal, Dois Vizinhos (52)
+
+**Fontes**
+
+- [PPC](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/dois-vizinhos/dv-engenharia-florestal/documentos/projeto-pedagogico-do-curso/resolucao-cogep-e-ppc-coenf.pdf)
+- [Resolução COGEP 210/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3489223&id_orgao_publicacao=0), que aprovou o PPC com 4030h
+- [Resolução COGEP 338/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3828065&id_orgao_publicacao=0), que trocou Perícias e Licenciamento Ambientais por duas matérias de 30h
+
+**Conferido**
+
+- O quadro síntese do PPC soma 4435h, igual ao Portal antes da extensão feita fora das matérias. Com ela o Portal chega a 4570h.
+- As 4030h da resolução não aparecem no quadro do PPC. O app segue o Portal.
+- As mudanças da 338 já estão na matriz.
+
+**Contatos**
+
+- Coordenação: coenf-dv@utfpr.edu.br, (46) 3536-8919
+- DIRGRAD: dirgrad-dv@utfpr.edu.br
+
+## Bacharelado em Ciências Biológicas, Dois Vizinhos (61)
+
+**Fontes**
+
+- [PPC de 2024](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/dois-vizinhos/ciencias-biologicas/documentos/ppc_cobio_bac_2024-_08-mai-24_.pdf)
+- [Resolução COGEP 514/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4580338&id_orgao_publicacao=0), que aprovou o PPC com 3356h
+
+**Conferido**
+
+- Total de 3356h igual ao da resolução e ao do PPC.
+- As 54 obrigatórias aparecem no PPC com o mesmo nome.
+- Nenhuma optativa do conjunto 838 teve turma até 2026/2, porque o curso ainda não chegou nesses períodos.
+
+**Contatos**
+
+- Coordenações do câmpus: coordenacoes-dv@utfpr.edu.br, (46) 3536-8222
+- DIRGRAD: dirgrad-dv@utfpr.edu.br
+
+## Bacharelado em Agronomia, Dois Vizinhos (66)
+
+**Fontes**
+
+- [PPC](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/dois-vizinhos/dv-agronomia/documentos/ppc_agronomia.pdf)
+- [Resolução COGEP 271/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3561272&id_orgao_publicacao=0), que aprovou o PPC com 4555h
+- [Resolução COGEP 768/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5944773&id_orgao_publicacao=0), que mudou o total para 4600h a partir de 2026/1
+
+**Conferido**
+
+- Total de 4600h igual ao da 768.
+- 77 das 78 obrigatórias aparecem no PPC com o mesmo nome.
+
+**Contatos**
+
+- Coordenação: coagr-dv@utfpr.edu.br, (46) 3536-8900
+- DIRGRAD: dirgrad-dv@utfpr.edu.br
+
+## Engenharia Civil, Guarapuava (22)
+
+**Fontes**
+
+- [PPC de 2022](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/guarapuava/gp-engenharia-civil/documentos/documentos-do-curso-de-engenharia-civil/projeto-pedagogico-do-curso-de-engenharia-civil-1/ppc_coeci_gp_2022-1.pdf)
+- [Resolução COGEP 223/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3514621&id_orgao_publicacao=0), que aprovou o PPC com 3885h
+- [Resolução COGEP 550/2024](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4761967&id_orgao_publicacao=0), que mudou o total para 3870h
+- [Resolução COGEP 652/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5223275&id_orgao_publicacao=0), que incluiu uma optativa
+
+**Conferido**
+
+- Total de 3870h igual ao da 550.
+- 53 das 57 obrigatórias aparecem no PPC de 2022 com o mesmo nome. A 550 mudou a matriz depois dele.
+- CIV26A tem 75h e 4 aulas no Portal. Vale a carga impressa.
+
+**Contatos**
+
+- Coordenação: coeci-gp@utfpr.edu.br, (42) 3035-8079
+- DIRGRAD: dirgrad-gp@utfpr.edu.br
+
+## Engenharia Mecânica, Guarapuava (27)
+
+**Fontes**
+
+- [PPC da própria 27](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/guarapuava/gp-engenharia-mecanica/documentos/projeto-pedagogico-de-curso-matriz-27.pdf)
+- [Resolução COGEP 238/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3516886&id_orgao_publicacao=0), que aprovou o curso com 3795h, antes desta matriz
+
+**Conferido**
+
+- Total de 3600h igual ao do PPC.
+- 61 das 62 obrigatórias aparecem no PPC com o mesmo nome.
+
+**Não encontrado:** a resolução que aprovou as 3600h.
+
+**Contatos**
+
+- Câmpus Guarapuava: (42) 3141-6850
+- DIRGRAD: dirgrad-gp@utfpr.edu.br
+
+## Tecnologia em Alimentos, Londrina (59)
+
+**Fontes**
+
+- [PPC](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/londrina/ld-tecnologia-em-alimentos/documentos/projeto-pedagogico-do-curso/ppc-tecnologia-em-alimentos-londrina-final-1.pdf)
+- [Resolução COGEP 277/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3565610&id_orgao_publicacao=0), que aprovou o PPC com 2760h
+
+**Conferido**
+
+- Total de 2760h igual ao da resolução e ao do PPC.
+- As 40 obrigatórias aparecem no PPC com o mesmo nome.
+
+**Contatos**
+
+- Coordenação: coalm-ld@utfpr.edu.br
+- Secretaria: sec-dirgrad-ld@utfpr.edu.br, (43) 3315-6127
+- DIRGRAD: dirgrad-ld@utfpr.edu.br
+
+## Licenciatura em Química, Londrina (70)
+
+**Fontes**
+
+- [Resolução COGEP 484/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4322816&id_orgao_publicacao=0), que aprovou o PPC com 3300h
+
+**Conferido**
+
+- Total de 3300h igual ao da resolução.
+- Doze obrigatórias do 7º e do 8º período ainda não tiveram turma até 2026/2.
+
+**Não encontrado:** o PPC da 70. A página do curso só traz o antigo.
+
+**Contatos**
+
+- Coordenação: coliq-ld@utfpr.edu.br, (43) 3315-6108
+- DIRGRAD: dirgrad-ld@utfpr.edu.br
+
+## Bacharelado em Ciência de Dados e Inteligência Artificial, Londrina (74)
+
+**Fontes**
+
+- [Notícia da UTFPR sobre a abertura do curso](https://www.utfpr.edu.br/noticias/londrina/utfpr-londrina-lanca-curso-de-ciencia-de-dados-e-ia-e-abre-primeiras-40-vagas-pelo-mais-enem-2026)
+
+**Conferido**
+
+- As obrigatórias somam o que o rodapé do Portal diz.
+- A matriz impressa não traz nenhuma optativa, embora peça 30h de Humanidades e 120h de específicas. As turmas também não marcam nenhuma. O curso abriu em 2026.
+- Seis matérias trazem só o total de aulas, sem separar teóricas e práticas. Em ENP045 e CDEEC22 são 2 aulas para 60h.
+
+**Não encontrado:** PPC e resolução. Só há notícias da UTFPR sobre a abertura do curso.
+
+**Contatos**
+
+- Coordenação: cocid-ld@utfpr.edu.br, publicado na página da DIRGRAD sem o nome do curso ao lado. Confirmar antes de escrever
+- DIRGRAD: dirgrad-ld@utfpr.edu.br
+
+## Engenharia de Alimentos, Medianeira (655)
+
+**Fontes**
+
+- [PPC de 2025](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/medianeira/md-engenharia-de-alimentos/area-academica/projeto-pedagogico-de-curso-1/ppc-eng-alimentos-655-atualizado-2025_ga.pdf)
+- [Resolução COGEP 292/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3572487&id_orgao_publicacao=0), que aprovou o PPC com 3675h
+- [Resolução COGEP 735/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5811071&id_orgao_publicacao=0), que mudou o período de duas matérias a partir de 2026/1
+
+**Conferido**
+
+- Total de 3705h igual ao do PPC de 2025. A resolução de 2023 dizia 3675h.
+- As 57 obrigatórias aparecem no PPC com o mesmo nome.
+- As mudanças da 735 já estão na matriz.
+- **Outra matriz:** a 668 entra em 2027/1.
+
+**Contatos**
+
+- Coordenação: (45) 3240-8129
+- DIRGRAD: dirgrad-md@utfpr.edu.br
+
+## Bacharelado em Agronomia, Pato Branco (639)
+
+**Fontes**
+
+- [PPC da própria 639](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/pato-branco/pb-agronomia/documentos/matriz_639-competencias_projeto_pedagogico_do_curso.pdf)
+- [Resolução COGEP 275/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3564059&id_orgao_publicacao=0), que aprovou o PPC com 4380h
+- [Resolução COGEP 669/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5402359&id_orgao_publicacao=0), que mudou pré-requisitos e nomes
+- [Resolução COGEP 770/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5948572&id_orgao_publicacao=0), que mudou o período de uma matéria a partir de 2026/1
+
+**Conferido**
+
+- Total de 4380h igual ao da resolução e ao do PPC.
+- As 79 obrigatórias aparecem no PPC com o mesmo nome.
+- As mudanças das resoluções 669 e 770 já estão na matriz.
+
+**Contatos**
+
+- Coordenação: coagr-pb@utfpr.edu.br, (46) 3220-2545
+- DIRGRAD: dirgrad-pb@utfpr.edu.br
+
+## Engenharia Química, Ponta Grossa (821)
+
+**Fontes**
+
+- [PPC](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/ponta-grossa/pg-engenharia-quimica/documentos/projeto_pedagogico_de_curso-4.pdf)
+- [Resolução COGEP 236/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3518352&id_orgao_publicacao=0), que aprovou o PPC com 4050h
+- [Resolução COGEP 647/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5218090&id_orgao_publicacao=0), que mudou pré-requisitos
+- [Resolução COGEP 713/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5552728&id_orgao_publicacao=0), que incluiu duas optativas de Humanidades
+
+**Conferido**
+
+- Total de 4050h igual ao da resolução.
+- 63 das 66 obrigatórias aparecem no PPC com o mesmo nome.
+- **Diferença:** para Engenharia das Reações Químicas 1 a 647 pede Físico Química e Operações Unitárias 1. O Portal pede Fenômenos de Transporte 1 e Operações Unitárias 1. O app segue o Portal.
+
+**Contatos**
+
+- Coordenação: coenq-pg@utfpr.edu.br, (42) 3235-7097
+- DIRGRAD: dirgrad-pg@utfpr.edu.br
+
+## Bacharelado em Ciência da Computação, Santa Helena (11)
+
+**Fontes**
+
+- [PPC de 2023](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/santa-helena/sh-ciencia-da-computacao/documentos/documentos-do-curso/ppc-2023.pdf)
+- [Resolução COGEP 260/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3518449&id_orgao_publicacao=0), que aprovou o PPC com 3720h
+
+**Conferido**
+
+- Total de 3690h igual ao do PPC de 2023. A resolução dizia 3720h.
+- 44 das 45 obrigatórias aparecem no PPC com o mesmo nome.
+
+**Contatos**
+
+- Coordenação: cocic-sh@utfpr.edu.br, (45) 3268-8802
+- DIRGRAD: dirgrad-sh@utfpr.edu.br
+
+## Licenciatura em Ciências Biológicas, Santa Helena (14)
+
+**Fontes**
+
+- [PPC](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/santa-helena/sh-licenciatura-em-ciencias-biologicas/documentos/ppc_corrigido_pos_parecer_de_conformidade.pdf)
+- [Resolução COGEP 480/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=4322082&id_orgao_publicacao=0), que aprovou o PPC com 3385h
+- [Resolução COGEP 657/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5238008&id_orgao_publicacao=0), que mudou o período de uma matéria e das optativas
+
+**Conferido**
+
+- Total de 3385h igual ao da resolução e ao do PPC.
+- As 58 obrigatórias aparecem no PPC com o mesmo nome.
+- OP1460 tem 60h e 3 aulas no Portal. Vale a carga impressa.
+
+**Contatos**
+
+- Coordenação: cobio-sh@utfpr.edu.br, (45) 3268-8820
+- DIRGRAD: dirgrad-sh@utfpr.edu.br
+
+## Tecnologia em Processos Químicos, Toledo (58)
+
+**Fontes**
+
+- [PPC de 2024](https://www.utfpr.edu.br/cursos/coordenacoes/graduacao/toledo/td-tecnologia-em-processos-quimicos/ppc-tecnologia-em-processos-quimicos/ppccopeqaprovadocogep_correcoes_10abril_2024.pdf)
+- [Resolução COGEP 397/2023](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3942090&id_orgao_publicacao=0), que alterou o PPC
+- [Resolução COGEP 690/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5494180&id_orgao_publicacao=0), que mudou a extensão feita fora das matérias de 185h para 195h
+- [Resolução COGEP 723/2025](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=5564647&id_orgao_publicacao=0), que incluiu uma optativa
+
+**Conferido**
+
+- A extensão fora das matérias é de 195h no Portal, como na 690.
+
+**Não encontrado:** o total de 2760h escrito no PPC ou numa resolução.
+
+**Contatos**
+
+- Coordenação: copeq-td@utfpr.edu.br, (45) 3379-6800
+- DIRGRAD: dirgrad-td@utfpr.edu.br
+
+## Tecnologia em Sistemas para Internet, Toledo (61)
+
+**Fontes**
+
+- [Resolução COGEP 234/2022](https://sei.utfpr.edu.br/sei/publicacoes/controlador_publicacoes.php?acao=publicacao_visualizar&id_documento=3516885&id_orgao_publicacao=0), que aprovou o PPC com 2400h
+
+**Conferido**
+
+- Total de 2400h igual ao da resolução.
+
+**Não encontrado:** o PPC da 61. A página do curso só traz o antigo.
+
+**Contatos**
+
+- Coordenação: cotsi-td@utfpr.edu.br, (45) 3379-6800
 - DIRGRAD: dirgrad-td@utfpr.edu.br

@@ -90,10 +90,10 @@ describe("assíncronas descontadas em dobro", () => {
   // EEL5005 tem 2,93 presenciais e 0,07 assíncrona, a EE47CV tem uma aula a mais, a ELT75E e
   // as GEE mudaram de carga entre semestres. A EC42F tem 2 aulas presenciais e 2 assíncronas, e a
   // turma abre com 4 horários. A EFI72A e a EFI75D trazem na matriz uma carga que as próprias aulas não
-  // explicam. O app mostra a da matriz.
+  // explicam. A AS66A soma as 300h duas vezes no cabeçalho, e a OPETCD soma 30h a distância. O app mostra a da matriz.
   const DIVERGEM_NA_FONTE = new Set([
     "EEL5005", "EEL5006", "EEL7001", "ELT75E", "GEE71D", "GEE73E", "GEE76F", "EE47CV", "EMPINV01H", "EC42F",
-    "EFI72A", "EFI75D",
+    "EFI72A", "EFI75D", "AS66A", "OPETCD",
   ]);
 
   // Em Educação Física de Curitiba o Portal desconta a assíncrona das presenciais e ainda dá horário

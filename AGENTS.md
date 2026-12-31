@@ -19,8 +19,8 @@
 
 ## Contexto
 
-Plataforma de acompanhamento acadêmico para a UTFPR. Todos os câmpus têm as turmas, e 55
-cursos de 12 câmpus têm a matriz (lista no `README.md`). Curso novo entra pelo registro
+Plataforma de acompanhamento acadêmico para a UTFPR. Todos os câmpus têm as turmas, e 75
+cursos dos 13 câmpus têm a matriz (lista no `README.md`). Curso novo entra pelo registro
 `src/domain/cursosDosCampus.ts`, seguindo `docs/PROTOCOLO-CURSO-NOVO.md`. Documentos-fonte (PDFs do Portal do Aluno)
 ficam fora do repo, na pasta local do dono do projeto. `data/` contém apenas dados
 públicos derivados.
