@@ -110,8 +110,11 @@ describe("faixa de testes com o botão de reportar", () => {
 
     // A pílula abre o formulário no toque: monta o contexto e põe o reporte geral na tela.
     const contato = fonte("src/ui/telas/Contato.tsx");
-    expect(contato).toContain("onClick={() => setContexto(props.contextoDaTela())}");
-    expect(contato).toContain("{contexto && (\n        <ReporteGeralSobDemanda");
+    expect(contato).toContain("const abrir = () => setContexto(props.contextoDaTela());");
+    expect(contato).toContain("const painel = contexto && (\n    <ReporteGeralSobDemanda");
+    // Barra do aplicativo, linha de Mais e pílula usam a mesma ação e o mesmo painel.
+    expect(contato.match(/onClick=\{abrir\}/g)).toHaveLength(3);
+    expect(contato).toContain("      {painel}\n");
 
     // O App passa à faixa o mesmo contexto da pílula do canto.
     const app = fonte("src/ui/App.tsx");

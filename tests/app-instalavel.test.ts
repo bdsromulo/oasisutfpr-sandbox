@@ -7,6 +7,7 @@ import { manifestoDoBeta, nucleoDoApp } from "../scripts/pwa";
 import { passosDaInstalacao } from "../src/ui/app/ConviteInstalacao";
 import { aparelho, dispensadoAinda } from "../src/ui/app/instalacao";
 import { lerAtalho } from "../src/ui/app/navegacao";
+import { PilulaFaleConosco } from "../src/ui/telas/Contato";
 import { entradaDoHtml } from "../src/ui/app/servico";
 
 const raiz = (c: string) => new URL(`../${c}`, import.meta.url);
@@ -92,6 +93,21 @@ it("guarda na instalação as telas e deixa de fora os dados de curso", () => {
 it("acha o arquivo de entrada no HTML publicado", () => {
   expect(entradaDoHtml('<script type="module" crossorigin src="/assets/index-A.js"></script>')).toBe("/assets/index-A.js");
   expect(entradaDoHtml("<p>fora do ar</p>")).toBeNull();
+});
+
+describe("reportar no aplicativo", () => {
+  const props = { contextoDaTela: () => { throw new Error("só ao tocar"); }, gerarSavefile: null, identidade: null };
+  it("mostra o envelope na barra, com ou sem receptor", () => {
+    const html = (receptorAtivo: boolean) =>
+      renderToStaticMarkup(createElement(PilulaFaleConosco, { ...props, naBarra: true, receptorAtivo }));
+    expect(html(true)).toContain('aria-label="Reportar ou sugerir"');
+    expect(html(false)).toContain("mailto:");
+  });
+
+  it("não depende de histórico nem da tela aberta", () => {
+    const barra = fonte("src/ui/App.tsx").split("<BarraDoApp")[1].split("onNovidades")[0];
+    expect(barra).toMatch(/reporte=\{\s*<PilulaFaleConosco\s+naBarra/);
+  });
 });
 
 describe("service worker", () => {
