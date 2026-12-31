@@ -181,6 +181,12 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Testado.** Suíte, `tools/tests`, build e Chrome sem interface em 390 e 1366 pixels, claro e escuro, no BSI 981 e na Engenharia Mecatrônica de Ponta Grossa, com semestre sem turmas, curso extinto, rede fora e teclado.
   - **Falta.** Validação do dono no sandbox, promoção à produção e item em Novidades.
 
+- **TASK-121 — Botão de sair no menu superior:**
+  - **Pedido do dono (31/12/2026).** Botão vermelho com a porta e a seta, que pergunta antes. Issue 147 do backlog.
+  - **Feito.** O botão fica no cabeçalho, no menu do celular e no Ctrl+K. A janela oferece Sair, Sair e apagar tudo e Cancelar. Sair guarda os dados e mostra a tela Você saiu, com Continuar de onde parei. O check-in só volta depois de apagar, para um histórico novo não herdar as grades de quem saiu.
+  - **Design.** Foram dois protótipos. O escolhido tem o nome no botão e a consequência ao lado de cada opção. O outro tinha só o ícone e três botões no rodapé da janela.
+  - **Falta.** Validação do dono no sandbox e promoção à produção.
+
 - **TASK-120 — Revisão dos cursos enviados pelos alunos:**
   - **Pedido do dono (31/12/2026).** Testar todos os cursos novos antes de avisar quem enviou, com prints, simulação de formatura, trilhas e PPCs. O que ficar sem resposta nas fontes vira pergunta à coordenação.
   - **Conferido.** As 72 matrizes novas, com calouro e com aluno fictício de quatro semestres. A formatura fecha em todas, sem matéria adiantada mais de dois períodos. No Chrome, 1366 pixels no claro e 390 no escuro, sem erro no console nem página que role de lado.
