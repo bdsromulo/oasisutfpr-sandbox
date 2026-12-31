@@ -15,6 +15,13 @@ import type { PerfilAluno } from "../src/domain/tipos";
 const dados = (c: (typeof CURSOS_DOS_CAMPUS)[number]) => CURSOS.find((x) => x.id === idDoRegistro(c))!;
 const linhas = CURSOS_DOS_CAMPUS.map((c) => [`${c.campus} ${c.matriz}`, c] as const);
 
+/**
+ * Matrizes com muita obrigatória sem turma. A 70 ainda não abriu o 7º e o 8º período. A 74 é
+ * de 2026 e nem as optativas estão cadastradas no Portal. Na 191 as turmas presenciais usam o
+ * código com um B no fim, como na 173 (docs/FONTES-CURSOS.md).
+ */
+const COMECANDO: Record<number, number> = { 70: 0.2, 74: 1, 191: 0.25 };
+
 describe("registro contra a matriz", () => {
   it.each(linhas)("%s é do câmpus e do curso que diz ser", (_n, c) => {
     const m = dados(c).matriz;
@@ -42,7 +49,8 @@ describe("registro contra a matriz", () => {
       const horas = m.disciplinas
         .filter((d) => d.conjunto !== null && linhagem(curso, d.conjunto).includes(g))
         .reduce((t, d) => t + d.horas.total, 0);
-      expect(horas, `conjunto ${g}`).toBeGreaterThanOrEqual(m.conjuntos[String(g)].ch);
+      if (c.matriz === 74) expect(horas, "optativa da 74 já cadastrada, tire a exceção").toBe(0);
+      else expect(horas, `conjunto ${g}`).toBeGreaterThanOrEqual(m.conjuntos[String(g)].ch);
     }
     // O que ficou de fora não tem carga própria, ou é o pai de quem tem.
     for (const [cod, conj] of Object.entries(m.conjuntos)) {
@@ -82,7 +90,7 @@ describe("registro contra as turmas", () => {
     const curso = dados(c);
     expect(semestresReaisDoCurso(curso)).toEqual(["2026-2", "2026-1", "2025-2"]);
     for (const oferta of Object.values(curso.ofertas)) {
-      expect(oferta.disciplinas.length).toBeGreaterThan(30);
+      expect(oferta.disciplinas.length).toBeGreaterThan(c.matriz === 74 ? 0 : 30);
       if (c.campus === "curitiba") continue;
       for (const t of oferta.disciplinas.flatMap((d) => d.turmas)) {
         const slots = t.horarios.map((h) => `${h.dia}${h.turno}${h.aula}`);
@@ -106,7 +114,7 @@ describe("registro contra as turmas", () => {
     // A matriz anterior do curso já não tem turma própria e vive das equivalências.
     const anterior = CURSOS_DOS_CAMPUS.find((x) => chaveNoCatalogo(x) === chaveNoCatalogo(c)) !== c;
     // Na 867 um terço das obrigatórias não tem equivalente nas turmas da 961, a atual.
-    const limite = c.matriz === 867 ? 0.35 : anterior ? 0.2 : 0.15;
+    const limite = COMECANDO[c.matriz] ?? (c.matriz === 867 ? 0.35 : anterior ? 0.2 : 0.15);
     expect(sem.length / obrigatorias.length, sem.join(" ")).toBeLessThan(limite);
   });
 });
@@ -128,6 +136,14 @@ describe("entrada no curso", () => {
     // Número e código do Portal juntos não podem se repetir, senão o desempate falha.
     const chaves = CURSOS_DOS_CAMPUS.map((c) => `${c.matriz}-${c.portal}`);
     expect(new Set(chaves).size).toBe(chaves.length);
+  });
+
+  it("número repetido entre câmpus abre o curso do histórico e o da escolha", () => {
+    for (const c of CURSOS_DOS_CAMPUS) {
+      const id = idDoRegistro(c);
+      expect(dadosDoCursoPorMatriz(c.matriz, `${c.portal} - ${c.nome}`)?.id).toBe(id);
+      expect(dadosDaEscolha(id.replace(/-m\d+$/, ""), String(c.matriz))?.id).toBe(id);
+    }
   });
 
   it("libera no 10º período o que a matriz só abre no 10º", () => {

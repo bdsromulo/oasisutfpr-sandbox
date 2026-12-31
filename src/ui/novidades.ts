@@ -35,11 +35,11 @@ export const VERSAO_NOVIDADES = "mais_cursos_e_arquivados_2026_12_v1";
 export const NOVIDADES: ItemNovidade[] = [
   {
     id: "mais-cursos",
-    titulo: "Visão completa em mais 45 cursos",
+    titulo: "Visão completa em mais 65 cursos",
     icone: "estrela",
     destaque: true,
     resumo:
-      "Com as matrizes que os alunos enviaram, 12 câmpus já têm cursos com situação do aluno, árvore de matérias e Simulador de Formatura.",
+      "Com as matrizes que os alunos enviaram, os 13 câmpus já têm cursos com situação do aluno, árvore de matérias e Simulador de Formatura.",
     detalhes: [
       "Importe o histórico e o Oásis reconhece o curso e a matriz.",
       "A lista completa está na página inicial, em Cursos e matrizes disponíveis.",

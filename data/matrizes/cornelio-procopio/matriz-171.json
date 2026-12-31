@@ -1,0 +1,1705 @@
+{
+ "matriz": 171,
+ "curso": "ANALISE DE SISTEMAS (29)",
+ "campus": "Cornélio Procópio",
+ "fonte": "Consulta Curso e Matriz Curricular - Portal do Aluno UTFPR",
+ "cargas": {
+  "obrigatorias": 2190,
+  "optativas": 180,
+  "extensao": 240,
+  "eletiva": 0,
+  "soma": 2610,
+  "soma_sem_ext": 2370,
+  "chext_disc_obrigatorias": 240,
+  "chext_disc_optativas": 120,
+  "ch_total_ppc": 2370
+ },
+ "conjuntos": {
+  "1012": {
+   "nome": "Optativas",
+   "pai": null,
+   "periodo_inicial": 5,
+   "periodo_final": 6,
+   "ch": 180,
+   "ch_semanal": 12
+  }
+ },
+ "eletiva": null,
+ "disciplinas": [
+  {
+   "codigo": "AS61A",
+   "nome": "Desenvolvimento Sem Código",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS31A",
+     "cht": 71,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS61B",
+   "nome": "Fundamentos De Programação",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 4,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 30,
+    "total": 120
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EC41A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "ES41A",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS61C",
+   "nome": "Lógica E Introdução À Estatística",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS31C",
+     "cht": 71,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS61D",
+   "nome": "Introdução Aos Sistemas Operacionais",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS33D",
+     "cht": 71,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS61E",
+   "nome": "Introdução À Análise E Desenvolvimento De Sistemas",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS31E",
+     "cht": 35,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS61F",
+   "nome": "Comunicação Oral E Escrita",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS31F",
+     "cht": 71,
+     "grupo": null
+    },
+    {
+     "codigo": "EC41B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ES41E",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "OP32K",
+     "cht": 28,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "ENADEI",
+   "nome": "Enade Ingressantes",
+   "periodo": 1,
+   "conjunto": null,
+   "modelo": "Enade Ingressante",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AS62A",
+   "nome": "Programação Orientada A Objetos",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 4,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 30,
+    "total": 120
+   },
+   "prerequisitos": [
+    "AS61B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC45A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES43B",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS62B",
+   "nome": "Empreendedorismo",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS35G",
+     "cht": 35,
+     "grupo": null
+    },
+    {
+     "codigo": "EC47E",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ES44E",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS62C",
+   "nome": "Banco De Dados",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 3,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 30,
+    "total": 90
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EC44B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES42E",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS62D",
+   "nome": "Inglês Instrumental",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS32D",
+     "cht": 35,
+     "grupo": null
+    },
+    {
+     "codigo": "EC43B",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ES41F",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "OP32J",
+     "cht": 28,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS62E",
+   "nome": "Interação Homem Computador",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS35D",
+     "cht": 71,
+     "grupo": null
+    },
+    {
+     "codigo": "EC37B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES44D",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS62F",
+   "nome": "Programação Web Front-End",
+   "periodo": 2,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS33A",
+     "cht": 71,
+     "grupo": null
+    },
+    {
+     "codigo": "EC47C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES44C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS63A",
+   "nome": "Programação Web Back-End",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [
+    "AS62A",
+    "AS62F"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AS34A",
+     "cht": 71,
+     "grupo": null
+    },
+    {
+     "codigo": "EC48B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES45B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS63B",
+   "nome": "Estrutura De Dados",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 3,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 30,
+    "total": 90
+   },
+   "prerequisitos": [
+    "AS62A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC43A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES43A",
+     "cht": 90,
+     "grupo": null
+    },
+    {
+     "codigo": "SO33A",
+     "cht": 71,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS63C",
+   "nome": "Desenvolvimento Ágil",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "EC46C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS63D",
+   "nome": "Redes De Computadores",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 60
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS34D",
+     "cht": 71,
+     "grupo": null
+    },
+    {
+     "codigo": "EC47B",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES43E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS63E",
+   "nome": "Economia",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS35E",
+     "cht": 35,
+     "grupo": null
+    },
+    {
+     "codigo": "EC42O",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS63F",
+   "nome": "Estratégias De Inovação",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 30
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "AS35F",
+     "cht": 35,
+     "grupo": null
+    },
+    {
+     "codigo": "ES46E",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS63G",
+   "nome": "Estágio Curricular Obrigatório",
+   "periodo": 3,
+   "conjunto": null,
+   "modelo": "Estágio",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 360
+   },
+   "prerequisitos": [],
+   "equivalentes": [
+    {
+     "codigo": "IF53F",
+     "cht": 400,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS64A",
+   "nome": "Programação Web Fullstack",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 3,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 30,
+    "total": 90
+   },
+   "prerequisitos": [
+    "AS63A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AS36D",
+     "cht": 71,
+     "grupo": null
+    },
+    {
+     "codigo": "ES47B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS64B",
+   "nome": "Arquitetura De Software",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 3,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 30,
+    "total": 90
+   },
+   "prerequisitos": [
+    "AS63A"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AS35C",
+     "cht": 71,
+     "grupo": null
+    },
+    {
+     "codigo": "EC48Q",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES46A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS64C",
+   "nome": "Certificadora De Competência Comum",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 8,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 120,
+    "chead": 120,
+    "total": 120
+   },
+   "prerequisitos": [
+    "Período:3"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AS64D",
+   "nome": "Estratégias De Programação",
+   "periodo": 4,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 3,
+    "praticas": 3,
+    "total": 6,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 30,
+    "total": 90
+   },
+   "prerequisitos": [
+    "AS63B"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC44A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES44A",
+     "cht": 90,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65A",
+   "nome": "Certificadora De Competência Identitária",
+   "periodo": 5,
+   "conjunto": null,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 8,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 120,
+    "chead": 120,
+    "total": 120
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "AS65B",
+   "nome": "Teste De Software",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC48H",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES46C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65C",
+   "nome": "Computação Em Nuvem",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC48I",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES48B",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65D",
+   "nome": "Programação Para Dispositivos Móveis",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AS35A",
+     "cht": 71,
+     "grupo": null
+    },
+    {
+     "codigo": "EC48C",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES47A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65E",
+   "nome": "Apredizado De Máquina",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC48J",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES48C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65F",
+   "nome": "Processamento De Imagens",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC48K",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES48D",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65G",
+   "nome": "Mineração De Dados",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC48L",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES48E",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65H",
+   "nome": "Engenharia De Requisitos",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ES43C",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65I",
+   "nome": "Gerenciamento De Projeto De Software",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AS34B",
+     "cht": 71,
+     "grupo": null
+    },
+    {
+     "codigo": "EC47D",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES45D",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65J",
+   "nome": "Libras",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 30,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC42H",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ES48F",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65K",
+   "nome": "A Presença Africana No Brasil",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Humanistica",
+   "aulas_semanais": {
+    "teoricas": 1,
+    "praticas": 1,
+    "total": 2,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 30,
+    "total": 30
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC42N",
+     "cht": 30,
+     "grupo": null
+    },
+    {
+     "codigo": "ES48G",
+     "cht": 30,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65L",
+   "nome": "Introdução A Projetos De Engenharia",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 4,
+    "praticas": 4,
+    "total": 8,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 120,
+    "chead": 120,
+    "total": 120
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC48S",
+     "cht": 120,
+     "grupo": null
+    },
+    {
+     "codigo": "ES48Q",
+     "cht": 120,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65M",
+   "nome": "Internet Das Coisas",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC48P",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES48P",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65N",
+   "nome": "Desenvolvimento De Jogos",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC48N",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES48J",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65O",
+   "nome": "Engenharia Web E Devops",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ES48O",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65P",
+   "nome": "Inteligência Artificial",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC47A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES48K",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65Q",
+   "nome": "Realidade Estendida",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "EC48O",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES48L",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65R",
+   "nome": "Experimentação Em Computação Aplicada",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ES48N",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65S",
+   "nome": "Aprendizagem Profunda",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "ES48M",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65T",
+   "nome": "Análise E Projeto Orientado A Objetos",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AS33E",
+     "cht": 71,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65U",
+   "nome": "Programação De Banco De Dados",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AS33C",
+     "cht": 71,
+     "grupo": null
+    },
+    {
+     "codigo": "ES48H",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65V",
+   "nome": "Administração De Banco De Dados",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AS34C",
+     "cht": 71,
+     "grupo": null
+    },
+    {
+     "codigo": "ES48I",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65W",
+   "nome": "Programação Distribuída",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AS36A",
+     "cht": 71,
+     "grupo": null
+    },
+    {
+     "codigo": "EC48A",
+     "cht": 60,
+     "grupo": null
+    },
+    {
+     "codigo": "ES45A",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS65X",
+   "nome": "Segurança E Auditoria De Sistemas",
+   "periodo": 5,
+   "conjunto": 1012,
+   "modelo": "Formação Profissional",
+   "aulas_semanais": {
+    "teoricas": 2,
+    "praticas": 2,
+    "total": 4,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 60,
+    "total": 60
+   },
+   "prerequisitos": [
+    "Período:4"
+   ],
+   "equivalentes": [
+    {
+     "codigo": "AS36B",
+     "cht": 71,
+     "grupo": null
+    },
+    {
+     "codigo": "ES44F",
+     "cht": 60,
+     "grupo": null
+    }
+   ]
+  },
+  {
+   "codigo": "AS66A",
+   "nome": "Certificadora De Competência Específica",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Núcleo Comum",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 14,
+    "total": 14,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 300,
+    "total": 300
+   },
+   "prerequisitos": [
+    "Período:5"
+   ],
+   "equivalentes": []
+  },
+  {
+   "codigo": "ENADEC",
+   "nome": "Enade Concluintes",
+   "periodo": 6,
+   "conjunto": null,
+   "modelo": "Enade Concluinte",
+   "aulas_semanais": {
+    "teoricas": 0,
+    "praticas": 0,
+    "total": 0,
+    "aps": 0,
+    "apcc": 0
+   },
+   "horas": {
+    "ad": 0,
+    "chext": 0,
+    "chead": 0,
+    "total": 0
+   },
+   "prerequisitos": [],
+   "equivalentes": []
+  }
+ ]
+}

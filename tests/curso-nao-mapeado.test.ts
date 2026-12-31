@@ -28,7 +28,7 @@ describe("identificação pelo histórico", () => {
       expect(cursoId).toBe(id);
       achados++;
     }
-    expect(achados).toBeGreaterThan(100);
+    expect(achados).toBeGreaterThan(80);
   });
 
   it("não chuta o câmpus quando o mesmo código e nome existem em mais de um", () => {

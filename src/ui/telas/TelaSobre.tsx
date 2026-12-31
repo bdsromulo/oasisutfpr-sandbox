@@ -253,7 +253,7 @@ const ROADMAP: Marco[] = [
   },
   {
     data: "30 dez 2026",
-    titulo: "Mais 49 matrizes, em 12 câmpus",
+    titulo: "Mais 69 matrizes, em 13 câmpus",
     descricao:
       "Entram as matrizes completas que os alunos enviaram pelo site. As optativas de cada uma foram conferidas com a coluna Optativa das turmas do Portal.",
     estado: "concluido",
@@ -283,7 +283,7 @@ const ROADMAP: Marco[] = [
     data: "Etapa 3",
     titulo: "Visão completa nos outros câmpus",
     descricao:
-      "Doze câmpus já têm algum curso. Santa Helena e os cursos que faltam entram conforme os alunos enviarem a matriz e o histórico.",
+      "Os 13 câmpus já têm algum curso. Os que faltam entram conforme os alunos enviarem a matriz e o histórico.",
     estado: "aberto",
   },
   {

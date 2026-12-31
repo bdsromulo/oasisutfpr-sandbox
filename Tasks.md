@@ -181,6 +181,17 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Testado.** Suíte, `tools/tests`, build e Chrome sem interface em 390 e 1366 pixels, claro e escuro, no BSI 981 e na Engenharia Mecatrônica de Ponta Grossa, com semestre sem turmas, curso extinto, rede fora e teclado.
   - **Falta.** Validação do dono no sandbox, promoção à produção e item em Novidades.
 
+- **TASK-119 — Cursos dos outros câmpus enviados pelos alunos:**
+  - **Pedido do dono (31/12/2026).** Incluir no sandbox as 21 matrizes prontas dos outros câmpus.
+  - **Feito.** Entraram 20 matrizes. Apucarana (34 e 37), Campo Mourão (86), Cornélio Procópio (171 e 191), Dois Vizinhos (52, 61 e 66), Guarapuava (22 e 27), Londrina (59, 70 e 74), Medianeira (655), Pato Branco (639), Ponta Grossa (821), Santa Helena (11 e 14) e Toledo (58 e 61). O Oásis passa a atender 82 matrizes de 75 cursos, nos 13 câmpus.
+  - **Ficou de fora.** A 644 de Letras de Pato Branco. O PDF enviado e o do site do curso são da versão 0, e a Resolução COGEP 712/2025 trocou a obrigatória PP48L por PC48L e PG48L e incluiu a optativa IA46L. Falta a matriz atual.
+  - **Validação.** `tools/validate_matrizes_campus.py` com 0 erros. As linhas que o próprio Portal imprime diferentes estão em `AUDITADAS`, com o motivo.
+  - **Fontes oficiais.** Em `docs/FONTES-CURSOS.md`. Na 74 não achei PPC nem resolução. Faltam os PPCs da 70 e da 61 de Toledo.
+  - **Testado.** Suíte inteira, build e telas de Situação e Simulador no Chrome com um aluno fictício em cada curso.
+  - **Número repetido.** A 37, a 52 e a 61 existem em dois câmpus. O app desempata pelo código do curso no histórico.
+  - **Curso novo.** A 74 de Londrina abriu em 2026 e ainda não tem optativa cadastrada. O simulador reserva as horas sem dizer a matéria.
+  - **Falta.** Comparar com os históricos dos alunos. As avaliações seguem desligadas até o dono decidir.
+
 - **TASK-118 — Cinco cursos de Curitiba enviados pelos alunos:**
   - **Pedido do dono (31/12/2026).** Implementar mais cursos, com foco em Curitiba.
   - **Feito.** Comunicação Organizacional (982), Educação Física (945), Licenciatura em Física (995), Química Ambiental (948) e Automação Industrial (977). O Oásis passa a atender 62 matrizes de 55 cursos.
