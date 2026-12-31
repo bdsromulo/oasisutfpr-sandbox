@@ -1,6 +1,8 @@
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *));
+/* Aplicativo instalado em tela de celular (TASK-122). A classe vem de src/ui/app/modoApp.ts. */
+@custom-variant app (&:where(.modo-app, .modo-app *));
 
 @theme {
   /* amarelo UTFPR como acento sobre base neutra */
@@ -224,4 +226,39 @@ p, li {
   .dark\:text-zinc-500:where(.dark, .dark *) {
     color: #92929c; /* 5,7:1 sobre zinc-900 e 4,8:1 sobre zinc-800 */
   }
+}
+
+/* Aplicativo instalado (TASK-122). Comportamento de aplicativo que o site não tem. */
+.modo-app {
+  /* A página não estica nem recarrega ao puxar. */
+  overscroll-behavior-y: none;
+}
+.modo-app :is(button, nav, header, summary, [role="tab"], [role="option"]) {
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+/* Abaixo de 16px o iPhone amplia a tela ao tocar no campo. */
+.modo-app :is(input, select, textarea) {
+  font-size: 1rem;
+}
+/* Janela do site vira gaveta presa embaixo. O primeiro filho é o painel. */
+.modo-app .janela-app {
+  align-items: flex-end;
+  padding: 0;
+}
+.modo-app .janela-app > :first-child {
+  max-width: none;
+  max-height: 92dvh;
+  border-width: 1px 0 0;
+  border-radius: 1.25rem 1.25rem 0 0;
+  padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
+}
+@keyframes gaveta-sobe {
+  from { transform: translateY(100%); }
+  to { transform: none; }
+}
+.modo-app .janela-app > :first-child,
+.modo-app .gaveta-app {
+  animation: gaveta-sobe 180ms cubic-bezier(0.16, 1, 0.3, 1);
 }

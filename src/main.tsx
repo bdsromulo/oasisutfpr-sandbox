@@ -13,12 +13,19 @@ import "@fontsource/plus-jakarta-sans/700.css";
 import "./index.css";
 import { receberLoginDaPagina } from "./domain/feedback/retornoLogin";
 import { App } from "./ui/App";
+import { acompanharInstalacao } from "./ui/app/instalacao";
+import { acompanharModoApp } from "./ui/app/modoApp";
+import { ligarServico } from "./ui/app/servico";
 import { CarregandoCurso, FalhaAoCarregarCurso } from "./ui/EsperaDoCurso";
 import { cursoDoLink, ehPaginaDeEnvio } from "./ui/rotaDeEnvio";
 
 // O envio de curso tem endereço próprio e não depende do curso salvo no navegador.
 const PaginaDeEnvio = lazy(() => import("./ui/PaginaDeEnvio").then((m) => ({ default: m.PaginaDeEnvio })));
 const naPaginaDeEnvio = ehPaginaDeEnvio(window.location.pathname, import.meta.env.BASE_URL);
+
+acompanharModoApp();
+acompanharInstalacao();
+ligarServico();
 
 const retornoLogin = receberLoginDaPagina();
 

@@ -126,7 +126,7 @@ Regras de composição:
 - **Dependência nova** exige justificativa. Gráfico é SVG feito à mão, sem biblioteca. Componente animado pesado de vitrine (estilo Uilora) está fora.
 - **Carregando algo?** Mostre `CarregadorPontos` com rótulo, e "Tentar de novo" se a rede falhar. Nunca tela em branco.
 - Listas com centenas de itens usam `item-lista-longa` (§6).
-- Sem backend e sem service worker por enquanto: este último depende de decidir como não servir oferta velha de semestre (`Tasks.md`, TASK-67).
+- Sem backend. O service worker existe só no aplicativo instalado (§16) e busca a página sempre na rede, para não servir oferta velha de semestre.
 
 ## 11. Texto da interface
 
@@ -177,4 +177,16 @@ Assim o vício não volta por copiar e colar.
 
 ## 15. Decisões que ficam com o dono
 
-Não implemente sem pedido explícito: trocar a fonte do corpo (a sugestão é a Atkinson Hyperlegible Next, ver plano §3 item 10), página de termos de uso, capturas reais em "Como usar", momento de conclusão, cantos contínuos (`corner-shape`), service worker e arrastar para fechar gavetas.
+Não implemente sem pedido explícito: trocar a fonte do corpo (a sugestão é a Atkinson Hyperlegible Next, ver plano §3 item 10), página de termos de uso, capturas reais em "Como usar", momento de conclusão, cantos contínuos (`corner-shape`) e arrastar para fechar gavetas.
+
+## 16. Aplicativo instalado
+
+O Oásis instala no celular como PWA (TASK-122, desenho em `docs/superpowers/specs/2026-12-31-app-instalavel-design.md`). O código das telas é o mesmo, e a moldura muda. Toda tela nova precisa funcionar nos dois.
+
+- **Como saber.** `useModoApp()` no código e o variante `app:` no Tailwind. Vale instalado e abaixo de 1024px.
+- **Tela nova** entra em `barraDoApp()` (`App.tsx`) com título e, se for interna, com a volta. O "Voltar" do corpo leva `app:hidden`.
+- **Ação nova do cabeçalho, do menu ou do rodapé** entra também em `src/ui/app/TelaMais.tsx`, porque os três somem no aplicativo.
+- **Janela nova** usa `useCamadaHistorico` ou `useCamadaModal`, e leva a classe `janela-app` (vira gaveta) ou `gaveta-app` (já é gaveta).
+- **Movimento.** A gaveta sobe em 180ms. É a única exceção ao §8 e respeita "reduzir movimento".
+- **Arquivo gerado** sai por `entregarArquivo()`, que abre o compartilhar do sistema.
+- **No máximo cinco abas**, contando Mais.

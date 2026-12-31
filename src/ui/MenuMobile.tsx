@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import {
   IconBookOpen,
+  IconDownload,
   IconHelp,
   IconMoon,
   IconSettings,
@@ -57,6 +58,8 @@ export function PainelMenuMobile(props: {
   onAbrirConfiguracoes: () => void;
   onAbrirComoUsar: () => void;
   onAbrirSobre: () => void;
+  /** Ausente fora do celular e dentro do aplicativo (TASK-122). */
+  onInstalar?: () => void;
 }) {
   const { aberto, onFechar } = props;
 
@@ -132,6 +135,14 @@ export function PainelMenuMobile(props: {
           Plataforma
         </span>
         <div className="space-y-2">
+          {props.onInstalar && (
+            <LinhaAcao
+              icone={<IconDownload className="h-4 w-4" />}
+              rotulo="Instalar o aplicativo"
+              descricao="Abre pelo ícone, em tela cheia e sem internet"
+              onClick={fecharEntao(props.onInstalar)}
+            />
+          )}
           {props.mostrarConfiguracoes && (
             <LinhaAcao
               icone={<IconSettings className="h-4 w-4" />}

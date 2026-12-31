@@ -11,7 +11,7 @@ export function ModalExplicacaoCalculos(props: { aberto: boolean; onFechar: () =
   if (!props.aberto) return null;
 
   return (
-    <div role="dialog" aria-modal="true" aria-label="Como o Oásis calcula" className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 animate-in fade-in duration-200">
+    <div role="dialog" aria-modal="true" aria-label="Como o Oásis calcula" className="janela-app fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 animate-in fade-in duration-200">
       <div className="relative w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-2xl bg-white p-6 shadow-2xl dark:bg-zinc-900 sm:p-8 animate-in zoom-in-95 duration-200">
         <button
           onClick={props.onFechar}

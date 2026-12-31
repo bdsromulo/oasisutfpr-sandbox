@@ -2,6 +2,7 @@ import { modalidadeDaTurma, ROTULO_ONLINE, salaVisivel } from "../../domain/moto
 import { origemOnline } from "../../domain/motor/origemClassificacao";
 import { useMemo, useState, useRef } from "react";
 import { toPng } from "html-to-image";
+import { entregarArquivo } from "../app/entregarArquivo";
 import type { OfertaSemestre } from "../../domain/tipos";
 import { chaveSemestre, estadoDoSemestre, SEMESTRE_CORRENTE } from "../../domain/semestres";
 import {
@@ -563,7 +564,7 @@ export function TelaGrade(props: {
       )}
 
       {modalImportarAberto && (
-        <div role="dialog" aria-modal="true" aria-label="Importar matérias de outro semestre" className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4">
+        <div role="dialog" aria-modal="true" aria-label="Importar matérias de outro semestre" className="janela-app fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4">
           <div className="flex max-h-[90vh] w-full max-w-2xl flex-col overflow-hidden rounded-2xl bg-white shadow-2xl dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800/80 animate-in fade-in zoom-in-95 duration-200">
             {/* Header */}
             <div className="flex items-center justify-between border-b border-zinc-200/80 px-6 py-5 dark:border-zinc-800/80 bg-zinc-50/50 dark:bg-zinc-900/50">
@@ -887,10 +888,10 @@ export function TelaGrade(props: {
                     borderRadius: "16px",
                   },
                 });
-                const a = document.createElement("a");
-                a.href = dataUrl;
-                a.download = `grade-horaria-${props.oferta.semestre}-${props.gradeAtiva || "A"}.png`;
-                a.click();
+                const nome = `grade-horaria-${props.oferta.semestre}-${props.gradeAtiva || "A"}.png`;
+                // Sem fetch, porque a política de segurança recusa endereço data:.
+                const bytes = Uint8Array.from(atob(dataUrl.split(",")[1]), (c) => c.charCodeAt(0));
+                await entregarArquivo(new File([bytes], nome, { type: "image/png" }));
               } catch (err) {
                 console.error("Erro ao gerar imagem PNG:", err);
               } finally {

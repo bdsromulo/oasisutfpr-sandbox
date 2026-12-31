@@ -135,7 +135,7 @@ export function ModalGradeProjetada(props: {
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-end justify-center bg-black/60 sm:items-center sm:p-6"
+      className="janela-app fixed inset-0 z-50 flex items-end justify-center bg-black/60 sm:items-center sm:p-6"
       onClick={onFechar}
       role="dialog"
       aria-modal="true"

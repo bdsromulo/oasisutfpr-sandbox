@@ -67,7 +67,7 @@ export function TelaConfiguracoes(props: {
       role="dialog"
       aria-modal="true"
       aria-labelledby="titulo-configuracoes"
-      className="fixed inset-0 z-50 flex items-center justify-center bg-zinc-950/60 p-4 animate-in fade-in duration-150"
+      className="janela-app fixed inset-0 z-50 flex items-center justify-center bg-zinc-950/60 p-4 animate-in fade-in duration-150"
       onClick={(e) => {
         if (e.target === e.currentTarget) props.onFechar();
       }}

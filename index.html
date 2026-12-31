@@ -6,6 +6,11 @@
     <title>Oásis UTFPR — Planejamento acadêmico</title>
     <meta name="description" content="Planeje sua trajetória na UTFPR com histórico, progresso curricular, turmas e grade horária. Seus dados ficam no seu navegador." />
     <meta name="application-name" content="Oásis UTFPR" />
+    <!-- Aplicativo instalado (TASK-122). O iPhone lê estas, e o Android usa o manifesto. -->
+    <meta name="apple-mobile-web-app-title" content="Oásis" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
     <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#09090b" media="(prefers-color-scheme: dark)" />
     <link rel="canonical" href="https://oasisutfpr.com.br/" />
@@ -55,6 +60,11 @@
             document.documentElement.style.colorScheme = 'light';
           }
         } catch(e) {}
+        // Mesma regra de src/ui/app/modoApp.ts, antes do primeiro quadro.
+        if ((window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true) &&
+            window.matchMedia('(max-width: 1023.98px)').matches) {
+          document.documentElement.classList.add('modo-app');
+        }
       })();
     </script>
     <script data-goatcounter="https://oasisutfpr.goatcounter.com/count"
@@ -70,6 +80,10 @@
       .esq-nome { font-weight: 700; font-size: 1.375rem; color: #09090b; }
       .esq-nome b { color: #d9ae00; }
       .esq-bloco { margin-top: 1.25rem; border-radius: 1rem; background: #f4f4f5; }
+      /* No aplicativo a espera é só o símbolo no centro, sem a moldura do site. */
+      html.modo-app .esq { display: flex; min-height: 100dvh; align-items: center; justify-content: center; padding: 0; }
+      html.modo-app .esq-topo { border: 0; padding: 0; }
+      html.modo-app .esq-bloco { display: none; }
       html.dark body { background: #09090b; }
       html.dark .esq-topo { border-color: #27272a; }
       html.dark .esq-nome { color: #f4f4f5; }

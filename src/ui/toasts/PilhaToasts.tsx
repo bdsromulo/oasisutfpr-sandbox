@@ -1,3 +1,5 @@
+import { useState } from "react";
+import { useModoApp } from "../app/modoApp";
 import { IconCheckCircle, IconInfo, IconWarning, IconX } from "../icons";
 import { useToasts } from "./contexto";
 import type { Toast, TomToast } from "./pilha";
@@ -40,6 +42,24 @@ function IconeDoTom(props: { tom: TomToast; className?: string }) {
   return <IconWarning className={props.className} />;
 }
 
+/** No aplicativo a descrição ocupa duas linhas e abre com um toque (TASK-122). */
+function DescricaoCurta(props: { texto: string; onAbrir: () => void }) {
+  const [aberto, setAberto] = useState(false);
+  return (
+    <button
+      type="button"
+      aria-expanded={aberto}
+      onClick={() => {
+        setAberto(!aberto);
+        if (!aberto) props.onAbrir();
+      }}
+      className={`mt-1 cursor-pointer text-left text-xs leading-relaxed opacity-90 ${aberto ? "" : "line-clamp-2"}`}
+    >
+      {props.texto}
+    </button>
+  );
+}
+
 /**
  * Um cartão. Exportado à parte do contêiner porque é a unidade que os testes
  * conseguem renderizar isolada — a pilha depende do provedor e do relógio.
@@ -49,6 +69,8 @@ export function CartaoToast(props: {
   onDispensar: (chave: string) => void;
   onPausar?: (chave: string) => void;
   onRetomar?: (chave: string) => void;
+  /** Descrição curta, usada no aplicativo. */
+  compacto?: boolean;
 }) {
   const t = props.toast;
   const tom = TONS[t.tom];
@@ -78,7 +100,9 @@ export function CartaoToast(props: {
             {t.titulo}
           </p>
           {t.descricao && (
-            <p className="mt-1 text-xs leading-relaxed opacity-90">{t.descricao}</p>
+            props.compacto
+              ? <DescricaoCurta texto={t.descricao} onAbrir={() => props.onPausar?.(t.chave)} />
+              : <p className="mt-1 text-xs leading-relaxed opacity-90">{t.descricao}</p>
           )}
           {t.acao && (
             <button
@@ -123,7 +147,10 @@ export function PilhaToasts(props: {
   /** sobe a pilha para não cobrir a barra de abas fixa do mobile */
   acimaDaNavMobile?: boolean;
 }) {
-  const { toasts, dispensar, pausar, retomar } = useToasts();
+  const { toasts: todos, dispensar, pausar, retomar } = useToasts();
+  const modoApp = useModoApp();
+  // No aplicativo aparece um por vez, com o alerta na frente. Os outros vêm quando ele sai.
+  const toasts = modoApp ? [todos.find((t) => t.tom === "alerta") ?? todos[todos.length - 1]].filter(Boolean) : todos;
   if (toasts.length === 0) return null;
 
   // Abaixo de `lg` o rodapé tem até duas camadas fixas: a barra de abas
@@ -145,6 +172,7 @@ export function PilhaToasts(props: {
         <CartaoToast
           key={t.chave}
           toast={t}
+          compacto={modoApp}
           onDispensar={dispensar}
           onPausar={pausar}
           onRetomar={retomar}

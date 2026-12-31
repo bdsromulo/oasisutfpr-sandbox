@@ -117,7 +117,7 @@ export function PainelFicha(props: {
         aria-modal="true"
         aria-label={props.rotulo}
         onKeyDown={prenderTab}
-        className={`flex h-[calc(100dvh-max(1.5rem,env(safe-area-inset-top)))] w-full flex-col overflow-hidden rounded-t-2xl border-t border-zinc-200 bg-white text-zinc-900 shadow-2xl lg:h-full ${props.largo ? "lg:w-[36rem]" : "lg:w-[26rem]"} lg:rounded-none lg:border-t-0 lg:border-l dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-100`}
+        className={`gaveta-app flex h-[calc(100dvh-max(1.5rem,env(safe-area-inset-top)))] w-full flex-col overflow-hidden rounded-t-2xl border-t border-zinc-200 bg-white text-zinc-900 shadow-2xl lg:h-full ${props.largo ? "lg:w-[36rem]" : "lg:w-[26rem]"} lg:rounded-none lg:border-t-0 lg:border-l dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-100`}
       >
         {props.children}
       </div>
