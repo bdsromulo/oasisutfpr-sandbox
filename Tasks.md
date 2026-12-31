@@ -188,6 +188,8 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Fontes oficiais.** Em `docs/FONTES-CURSOS.md`. Não achei o PPC da 995 nem o da 977.
   - **Falta.** Comparar com os históricos dos alunos. As avaliações seguem desligadas até o dono decidir.
   - **Fica aberto.** Quem cursa matéria de Educação Física como eletiva em outro curso vê 15h a menos, porque o Portal desconta a aula assíncrona e ainda dá horário a ela na turma. Dentro do curso vale a carga da matriz.
+  - **Áreas de Humanidades.** Na 977 e na 948, quem passa das horas de uma área e deixa a outra em aberto vê o total do curso contar a sobra, e a linha Optativas não. A 178 e a 179 já eram assim, porque o total segue o Quadro Resumo do Portal.
+  - **Testado.** Suíte inteira, build e telas de Situação e Simulador no Chrome com um aluno fictício em cada curso.
   - **Curitiba sem matriz inteira.** Licenciatura em Química (974), Telecomunicações (957) e Engenharia de Produção (990) só chegaram cortadas.
 
 - **TASK-116 — Lote de 44 matrizes enviadas pelos alunos:**
