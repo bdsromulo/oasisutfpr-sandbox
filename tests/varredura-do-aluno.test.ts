@@ -2,7 +2,7 @@
 // lógica confere regras soltas. Aqui o plano do simulador é seguido semestre a semestre, e
 // no fim o painel tem de dar o curso por completo.
 import "./comOfertas";
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it } from "vitest";
 import { CURSOS, semestresReaisDoCurso } from "../src/domain/dadosCurso";
 import { componentesDeRegistro } from "../src/domain/motor/componentesRegistro";
 import { listarElegiveis } from "../src/domain/motor/elegiveis";
@@ -11,6 +11,10 @@ import { simularFormatura } from "../src/domain/motor/simuladorFormatura";
 import { montarPainel, progressoGlobalDoCurso } from "../src/domain/motor/situacao";
 import { comSubareasDoQuadro } from "../src/domain/motor/subareasDoQuadro";
 import type { Matriz, PerfilAluno } from "../src/domain/tipos";
+
+// Devolve a vez entre os testes. Preso por 60 s sem pausa, o vitest perde o contato com o
+// processo principal e derruba o deploy com todos os testes aprovados.
+afterEach(() => new Promise<void>((r) => setTimeout(r, 0)));
 
 const RITMO = 6;
 
