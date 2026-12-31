@@ -131,7 +131,7 @@ export function AbasSegmentadas<T extends string>(props: {
             role="tab"
             aria-selected={ativo}
             onClick={() => props.onMudar(op.id)}
-            className={`flex min-h-10 flex-1 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-lg px-4 text-sm font-medium transition-colors sm:flex-none ${
+            className={`flex min-h-10 flex-1 cursor-pointer items-center justify-center gap-2 whitespace-nowrap rounded-lg px-2 sm:px-4 text-sm font-medium transition-colors sm:flex-none ${
               ativo
                 ? "bg-white text-zinc-950 dark:bg-zinc-800 dark:text-white"
                 : "text-zinc-600 hover:text-zinc-950 dark:text-zinc-400 dark:hover:text-white"

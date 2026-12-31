@@ -7,7 +7,7 @@ import { Botao } from "../componentes";
 import { BOTAO_DA_BARRA } from "../app/BarraDoApp";
 import { iconeDoReporte, LinhaDoApp } from "../app/TelaMais";
 import { ReporteGeralSobDemanda } from "../feedback/abrirReporte";
-import { IconCheck, IconCopy, IconMail } from "../icons";
+import { IconCheck, IconCopy, IconMail, IconReportar } from "../icons";
 
 /**
  * Canal de contato do projeto.
@@ -47,7 +47,7 @@ type PosicaoPilula = {
   emLinha?: boolean;
   /** Linha da tela Mais do aplicativo (TASK-122), com o mesmo formulário. */
   linhaDoApp?: boolean;
-  /** Envelope na barra do topo do aplicativo, à vista em todas as telas. */
+  /** Símbolo do reporte na barra do topo do aplicativo, à vista em todas as telas. */
   naBarra?: boolean;
 };
 
@@ -91,7 +91,7 @@ export interface PropsReporteDaTela {
 export function PilulaFaleConosco(props: PosicaoPilula & PropsReporteDaTela) {
   const receptorAtivo = props.receptorAtivo ?? receptorConfigurado();
   if (!receptorAtivo && props.linhaDoApp) {
-    return <LinhaDoApp icone={iconeDoReporte} rotulo="Fale conosco" detalhe={EMAIL_CONTATO} href={LINK_MAILTO} />;
+    return <LinhaDoApp icone={<IconMail className="h-5 w-5" />} rotulo="Fale conosco" detalhe={EMAIL_CONTATO} href={LINK_MAILTO} />;
   }
   if (!receptorAtivo && props.naBarra) {
     return <a href={LINK_MAILTO} aria-label="Fale conosco" className={BOTAO_DA_BARRA}><IconMail className="h-5 w-5" /></a>;
@@ -147,8 +147,8 @@ function PilulaReporte(props: PosicaoPilula & PropsReporteDaTela) {
           aria-label="Reportar ou sugerir"
           className={CLASSE_BOTAO_PILULA}
         >
-          <IconMail className="h-4 w-4 shrink-0 text-utfpr-600 dark:text-utfpr-500" />
-          {/* No celular fica só o envelope, porque o rótulo cobria o fim de cada lista. */}
+          <IconReportar className="h-5 w-5 shrink-0 text-utfpr-600 sm:h-4 sm:w-4 dark:text-utfpr-500" />
+          {/* No celular fica só o símbolo, porque o rótulo cobria o fim de cada lista. */}
           <span className="max-sm:hidden">Reportar ou sugerir</span>
         </button>
       </div>

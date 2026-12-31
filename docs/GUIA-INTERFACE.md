@@ -187,8 +187,9 @@ O Oásis instala no celular como PWA (TASK-122, desenho em `docs/superpowers/spe
 - **Como saber.** `useModoApp()` no código e o variante `app:` no Tailwind. Vale instalado e abaixo de 1024px.
 - **Tela nova** entra em `barraDoApp()` (`App.tsx`) com título e, se for interna, com a volta. O "Voltar" do corpo leva `app:hidden`.
 - **Ação nova do cabeçalho, do menu ou do rodapé** entra também em `src/ui/app/TelaMais.tsx`, porque os três somem no aplicativo.
-- **Reportar** fica na barra do topo em todas as telas, com ou sem histórico, e também em Mais.
+- **Reportar** fica na barra do topo em todas as telas, com ou sem histórico, e também em Mais. O símbolo é o balão com exclamação (`IconReportar`), a pedido do dono. O envelope é só para e-mail.
 - **Janela nova** usa `useCamadaHistorico` ou `useCamadaModal`, e leva a classe `janela-app` (vira gaveta) ou `gaveta-app` (já é gaveta).
+- **Fechar sempre à vista.** Janela alta leva X no topo, com 44px, que não some ao rolar. Use `BotaoFechar` e `TOPO_FIXO`. Tocar fora não basta como única saída.
 - **Movimento.** A gaveta sobe em 180ms. É a única exceção ao §8 e respeita "reduzir movimento".
 - **Arquivo gerado** sai por `entregarArquivo()`, que abre o compartilhar do sistema.
 - **No máximo cinco abas**, contando Mais.

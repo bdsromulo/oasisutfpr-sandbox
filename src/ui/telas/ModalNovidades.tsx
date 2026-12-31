@@ -1,5 +1,6 @@
 import { useEffect, type ReactNode } from "react";
 import { Botao, LinkBotao } from "../componentes";
+import { BotaoFechar, TOPO_FIXO } from "../componentes/BotaoFechar";
 import {
   IconCalendar,
   IconCheckCircle,
@@ -53,11 +54,14 @@ export function ModalNovidades(props: { aberto: boolean; onFechar: () => void; o
         className="max-h-[88vh] w-full overflow-y-auto rounded-t-3xl border-zinc-200 bg-white shadow-2xl sm:max-w-xl sm:rounded-2xl sm:border dark:border-zinc-800 dark:bg-zinc-900"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="border-b border-zinc-200 p-6 dark:border-zinc-800">
+        <div className={`${TOPO_FIXO} py-3 pl-6 pr-4`}>
           <h2 className="font-display text-2xl font-semibold text-zinc-950 dark:text-white">
             Novidades
           </h2>
-          <p className="mt-2 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
+          <BotaoFechar rotulo="Fechar novidades" onClick={onFechar} />
+        </div>
+        <div className="border-b border-zinc-200 px-6 pb-6 dark:border-zinc-800">
+          <p className="text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
             O Oásis chegou a todos os câmpus da UTFPR. Seu histórico e suas grades continuam salvos
             neste navegador.
           </p>

@@ -1,3 +1,4 @@
+import { BotaoFechar, TOPO_FIXO } from "../componentes/BotaoFechar";
 import { LeituraCancelada } from "../../domain/historico/semTexto";
 import { useState } from "react";
 import type { PerfilAluno } from "../../domain/tipos";
@@ -74,25 +75,17 @@ export function TelaConfiguracoes(props: {
     >
       <div className="relative w-full max-w-4xl max-h-[90vh] overflow-y-auto rounded-2xl border border-zinc-200/80 bg-white p-6 shadow-2xl dark:border-zinc-800 dark:bg-zinc-900 sm:p-8">
         {/* Cabeçalho do Modal */}
-        <div className="flex items-center justify-between border-b border-zinc-200/80 pb-5 dark:border-zinc-800">
-          <div>
-            <h2 id="titulo-configuracoes" className="font-display text-xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100">
-              Configurações da Plataforma
-            </h2>
-            <p className="text-xs text-zinc-500 dark:text-zinc-400 mt-0.5">
-              {cursoSoOferta
-                ? "Aparência, curso e dados guardados neste navegador."
-                : "Personalize a aparência, gerencie seu histórico escolar e controle seus dados locais."}
-            </p>
-          </div>
-          <button
-            onClick={props.onFechar}
-            aria-label="Fechar configurações"
-            className="rounded-xl p-2 text-zinc-400 hover:bg-zinc-100 hover:text-zinc-700 dark:hover:bg-zinc-800 dark:hover:text-zinc-200 transition-colors"
-          >
-            <IconX className="w-5 h-5" />
-          </button>
+        <div className={`${TOPO_FIXO} !-top-6 -mx-6 -mt-6 py-3 pl-6 pr-4 sm:!-top-8 sm:-mx-8 sm:-mt-8 sm:pl-8`}>
+          <h2 id="titulo-configuracoes" className="font-display text-xl font-bold tracking-tight text-zinc-900 dark:text-zinc-100">
+            Configurações da Plataforma
+          </h2>
+          <BotaoFechar rotulo="Fechar configurações" onClick={props.onFechar} />
         </div>
+        <p className="text-xs text-zinc-500 dark:text-zinc-400 border-b border-zinc-200/80 pb-5 dark:border-zinc-800">
+          {cursoSoOferta
+            ? "Aparência, curso e dados guardados neste navegador."
+            : "Personalize a aparência, gerencie seu histórico escolar e controle seus dados locais."}
+        </p>
 
         <div className="space-y-8 py-6">
           {/* Seção 1: Tema e Aparência */}

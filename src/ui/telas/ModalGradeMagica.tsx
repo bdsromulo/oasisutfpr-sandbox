@@ -1,3 +1,4 @@
+import { BotaoFechar, TOPO_FIXO } from "../componentes/BotaoFechar";
 import { useCamadaModal } from "../hooks/useCamadaModal";
 import { obterCargaHoraria } from "../../domain/motor/progressoGrade";
 import { useMemo, useState } from "react";
@@ -13,7 +14,6 @@ import {
   IconStar,
   IconWarning,
   IconGrade,
-  IconX,
 } from "../icons";
 import { descricaoDoCurso, ehTrilha, exigeExtensao } from "../../domain/cursos";
 import {
@@ -292,30 +292,22 @@ export function ModalSugestaoGrade({
   return (
     <div role="dialog" aria-modal="true" aria-label="Sugestão de Grade" className="janela-app fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 animate-in fade-in">
       <div className="w-full max-w-lg rounded-2xl border border-zinc-200 bg-white p-6 shadow-2xl dark:border-zinc-800 dark:bg-zinc-900 space-y-5 max-h-[90vh] overflow-y-auto">
-        <div className="flex items-start justify-between gap-3">
-          <div>
-            <h3 className="font-display text-xl font-bold text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
-              <IconGrade className="h-4 w-4 shrink-0 text-utfpr-600 dark:text-utfpr-500" /> Sugestão de Grade
-              <button
-                type="button"
-                onClick={() => setExplicacaoAberta(true)}
-                className="ml-2 inline-flex items-center gap-1 rounded-full border border-zinc-200 bg-zinc-50 px-2 py-0.5 text-xs font-medium text-zinc-500 hover:bg-zinc-100 dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-400 dark:hover:bg-zinc-700 transition-colors cursor-help"
-              >
-                <IconInfo className="h-3 w-3 shrink-0" /> Como funciona?
-              </button>
-            </h3>
-            <p className="mt-1 text-xs text-zinc-500 dark:text-zinc-400">
-              O motor Oásis analisa seu progresso e sugere uma grade compatível, respeitando pré-requisitos, exclusões, turnos, sedes e conflitos de horário.
-            </p>
-          </div>
-          <button
-            onClick={onFechar}
-            className="rounded-xl p-1.5 text-zinc-400 hover:bg-zinc-100 hover:text-zinc-700 dark:hover:bg-zinc-800 dark:hover:text-zinc-200 cursor-pointer shrink-0"
-            title="Fechar modal"
-          >
-            <IconX className="h-4 w-4" />
-          </button>
+        <div className={`${TOPO_FIXO} !-top-6 -mx-6 -mt-6 py-3 pl-6 pr-4`}>
+          <h3 className="font-display text-xl font-bold text-zinc-900 dark:text-zinc-100 flex items-center gap-2">
+            <IconGrade className="h-4 w-4 shrink-0 text-utfpr-600 dark:text-utfpr-500" /> Sugestão de Grade
+            <button
+              type="button"
+              onClick={() => setExplicacaoAberta(true)}
+              className="ml-2 inline-flex items-center gap-1 rounded-full border border-zinc-200 bg-zinc-50 px-2 py-0.5 text-xs font-medium text-zinc-500 hover:bg-zinc-100 dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-400 dark:hover:bg-zinc-700 transition-colors cursor-help"
+            >
+              <IconInfo className="h-3 w-3 shrink-0" /> Como funciona?
+            </button>
+          </h3>
+          <BotaoFechar rotulo="Fechar sugestão de grade" onClick={onFechar} />
         </div>
+        <p className="text-xs text-zinc-500 dark:text-zinc-400">
+          O motor Oásis analisa seu progresso e sugere uma grade compatível, respeitando pré-requisitos, exclusões, turnos, sedes e conflitos de horário.
+        </p>
 
         {confirmacaoExistentesAberta ? (
           <div className="space-y-4 py-3 animate-in fade-in">

@@ -97,11 +97,14 @@ it("acha o arquivo de entrada no HTML publicado", () => {
 
 describe("reportar no aplicativo", () => {
   const props = { contextoDaTela: () => { throw new Error("só ao tocar"); }, gerarSavefile: null, identidade: null };
-  it("mostra o envelope na barra, com ou sem receptor", () => {
+  it("mostra o reporte na barra com símbolo de aviso, e o envelope só quando abre o e-mail", () => {
     const html = (receptorAtivo: boolean) =>
       renderToStaticMarkup(createElement(PilulaFaleConosco, { ...props, naBarra: true, receptorAtivo }));
     expect(html(true)).toContain('aria-label="Reportar ou sugerir"');
     expect(html(false)).toContain("mailto:");
+    const envelope = '<rect x="2.75" y="5"';
+    expect(html(true)).not.toContain(envelope);
+    expect(html(false)).toContain(envelope);
   });
 
   it("não depende de histórico nem da tela aberta", () => {
