@@ -52,6 +52,7 @@ import { TelaPossoCursar } from "./telas/PossoCursar";
 import { TelaGrade } from "./telas/Grade";
 import { TelaLayoutGNH } from "./telas/LayoutGNH";
 import { TelaCatalogo, type CategoriaCatalogo } from "./telas/Catalogo";
+import { ModalSair, TelaSaida } from "./telas/Sair";
 import { dadosParaEntrar, TelaCheckin, type DadosCheckin } from "./telas/Checkin";
 import { TelaConfiguracoes, type Preferencias } from "./telas/Configuracoes";
 import { MiniGrade, type PreviewTurma } from "./MiniGrade";
@@ -125,6 +126,7 @@ import {
   IconHelp,
   IconInfo,
   IconMenu,
+  IconSair,
   IconMoon,
   IconPlus,
   IconSearch,
@@ -170,6 +172,8 @@ const CHAVE_GRADE = "oasis.grade.v1";
 const CHAVE_CESTA = "oasis.cesta_grades.v1";
 const CHAVE_GRADE_ATIVA = "oasis.grade_ativa.v1";
 const CHAVE_CHECKIN = "oasis.checkin.v1";
+// Saiu sem apagar: os dados ficam, e a tela só volta a mostrá-los em "Continuar".
+const CHAVE_SAIU = "oasis.saiu.v1";
 const CHAVE_CESTA_EXCLUSOES = "oasis.cesta_exclusoes.v1";
 const CHAVE_CESTAS_POR_SEMESTRE = "oasis.cestas_por_semestre.v2";
 const CHAVE_EXCLUSOES_POR_SEMESTRE = "oasis.exclusoes_por_semestre.v2";
@@ -335,6 +339,8 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
   const [checkinConcluido, setCheckinConcluido] = useState<boolean>(
     () => localStorage.getItem(CHAVE_CHECKIN) === "true" && cursoSalvoExiste(lerPreferencias(localStorage)),
   );
+  const [saiu, setSaiu] = useState(() => localStorage.getItem(CHAVE_SAIU) === "true");
+  const [modalSairAberto, setModalSairAberto] = useState(false);
   const [abaEscolhida, setAba] = useState<AbaPrincipal>(() => (lerPerfil() ? "situacao" : "planejamento"));
   const [abaSituacao, setAbaSituacao] = useState<AbaSituacao>("painel");
   // Menu "Avalie os professores do semestre" em Minha Situação, recolhido por padrão.
@@ -399,6 +405,8 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
     () => semAproveitamentoDuplicado(comSubareasDoQuadro(perfilDoHistorico, dadosCurso.matriz), dadosCurso.matriz),
     [perfilDoHistorico, dadosCurso],
   );
+  const temSessao = !!perfil || checkinConcluido;
+  const dentroDaPlataforma = temSessao && !saiu;
 
   // Atalho do tutorial para o menu do semestre: só com perfil, avaliação aberta e algo a avaliar.
   const rotuloAvaliacao = useMemo(() => {
@@ -879,7 +887,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
   useEffect(() => {
     telemetria.tela(
       caminhoDaTela({
-        checkinVisivel: !perfil && !checkinConcluido,
+        checkinVisivel: !dentroDaPlataforma,
         comoUsarAberta,
         sobreAberta,
         giAberta,
@@ -890,7 +898,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
         abaPlanejamento,
       }),
     );
-  }, [perfil, checkinConcluido, comoUsarAberta, sobreAberta, giAberta, guiaAberto, naoMapeado, aba, abaSituacao, abaPlanejamento]);
+  }, [dentroDaPlataforma, comoUsarAberta, sobreAberta, giAberta, guiaAberto, naoMapeado, aba, abaSituacao, abaPlanejamento]);
   const medidas = medidasDeEntrada({
     temPerfil: !!perfil,
     checkinConcluido,
@@ -949,8 +957,8 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
   // confirma a leitura neste navegador. As Novidades ficam só com o ponto no sino. Quem volta
   // do login do Google cai direto na avaliação.
   useEffect(() => {
-    if (checkinConcluido && !soOferta && !tutorialVisto && !retornoLogin) setTutorialAberto(true);
-  }, [checkinConcluido, soOferta, tutorialVisto, retornoLogin]);
+    if (checkinConcluido && !saiu && !soOferta && !tutorialVisto && !retornoLogin) setTutorialAberto(true);
+  }, [checkinConcluido, saiu, soOferta, tutorialVisto, retornoLogin]);
 
   async function processarArquivo(arq: File, dados?: DadosCheckin) {
     setCarregando(true);
@@ -1213,7 +1221,39 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
     window.scrollTo({ top: 0, behavior: "auto" });
   }
 
+  /** Fecha as telas de material do projeto, que esconderiam a de saída ou o check-in. */
+  function fecharTelasDeApoio() {
+    setGuiaAberto(null);
+    setSobreAberta(false);
+    setComoUsarAberta(false);
+    setGiAberta(false);
+    setNaoMapeado(null);
+  }
+
+  /** Sai sem apagar nada. A conta do Google só vive na memória e é esquecida. */
+  function handleSair() {
+    esquecerConta();
+    localStorage.setItem(CHAVE_SAIU, "true");
+    setSaiu(true);
+    setModalSairAberto(false);
+    fecharTelasDeApoio();
+    rolarDepoisDoHistorico(() => window.scrollTo({ top: 0, behavior: "auto" }));
+  }
+
+  function handleSairApagando() {
+    handleLimparDados();
+    setModalSairAberto(false);
+    fecharTelasDeApoio();
+    rolarDepoisDoHistorico(() => window.scrollTo({ top: 0, behavior: "auto" }));
+  }
+
+  function handleContinuarSessao() {
+    localStorage.removeItem(CHAVE_SAIU);
+    setSaiu(false);
+  }
+
   function handleLimparDados() {
+    setSaiu(false);
     apagarRascunhos();
     esquecerConta();
     localStorage.clear();
@@ -1403,7 +1443,6 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
     rolarDepoisDoHistorico(() => window.scrollTo({ top: 0, behavior: "auto" }));
   }
 
-  const dentroDaPlataforma = !!perfil || checkinConcluido;
   const comandos = useMemo<Comando[]>(() => {
     // fecha as telas de material do projeto e o modal de Configurações antes
     // de navegar (o menu abre por cima de tudo), senão a troca de aba acontece
@@ -1529,6 +1568,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
           termos: ["tema", "modo"],
           executar: () => setPreferencias({ ...preferencias, tema: temaEscuroAtivo ? "claro" : "escuro" }),
         },
+        { id: "acao:sair", grupo: "Ações", rotulo: "Sair do Oásis", termos: ["apagar dados", "logout"], executar: () => setModalSairAberto(true) },
         { id: "acao:novidades", grupo: "Ações", rotulo: "Novidades", termos: ["o que mudou"], executar: abrirNovidades },
         ...(soOferta ? [] : [{ id: "acao:tutorial", grupo: "Ações", rotulo: "Tutorial da ficha da matéria", termos: ["passo a passo", "avaliar professor", "avaliações"], executar: abrirTutorial }]),
       );
@@ -1580,10 +1620,10 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
   // A barra de abas do celular existe sempre que a pessoa está dentro da
   // plataforma. As telas de material do projeto têm o próprio "Voltar".
   const navMobileVisivel =
-    (!!perfil || checkinConcluido) && !sobreAberta && !giAberta && !comoUsarAberta && !guiaAberto && !naoMapeado;
+    dentroDaPlataforma && !sobreAberta && !giAberta && !comoUsarAberta && !guiaAberto && !naoMapeado;
 
   const barraGradeMobileVisivel =
-    (!!perfil || checkinConcluido) &&
+    dentroDaPlataforma &&
     aba === "planejamento" &&
     abaPlanejamento === "cursar" &&
     !sobreAberta &&
@@ -1659,7 +1699,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
           {/* Só depois do check-in, como no bloco do desktop. Antes disso a
               pessoa ainda não entrou na plataforma para o que mudou fazer
               sentido. */}
-          {(!!perfil || checkinConcluido) && (
+          {dentroDaPlataforma && (
             <button
               type="button"
               onClick={abrirNovidades}
@@ -1696,7 +1736,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
             </kbd>
           </button>
           {/* Controles do cabeçalho visíveis quando já iniciou a plataforma */}
-          {(perfil || checkinConcluido) && (
+          {dentroDaPlataforma && (
             <>
               {/* Perfil e configurações juntos: a engrenagem é onde se troca o
                   histórico, então fica ao lado de quem ele descreve. */}
@@ -1709,7 +1749,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
                 {perfil ? (
                   <span className="flex items-center gap-1.5 font-medium text-zinc-800 dark:text-zinc-200">
                     {perfil.nome.split(" ")[0]}
-                    <span className="font-normal text-zinc-500 dark:text-zinc-400">
+                    <span className="hidden whitespace-nowrap font-normal lg:inline text-zinc-500 dark:text-zinc-400">
                       · {perfil.periodo}º período
                     </span>
                   </span>
@@ -1767,6 +1807,20 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
           >
             <IconInfo className="h-4 w-4" />
           </BotaoIconeComDica>
+
+          {/* Vermelho e com o nome escrito a pedido do dono (31/12/2026). */}
+          {dentroDaPlataforma && (
+            <Botao
+              variante="perigo"
+              onClick={() => setModalSairAberto(true)}
+              rotuloAcessivel="Sair"
+              title="Sair do Oásis"
+              classe="ml-1 h-9 shrink-0"
+            >
+              <IconSair className="h-4 w-4 shrink-0" />
+              <span className="hidden lg:inline">Sair</span>
+            </Botao>
+          )}
         </div>
       </header>
 
@@ -1840,7 +1894,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
             <Chevron aberto={false} classe="rotate-90" />
             <span>Voltar</span>
           </Botao>
-          <GuiaSobDemanda tipo={guiaAberto.tipo} matriz={guiaAberto.matriz} perfil={perfilDoGuia} />
+          <GuiaSobDemanda tipo={guiaAberto.tipo} matriz={guiaAberto.matriz} perfil={dentroDaPlataforma ? perfilDoGuia : null} />
         </div>
       ) : comoUsarAberta ? (
         <div className="space-y-5">
@@ -1880,7 +1934,9 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
             onVoltar={() => setNaoMapeado(null)}
           />
         </Suspense>
-      ) : !perfil && !checkinConcluido ? (
+      ) : temSessao && saiu ? (
+        <TelaSaida onContinuar={handleContinuarSessao} onApagar={() => setModalSairAberto(true)} />
+      ) : !temSessao ? (
         /* Se não tem perfil nem fez checkin (ou trocou de usuário), mostra Checkin */
         <TelaCheckin
           onProcessarArquivo={processarArquivo}
@@ -2358,6 +2414,16 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
         </Suspense>
       )}
 
+      <ModalSair
+        aberto={modalSairAberto}
+        jaSaiu={saiu}
+        temHistorico={!!perfil}
+        privado={preferencias.privado === true}
+        onSair={handleSair}
+        onApagar={handleSairApagando}
+        onFechar={() => setModalSairAberto(false)}
+      />
+
       {/* Modal de Configurações Centralizadas (TASK-01) */}
       <TelaConfiguracoes
         aberto={modalConfigAberto}
@@ -2506,8 +2572,9 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
         soOferta={soOferta}
         temaAtivo={preferencias.tema}
         onMudarTema={(t) => setPreferencias({ ...preferencias, tema: t })}
-        mostrarConfiguracoes={!!perfil || checkinConcluido}
+        mostrarConfiguracoes={dentroDaPlataforma}
         onAbrirConfiguracoes={() => setModalConfigAberto(true)}
+        onSair={() => setModalSairAberto(true)}
         onAbrirComoUsar={() => {
           setGuiaAberto(null);
           setGiAberta(false);

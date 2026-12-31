@@ -95,6 +95,7 @@ Regras de composição:
 ## 7. Ações destrutivas: desfazer, não confirmar
 
 - Remover turma, limpar grade, excluir cenário: execute na hora e mostre aviso com **"Desfazer" por 8 segundos** (`avisarRemocao`). Nada de modal "Tem certeza?".
+- **Exceção pedida pelo dono (31/12/2026).** O botão Sair é vermelho e abre uma janela com Sair, Sair e apagar tudo e Cancelar (`src/ui/telas/Sair.tsx`). Apagar tudo não tem desfazer, e por isso confirma. Não use como modelo para outras remoções.
 - Toda via de remoção passa pelo mesmo aviso, inclusive atalhos pequenos como o × da célula da grade. Já houve bug por um caminho esquecer.
 - Ação que dispara algo externo ou irreversível (abrir um formulário externo, importar savefile) é **idempotente**: ignore o segundo clique, por exemplo com um `useRef` que marca a ação como já disparada.
 - Modal e gaveta fecham com o "voltar" do Android: use `useCamadaHistorico` (`src/ui/hooks/`).
