@@ -1,6 +1,6 @@
 import "./comOfertas";
 import { ehEnade } from "../src/domain/cursos";
-import { describe, expect, it } from "vitest";
+import { afterEach, describe, expect, it } from "vitest";
 import {
   ENG_CONTROLE,
   CURSOS,
@@ -16,6 +16,10 @@ import { criarMapaIdentidade } from "../src/domain/motor/identidade";
 import { calcularProgressoMateria } from "../src/domain/motor/progressoGrade";
 import { gradeFixadaDaSelecao, simularFormatura } from "../src/domain/motor/simuladorFormatura";
 import type { DisciplinaMatriz, Matriz, OfertaSemestre, PerfilAluno } from "../src/domain/tipos";
+
+// Devolve a vez entre os testes. Preso por 60 s sem pausa, o vitest perde o contato com o
+// processo principal e derruba o deploy com todos os testes aprovados.
+afterEach(() => new Promise<void>((r) => setTimeout(r, 0)));
 
 // Regras que a bateria de testes de 12/2026 encontrou quebradas. Cada caso vale
 // para todos os cursos com matriz, porque os erros apareciam só em alguns.
