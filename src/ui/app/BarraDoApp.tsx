@@ -13,7 +13,7 @@ export function BarraDoApp(props: {
   /** Presente nas telas internas. */
   onVoltar?: () => void;
   onBuscar: () => void;
-  /** Envelope do reporte, à vista em todas as telas. Vem pronto porque guarda o próprio formulário. */
+  /** Símbolo do reporte, à vista em todas as telas. Vem pronto porque guarda o próprio formulário. */
   reporte: ReactNode;
   /** Só aparece com novidade por ler. Depois ela fica na tela Mais. */
   onNovidades?: () => void;

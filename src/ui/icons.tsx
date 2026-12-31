@@ -724,6 +724,17 @@ export function IconSair(props: SVGProps<SVGSVGElement>) {
   );
 }
 
+/** Balão com exclamação: avisar de um problema no Oásis. O envelope fica só para e-mail. */
+export function IconReportar(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...base(props)}>
+      <path d="M6 4h12a2.75 2.75 0 0 1 2.75 2.75v7.5A2.75 2.75 0 0 1 18 17h-5l-4.5 3.75V17H6a2.75 2.75 0 0 1-2.75-2.75v-7.5A2.75 2.75 0 0 1 6 4Z" />
+      <path d="M12 7.25v3.75" strokeWidth="1.9" />
+      <path d="M12 13.75h.01" strokeWidth="2.4" />
+    </svg>
+  );
+}
+
 export function IconMail(props: SVGProps<SVGSVGElement>) {
   return (
     <svg {...base(props)}>

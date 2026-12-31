@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { AbasSegmentadas, Chevron } from "../componentes";
-import { IconBell, IconBookOpen, IconFolders, IconHelp, IconMail, IconPlus, IconSair, IconSettings, IconShieldLock, IconUser } from "../icons";
+import { IconBell, IconBookOpen, IconFolders, IconHelp, IconPlus, IconReportar, IconSair, IconSettings, IconShieldLock, IconUser } from "../icons";
 import { linkDeEnvio } from "../rotaDeEnvio";
 import type { TemaPreferido } from "../MenuMobile";
 
@@ -157,4 +157,4 @@ export function TelaMais(props: {
 }
 
 /** Ícone da linha de reporte, para Contato.tsx usar o mesmo tamanho das outras. */
-export const iconeDoReporte = <IconMail className="h-5 w-5" />;
+export const iconeDoReporte = <IconReportar className="h-5 w-5" />;

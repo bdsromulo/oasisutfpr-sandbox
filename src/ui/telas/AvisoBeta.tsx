@@ -66,7 +66,7 @@ export function AvisoBeta(
               <p className="font-bold">Achou um erro aqui? Use o botão Reportar ou sugerir.</p>
               <p className="mt-1.5">
                 Ele fica aqui na faixa e no canto de baixo da tela. No celular aparece só o
-                envelope, que no aplicativo instalado fica no topo. O que você enviar daqui chega marcado como achado no ambiente de
+                balão com exclamação, que no aplicativo instalado fica no topo. O que você enviar daqui chega marcado como achado no ambiente de
                 testes, antes de ir para o site oficial.
               </p>
               <p className="mt-1.5">

@@ -70,7 +70,7 @@ describe("conteúdo das novidades", () => {
     expect(renderizar()).not.toContain("virou de semestre");
   });
 
-  it("tem só o botão Fechar no rodapé", () => {
+  it("fecha pelo X do topo, preso na rolagem, e pelo botão do rodapé", () => {
     const html = renderToStaticMarkup(
       createElement(ModalNovidades, {
         aberto: true,
@@ -80,8 +80,9 @@ describe("conteúdo das novidades", () => {
       }),
     );
 
-    expect(html.match(/<button/g)).toHaveLength(1);
-    expect(html).toContain("Fechar");
+    expect(html.match(/<button/g)).toHaveLength(2);
+    expect(html).toContain('aria-label="Fechar novidades"');
+    expect(html).toContain("sticky top-0");
     expect(html).not.toContain("Avaliar uma disciplina");
   });
 

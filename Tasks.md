@@ -186,7 +186,8 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Caminho.** PWA, sem loja e sem servidor. O desenho e as alternativas estão em `docs/superpowers/specs/2026-12-31-app-instalavel-design.md`.
   - **Convite.** Cartão no topo e linha no menu do celular. No Chrome do Android a instalação é direta. No iPhone e nos outros navegadores abre um passo a passo, e dentro do Instagram ele pede para abrir no navegador. Quem dispensa só vê o cartão de novo depois de 30 dias.
   - **Aplicativo.** Barra própria no topo, cinco abas embaixo com a nova aba Mais, janelas que sobem como gaveta, voltar do Android fechando uma camada por vez, posição da rolagem guardada, atalhos no ícone e compartilhar do sistema para a imagem da grade.
-  - **Reportar à vista.** Pedido do dono depois de instalar. O envelope ficava só em Mais e passou para a barra do topo, em todas as telas, inclusive na entrada sem histórico.
+  - **Reportar à vista.** Pedido do dono depois de instalar. O envelope ficava só em Mais e passou para a barra do topo, em todas as telas, inclusive na entrada sem histórico. Depois ele pediu um símbolo de aviso de problema, e o envelope deu lugar a um balão com exclamação, no aplicativo e no site.
+  - **Fechar à vista.** Pedido do dono. Novidades ganhou um X no topo, preso na rolagem. Em Configurações, Sugestão de grade e Como o Oásis calcula o X já existia, sumia ao rolar e agora fica preso.
   - **Sem internet.** O service worker só é ligado no aplicativo instalado. A página vem sempre da rede e a cópia guardada entra quando falta conexão. Há aviso de versão nova.
   - **iPhone.** O aplicativo tem armazenamento separado do Safari. O passo a passo oferece baixar o savefile antes de instalar.
   - **Testado.** `tests/app-instalavel.test.ts`, suíte inteira, build e Chrome sem interface em 390 pixels, claro e escuro, com o modo instalado simulado e com o servidor desligado. O site comum foi conferido em 390 e 1366 pixels.
