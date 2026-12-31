@@ -146,6 +146,11 @@ export interface DescricaoCurso {
    * Carga Horária Parcial em suas subáreas" só valida a subárea inteira.
    */
   umaSoArea?: number[][];
+  /**
+   * O curso mostra as trilhas ou áreas de dentro de cada grupo de optativas, com uma raia para
+   * cada no mapa. Vale nos cursos do registro. A 978 e a 968 mostram só o grupo.
+   */
+  mostraAreas?: true;
 }
 
 /** filho -> pai, a partir do campo `pai` que o parser da matriz grava. */
@@ -477,7 +482,7 @@ export const ENG_MECANICA_985: DescricaoCurso = {
   naoValidaveis: [],
   trilhas: [],
   gruposOpcao: [1178],
-  rotuloOpcoes: "Optativas Profissionalizantes",
+  rotuloOpcoes: "Optativas",
 };
 
 /**
@@ -551,6 +556,7 @@ export function descricaoDoRegistro(c: CursoDoCampus): DescricaoCurso {
     ...(c.extensaoSoObrigatorias ? { extensaoSoObrigatorias: true } : {}),
     ...(hierarquia ? { hierarquia } : {}),
     ...(c.umaSoArea ? { umaSoArea: c.umaSoArea } : {}),
+    mostraAreas: true,
   };
 }
 

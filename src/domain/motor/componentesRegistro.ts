@@ -13,6 +13,7 @@
 // nome da disciplina dizem o que ela é.
 import type { Matriz, PerfilAluno } from "../tipos";
 import { exigeExtensao, ehEnade } from "../cursos";
+import { nomeLegivel } from "../nomeLegivel";
 import { cumpre } from "./elegiveis";
 import { criarMapaIdentidade } from "./identidade";
 
@@ -79,7 +80,7 @@ export function componentesDeRegistro(matriz: Matriz): ComponenteRegistro[] {
       estagios.push({
         codigo: d.codigo,
         nome: d.nome,
-        rotulo: d.nome,
+        rotulo: nomeLegivel(d.nome),
         tipo: "estagio",
         horas: d.horas.total,
         periodo: d.periodo,

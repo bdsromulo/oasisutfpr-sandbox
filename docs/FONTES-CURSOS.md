@@ -152,7 +152,10 @@ atuais dos cursos ainda precisam ser lidas.
 
 **Não encontrado:** o PPC.
 
-**Contatos:** os mesmos da 867.
+**Contatos**
+
+- Coordenação: Márcia Ferreira Prestes, coarq-ct@utfpr.edu.br, na [página da DIRGRAD](https://www.utfpr.edu.br/estrutura/grad/contatos/dirgrad-ct) atualizada em setembro de 2026
+- Os demais são os da 867
 
 ## Engenharia Elétrica, Curitiba (979)
 
@@ -635,7 +638,7 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 **Contatos**
 
-- Coordenação: coenc-cp@utfpr.edu.br
+- Coordenação: coenc-cp@utfpr.edu.br, (43) 3133-3805, na [página da DIRGRAD](https://www.utfpr.edu.br/estrutura/grad/contatos/cornelio-procopio). O portal traz dois nomes para a coordenação, então a mensagem vai ao e-mail do curso
 - DIRGRAD: dirgrad-cp@utfpr.edu.br
 
 ## Engenharia Elétrica, Cornélio Procópio (178)
@@ -1222,7 +1225,7 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 **Contatos**
 
-- Coordenação: coenp-pg@utfpr.edu.br, (42) 3220-4893
+- Coordenação: coenp-pg@utfpr.edu.br, (42) 3220-4893, na [página do curso](https://antigo.utfpr.edu.br/cursos/graduacao/bacharelado/engenharia-de-producao) do portal antigo
 - Secretaria do curso: (42) 3220-4872
 - DIRGRAD: dirgrad-pg@utfpr.edu.br
 
@@ -1512,7 +1515,7 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 
 **Contatos**
 
-- Coordenação: cocid-ld@utfpr.edu.br, publicado na página da DIRGRAD sem o nome do curso ao lado. Confirmar antes de escrever
+- Coordenação: Willian Massami Watanabe, cocid-ld@utfpr.edu.br, (43) 3315-6109, na [página da DIRGRAD](https://www.utfpr.edu.br/estrutura/grad/contatos/londrina) atualizada em outubro de 2026
 - DIRGRAD: dirgrad-ld@utfpr.edu.br
 
 ## Engenharia de Alimentos, Medianeira (655)
@@ -1605,6 +1608,7 @@ As 29 seções abaixo foram consultadas em 30/12/2026. As observações a seguir
 - Total de 3385h igual ao da resolução e ao do PPC.
 - As 58 obrigatórias aparecem no PPC com o mesmo nome.
 - OP1460 tem 60h e 3 aulas no Portal. Vale a carga impressa.
+- O estágio soma 405h, com 165h da EST14 e quatro etapas de 60h. O Oásis cobra as cinco.
 
 **Contatos**
 

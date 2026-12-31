@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { AbasSegmentadas, Chevron } from "../componentes";
-import { IconBell, IconBookOpen, IconFolders, IconHelp, IconMail, IconPlus, IconSettings, IconShieldLock, IconUser } from "../icons";
+import { IconBell, IconBookOpen, IconFolders, IconHelp, IconMail, IconPlus, IconSair, IconSettings, IconShieldLock, IconUser } from "../icons";
 import { linkDeEnvio } from "../rotaDeEnvio";
 import type { TemaPreferido } from "../MenuMobile";
 
@@ -62,6 +62,7 @@ export function TelaMais(props: {
   onAbrirNovidades: () => void;
   onAbrirComoUsar: () => void;
   onAbrirSobre: () => void;
+  onSair: () => void;
   /** Linha do reporte. Vem pronta porque guarda o próprio formulário. */
   reporte: ReactNode;
   avisoDeTeste: ReactNode;
@@ -134,6 +135,18 @@ export function TelaMais(props: {
       </Grupo>
 
       {props.avisoDeTeste}
+
+      {/* Vermelho a pedido do dono (TASK-121). Fica no fim, longe das linhas de uso diário. */}
+      {props.conta && (
+        <button
+          type="button"
+          onClick={props.onSair}
+          className="flex min-h-13 w-full cursor-pointer items-center justify-center gap-2.5 rounded-xl border border-zinc-200 bg-white px-4 text-sm font-medium text-red-700 transition-colors active:bg-red-50 dark:border-zinc-800 dark:bg-zinc-900 dark:text-red-300 dark:active:bg-red-950/50"
+        >
+          <IconSair className={icone} />
+          Sair do Oásis
+        </button>
+      )}
 
       <p className="px-1 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
         Projeto acadêmico independente, feito por e para estudantes da UTFPR. Não é um aplicativo

@@ -87,6 +87,8 @@ oasis-utfpr/
 │   ├── gerar-indice-global.ts # Docentes e nomes de todos os cursos -> data/indice-global.json
 │   ├── gerar-codigos-conhecidos.mjs # Códigos de disciplina de data/ -> data/codigos-conhecidos.json
 │   ├── semear-reviews.ts     # Gera reviews sintéticas para desenvolvimento local
+│   ├── pwa.ts                # Plugin do Vite: manifesto do beta e service worker com a lista de arquivos (TASK-122)
+│   ├── sw.js                 # Modelo do service worker, ligado só no aplicativo instalado
 │   └── verificar-bundle.mjs  # Reprova o build se o bundle inicial passar do teto gzip
 ├── src/                      # Código fonte da aplicação web (Vite + React 19 + TypeScript)
 │   ├── index.css             # Tokens Tailwind v4 e estilos base (--color-utfpr-*)
@@ -99,6 +101,7 @@ oasis-utfpr/
 │   │   └── savefile.ts       # Exportação/importação portátil do perfil e planejamento local
 │   └── ui/                   # Camada visual React + Tailwind
 │       ├── App.tsx           # Orquestrador de estado e cabeçalho da plataforma
+│       ├── app/              # Aplicativo instalado: moldura, aba Mais, convite e service worker (GUIA-INTERFACE §16)
 │       ├── componentes.tsx   # Componentes base (Card, Botao, Badge, Barra)
 │       ├── icons.tsx         # Ícones SVG minimalistas (sem emojis) e LogoUTFPR
 │       └── telas/            # Telas especializadas (Situacao, PossoCursar, Grade, savefile)

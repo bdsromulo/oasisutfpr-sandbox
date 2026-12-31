@@ -1365,7 +1365,9 @@ export function TelaSimuladorFormatura(props: {
                         {d.categoria === "trilhas" &&
                         !ehTrilha(curso, d.conjunto)
                           ? "Optativa isolada"
-                          : ROTULO_CURTO[d.categoria]}
+                          : d.categoria === "opcoes"
+                            ? nomeLegivel(matriz.conjuntos[String(d.conjunto)]?.nome) || ROTULO_CURTO.opcoes
+                            : ROTULO_CURTO[d.categoria]}
                       </span>
                       {/* O estágio é pendência, não carga (TASK-22): sem número de horas. */}
                       {d.pendencia ? (
@@ -1592,7 +1594,7 @@ export function TelaSimuladorFormatura(props: {
         {new Intl.ListFormat("pt-BR").format(ofertas.map((o) => formatarSemestre(o.semestre)))}. Cada semestre futuro herda
         os horários da oferta real mais recente de mesma paridade (2027.1 espelha 2026.1, 2027.2
         espelha 2026.2), e o motor só agenda uma disciplina se houver turma sem choque com as que
-        já entraram no mesmo semestre. Disciplinas de trilha sem oferta registrada ficam fora do
+        já entraram no mesmo semestre. Optativas sem oferta registrada ficam fora do
         plano. Confirme sempre no Portal do Aluno.
       </p>
 

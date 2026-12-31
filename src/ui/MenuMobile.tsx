@@ -4,6 +4,7 @@ import {
   IconDownload,
   IconHelp,
   IconMoon,
+  IconSair,
   IconSettings,
   IconSun,
 } from "./icons";
@@ -23,6 +24,8 @@ function LinhaAcao(props: {
   icone: React.ReactNode;
   rotulo: string;
   descricao?: string;
+  /** Sair é vermelho a pedido do dono. */
+  perigo?: boolean;
   onClick: () => void;
 }) {
   return (
@@ -31,11 +34,11 @@ function LinhaAcao(props: {
       onClick={props.onClick}
       className="flex w-full min-h-[56px] cursor-pointer items-center gap-3.5 rounded-xl border border-zinc-200/80 bg-white px-4 py-3 text-left transition-colors active:bg-zinc-100 dark:border-zinc-800 dark:bg-zinc-900 dark:active:bg-zinc-800"
     >
-      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-zinc-100 text-zinc-600 dark:bg-zinc-800 dark:text-zinc-300">
+      <span className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl ${props.perigo ? "bg-red-50 text-red-700 dark:bg-red-950/50 dark:text-red-300" : "bg-zinc-100 text-zinc-600 dark:bg-zinc-800 dark:text-zinc-300"}`}>
         {props.icone}
       </span>
       <span className="min-w-0">
-        <span className="block font-display text-sm font-bold text-zinc-900 dark:text-zinc-100">
+        <span className={`block font-display text-sm font-bold ${props.perigo ? "text-red-700 dark:text-red-300" : "text-zinc-900 dark:text-zinc-100"}`}>
           {props.rotulo}
         </span>
         {props.descricao && (
@@ -56,6 +59,7 @@ export function PainelMenuMobile(props: {
   /** curso da Tier 3, que não usa histórico */
   soOferta?: boolean;
   onAbrirConfiguracoes: () => void;
+  onSair: () => void;
   onAbrirComoUsar: () => void;
   onAbrirSobre: () => void;
   /** Ausente fora do celular e dentro do aplicativo (TASK-122). */
@@ -163,6 +167,15 @@ export function PainelMenuMobile(props: {
             descricao="Proposta, dados locais e créditos"
             onClick={fecharEntao(props.onAbrirSobre)}
           />
+          {props.mostrarConfiguracoes && (
+            <LinhaAcao
+              icone={<IconSair className="h-4 w-4" />}
+              rotulo="Sair"
+              descricao="Guardar os dados ou apagar tudo"
+              perigo
+              onClick={fecharEntao(props.onSair)}
+            />
+          )}
         </div>
 
         <button
