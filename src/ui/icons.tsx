@@ -714,6 +714,16 @@ export function IconMenu(props: SVGProps<SVGSVGElement>) {
   );
 }
 
+/** Porta com a seta para fora: sair do Oásis. */
+export function IconSair(props: SVGProps<SVGSVGElement>) {
+  return (
+    <svg {...base(props)}>
+      <path d="M13.5 4H6.5A2.5 2.5 0 0 0 4 6.5v11A2.5 2.5 0 0 0 6.5 20h7" />
+      <path d="M9.5 12H20M16.5 8.5 20 12l-3.5 3.5" />
+    </svg>
+  );
+}
+
 export function IconMail(props: SVGProps<SVGSVGElement>) {
   return (
     <svg {...base(props)}>
