@@ -181,6 +181,10 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Testado.** Suíte, `tools/tests`, build e Chrome sem interface em 390 e 1366 pixels, claro e escuro, no BSI 981 e na Engenharia Mecatrônica de Ponta Grossa, com semestre sem turmas, curso extinto, rede fora e teclado.
   - **Falta.** Validação do dono no sandbox, promoção à produção e item em Novidades.
 
+- **TASK-123 — Créditos por curso e pela construção do site:**
+  - **Status:** Em Revisão, na branch `task-123-creditos`.
+  - A tela Sobre separa quem ajudou a construir os cursos, por câmpus e curso, de quem ajudou a construir o site. Os nomes ficam em `data/creditos.json`, só com autorização.
+
 - **TASK-122 — Oásis instalável no celular:**
   - **Pedido do dono (31/12/2026).** O Oásis vira aplicativo no Android e no iPhone, com convite para quem entra pelo celular. Instalado, tem cara e comportamento de aplicativo, com todas as funções. Issue 148 do backlog.
   - **Caminho.** PWA, sem loja e sem servidor. O desenho e as alternativas estão em `docs/superpowers/specs/2026-12-31-app-instalavel-design.md`.

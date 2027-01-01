@@ -1,0 +1,299 @@
+{
+ "cursos": [
+  {
+   "campus": "Apucarana",
+   "cursos": [
+    {
+     "curso": "Engenharia Civil",
+     "pessoas": [
+      "Rafael Menegon de Souza"
+     ]
+    },
+    {
+     "curso": "Engenharia de Computação",
+     "pessoas": [
+      "Arieli Leandro Gutierres",
+      "Isabely Gusmao Oliveira"
+     ]
+    },
+    {
+     "curso": "Engenharia Elétrica",
+     "pessoas": [
+      "Arthur Zendrini"
+     ]
+    },
+    {
+     "curso": "Engenharia Química",
+     "pessoas": [
+      "Ryan Gabriel Alves Pinto"
+     ]
+    }
+   ]
+  },
+  {
+   "campus": "Cornélio Procópio",
+   "cursos": [
+    {
+     "curso": "Engenharia de Controle e Automação",
+     "pessoas": [
+      "Juliana de Oliveira Danhao"
+     ]
+    },
+    {
+     "curso": "Engenharia de Software",
+     "pessoas": [
+      "Marcelo Vieira Goncalves Saturno"
+     ]
+    },
+    {
+     "curso": "Engenharia Eletrônica",
+     "pessoas": [
+      "Pedro Augusto Costa Lima",
+      "Rafael Henrique Alves Mendes"
+     ]
+    },
+    {
+     "curso": "Tecnologia em Análise e Desenvolvimento de Sistemas",
+     "pessoas": [
+      "Vanessa Thamiris Machado de Oliveira"
+     ]
+    }
+   ]
+  },
+  {
+   "campus": "Curitiba",
+   "cursos": [
+    {
+     "curso": "Administração",
+     "pessoas": [
+      "Brenda Lorena Almeida Ferreira",
+      "Vinicius França"
+     ]
+    },
+    {
+     "curso": "Comunicação Organizacional",
+     "pessoas": [
+      "Maria Morani Ximenes de Freitas"
+     ]
+    },
+    {
+     "curso": "Design",
+     "pessoas": [
+      "Caroline Kuckla"
+     ]
+    },
+    {
+     "curso": "Design Gráfico",
+     "pessoas": [
+      "Nathan Borba de Sales"
+     ]
+    },
+    {
+     "curso": "Educação Física",
+     "pessoas": [
+      "Lucas Gabriel dos Santos Vaz"
+     ]
+    },
+    {
+     "curso": "Engenharia Civil",
+     "pessoas": [
+      "Claudio Clemente Junior"
+     ]
+    },
+    {
+     "curso": "Engenharia de Computação",
+     "pessoas": [
+      "Deborah Feijo Pinto",
+      "Felipe Sledz Ferreira",
+      "Maria Luiza Cenci Stedile",
+      "Victor Damasceno Oliveira",
+      "Victor Hugo Garrett"
+     ]
+    },
+    {
+     "curso": "Engenharia de Controle e Automação",
+     "pessoas": [
+      "Maria Heloisa Barbosa Benthiem",
+      "Thayssa Gaia Alves de Oliveira"
+     ]
+    },
+    {
+     "curso": "Engenharia Elétrica",
+     "pessoas": [
+      "Maria Dayane Lopes Cardoso"
+     ]
+    },
+    {
+     "curso": "Engenharia Eletrônica",
+     "pessoas": [
+      "Carlos Eduardo Correa Zanon"
+     ]
+    },
+    {
+     "curso": "Engenharia Mecânica",
+     "pessoas": [
+      "Davi Cordeiro dos Santos",
+      "Eloa Ribeiro Manenti"
+     ]
+    },
+    {
+     "curso": "Engenharia Mecatrônica",
+     "pessoas": [
+      "Beatriz Freire Kobayashi",
+      "Rafael Furuyama"
+     ]
+    },
+    {
+     "curso": "Licenciatura em Física",
+     "pessoas": [
+      "Aléx Zaze"
+     ]
+    },
+    {
+     "curso": "Licenciatura em Matemática",
+     "pessoas": [
+      "Barbara Nicole Aparecida da Silva",
+      "Henrique Rodrigues Pacheco"
+     ]
+    },
+    {
+     "curso": "Sistemas de Informação",
+     "pessoas": [
+      "Felipe Fontoura da Moraes",
+      "Gabriela Jahn Henning",
+      "Guilherme Oliver Silva Pereira",
+      "Jezreel Gonzalez Rodriguez",
+      "Namie Miquitera Yamada",
+      "Vitor dos Santos Maximo de Oliveira",
+      "Yago Augusto Constantino Ribeiro"
+     ]
+    }
+   ]
+  },
+  {
+   "campus": "Dois Vizinhos",
+   "cursos": [
+    {
+     "curso": "Agronomia",
+     "pessoas": [
+      "Leticia Franceschini"
+     ]
+    }
+   ]
+  },
+  {
+   "campus": "Francisco Beltrão",
+   "cursos": [
+    {
+     "curso": "Engenharia Química",
+     "pessoas": [
+      "Gabriel Furlan Filho"
+     ]
+    }
+   ]
+  },
+  {
+   "campus": "Guarapuava",
+   "cursos": [
+    {
+     "curso": "Engenharia Mecatrônica",
+     "pessoas": [
+      "Lucas Roberto Medeiros Dalpiaz",
+      "Rafael Luan Seixas Carneiro"
+     ]
+    }
+   ]
+  },
+  {
+   "campus": "Londrina",
+   "cursos": [
+    {
+     "curso": "Engenharia Mecânica",
+     "pessoas": [
+      "Mariana Sayuri Kotaka"
+     ]
+    },
+    {
+     "curso": "Engenharia Química",
+     "pessoas": [
+      "Ana Luiza Freitas de Souza",
+      "Carlos Roberto da Silva Junior"
+     ]
+    }
+   ]
+  },
+  {
+   "campus": "Medianeira",
+   "cursos": [
+    {
+     "curso": "Engenharia de Alimentos",
+     "pessoas": [
+      "Weilla Cintia dos Santos Silva"
+     ]
+    }
+   ]
+  },
+  {
+   "campus": "Pato Branco",
+   "cursos": [
+    {
+     "curso": "Engenharia Mecânica",
+     "pessoas": [
+      "Gustavo Martin Zimerman"
+     ]
+    }
+   ]
+  },
+  {
+   "campus": "Ponta Grossa",
+   "cursos": [
+    {
+     "curso": "Ciência da Computação",
+     "pessoas": [
+      "Lucas Lima Aleixo de Barros",
+      "Murillo Kossobuski",
+      "Samuel"
+     ]
+    },
+    {
+     "curso": "Engenharia Mecânica",
+     "pessoas": [
+      "Matheus do Prado Peralta",
+      "Murilo Caetano Ferreira Heleuterio"
+     ]
+    }
+   ]
+  },
+  {
+   "campus": "Santa Helena",
+   "cursos": [
+    {
+     "curso": "Licenciatura em Ciências Biológicas",
+     "pessoas": [
+      "Ywis Daniel Brito Neuberger"
+     ]
+    }
+   ]
+  },
+  {
+   "campus": "Toledo",
+   "cursos": [
+    {
+     "curso": "Engenharia Eletrônica",
+     "pessoas": [
+      "Aike Mikael Bandero Dalgallo"
+     ]
+    }
+   ]
+  }
+ ],
+ "site": [
+  "Felipe Fontoura da Moraes",
+  "Gabriela Jahn Henning",
+  "Guilherme Oliver Silva Pereira",
+  "Namie Miquitera Yamada",
+  "Thayssa Gaia Alves de Oliveira",
+  "Victor Damasceno Oliveira",
+  "Yago Augusto Constantino Ribeiro"
+ ]
+}

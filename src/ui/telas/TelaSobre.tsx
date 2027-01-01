@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
-import { Badge, Botao, Card, LinkPrivacidade } from "../componentes";
+import creditos from "../../../data/creditos.json";
+import { Badge, Botao, Card, Chevron, LinkPrivacidade } from "../componentes";
 import { MenuSecoes, type ItemSecao } from "./NavegacaoSecoes";
 import { BotaoFaleConosco, EMAIL_CONTATO } from "./Contato";
 import {
@@ -8,7 +9,6 @@ import {
   IconInstagram,
   IconLinkedin,
   IconShieldLock,
-  IconUser,
 } from "../icons";
 
 /**
@@ -24,64 +24,42 @@ import {
 
 const REPO_URL = "https://github.com/bdsromulo/Oasis-UTFPR";
 
-interface Pessoa {
-  nome: string;
-  curso: string;
-  /** rótulo exibido no selo de revisão; ausente = apoiador sem revisão */
-  revisor?: "Revisor" | "Revisora";
-}
+/**
+ * Só entra em `data/creditos.json` quem autorizou o nome. Em `cursos` fica quem cedeu
+ * histórico ou matriz de um curso que já está no site. Em `site`, quem revisou a
+ * plataforma ou sugeriu algo que foi implementado.
+ */
+const TOTAL_COLABORADORES = new Set([
+  ...creditos.cursos.flatMap((c) => c.cursos.flatMap((curso) => curso.pessoas)),
+  ...creditos.site,
+]).size;
 
-/** Quem cedeu o histórico que serviu de base para calibrar cada curso. */
-const APOIADORES: Pessoa[] = [
-  { nome: "Felipe Fontoura da Moraes", curso: "Sistemas de Informação (matriz 981)", revisor: "Revisor" },
-  { nome: "Gabriela Jahn Henning", curso: "Sistemas de Informação (matriz 981)", revisor: "Revisora" },
-  { nome: "Guilherme Oliver Silva Pereira", curso: "Sistemas de Informação (matriz 981)", revisor: "Revisor" },
-  { nome: "Namie Miquitera Yamada", curso: "Sistemas de Informação (matriz 981)", revisor: "Revisora" },
-  { nome: "Thayssa Gaia Alves de Oliveira", curso: "Engenharia de Controle e Automação (matriz 978)", revisor: "Revisora" },
-  { nome: "Victor Damasceno Oliveira", curso: "Engenharia de Computação (matriz 844)", revisor: "Revisor" },
-  { nome: "Yago Augusto Constantino Ribeiro", curso: "Sistemas de Informação (matriz 981)", revisor: "Revisor" },
-  { nome: "Beatriz Freire Kobayashi", curso: "Engenharia Mecatrônica (matriz 973)" },
-  { nome: "Carlos Eduardo Correa Zanon", curso: "Engenharia Eletrônica (matriz 968)" },
-  { nome: "Caroline Kuckla", curso: "Design (matriz 976)" },
-  { nome: "Deborah Feijo Pinto", curso: "Engenharia de Computação (matriz 962)" },
-  { nome: "Felipe Sledz Ferreira", curso: "Engenharia de Computação (matriz 962)" },
-  // A matriz 806 entrou na plataforma com estes dois históricos. Sem eles não
-  // haveria como calibrar o leitor: o PDF da 806 tem largura de coluna própria,
-  // e os totais do Quadro Resumo foram o que confirmou a leitura da matriz.
-  { nome: "Jezreel Gonzalez Rodriguez", curso: "Sistemas de Informação (matriz 806)" },
-  { nome: "Maria Heloisa Barbosa Benthiem", curso: "Engenharia de Controle e Automação (matriz 978)" },
-  { nome: "Maria Luiza Cenci Stedile", curso: "Engenharia de Computação (matriz 844)" },
-  { nome: "Nathan Borba de Sales", curso: "Design Gráfico (matriz 970)" },
-  { nome: "Rafael Furuyama", curso: "Engenharia Mecatrônica (matriz 823)" },
-  { nome: "Victor Hugo Garrett", curso: "Engenharia de Computação (matriz 844)" },
-  { nome: "Vitor dos Santos Maximo de Oliveira", curso: "Sistemas de Informação (matriz 806)" },
-];
+const contarPessoas = (total: number) => (total === 1 ? "1 pessoa" : `${total} pessoas`);
 
-const compararPorNome = (a: Pessoa, b: Pessoa) => a.nome.localeCompare(b.nome, "pt-BR");
-const REVISORES = APOIADORES.filter((pessoa) => pessoa.revisor).sort(compararPorNome);
-const OUTROS_APOIADORES = APOIADORES.filter((pessoa) => !pessoa.revisor).sort(compararPorNome);
-
-function ListaApoiadores({ pessoas }: { pessoas: Pessoa[] }) {
+/** Um bloco recolhido por câmpus, para a lista crescer sem tomar a página. */
+function CreditosPorCampus() {
   return (
-    <ul className="grid gap-2.5 sm:grid-cols-2">
-      {pessoas.map((p) => (
-        <li
-          key={p.nome}
-          className="flex items-start gap-3 rounded-xl border border-zinc-200/80 bg-zinc-50/60 p-3 dark:border-zinc-800 dark:bg-zinc-800/40"
-        >
-          <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-utfpr-500/20 text-utfpr-700 dark:text-utfpr-400">
-            <IconUser className="h-4 w-4" />
-          </span>
-          <div className="min-w-0">
-            <div className="flex flex-wrap items-center gap-1.5">
-              <span className="font-display text-sm font-bold text-zinc-900 dark:text-white">{p.nome}</span>
-              {p.revisor && <Badge tom="ok">{p.revisor}</Badge>}
-            </div>
-            <span className="text-xs text-zinc-500 dark:text-zinc-400">{p.curso}</span>
-          </div>
-        </li>
+    <div className="divide-y divide-zinc-200/80 border-y border-zinc-200/80 dark:divide-zinc-800 dark:border-zinc-800">
+      {creditos.cursos.map(({ campus, cursos }) => (
+        <details key={campus} className="group">
+          <summary className="flex min-h-11 cursor-pointer list-none items-center gap-2 py-2 [&::-webkit-details-marker]:hidden">
+            <span className="font-display text-sm font-bold text-zinc-900 dark:text-white">{campus}</span>
+            <span className="ml-auto text-xs text-zinc-500 dark:text-zinc-400">
+              {contarPessoas(new Set(cursos.flatMap((c) => c.pessoas)).size)}
+            </span>
+            <Chevron aberto={false} classe="text-zinc-500 group-open:rotate-180" />
+          </summary>
+          <dl className="space-y-2.5 pb-3.5">
+            {cursos.map(({ curso, pessoas }) => (
+              <div key={curso} className="sm:grid sm:grid-cols-[14rem_1fr] sm:gap-3">
+                <dt className="text-xs font-medium text-zinc-500 dark:text-zinc-400">{curso}</dt>
+                <dd className="text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">{pessoas.join(", ")}</dd>
+              </div>
+            ))}
+          </dl>
+        </details>
       ))}
-    </ul>
+    </div>
   );
 }
 
@@ -577,33 +555,46 @@ export function TelaSobre(props: { onAbrirGestaoInformacao: () => void }) {
             </div>
           </Card>
 
-          {/* Apoiadores */}
+          {/* Colaboradores */}
           <Card>
             <div className="mb-1 flex flex-wrap items-center gap-2">
               <h4 className="font-display text-base font-bold tracking-tight text-zinc-900 dark:text-white">
-                Apoiadores
+                Colaboradores
               </h4>
-              <Badge tom="neutro">{APOIADORES.length} pessoas</Badge>
+              <Badge tom="neutro">{contarPessoas(TOTAL_COLABORADORES)}</Badge>
             </div>
             <p className="mb-4 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-              Cada histórico cedido revelou um caso que a plataforma ainda não sabia
-              tratar. Equivalências, trilhas, matrizes diferentes. Sem essas pessoas o
-              Oásis serviria a um aluno só. Quem aparece como{" "}
-              <strong className="text-zinc-800 dark:text-zinc-200">revisor</strong>{" "}
-              também conferiu o resultado e apontou os erros.
+              Sem essas pessoas o Oásis serviria a um aluno só.
             </p>
             <section>
-              <h5 className="mb-2 font-display text-xs font-medium text-zinc-700 dark:text-zinc-300">
-                Revisores em ordem alfabética
+              <h5 className="font-display text-sm font-bold text-zinc-900 dark:text-white">
+                Construção dos cursos
               </h5>
-              <ListaApoiadores pessoas={REVISORES} />
+              <p className="mb-2 mt-1 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+                Enviaram o histórico ou a matriz que permitiram incluir e conferir cada curso.
+              </p>
+              <CreditosPorCampus />
             </section>
-            <section className="mt-5">
-              <h5 className="mb-2 font-display text-xs font-medium text-zinc-700 dark:text-zinc-300">
-                Outros apoiadores em ordem alfabética
+            <section className="mt-6">
+              <h5 className="font-display text-sm font-bold text-zinc-900 dark:text-white">
+                Construção do site
               </h5>
-              <ListaApoiadores pessoas={OUTROS_APOIADORES} />
+              <p className="mb-2 mt-1 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+                Revisaram a plataforma, apontaram erros ou sugeriram funções.
+              </p>
+              <ul className="gap-x-6 text-sm leading-relaxed text-zinc-700 sm:columns-2 dark:text-zinc-300">
+                {creditos.site.map((nome) => (
+                  <li key={nome} className="break-inside-avoid py-0.5">{nome}</li>
+                ))}
+              </ul>
             </section>
+            <p className="mt-5 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
+              Para entrar, corrigir ou tirar o seu nome, escreva para{" "}
+              <a href={`mailto:${EMAIL_CONTATO}`} className="font-medium underline">
+                {EMAIL_CONTATO}
+              </a>
+              .
+            </p>
           </Card>
 
           {/* Método de desenvolvimento */}
