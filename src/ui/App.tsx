@@ -3,6 +3,14 @@ import { useCamadaHistorico } from "./hooks/useCamadaHistorico";
 import { useCamadaModal } from "./hooks/useCamadaModal";
 import { LeituraCancelada, semTextoIndexavel } from "../domain/historico/semTexto";
 import { useLeituraSemTexto } from "./historico/useLeituraSemTexto";
+import { AvisoHistoricoDesatualizado, textoDoAviso } from "./historico/AvisoHistoricoDesatualizado";
+import {
+  adiar,
+  diaLocal,
+  estaAdiado,
+  historicoDesatualizado,
+  lerAdiamento,
+} from "../domain/historico/desatualizado";
 import { pilhaDeCamadas } from "./hooks/pilhaCamadas";
 import { useContarJanela } from "./hooks/useContarJanela";
 import { gradeAposMudanca, gradeDoSemestre, type GradeAberta } from "./gradeDoSemestre";
@@ -210,6 +218,8 @@ const CHAVE_NOVIDADES = `oasis.novidades_lidas.${VERSAO_NOVIDADES}.${
   __OASIS_BETA__ ? "beta" : "release"
 }`;
 const CHAVE_TUTORIAL = "oasis.tutorial_ficha_lido.v1";
+// "Continuar mesmo assim" no aviso de histórico desatualizado (TASK-124).
+const CHAVE_HISTORICO_ADIADO = "oasis.historico_desatualizado.v1";
 
 /**
  * Ponto amarelo de "há novidade". Parado de propósito: o anel pulsante antigo
@@ -325,6 +335,14 @@ function lerPerfil(): PerfilAluno | null {
   } catch {
     return null;
   }
+}
+
+/** O que a troca de histórico pelo aviso muda, para o "Desfazer" (TASK-124). */
+interface HistoricoAnterior {
+  perfil: PerfilAluno | null;
+  presumidas: string[] | null;
+  marcacoesRegistro: MarcacoesRegistro;
+  preferencias: Preferencias;
 }
 
 /**
@@ -1056,6 +1074,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
     }
     // Baixa a matriz durante a prévia, para a troca de curso não esperar por ela.
     if (cursoDoHistorico) await carregarMatrizDoCurso(cursoDoHistorico);
+    p.importadoEm = diaLocal();
     return p;
   }
 
@@ -1109,6 +1128,75 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
     setGuiaAberto(null);
     setAba("situacao");
     setAbaSituacao("painel");
+  }
+
+  // No sandbox, `?hoje=2027-03-10` simula a data, para conferir os avisos de outra época.
+  const [diaSimulado] = useState(() => {
+    const dia = __OASIS_BETA__ ? new URLSearchParams(window.location.search).get("hoje") : null;
+    return dia && /^\d{4}-\d{2}-\d{2}$/.test(dia) ? dia : null;
+  });
+  const hoje = diaSimulado ?? diaLocal();
+  const [historicoAdiado, setHistoricoAdiado] = useState(() =>
+    lerAdiamento(localStorage.getItem(CHAVE_HISTORICO_ADIADO)),
+  );
+  const avisoHistorico = useMemo(
+    () => (perfil ? historicoDesatualizado(perfil, campusDoCurso(matriz.campus), hoje) : null),
+    [perfil, matriz, hoje],
+  );
+  // O aviso espera a vez. O tutorial abre sozinho na primeira entrada e vem antes dele.
+  const mostrarAvisoHistorico =
+    avisoHistorico !== null &&
+    !estaAdiado(historicoAdiado, avisoHistorico.marco, hoje) &&
+    dentroDaPlataforma &&
+    !soOferta &&
+    tutorialVisto &&
+    !tutorialAberto &&
+    !telaInterna &&
+    !fichaAberta &&
+    !modalConfigAberto &&
+    !modalNovidadesAberto &&
+    !modalSairAberto;
+
+  function adiarAvisoHistorico() {
+    if (!avisoHistorico) return;
+    const adiamento = adiar(avisoHistorico.marco, hoje);
+    localStorage.setItem(CHAVE_HISTORICO_ADIADO, JSON.stringify(adiamento));
+    setHistoricoAdiado(adiamento);
+  }
+
+  /** PDF escolhido no aviso. Entra direto, com volta, e recusa o que ainda é antigo. */
+  async function atualizarPeloAviso(arquivo: File) {
+    const novo = await analisarPDFParaPreview(arquivo);
+    const campus = campusDoCurso(dadosDoCursoPorMatriz(novo.matriz, novo.curso)?.matriz.campus);
+    const aindaAntigo = historicoDesatualizado(novo, campus, hoje);
+    if (aindaAntigo) {
+      throw new Error(
+        `${textoDoAviso(aindaAntigo).origem.replace("O histórico que está no Oásis", "Este PDF")} ` +
+          "Ele também está desatualizado. Gere um novo no Portal do Aluno.",
+      );
+    }
+    const anterior = { perfil: perfilDoHistorico, presumidas, marcacoesRegistro, preferencias };
+    confirmarNovoPerfil(novo);
+    toasts.publicar({
+      chave: "historico-atualizado",
+      tom: "ok",
+      titulo: "Histórico atualizado",
+      acao: {
+        rotulo: "Desfazer",
+        executar: () => voltarHistorico(anterior),
+      },
+      duracaoMs: 8_000,
+    });
+  }
+
+  function voltarHistorico(anterior: HistoricoAnterior) {
+    if (!anterior.perfil) return;
+    salvarPerfil(anterior.perfil, anterior.preferencias.privado);
+    setGuiaAberto(null);
+    setPerfil(anterior.perfil);
+    setPresumidas(anterior.presumidas);
+    setMarcacoesRegistro(anterior.marcacoesRegistro);
+    setPreferencias(anterior.preferencias);
   }
 
   /** Savefile do estado atual. Serve à exportação e à cópia do Oásis no reporte. */
@@ -1311,6 +1399,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
     apagarRascunhos();
     esquecerConta();
     localStorage.clear();
+    setHistoricoAdiado(null);
     analytics.esquecer();
     sessionStorage.removeItem(CHAVE_PERFIL);
     setPerfil(null);
@@ -1344,6 +1433,9 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
     localStorage.removeItem(CHAVE_PERFIL);
     sessionStorage.removeItem(CHAVE_PERFIL);
     localStorage.removeItem(CHAVE_CHECKIN);
+    // O "continuar" é de quem saiu. O próximo histórico decide por si.
+    localStorage.removeItem(CHAVE_HISTORICO_ADIADO);
+    setHistoricoAdiado(null);
     setPerfil(null);
     setPresumidas([]);
     setMarcacoesRegistro(MARCACOES_VAZIAS);
@@ -2781,6 +2873,17 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
           retornoLogin={fichaAberta.retornoLogin ?? null}
           abrirNaAvaliacao={fichaAberta.avaliar === true}
           onFechar={fecharFicha}
+        />
+      )}
+
+      {/* Antes da leitura sem texto, que abre por cima quando o PDF escolhido aqui é imagem. */}
+      {mostrarAvisoHistorico && (
+        <AvisoHistoricoDesatualizado
+          aviso={avisoHistorico}
+          modoApp={modoApp}
+          onArquivo={atualizarPeloAviso}
+          onContinuar={adiarAvisoHistorico}
+          onAbrirConfiguracoes={() => setModalConfigAberto(true)}
         />
       )}
 

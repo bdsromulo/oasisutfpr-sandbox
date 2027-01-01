@@ -181,6 +181,11 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Testado.** Suíte, `tools/tests`, build e Chrome sem interface em 390 e 1366 pixels, claro e escuro, no BSI 981 e na Engenharia Mecatrônica de Ponta Grossa, com semestre sem turmas, curso extinto, rede fora e teclado.
   - **Falta.** Validação do dono no sandbox, promoção à produção e item em Novidades.
 
+- **TASK-124 — Aviso de histórico desatualizado:**
+  - **Pedido do dono (01/01/2027).** Uma janela avisa quando o histórico guardado é de antes do fim do semestre ou do fim da matrícula, com as datas de cada câmpus.
+  - **Regra, datas e alternativas.** `docs/superpowers/plans/2027-01-01-historico-desatualizado.md`. As datas ficam em `data/calendario-academico.json` e precisam das do semestre novo a cada virada. Um teste cobra isso.
+  - **Falta.** Datas da matrícula de 2027.2 quando o cronograma sair, validação do dono no sandbox, promoção à produção e item em Novidades.
+
 - **TASK-123 — Créditos por curso e pela construção do site:**
   - **Status:** Em Revisão, na branch `task-123-creditos`.
   - A tela Sobre separa quem ajudou a construir os cursos, por câmpus e curso, de quem ajudou a construir o site. Os nomes ficam em `data/creditos.json`, só com autorização.

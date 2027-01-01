@@ -46,6 +46,7 @@ export function limparSavefile(s: SavefileOasis): SavefileOasis {
         matricula: null,
         coefAbsoluto: null,
         coefNormalizado: null,
+        importadoEm: undefined,
         aprovadas: [...perfil.aprovadas],
         cursadas: perfil.cursadas.map((c) =>
           c.situacao === "reprovado"

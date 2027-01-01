@@ -253,6 +253,8 @@ export interface PerfilAluno {
     };
   } | null;
   dataEmissao?: string | null;
+  /** "AAAA-MM-DD" em que o PDF entrou no Oásis. Serve quando a emissão não foi lida (TASK-124). */
+  importadoEm?: string;
   periodoDocumento?: string | null;
   avisos: string[];
 }
