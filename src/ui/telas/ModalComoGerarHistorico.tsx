@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { Botao } from "../componentes";
 import { IconCheckCircle, IconX } from "../icons";
 
 /**
@@ -41,8 +42,13 @@ const PASSOS: Passo[] = [
   },
 ];
 
-export function ModalComoGerarHistorico(props: { aberto: boolean; onFechar: () => void }) {
-  const { aberto, onFechar } = props;
+export function ModalComoGerarHistorico(props: {
+  aberto: boolean;
+  onFechar: () => void;
+  /** Quem já usa o Oásis vê também onde trocar o histórico (TASK-124). */
+  noOasis?: { modoApp: boolean; onAbrirConfiguracoes: () => void };
+}) {
+  const { aberto, onFechar, noOasis } = props;
 
   useEffect(() => {
     if (!aberto) return;
@@ -73,10 +79,12 @@ export function ModalComoGerarHistorico(props: { aberto: boolean; onFechar: () =
               id="titulo-como-gerar-historico"
               className="font-display text-lg font-bold tracking-tight text-zinc-900 dark:text-white"
             >
-              Como gerar seu Histórico Completo
+              {noOasis ? "Como atualizar seu histórico" : "Como gerar seu Histórico Completo"}
             </h2>
             <p className="mt-0.5 text-xs text-zinc-500 dark:text-zinc-400">
-              Três passos no Portal do Aluno para chegar ao PDF que a plataforma lê.
+              {noOasis
+                ? "Três passos no Portal do Aluno e um no Oásis."
+                : "Três passos no Portal do Aluno para chegar ao PDF que a plataforma lê."}
             </p>
           </div>
           <button
@@ -144,6 +152,28 @@ export function ModalComoGerarHistorico(props: { aberto: boolean; onFechar: () =
                 />
               </li>
             ))}
+            {noOasis && (
+              <li className="flex items-start gap-3">
+                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-utfpr-500 font-mono text-xs font-bold text-zinc-950">
+                  {PASSOS.length + 1}
+                </span>
+                <div className="min-w-0 pt-0.5">
+                  <h3 className="font-display text-sm font-bold tracking-tight text-zinc-900 dark:text-white">
+                    Carregue o PDF no Oásis
+                  </h3>
+                  <p className="mt-1 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+                    {noOasis.modoApp
+                      ? "Toque em Mais, na barra de baixo, e depois em Configurações."
+                      : "Abra Configurações pelo botão com o seu nome, no topo da página. No celular, ela também fica no menu."}{" "}
+                    Em Sessão e Histórico Escolar, use o botão Carregar histórico atualizado (PDF). As grades
+                    montadas continuam guardadas.
+                  </p>
+                  <Botao classe="mt-3 min-h-11" onClick={noOasis.onAbrirConfiguracoes}>
+                    Abrir Configurações
+                  </Botao>
+                </div>
+              </li>
+            )}
           </ol>
         </div>
 
@@ -153,7 +183,7 @@ export function ModalComoGerarHistorico(props: { aberto: boolean; onFechar: () =
             onClick={onFechar}
             className="min-h-11 w-full cursor-pointer rounded-xl bg-utfpr-500 py-2.5 font-display text-sm font-bold text-zinc-950 transition-colors hover:bg-utfpr-400"
           >
-            Entendi, voltar para o envio
+            {noOasis ? "Entendi, voltar" : "Entendi, voltar para o envio"}
           </button>
         </div>
       </div>

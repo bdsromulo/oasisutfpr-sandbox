@@ -369,7 +369,7 @@ describe("caminhos até o guia", () => {
 
 describe("importar, sair e limpar com o guia aberto", () => {
   const app = readFileSync(new URL("../src/ui/App.tsx", import.meta.url), "utf8");
-  it.each(["confirmarNovoPerfil", "confirmarSavefile", "handleLimparDados", "zerarSessao", "entrarSoComGrade"])(
+  it.each(["confirmarNovoPerfil", "confirmarSavefile", "handleLimparDados", "zerarSessao", "entrarSoComGrade", "voltarHistorico"])(
     "%s fecha o guia",
     (nome) => {
       const inicio = app.indexOf(`  function ${nome}(`);
@@ -387,7 +387,7 @@ describe("importar, sair e limpar com o guia aberto", () => {
   });
 
   it("nenhuma outra função troca o perfil", () => {
-    expect(app.match(/\bsetPerfil\(/g)).toHaveLength(5);
+    expect(app.match(/\bsetPerfil\(/g)).toHaveLength(6);
   });
 });
 

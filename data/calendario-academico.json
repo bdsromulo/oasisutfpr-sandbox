@@ -1,0 +1,27 @@
+{
+  "fontes": {
+    "calendarios": "https://www.utfpr.edu.br/alunos/calendario",
+    "matricula": "https://www.utfpr.edu.br/secretaria/matricula/cronograma-de-matricula",
+    "conferido_em": "2027-01-01"
+  },
+  "semestres": {
+    "2026-2": {
+      "padrao": { "diariosAte": "2026-12-23" }
+    },
+    "2027-1": {
+      "padrao": { "inclusaoAte": "2027-03-07", "inicioDasAulas": "2027-03-09", "diariosAte": "2027-07-10" },
+      "campus": {
+        "curitiba": { "inclusaoAte": "2027-03-05", "inicioDasAulas": "2027-03-08" },
+        "cornelio-procopio": { "inclusaoAte": "2027-03-06" },
+        "dois-vizinhos": { "inclusaoAte": "2027-03-05" },
+        "francisco-beltrao": { "inclusaoAte": "2027-03-05" }
+      }
+    },
+    "2027-2": {
+      "padrao": { "inicioDasAulas": "2027-08-10", "diariosAte": "2027-12-17" },
+      "campus": {
+        "curitiba": { "inicioDasAulas": "2027-08-09" }
+      }
+    }
+  }
+}
