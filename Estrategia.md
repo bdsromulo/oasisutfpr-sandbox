@@ -576,9 +576,7 @@ Três consequências de arquitetura:
 
 O primeiro curso a receber a interface foi **BSI 981** — um piloto, não um recorte permanente. Com o piloto validado, a lista foi aberta para todas as matrizes cobertas pela plataforma: o ganho é imediato e cruzado, porque professores são compartilhados entre cursos.
 
-**O recorte é de superfície, e vive num lugar só.** `MATRIZES_COM_REVIEWS`, em `src/domain/reviews/config.ts`, lista as matrizes cujo curso já expõe a camada — hoje `[981, 806, 823, 844, 962, 968, 973, 978]`, ou seja, todas as matrizes que a plataforma cobre. Enquanto uma matriz não estiver ali, o aluno daquele curso não vê a seção de avaliar nem o painel de professor; habilitar uma nova matriz futura continua sendo uma linha nessa lista.
-
-O que **não** é recortado: o acervo continua único e o roster segue sendo construído sobre as ofertas de **todos** os cursos, habilitados ou não. A consequência é a pretendida — no instante em que uma matriz entra na lista, os alunos dela já enxergam as avaliações escritas por alunos de outros cursos sobre os docentes que compartilham. Habilitar é uma linha; não há migração, reprocessamento nem acervo separado.
+**A camada abre para todo curso com matriz** (decisão do dono em 01/01/2027). A regra está em `src/domain/reviews/config.ts` e sai do catálogo de cursos, então curso novo já entra aberto. Curso só com oferta de turmas fica de fora. Depois de incluir um curso, `npm run indice-global` atualiza o índice de docentes, e o acervo continua único, sem migração nem reprocessamento.
 
 ### 6.11 Limites honestos desta arquitetura
 
