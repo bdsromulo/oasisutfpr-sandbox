@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { OBJETOS } from "../src/ui/sobre-ilha/motor";
-import { carimbar, PALETA_CLARA, PALETA_ESCURA } from "../src/ui/sobre-ilha/desenho";
+import { carimbar, desenharDestaque, PALETA_CLARA, PALETA_ESCURA, type Quadro } from "../src/ui/sobre-ilha/desenho";
 
 const luminancia = (hex: string) => {
   const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
@@ -45,5 +45,19 @@ describe("carimbo de um caractere na imagem", () => {
     expect(pixel(d, 0, 1)[3]).toBe(0);
     carimbar(d, 3, 2, mascara, -1, -1, [255, 255, 255], 1);
     expect(pixel(d, 0, 0)[3]).toBe(0);
+  });
+});
+
+describe("camada de destaque", () => {
+  it("sem objeto apontado só limpa, sem reenviar a imagem inteira", () => {
+    const chamadas: string[] = [];
+    const g = {
+      canvas: { width: 30, height: 20 },
+      clearRect: (...a: number[]) => chamadas.push(`clearRect ${a.join(" ")}`),
+      putImageData: () => chamadas.push("putImageData"),
+      createImageData: () => (chamadas.push("createImageData"), null),
+    };
+    desenharDestaque(g as unknown as CanvasRenderingContext2D, {} as Quadro, null);
+    expect(chamadas).toEqual(["clearRect 0 0 30 20"]);
   });
 });

@@ -209,5 +209,10 @@ export function desenharCena(g: CanvasRenderingContext2D, quadro: Quadro): Parti
 
 /** Acende só o objeto apontado, numa segunda camada, sem redesenhar a ilha. */
 export function desenharDestaque(g: CanvasRenderingContext2D, quadro: Quadro, id: IdObjeto | null): void {
-  pintar(g, quadro, id ? montar(quadro, id).tracos : []);
+  // a cada quadro do movimento não há destaque, e limpar é bem mais barato que reenviar a imagem
+  if (!id) {
+    g.clearRect(0, 0, g.canvas.width, g.canvas.height);
+    return;
+  }
+  pintar(g, quadro, montar(quadro, id).tracos);
 }
