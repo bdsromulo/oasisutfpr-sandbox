@@ -19,6 +19,7 @@ import {
   OBJETOS,
   PANORAMA,
   projetar,
+  rolagemDaIlha,
   vistaDe,
   type Caixa,
   type IdObjeto,
@@ -109,6 +110,18 @@ export function IlhaSobre(props: { onAbrirGestaoInformacao: () => void }) {
     }
   }, [acender, quadroAtual]);
 
+  const mostrarDesenho = useCallback((comSecao: boolean) => {
+    const palco = moldura.current!;
+    const menu = palco.previousElementSibling as HTMLElement;
+    const { top } = palco.getBoundingClientRect();
+    // o menu é fixo, então a posição natural dele é medida a partir do palco
+    const parado = parseFloat(getComputedStyle(menu).top) || 0;
+    const ateOTopo = top - menu.offsetHeight - parseFloat(getComputedStyle(palco).marginTop) - parado;
+    const sobra = top + motor.current.altura - window.innerHeight;
+    const rolagem = rolagemDaIlha(ateOTopo, sobra, comSecao);
+    if (Math.abs(rolagem) > 1) window.scrollBy({ top: rolagem, behavior: "smooth" });
+  }, []);
+
   // montagem: gera a ilha, mede a tela e acompanha tamanho e tema
   useEffect(() => {
     const m = motor.current;
@@ -126,11 +139,12 @@ export function IlhaSobre(props: { onAbrirGestaoInformacao: () => void }) {
         tela.height = Math.round(altura * escala);
         tela.style.width = `${largura}px`;
         tela.style.height = `${altura}px`;
-        tela.getContext("2d")!.setTransform(escala, 0, 0, escala, 0, 0);
       }
       desenhar();
     };
     ajustar();
+    // no quadro seguinte, depois de a página terminar de se montar
+    const aoAbrir = requestAnimationFrame(() => mostrarDesenho(false));
 
     // a moldura muda de altura a cada quadro da animação, e `ajustar` ignora isso
     const tamanho = new ResizeObserver(ajustar);
@@ -139,13 +153,14 @@ export function IlhaSobre(props: { onAbrirGestaoInformacao: () => void }) {
     const tema = new MutationObserver(desenhar);
     tema.observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
     return () => {
+      cancelAnimationFrame(aoAbrir);
       tamanho.disconnect();
       tema.disconnect();
       window.removeEventListener("resize", ajustar);
       m.animacoes.forEach((a) => a.pause());
       m.largura = 0;
     };
-  }, [desenhar]);
+  }, [desenhar, mostrarDesenho]);
 
   // leva a câmera até a seção escolhida
   useEffect(() => {
@@ -175,11 +190,8 @@ export function IlhaSobre(props: { onAbrirGestaoInformacao: () => void }) {
       painel.current?.focus({ preventScroll: true });
     }
 
-    // quem troca de seção lá embaixo volta a ver o desenho
-    const menu = moldura.current!.previousElementSibling as HTMLElement;
-    const topo = moldura.current!.getBoundingClientRect().top - menu.offsetHeight - 16;
-    if (topo < 0) window.scrollBy({ top: topo, behavior: "smooth" });
-  }, [aberta, desenhar]);
+    mostrarDesenho(aberta !== null);
+  }, [aberta, desenhar, mostrarDesenho]);
 
   const voltar = useCallback(() => setAberta(null), []);
   const ehTopo = useCamadaHistorico(aberta !== null, voltar, "ilhaSecao");

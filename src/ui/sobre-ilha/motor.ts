@@ -114,7 +114,7 @@ export function criarIlha(): Ponto[] {
   const centroDe = (id: IdObjeto) => OBJETOS.find((o) => o.id === id)!.centro;
 
   // terra, sem a lagoa
-  for (let n = 0; n < 6200; ) {
+  for (let n = 0; n < 3100; ) {
     const a = entre(0, VOLTA);
     const d = Math.sqrt(acaso()) * RAIO_DA_ILHA;
     const x = Math.cos(a) * d;
@@ -124,7 +124,7 @@ export function criarIlha(): Ponto[] {
     n++;
   }
   // o lado de baixo da ilha, um cone irregular
-  for (let i = 0; i < 3400; i++) {
+  for (let i = 0; i < 1700; i++) {
     const h = 1 - Math.sqrt(acaso());
     const a = entre(0, VOLTA);
     const d = RAIO_DA_ILHA * (1 - h) * (1 + 0.07 * Math.sin(a * 7 + h * 22));
@@ -335,6 +335,16 @@ export function projetar(v: Vista, x: number, y: number, z: number, largura: num
 /** Altura do palco no panorama, para caber numa tela baixa sem ficar enorme numa alta. */
 export function alturaDoPalco(alturaDaJanela: number): number {
   return Math.min(620, Math.max(440, alturaDaJanela - 260));
+}
+
+/**
+ * Quanto rolar a página para o desenho aparecer. Com uma seção aberta o menu vai
+ * ao topo, para o texto caber embaixo do desenho. No panorama rola só o que falta
+ * para a ilha inteira caber, sem passar do menu.
+ */
+export function rolagemDaIlha(menuAteOTopo: number, sobraEmbaixo: number, comSecao: boolean): number {
+  if (comSecao || menuAteOTopo < 0) return menuAteOTopo;
+  return Math.max(0, Math.min(sobraEmbaixo, menuAteOTopo));
 }
 
 export function objetoNoPonto(

@@ -692,8 +692,8 @@ export function secoesDoSobre(props: { onAbrirGestaoInformacao: () => void }): S
 }
 
 /**
- * Abertura da página. Na versão `compacta`, usada sobre a ilha, o selo sai e o
- * título divide a linha com a epígrafe, para sobrar altura para o desenho.
+ * Abertura da página. Na versão `compacta`, usada sobre a ilha, o selo sai e a
+ * epígrafe vai para o lado do título e do texto, para sobrar altura para o desenho.
  */
 export function CapaDoSobre(props: { compacta?: boolean }) {
   const { compacta } = props;
@@ -704,9 +704,15 @@ export function CapaDoSobre(props: { compacta?: boolean }) {
       <span className="text-utfpr-600 dark:text-utfpr-500">Oásis</span> UTFPR
     </h2>
   );
+  const resumo = (
+    <p className={`${compacta ? "mt-1" : "mt-4"} max-w-3xl text-sm leading-relaxed text-zinc-600 dark:text-zinc-300`}>
+      O Oásis mostra onde você está no curso, o que pode cursar e como montar o
+      próximo semestre. Sem planilha, sem print de grade, sem conversa de corredor.
+    </p>
+  );
   /* Epígrafe de abertura: preâmbulo da descrição do projeto. */
   const epigrafe = (
-    <blockquote className={compacta ? "max-w-xl" : "mt-4 max-w-3xl"}>
+    <blockquote className={compacta ? "max-w-sm shrink-0" : "mt-4 max-w-3xl"}>
       <p className="text-sm italic leading-relaxed text-zinc-600 dark:text-zinc-300">
         “Os planos do diligente conduzem à abundância, mas a pressa desmedida conduz
         à pobreza.”
@@ -721,8 +727,11 @@ export function CapaDoSobre(props: { compacta?: boolean }) {
       className={`rounded-xl border border-zinc-200/90 bg-white ${compacta ? "p-4" : "p-7"} dark:border-zinc-800 dark:bg-zinc-900`}
     >
       {compacta ? (
-        <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
-          {titulo}
+        <div className="flex items-center justify-between gap-6">
+          <div className="min-w-0">
+            {titulo}
+            {resumo}
+          </div>
           {epigrafe}
         </div>
       ) : (
@@ -730,12 +739,9 @@ export function CapaDoSobre(props: { compacta?: boolean }) {
           <Badge tom="acento">Sobre o projeto</Badge>
           {titulo}
           {epigrafe}
+          {resumo}
         </>
       )}
-      <p className={`${compacta ? "mt-2" : "mt-4"} max-w-3xl text-sm leading-relaxed text-zinc-600 dark:text-zinc-300`}>
-        O Oásis mostra onde você está no curso, o que pode cursar e como montar o
-        próximo semestre. Sem planilha, sem print de grade, sem conversa de corredor.
-      </p>
     </header>
   );
 }

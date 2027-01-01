@@ -88,6 +88,14 @@ A trava de beta existe porque a produção recebe o sandbox por `git merge`. Sem
 - Durante o movimento, se um quadro passar de 33 ms, a areia e o fundo são desenhados pela metade até a câmera parar.
 - A escala do canvas é limitada a 1,5 vez a resolução da tela.
 
+## Ajustes feitos na implementação
+
+- **Rolagem.** No beta, a faixa de ambiente de testes e a capa empurravam a ilha para fora da tela. Ao abrir, a página rola o necessário para a ilha aparecer inteira. Ao escolher uma seção, o menu vai ao topo, para o texto caber embaixo do desenho.
+- **Capa.** Título e parágrafo à esquerda e epígrafe à direita, para ocupar menos altura.
+- **Desenho.** Os caracteres são escritos direto numa imagem. Com um `drawImage` por caractere o quadro passava de 40 ms numa máquina boa.
+- **Terreno.** Terra e sombra têm metade dos pontos, com caracteres um pouco maiores, por causa da medição com a CPU limitada.
+- **Falha de carga.** Aparece o Sobre de hoje, com todo o conteúdo, sem botão de tentar de novo.
+
 ## Exceções ao guia de interface
 
 Valem só para esta página no beta.
@@ -98,7 +106,7 @@ Valem só para esta página no beta.
 
 ## Riscos
 
-- Os protótipos anteriores, com menos redesenho, tiveram quadros de até 0,26 s com a CPU limitada a 6 vezes. Esta versão precisa ser medida.
+- Medido no build de beta. Sem limite de CPU o pior quadro é de 22 ms. Com a CPU limitada a 6 vezes, o pior fica entre 110 e 145 ms no começo do movimento, e o cursor sobre um objeto leva 11 ms. Falta medir num PC de laboratório de verdade.
 - Créditos e Roadmap são longos. O desenho ocupa o alto da página e rola junto, então quem desce para ler deixa de vê-lo.
 
 ## Depois do teste

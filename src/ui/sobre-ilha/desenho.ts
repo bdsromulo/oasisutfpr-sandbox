@@ -1,6 +1,9 @@
 /**
- * Desenho da ilha em canvas, um caractere por ponto. Não guarda estado além dos
- * caracteres já rasterizados. A escala da tela fica por conta de quem chama.
+ * Desenho da ilha em canvas, um caractere por ponto.
+ *
+ * Os pixels são escritos direto numa imagem, enviada uma vez por quadro. Com um
+ * `drawImage` por caractere, os 16 mil pontos passavam de 40 ms por quadro mesmo
+ * em máquina boa.
  */
 import { criarProjetor, type Caixa, type IdObjeto, type Ponto, type Vista } from "./motor";
 
@@ -44,26 +47,79 @@ export interface Quadro {
   meia: boolean;
 }
 
-const LADO = 32;
-const atlas = new Map<string, HTMLCanvasElement>();
+/** Pixels acesos de um caractere: trincas de linha, coluna e cobertura (0 a 255). */
+const mascaras = new Map<string, Int16Array>();
+let rascunho: CanvasRenderingContext2D | null = null;
 
-/** `fillText` é caro. Cada caractere de cada cor é rasterizado uma vez só. */
-function letra(ch: string, cor: string): HTMLCanvasElement {
-  const chave = ch + cor;
-  let tela = atlas.get(chave);
-  if (!tela) {
-    tela = document.createElement("canvas");
-    tela.width = LADO;
-    tela.height = LADO;
-    const g = tela.getContext("2d")!;
-    g.font = `700 30px ui-monospace, "Cascadia Mono", Consolas, monospace`;
+/** `fillText` é caro, então cada caractere é rasterizado uma vez por tamanho. */
+function mascaraDe(ch: string, lado: number): Int16Array {
+  const chave = ch + lado;
+  let mascara = mascaras.get(chave);
+  if (!mascara) {
+    rascunho ??= document.createElement("canvas").getContext("2d", { willReadFrequently: true })!;
+    const g = rascunho;
+    // mudar o tamanho limpa o rascunho e zera a fonte
+    g.canvas.width = lado;
+    g.canvas.height = lado;
+    g.font = `700 ${lado * 0.94}px ui-monospace, "Cascadia Mono", Consolas, monospace`;
     g.textAlign = "center";
     g.textBaseline = "middle";
-    g.fillStyle = cor;
-    g.fillText(ch, LADO / 2, 17);
-    atlas.set(chave, tela);
+    g.fillText(ch, lado / 2, (lado * 17) / 32);
+    const { data } = g.getImageData(0, 0, lado, lado);
+    const trincas: number[] = [];
+    for (let i = 0; i < lado * lado; i++) {
+      const cobertura = data[i * 4 + 3];
+      if (cobertura > 16) trincas.push(Math.floor(i / lado), i % lado, cobertura);
+    }
+    mascara = Int16Array.from(trincas);
+    mascaras.set(chave, mascara);
   }
-  return tela;
+  return mascara;
+}
+
+const cores = new Map<string, [number, number, number]>();
+function rgb(hex: string): [number, number, number] {
+  let c = cores.get(hex);
+  if (!c) {
+    const n = parseInt(hex.slice(1), 16);
+    c = [n >> 16, (n >> 8) & 255, n & 255];
+    cores.set(hex, c);
+  }
+  return c;
+}
+
+/** Soma um caractere a uma imagem RGBA, por cima do que já está nela. */
+export function carimbar(
+  dados: Uint8ClampedArray,
+  largura: number,
+  altura: number,
+  mascara: Int16Array,
+  x0: number,
+  y0: number,
+  [r, g, b]: [number, number, number],
+  opacidade: number,
+): void {
+  for (let i = 0; i < mascara.length; i += 3) {
+    const y = y0 + mascara[i];
+    const x = x0 + mascara[i + 1];
+    if (x < 0 || y < 0 || x >= largura || y >= altura) continue;
+    const o = (y * largura + x) * 4;
+    const k = (mascara[i + 2] / 255) * opacidade;
+    const embaixo = dados[o + 3];
+    if (embaixo === 0) {
+      dados[o] = r;
+      dados[o + 1] = g;
+      dados[o + 2] = b;
+      dados[o + 3] = k * 255;
+      continue;
+    }
+    const resto = (embaixo / 255) * (1 - k);
+    const total = k + resto;
+    dados[o] = (r * k + dados[o] * resto) / total;
+    dados[o + 1] = (g * k + dados[o + 1] * resto) / total;
+    dados[o + 2] = (b * k + dados[o + 2] * resto) / total;
+    dados[o + 3] = total * 255;
+  }
 }
 
 interface Traco {
@@ -107,7 +163,7 @@ function montar(quadro: Quadro, destaque: IdObjeto | null) {
     const n = girar(p.nx, p.ny, p.nz);
     const claridade = Math.max(0, n[0] * -0.35 + n[1] * 0.7 + n[2] * 0.62);
     const base = obj ? 0.72 : p.tom === "terra" ? 0.34 : 0.5;
-    const k = !obj ? 0.34 : obj === "lago" ? 0.3 : 0.23;
+    const k = !obj ? (p.tom === "planta" ? 0.34 : 0.42) : obj === "lago" ? 0.3 : 0.23;
     tracos.push({
       ch: p.ch,
       cor: obj ? paleta[p.tom === "realce" ? "realce" : "objeto"][obj] : paleta[p.tom as "terra" | "sombra" | "planta"],
@@ -122,13 +178,26 @@ function montar(quadro: Quadro, destaque: IdObjeto | null) {
   return { caixas, tracos };
 }
 
+const imagens = new WeakMap<HTMLCanvasElement, ImageData>();
+
 function pintar(g: CanvasRenderingContext2D, quadro: Quadro, tracos: Traco[]) {
-  g.clearRect(0, 0, quadro.largura, quadro.altura);
-  for (const t of tracos) {
-    g.globalAlpha = t.opacidade;
-    g.drawImage(letra(t.ch, t.cor), t.x - t.tamanho / 2, t.y - t.tamanho / 2, t.tamanho, t.tamanho);
+  const tela = g.canvas;
+  let imagem = imagens.get(tela);
+  if (!imagem || imagem.width !== tela.width || imagem.height !== tela.height) {
+    imagem = g.createImageData(tela.width, tela.height);
+    imagens.set(tela, imagem);
   }
-  g.globalAlpha = 1;
+  const { data, width, height } = imagem;
+  new Uint32Array(data.buffer).fill(0);
+  // a imagem é em pixels da tela, e o quadro em pixels do CSS
+  const escala = width / quadro.largura;
+  for (const t of tracos) {
+    const lado = Math.max(3, Math.round(t.tamanho * escala));
+    const x0 = Math.round(t.x * escala - lado / 2);
+    const y0 = Math.round(t.y * escala - lado / 2);
+    carimbar(data, width, height, mascaraDe(t.ch, lado), x0, y0, rgb(t.cor), t.opacidade);
+  }
+  g.putImageData(imagem, 0, 0);
 }
 
 /** Desenha o quadro inteiro e devolve a caixa de cada objeto, para o clique. */

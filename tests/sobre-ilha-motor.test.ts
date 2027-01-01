@@ -60,3 +60,15 @@ describe("clique e exibição", () => {
     expect(m.podeMostrarIlha(beta, combina)).toBe(esperado);
   });
 });
+
+describe("rolagem até o desenho", () => {
+  it.each([
+    ["com seção aberta o menu vai ao topo", 400, 900, true, 400],
+    ["no panorama que já cabe nada se mexe", 400, -50, false, 0],
+    ["no panorama cortado rola só o que falta", 400, 200, false, 200],
+    ["a rolagem para quando o menu chega ao topo", 400, 600, false, 400],
+    ["quem desceu no texto volta até o desenho", -300, -900, false, -300],
+  ])("%s", (_, menuAteOTopo, sobraEmbaixo, comSecao, esperado) => {
+    expect(m.rolagemDaIlha(menuAteOTopo, sobraEmbaixo, comSecao)).toBe(esperado);
+  });
+});
