@@ -173,6 +173,24 @@ export const COLUNAS_OBRIGATORIAS = [
   "personalidade", "didatica", "dificuldade", "cargaTrabalho", "avaliacao", "comentario",
 ] as const;
 
+let referenciasMontadas: ReturnType<typeof montarReferencias> | null = null;
+
+function montarReferencias() {
+  const codigosConhecidos = new Set<string>();
+  for (const curso of CURSOS_COM_AVALIACAO) {
+    for (const d of curso.matriz.disciplinas) codigosConhecidos.add(d.codigo);
+    for (const oferta of Object.values(curso.ofertas)) {
+      for (const d of oferta.disciplinas) codigosConhecidos.add(d.codigo);
+    }
+  }
+  return { roster: construirRoster(CURSOS_COM_AVALIACAO), codigosConhecidos };
+}
+
+/** Roster e códigos de todos os cursos, montados uma vez. Chame com os dados já carregados. */
+function referencias() {
+  return (referenciasMontadas ??= montarReferencias());
+}
+
 /** `antigas` são as congeladas do Forms. Quem avalia a mesma matéria de novo troca a antiga. */
 export function validarEConverter(tabela: string[][], antigas: readonly Review[] = []): ResultadoIngestao {
   const erros: string[] = [];
@@ -191,14 +209,7 @@ export function validarEConverter(tabela: string[][], antigas: readonly Review[]
   }
   if (erros.length) return { reviews: [], erros, ignoradas: 0, pendentes: [] };
 
-  const roster = construirRoster(CURSOS_COM_AVALIACAO);
-  const codigosConhecidos = new Set<string>();
-  for (const curso of CURSOS_COM_AVALIACAO) {
-    for (const d of curso.matriz.disciplinas) codigosConhecidos.add(d.codigo);
-    for (const oferta of Object.values(curso.ofertas)) {
-      for (const d of oferta.disciplinas) codigosConhecidos.add(d.codigo);
-    }
-  }
+  const { roster, codigosConhecidos } = referencias();
 
   const reviews: ReviewEmTriagem[] = [];
   let ignoradas = 0;
