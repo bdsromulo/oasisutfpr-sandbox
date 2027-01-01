@@ -67,7 +67,7 @@ git fetch sandbox main
 git worktree add .claude/worktrees/sobre-ilha -b task-125-sobre-ilha sandbox/main
 ```
 
-Entrar na worktree, rodar `npm ci` e copiar a spec e este plano da checkout principal. Conferir que `TASK-125` está livre em `Tasks.md` e no backlog. Registrar a tarefa em `Tasks.md` e abrir a issue em `bdsromulo/oasis-backlog` (etiquetas `site`, `fazendo`), seguindo o README de lá.
+Entrar na worktree, rodar `npm ci` e copiar a spec e este plano da checkout principal. Conferir que `TASK-125` está livre em `Tasks.md` e no backlog. Registrar a tarefa em `Tasks.md` e abrir a issue no backlog privado (etiquetas `site`, `fazendo`), seguindo o README de lá.
 
 - [ ] **Step 2: Guardar o HTML atual para comparar**
 
