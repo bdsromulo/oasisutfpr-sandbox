@@ -701,6 +701,10 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
 
 ### Em Andamento
 
+- **TASK-125 — Sobre com a ilha em ASCII, no beta:**
+  - **Pedido do dono (01/01/2027).** Experimentar um Sobre em que uma ilha desenhada com caracteres é o menu, com um objeto por seção. Só no beta e no computador. Issue 150 do backlog.
+  - **Desenho e plano.** `docs/superpowers/specs/2027-01-01-sobre-ilha-design.md` e `docs/superpowers/plans/2027-01-01-sobre-ilha.md`.
+
 - **TASK-56 — Ao escolher entre disciplinas equivalentes, preferir a que carrega mais extensão:**
   - **Registrado em 21/12/2026.** Branch `task-56-desempate-extensao`, a partir do sandbox. A descrição original segue abaixo.
   - **Zona de arquivos.** `src/domain/motor/desempateExtensao.ts` (novo), a ordenação das candidatas em `src/domain/motor/simuladorFormatura.ts` e `tests/desempate-extensao.test.ts`.
