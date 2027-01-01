@@ -12,9 +12,8 @@ import { reviewsHabilitadasPara } from "./config";
 import { rosterDeUnidades, unidadesDasOfertas, type Roster, type UnidadeIndexada } from "./professores";
 
 /**
- * Cursos que entram no índice e na ingestão. Curso sem a camada de avaliações fica fora,
- * porque os docentes de outro câmpus só trariam homônimos e peso (TASK-116). Quem liga a
- * matriz em `MATRIZES_COM_REVIEWS` roda `npm run indice-global` em seguida.
+ * Cursos que entram no índice e na ingestão. Curso novo entra sozinho, então rode
+ * `npm run indice-global` depois de incluir um.
  */
 export const CURSOS_COM_AVALIACAO: DadosCurso[] = CURSOS.filter((c) => reviewsHabilitadasPara(c.matriz.matriz));
 

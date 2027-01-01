@@ -19,7 +19,8 @@ Curso novo não precisa de pasta, validador nem perfil de coluna próprios.
 4. Rode `npx vitest run`. `tests/cursos-dos-campus.test.ts` compara a linha com a matriz.
 5. Rode `node scripts/gerar-codigos-conhecidos.mjs`, que alimenta o leitor de histórico.
 
-Avaliação da comunidade no curso novo depende de decisão do dono (`MATRIZES_COM_REVIEWS`).
+O curso novo já nasce com a avaliação da comunidade aberta. Rode `npm run indice-global` e
+versione `data/indice-global.json`.
 
 ## 1. Buscar as fontes
 

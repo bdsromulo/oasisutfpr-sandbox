@@ -63,8 +63,9 @@ describe("índice global das avaliações", () => {
   });
 
   it("fica pequeno perto das ofertas que substitui", () => {
-    // Hoje ~28 KiB comprimido. Se passar do teto, é hora de partir por câmpus.
-    expect(gzipSync(versionado).byteLength).toBeLessThan(80 * 1024);
+    // ~190 KiB comprimido com os cursos de todos os câmpus, baixado em segundo plano.
+    // Se passar do teto, é hora de partir por câmpus.
+    expect(gzipSync(versionado).byteLength).toBeLessThan(250 * 1024);
   });
 
   it("nenhuma tela baixa mais as ofertas ou as matrizes de todos os cursos", () => {
