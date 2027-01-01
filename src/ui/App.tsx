@@ -112,7 +112,7 @@ import { esquecerConta } from "../domain/feedback/login";
 import { TelaAmigosMatch } from "./telas/TelaAmigosMatch";
 import { TelaGestaoInformacao } from "./telas/TelaGestaoInformacao";
 import { TelaFluxograma } from "./telas/TelaFluxograma";
-import { TelaSobre } from "./telas/TelaSobre";
+import { SobreDoProjeto } from "./telas/SobreDoProjeto";
 import { TelaComoUsar } from "./telas/TelaComoUsar";
 import { PilulaFaleConosco } from "./telas/Contato";
 import { GuiaSobDemanda } from "./telas/GuiaSobDemanda";
@@ -2166,7 +2166,7 @@ function Aplicacao({ retornoLogin }: { retornoLogin: RetornoLogin | null }) {
             <Chevron aberto={false} classe="rotate-90" />
             <span>Voltar</span>
           </Botao>
-          <TelaSobre
+          <SobreDoProjeto
             onAbrirGestaoInformacao={() => {
               setSobreAberta(false);
               setGiAberta(true);

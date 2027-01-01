@@ -55,8 +55,27 @@ export function MenuSecoes(props: {
   }, [secoes]);
 
   return (
+    <BarraDeSecoes
+      rotulo={props.rotulo ?? "Seções desta página"}
+      itens={secoes}
+      ativa={ativa}
+      onEscolher={irParaSecao}
+      acao={props.acao}
+    />
+  );
+}
+
+/** A barra em si, sem saber como a seção ativa é descoberta. */
+export function BarraDeSecoes(props: {
+  rotulo: string;
+  itens: ItemSecao[];
+  ativa: string | null;
+  onEscolher: (id: string) => void;
+  acao?: React.ReactNode;
+}) {
+  return (
     <nav
-      aria-label={props.rotulo ?? "Seções desta página"}
+      aria-label={props.rotulo}
       className="sticky top-2 app:top-[calc(4rem+env(safe-area-inset-top))] z-20 rounded-2xl border border-zinc-200/90 bg-white/85 p-2 shadow-xs dark:border-zinc-800/90 dark:bg-zinc-900/85"
     >
       <ul className="flex flex-wrap items-center gap-1.5">
@@ -64,13 +83,13 @@ export function MenuSecoes(props: {
           Ir para
         </li>
         {props.acao && <li className="order-last ml-auto">{props.acao}</li>}
-        {secoes.map((s) => {
-          const atual = ativa === s.id;
+        {props.itens.map((s) => {
+          const atual = props.ativa === s.id;
           return (
             <li key={s.id}>
               <button
                 type="button"
-                onClick={() => irParaSecao(s.id)}
+                onClick={() => props.onEscolher(s.id)}
                 aria-current={atual ? "true" : undefined}
                 className={`flex cursor-pointer items-center gap-1.5 rounded-xl px-2.5 py-1.5 font-display text-xs font-bold transition-colors ${
                   atual
@@ -78,9 +97,9 @@ export function MenuSecoes(props: {
                     : "text-zinc-600 hover:bg-zinc-100 dark:text-zinc-400 dark:hover:bg-zinc-800/70"
                 }`}
               >
-                <span className={`font-mono ${atual ? "text-utfpr-400" : "text-zinc-400"}`}>
-                  {s.numero}
-                </span>
+                {s.numero && (
+                  <span className={`font-mono ${atual ? "text-utfpr-400" : "text-zinc-400"}`}>{s.numero}</span>
+                )}
                 <span>{s.titulo}</span>
               </button>
             </li>
