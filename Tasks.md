@@ -169,15 +169,6 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
 
 ### Em Revisão
 
-- **TASK-125 — Sobre com a ilha em ASCII, no beta:**
-  - **Pedido do dono (01/01/2027).** Experimentar um Sobre em que uma ilha desenhada com caracteres é o menu, com um objeto por seção. Só no beta e no computador. Issue 150 do backlog.
-  - **Desenho e plano.** `docs/superpowers/specs/2027-01-01-sobre-ilha-design.md` e `docs/superpowers/plans/2027-01-01-sobre-ilha.md`.
-  - **Feito.** Ilha com seis objetos clicáveis, menu, zoom com o texto de cada seção, Esc e voltar do navegador, temas claro e escuro. O texto do Sobre é o mesmo nas duas versões. Celular, movimento reduzido e produção continuam com a tela atual. Dependência nova `animejs`, carregada só com a ilha.
-  - **Chão (01/01/2027).** A pedido do dono, o chão sorteado virou uma grade apagada, com folga em volta de cada figura, para aumentar o contraste.
-  - **Testado.** Suíte, builds de produção e de beta, Chrome em 1366 e 1920 nos dois temas, celular em 390 e movimento reduzido.
-  - **Medido.** Pior quadro de 22 ms sem limite de CPU. Com a CPU limitada a 6 vezes, entre 120 e 165 ms no começo do zoom e 11 ms no cursor.
-  - **Falta.** Validação do dono no sandbox e medição num PC fraco. Levar à produção é tirar a trava de beta em `SobreDoProjeto.tsx`, só com ordem do dono.
-
 - **TASK-115 — Semestres arquivados desde 2018.1:**
   - **Pedido do dono (30/12/2026).** O seletor fica com 2027.1 como simulação, 2026.2 em curso e 2026.1 e 2025.2 como antigos. Uma opção nova do menu mostra as turmas abertas de qualquer semestre desde 2018, no template do curso, só para ver.
   - **Feito.** Página "Semestres arquivados" (`src/ui/telas/SemestresArquivados.tsx`) para os cursos com matriz e os da Tier 3, com semestre, curso do câmpus, busca, filtros e ordenação. Está no menu, no Ctrl+K e em Como usar. `tools/gerar_turmas_arquivadas.py` gera 2.267 arquivos em `public/turmas-arquivadas/`, de 2018.1 a 2025.1, e confere cada um contra a fonte.
@@ -709,6 +700,11 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - O Roadmap mantém a matriz 708 de Controle e Automação como objetivo planejado após as matrizes já implementadas, enquanto sua implementação não é iniciada.
 
 ### Em Andamento
+
+- **TASK-125 — Reorganizar o Sobre:**
+  - **Pedido do dono (01/01/2027).** Experimentar outra forma de apresentar o Sobre. Issue 150 do backlog.
+  - **Ilha em ASCII, descartada.** Um Sobre com uma ilha animada como menu chegou ao sandbox no beta e foi retirado no mesmo dia, porque o dono considerou as figuras animadas desnecessárias. O registro está em `docs/superpowers/specs/2027-01-01-sobre-ilha-design.md` e no histórico do git.
+  - **Próximo passo.** Propor outras estruturas para as informações, como um catálogo lateral, e esperar a escolha do dono antes de mexer no código.
 
 - **TASK-56 — Ao escolher entre disciplinas equivalentes, preferir a que carrega mais extensão:**
   - **Registrado em 21/12/2026.** Branch `task-56-desempate-extensao`, a partir do sandbox. A descrição original segue abaixo.

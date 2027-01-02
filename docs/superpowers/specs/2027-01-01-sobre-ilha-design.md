@@ -1,5 +1,7 @@
 # Sobre com a ilha em ASCII (TASK-125)
 
+> **Descartada pelo dono em 01/01/2027.** A ilha foi retirada do sandbox. Este documento fica só como registro.
+
 Documento do projeto. Aprovado em conceito pelo dono em 01/01/2027.
 
 ## Intenção
