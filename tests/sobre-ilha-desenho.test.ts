@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { OBJETOS } from "../src/ui/sobre-ilha/motor";
-import { carimbar, desenharDestaque, PALETA_CLARA, PALETA_ESCURA, type Quadro } from "../src/ui/sobre-ilha/desenho";
+import { abrirFolga, carimbar, partesDaFigura, desenharDestaque, recortar, PALETA_CLARA, PALETA_ESCURA, type Quadro } from "../src/ui/sobre-ilha/desenho";
 
 const luminancia = (hex: string) => {
   const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
@@ -60,4 +60,32 @@ describe("camada de destaque", () => {
     desenharDestaque(g as unknown as CanvasRenderingContext2D, {} as Quadro, null);
     expect(chamadas).toEqual(["clearRect 0 0 30 20"]);
   });
+});
+
+describe("folga em volta das figuras", () => {
+  const cheia = () => new Uint8ClampedArray(5 * 5 * 4).fill(200);
+  const apagados = (d: Uint8ClampedArray) => [...Array(25).keys()].filter((i) => d[i * 4 + 3] === 0);
+
+  it("apaga um disco e deixa o resto", () => {
+    const d = cheia();
+    recortar(d, 5, 5, 2, 2, 1);
+    expect(apagados(d)).toEqual([7, 11, 12, 13, 17]);
+  });
+  it("respeita as bordas da imagem", () => {
+    const d = cheia();
+    recortar(d, 5, 5, 0, 4, 1);
+    expect(apagados(d)).toEqual([15, 20, 21]);
+  });
+});
+
+it("figuras coladas abrem um disco só, e as afastadas abrem o seu", () => {
+  const d = new Uint8ClampedArray(30 * 9 * 4).fill(200);
+  const alfa = (x: number) => d[(4 * 30 + x) * 4 + 3];
+  abrirFolga(d, 30, 9, [[4, 4, 4], [5, 4, 4], [20, 4, 4]]);
+  expect([alfa(8), alfa(9), alfa(24)]).toEqual([0, 200, 0]);
+});
+
+it("numa máquina lenta as figuras ficam mais leves só enquanto a câmera anda", () => {
+  expect([partesDaFigura(0, false), partesDaFigura(0, true)]).toEqual([6, 4]);
+  expect([partesDaFigura(1, false), partesDaFigura(1, true)]).toEqual([10, 10]);
 });
