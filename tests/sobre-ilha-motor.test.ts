@@ -19,6 +19,14 @@ describe("pontos da ilha", () => {
   });
 });
 
+describe("chão", () => {
+  it("fica em linhas regulares, com um só caractere, para não virar chuvisco", () => {
+    const terra = ilha.filter((p) => p.tom === "terra");
+    expect(new Set(terra.map((p) => p.ch)).size).toBe(1);
+    expect(new Set(terra.map((p) => p.z.toFixed(3))).size).toBeLessThan(80);
+  });
+});
+
 describe("câmera", () => {
   it("volta ao panorama sem seção", () => expect(m.vistaDe(null)).toEqual(m.PANORAMA));
   it("centra o objeto na área de zoom", () => {

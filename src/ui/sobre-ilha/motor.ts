@@ -113,22 +113,30 @@ export function criarIlha(): Ponto[] {
   }
   const centroDe = (id: IdObjeto) => OBJETOS.find((o) => o.id === id)!.centro;
 
-  // terra, sem a lagoa
-  for (let n = 0; n < 3100; ) {
-    const a = entre(0, VOLTA);
-    const d = Math.sqrt(acaso()) * RAIO_DA_ILHA;
-    const x = Math.cos(a) * d;
-    const z = Math.sin(a) * d;
-    if (Math.hypot(x - LAGOA.x, z - LAGOA.z) < LAGOA.r + 0.4) continue;
-    criar(null, "terra", x, entre(-0.05, 0.05), z, um("..:·,'"));
-    n++;
+  // terra em grade regular, sem a lagoa: lê como superfície, e não como chuvisco
+  const PASSO = 0.44;
+  for (let linha = 0; linha * PASSO * 0.866 <= 2 * RAIO_DA_ILHA; linha++) {
+    const z = -RAIO_DA_ILHA + linha * PASSO * 0.866;
+    for (let x = -RAIO_DA_ILHA + (linha % 2) * (PASSO / 2); x <= RAIO_DA_ILHA; x += PASSO) {
+      if (Math.hypot(x, z) > RAIO_DA_ILHA - 0.3 || Math.hypot(x - LAGOA.x, z - LAGOA.z) < LAGOA.r + 0.4) continue;
+      criar(null, "terra", x, 0, z, "·");
+    }
   }
-  // o lado de baixo da ilha, um cone irregular
-  for (let i = 0; i < 1700; i++) {
-    const h = 1 - Math.sqrt(acaso());
-    const a = entre(0, VOLTA);
-    const d = RAIO_DA_ILHA * (1 - h) * (1 + 0.07 * Math.sin(a * 7 + h * 22));
-    criar(null, "sombra", Math.cos(a) * d, -h * 7 - 0.2, Math.sin(a) * d, um("/\\:|;"), [Math.cos(a), -0.2, Math.sin(a)]);
+  // a beira, que dá o contorno da ilha
+  for (let i = 0; i < 260; i++) {
+    const a = (i / 260) * VOLTA;
+    criar(null, "sombra", Math.cos(a) * RAIO_DA_ILHA, 0, Math.sin(a) * RAIO_DA_ILHA, "=");
+  }
+  // o lado de baixo da ilha, um cone em camadas
+  for (let camada = 1; camada <= 9; camada++) {
+    const h = (camada / 10) ** 1.4;
+    const raio = RAIO_DA_ILHA * (1 - h);
+    const quantos = Math.round(raio * 11);
+    for (let i = 0; i < quantos; i++) {
+      const a = ((i + (camada % 2) / 2) / quantos) * VOLTA;
+      const d = raio * (1 + 0.05 * Math.sin(a * 7 + h * 22));
+      criar(null, "sombra", Math.cos(a) * d, -h * 7 - 0.2, Math.sin(a) * d, "|", [Math.cos(a), -0.2, Math.sin(a)]);
+    }
   }
   // palmeiras: x, z, altura, inclinação
   for (const [px, pz, alt, incl] of [[-2.6, -8, 4.6, -0.9], [2.6, -8.4, 3.6, 0.8], [9.6, 1.4, 3.4, 0.9], [-10, -1.2, 3, -0.7]]) {

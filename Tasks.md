@@ -173,8 +173,9 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Pedido do dono (01/01/2027).** Experimentar um Sobre em que uma ilha desenhada com caracteres é o menu, com um objeto por seção. Só no beta e no computador. Issue 150 do backlog.
   - **Desenho e plano.** `docs/superpowers/specs/2027-01-01-sobre-ilha-design.md` e `docs/superpowers/plans/2027-01-01-sobre-ilha.md`.
   - **Feito.** Ilha com seis objetos clicáveis, menu, zoom com o texto de cada seção, Esc e voltar do navegador, temas claro e escuro. O texto do Sobre é o mesmo nas duas versões. Celular, movimento reduzido e produção continuam com a tela atual. Dependência nova `animejs`, carregada só com a ilha.
+  - **Chão (01/01/2027).** A pedido do dono, o chão sorteado virou uma grade apagada, com folga em volta de cada figura, para aumentar o contraste.
   - **Testado.** Suíte, builds de produção e de beta, Chrome em 1366 e 1920 nos dois temas, celular em 390 e movimento reduzido.
-  - **Medido.** Pior quadro de 22 ms sem limite de CPU. Com a CPU limitada a 6 vezes, entre 110 e 145 ms no começo do zoom e 11 ms no cursor.
+  - **Medido.** Pior quadro de 22 ms sem limite de CPU. Com a CPU limitada a 6 vezes, entre 120 e 165 ms no começo do zoom e 11 ms no cursor.
   - **Falta.** Validação do dono no sandbox e medição num PC fraco. Levar à produção é tirar a trava de beta em `SobreDoProjeto.tsx`, só com ordem do dono.
 
 - **TASK-115 — Semestres arquivados desde 2018.1:**

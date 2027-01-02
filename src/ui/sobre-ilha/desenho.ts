@@ -2,8 +2,7 @@
  * Desenho da ilha em canvas, um caractere por ponto.
  *
  * Os pixels são escritos direto numa imagem, enviada uma vez por quadro. Com um
- * `drawImage` por caractere, os 16 mil pontos passavam de 40 ms por quadro mesmo
- * em máquina boa.
+ * `drawImage` por caractere, um quadro passava de 40 ms mesmo em máquina boa.
  */
 import { criarProjetor, type Caixa, type IdObjeto, type Ponto, type Vista } from "./motor";
 
@@ -16,11 +15,11 @@ export interface Paleta {
   realce: Record<IdObjeto, string>;
 }
 
-/** Terra em branco e cinza. Só o que é clicável tem cor. */
+/** O chão é apagado para as figuras saltarem. Só o que é clicável tem cor. */
 export const PALETA_ESCURA: Paleta = {
   fundo: "#09090b",
-  terra: "#f4f4f5",
-  sombra: "#7a7a83",
+  terra: "#5c5c66",
+  sombra: "#4b4b54",
   planta: "#d4d4d8",
   objeto: { lago: "#52b6ee", bau: "#fecd0f", placa: "#5fd08a", poco: "#f2994a", coroa: "#f2545b", caminho: "#c4a3f7" },
   realce: { lago: "#b9e0f7", bau: "#fff0b0", placa: "#c7f5da", poco: "#ffd3a8", coroa: "#ffc2c5", caminho: "#e4d6fb" },
@@ -28,8 +27,8 @@ export const PALETA_ESCURA: Paleta = {
 
 export const PALETA_CLARA: Paleta = {
   fundo: "#fafafa",
-  terra: "#52525b",
-  sombra: "#a1a1aa",
+  terra: "#b4b4bd",
+  sombra: "#c4c4cc",
   planta: "#3f3f46",
   objeto: { lago: "#0369a1", bau: "#8a6d00", placa: "#15803d", poco: "#c2410c", coroa: "#b91c1c", caminho: "#7e22ce" },
   realce: { lago: "#0c4a6e", bau: "#5c4800", placa: "#14532d", poco: "#7c2d12", coroa: "#7f1d1d", caminho: "#581c87" },
@@ -43,7 +42,7 @@ export interface Quadro {
   paleta: Paleta;
   largura: number;
   altura: number;
-  /** desenha o terreno pela metade, para aliviar a máquina durante o movimento */
+  /** desenha menos caracteres, para aliviar a máquina durante o movimento */
   meia: boolean;
 }
 
@@ -122,7 +121,46 @@ export function carimbar(
   }
 }
 
+/** Apaga um disco da imagem, para abrir uma folga entre o chão e as figuras. */
+export function recortar(
+  dados: Uint8ClampedArray,
+  largura: number,
+  altura: number,
+  cx: number,
+  cy: number,
+  raio: number,
+): void {
+  for (let y = Math.max(0, cy - raio); y <= Math.min(altura - 1, cy + raio); y++) {
+    const meia = Math.floor(Math.sqrt(raio * raio - (y - cy) * (y - cy)));
+    for (let x = Math.max(0, cx - meia); x <= Math.min(largura - 1, cx + meia); x++) {
+      dados[(y * largura + x) * 4 + 3] = 0;
+    }
+  }
+}
+
+/**
+ * Abre a folga de várias figuras. Os caracteres delas se sobrepõem muito, então
+ * um disco por célula de meio raio basta, e o quadro fica bem mais barato.
+ */
+export function abrirFolga(
+  dados: Uint8ClampedArray,
+  largura: number,
+  altura: number,
+  centros: [x: number, y: number, raio: number][],
+): void {
+  const feitas = new Set<number>();
+  for (const [x, y, raio] of centros) {
+    const passo = Math.max(1, raio >> 1);
+    const celula = passo * 1e10 + Math.floor(y / passo) * 1e5 + Math.floor(x / passo);
+    if (feitas.has(celula)) continue;
+    feitas.add(celula);
+    recortar(dados, largura, altura, x, y, raio);
+  }
+}
+
 interface Traco {
+  /** parte de um objeto clicável, desenhada por cima do cenário */
+  figura: boolean;
   ch: string;
   cor: string;
   x: number;
@@ -130,6 +168,12 @@ interface Traco {
   prof: number;
   tamanho: number;
   opacidade: number;
+}
+
+/** De cada dez caracteres de um objeto, quantos são desenhados. O zoom usa todos. */
+export function partesDaFigura(abre: number, meia: boolean): number {
+  const noPanorama = meia ? 4 : 6;
+  return noPanorama + (10 - noPanorama) * abre;
 }
 
 function montar(quadro: Quadro, destaque: IdObjeto | null) {
@@ -151,7 +195,7 @@ function montar(quadro: Quadro, destaque: IdObjeto | null) {
       c[2] = Math.max(c[2], x);
       c[3] = Math.max(c[3], y);
       // pequeno no panorama, o objeto fica mais legível com menos caracteres
-      if (obj !== "lago" && p.ordem >= 4 + 6 * vista.abre) continue;
+      if (obj !== "lago" && p.ordem >= partesDaFigura(vista.abre, meia)) continue;
     } else if (meia && p.ordem % 2) {
       continue;
     }
@@ -162,9 +206,10 @@ function montar(quadro: Quadro, destaque: IdObjeto | null) {
     if (presenca < 0.05) continue;
     const n = girar(p.nx, p.ny, p.nz);
     const claridade = Math.max(0, n[0] * -0.35 + n[1] * 0.7 + n[2] * 0.62);
-    const base = obj ? 0.72 : p.tom === "terra" ? 0.34 : 0.5;
-    const k = !obj ? (p.tom === "planta" ? 0.34 : 0.42) : obj === "lago" ? 0.3 : 0.23;
+    const base = obj ? 0.85 : p.tom === "terra" ? 0.34 : 0.5;
+    const k = !obj ? (p.tom === "planta" ? 0.34 : 0.42) : obj === "lago" ? 0.3 : 0.25;
     tracos.push({
+      figura: !!obj,
       ch: p.ch,
       cor: obj ? paleta[p.tom === "realce" ? "realce" : "objeto"][obj] : paleta[p.tom as "terra" | "sombra" | "planta"],
       x,
@@ -177,6 +222,9 @@ function montar(quadro: Quadro, destaque: IdObjeto | null) {
   tracos.sort((a, b) => a.prof - b.prof);
   return { caixas, tracos };
 }
+
+/** Raio da folga, em relação ao tamanho do caractere da figura. */
+const FOLGA = 1.1;
 
 const imagens = new WeakMap<HTMLCanvasElement, ImageData>();
 
@@ -191,12 +239,22 @@ function pintar(g: CanvasRenderingContext2D, quadro: Quadro, tracos: Traco[]) {
   new Uint32Array(data.buffer).fill(0);
   // a imagem é em pixels da tela, e o quadro em pixels do CSS
   const escala = width / quadro.largura;
-  for (const t of tracos) {
+  const escrever = (t: Traco) => {
     const lado = Math.max(3, Math.round(t.tamanho * escala));
     const x0 = Math.round(t.x * escala - lado / 2);
     const y0 = Math.round(t.y * escala - lado / 2);
     carimbar(data, width, height, mascaraDe(t.ch, lado), x0, y0, rgb(t.cor), t.opacidade);
-  }
+  };
+  // primeiro o cenário, depois a folga em volta das figuras, por último elas
+  for (const t of tracos) if (!t.figura) escrever(t);
+  const figuras = tracos.filter((t) => t.figura);
+  abrirFolga(
+    data,
+    width,
+    height,
+    figuras.map((t) => [Math.round(t.x * escala), Math.round(t.y * escala), Math.round(t.tamanho * escala * FOLGA)]),
+  );
+  figuras.forEach(escrever);
   g.putImageData(imagem, 0, 0);
 }
 
