@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 /**
  * Menu de navegação entre as seções de uma página longa (Como Usar, Sobre).
@@ -12,6 +12,35 @@ export interface ItemSecao {
   id: string;
   numero: string;
   titulo: string;
+}
+
+/**
+ * Quanto deixar acima do título para a barra fixa não cobri-lo. Em tela estreita
+ * ela quebra em várias linhas, então a altura é medida na hora.
+ */
+export function respiroDoMenu(topoFixo: number, altura: number): number {
+  return Math.max(88, topoFixo + altura + 12);
+}
+
+/**
+ * A seção marcada é a primeira da página entre as que estão à vista. O observador
+ * só avisa o que mudou, então `aVista` guarda as demais de um aviso para o outro.
+ */
+export function secaoAVista(
+  ids: string[],
+  aVista: Set<string>,
+  mudancas: { target: { id: string }; isIntersecting: boolean }[],
+): string | undefined {
+  for (const m of mudancas) {
+    if (m.isIntersecting) aVista.add(m.target.id);
+    else aVista.delete(m.target.id);
+  }
+  return ids.find((id) => aVista.has(id));
+}
+
+/** O respiro pedido pela barra como ela está agora. */
+function respiroDaBarra(barra: HTMLElement): number {
+  return respiroDoMenu(parseFloat(getComputedStyle(barra).top) || 0, barra.offsetHeight);
 }
 
 /** `respiro` é o espaço deixado acima do título, para não sumir atrás da barra. */
@@ -34,6 +63,7 @@ export function MenuSecoes(props: {
 }) {
   const { secoes } = props;
   const [ativa, setAtiva] = useState<string | null>(secoes[0]?.id ?? null);
+  const barra = useRef<HTMLElement>(null);
 
   useEffect(() => {
     const alvos = secoes
@@ -41,24 +71,34 @@ export function MenuSecoes(props: {
       .filter((el): el is HTMLElement => Boolean(el));
     if (alvos.length === 0) return;
 
-    const observador = new IntersectionObserver(
-      (entradas) => {
-        // a seção ativa é a mais alta entre as que estão visíveis
-        const visiveis = entradas
-          .filter((e) => e.isIntersecting)
-          .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
-        if (visiveis[0]) setAtiva(visiveis[0].target.id);
-      },
+    let observador: IntersectionObserver | undefined;
+    const observar = () => {
+      observador?.disconnect();
+      const aVista = new Set<string>();
       // a faixa começa abaixo da barra e termina no meio da tela: assim a seção
       // só vira "ativa" quando de fato ocupa a leitura
-      { rootMargin: "-96px 0px -55% 0px", threshold: 0 },
-    );
-    alvos.forEach((el) => observador.observe(el));
-    return () => observador.disconnect();
+      const topo = Math.max(96, respiroDaBarra(barra.current!) - 8);
+      observador = new IntersectionObserver(
+        (entradas) => {
+          const atual = secaoAVista(secoes.map((s) => s.id), aVista, entradas);
+          if (atual) setAtiva(atual);
+        },
+        { rootMargin: `-${topo}px 0px -55% 0px`, threshold: 0 },
+      );
+      alvos.forEach((el) => observador!.observe(el));
+    };
+    observar();
+    // a barra muda de altura quando a janela muda de largura
+    window.addEventListener("resize", observar);
+    return () => {
+      window.removeEventListener("resize", observar);
+      observador?.disconnect();
+    };
   }, [secoes]);
 
   return (
     <nav
+      ref={barra}
       aria-label={props.rotulo ?? "Seções desta página"}
       className={`sticky top-2 app:top-[calc(4rem+env(safe-area-inset-top))] z-20 rounded-2xl border border-zinc-200/90 bg-white/85 p-2 shadow-xs dark:border-zinc-800/90 dark:bg-zinc-900/85 ${props.classe ?? ""}`}
     >
@@ -73,7 +113,7 @@ export function MenuSecoes(props: {
             <li key={s.id}>
               <button
                 type="button"
-                onClick={() => irParaSecao(s.id)}
+                onClick={() => irParaSecao(s.id, respiroDaBarra(barra.current!))}
                 aria-current={atual ? "true" : undefined}
                 className={`flex cursor-pointer items-center gap-1.5 rounded-xl px-2.5 py-1.5 font-display text-xs font-bold transition-colors ${
                   atual

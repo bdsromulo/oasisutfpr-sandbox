@@ -174,7 +174,7 @@ Toda tarefa — seja **Feature** ou **Bug** — carrega exatamente um destes sta
   - **Ilha em ASCII, descartada.** Um Sobre com uma ilha animada como menu chegou ao sandbox no beta e foi retirado no mesmo dia, porque o dono considerou as figuras animadas desnecessárias. O registro está em `docs/superpowers/specs/2027-01-01-sobre-ilha-design.md` e no histórico do git.
   - **Sumário lateral (02/01/2027).** O dono escolheu entre três propostas. A partir de 1024 px há um sumário fixo à esquerda, que marca o assunto em leitura e lista as partes de Créditos e Roadmap. Abaixo disso fica o menu do topo. No Roadmap os próximos passos vêm primeiro e o que já está no ar fica recolhido por mês. Desenho em `docs/superpowers/specs/2027-01-02-sobre-sumario-lateral-design.md`.
   - **Testado.** Suíte, builds e Chrome em 1366, 1920, 1024, 1000 e 390.
-  - **Falta.** Validação do dono no sandbox. No celular o menu do topo cobre o título da seção escolhida, o que já acontecia antes.
+  - **Falta.** Validação do dono no sandbox. Em 02/01/2027 o menu do topo do Sobre e do Como usar passou a medir a própria altura, para não cobrir o título no celular nem marcar a seção anterior.
 
 - **TASK-115 — Semestres arquivados desde 2018.1:**
   - **Pedido do dono (30/12/2026).** O seletor fica com 2027.1 como simulação, 2026.2 em curso e 2026.1 e 2025.2 como antigos. Uma opção nova do menu mostra as turmas abertas de qualquer semestre desde 2018, no template do curso, só para ver.
