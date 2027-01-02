@@ -14,10 +14,11 @@ export interface ItemSecao {
   titulo: string;
 }
 
-export function irParaSecao(id: string) {
+/** `respiro` é o espaço deixado acima do título, para não sumir atrás da barra. */
+export function irParaSecao(id: string, respiro = 88) {
   const alvo = document.getElementById(id);
   if (!alvo) return;
-  const y = alvo.getBoundingClientRect().top + window.scrollY - 88;
+  const y = alvo.getBoundingClientRect().top + window.scrollY - respiro;
   // quem pediu menos animação no sistema recebe o salto direto
   const menosMovimento = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
   window.scrollTo({ top: y, behavior: menosMovimento ? "auto" : "smooth" });
@@ -28,6 +29,8 @@ export function MenuSecoes(props: {
   rotulo?: string;
   /** ação fixa à direita da barra (contato, por exemplo) */
   acao?: React.ReactNode;
+  /** classes extras na barra, como esconder em tela larga */
+  classe?: string;
 }) {
   const { secoes } = props;
   const [ativa, setAtiva] = useState<string | null>(secoes[0]?.id ?? null);
@@ -57,7 +60,7 @@ export function MenuSecoes(props: {
   return (
     <nav
       aria-label={props.rotulo ?? "Seções desta página"}
-      className="sticky top-2 app:top-[calc(4rem+env(safe-area-inset-top))] z-20 rounded-2xl border border-zinc-200/90 bg-white/85 p-2 shadow-xs dark:border-zinc-800/90 dark:bg-zinc-900/85"
+      className={`sticky top-2 app:top-[calc(4rem+env(safe-area-inset-top))] z-20 rounded-2xl border border-zinc-200/90 bg-white/85 p-2 shadow-xs dark:border-zinc-800/90 dark:bg-zinc-900/85 ${props.classe ?? ""}`}
     >
       <ul className="flex flex-wrap items-center gap-1.5">
         <li className="hidden px-2 font-display text-xs font-medium text-zinc-400 sm:block">
