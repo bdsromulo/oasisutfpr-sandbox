@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import creditos from "../../../data/creditos.json";
 import { Badge, Botao, Card, Chevron, LinkPrivacidade } from "../componentes";
 import { MenuSecoes, type ItemSecao } from "./NavegacaoSecoes";
+import { SumarioLateral, type ItemDoSumario } from "./SumarioLateral";
 import { BotaoFaleConosco, EMAIL_CONTATO } from "./Contato";
 import {
   IconBookOpen,
@@ -285,6 +286,139 @@ const SECOES: ItemSecao[] = [
   { numero: "06", titulo: "Roadmap" },
 ].map((s) => ({ ...s, id: idDaSecao(s.numero) }));
 
+/** Partes dos assuntos grandes, na ordem em que aparecem na página. */
+const PARTES: Record<string, [sufixo: string, titulo: string][]> = {
+  "05": [
+    ["criador", "Quem criou"],
+    ["colaboradores", "Colaboradores"],
+    ["metodo", "Como foi desenvolvido"],
+    ["inspiracao", "Inspiração"],
+  ],
+  "06": [
+    ["planos", "Próximos passos"],
+    ["feito", "Já no ar"],
+  ],
+};
+
+const idDaParte = (numero: string, sufixo: string) => `${idDaSecao(numero)}-${sufixo}`;
+
+export const SUMARIO: ItemDoSumario[] = [
+  ["01", "A proposta"],
+  ["02", "Dados locais"],
+  ["03", "Código aberto"],
+  ["04", "Gestão da Informação"],
+  ["05", "Créditos"],
+  ["06", "Roadmap"],
+].map(([numero, titulo]) => ({
+  id: idDaSecao(numero),
+  numero,
+  titulo,
+  partes: PARTES[numero]?.map(([sufixo, nome]) => ({ id: idDaParte(numero, sufixo), titulo: nome })),
+}));
+
+const MESES: Record<string, string> = {
+  jan: "Janeiro", fev: "Fevereiro", mar: "Março", abr: "Abril", mai: "Maio", jun: "Junho",
+  jul: "Julho", ago: "Agosto", set: "Setembro", out: "Outubro", nov: "Novembro", dez: "Dezembro",
+};
+
+/** Agrupa por mês as entregas, dadas em ordem de data, do mais recente ao mais antigo. */
+export function agruparPorMes(marcos: Marco[]): { mes: string; marcos: Marco[] }[] {
+  const meses: { mes: string; marcos: Marco[] }[] = [];
+  for (const marco of [...marcos].reverse()) {
+    const [, curto, ano] = marco.data.split(" ");
+    const mes = `${MESES[curto]} de ${ano}`;
+    if (meses.at(-1)?.mes !== mes) meses.push({ mes, marcos: [] });
+    meses.at(-1)!.marcos.push(marco);
+  }
+  return meses;
+}
+
+/** Marcos em linha, com o trilho vertical. */
+function LinhaDoTempo({ marcos }: { marcos: Marco[] }) {
+  return (
+    <ol className="relative space-y-6 pl-7">
+      {/* trilho vertical */}
+      <span aria-hidden className="absolute left-[9px] top-2 bottom-2 w-px bg-zinc-200 dark:bg-zinc-800" />
+      {marcos.map((m) => {
+        const concluido = m.estado === "concluido";
+        const emTeste = m.estado === "teste";
+        return (
+          <li key={m.titulo} className="relative">
+            <span
+              className={`absolute -left-7 top-1 flex h-[18px] w-[18px] items-center justify-center rounded-full border-2 ${
+                concluido
+                  ? "border-utfpr-500 bg-utfpr-500"
+                  : emTeste
+                    ? "border-utfpr-500 bg-white dark:bg-zinc-900"
+                    : "border-dashed border-zinc-400 bg-white dark:border-zinc-600 dark:bg-zinc-900"
+              }`}
+            >
+              {emTeste && <span className="h-1.5 w-1.5 rounded-full bg-utfpr-500" />}
+              {concluido && (
+                <svg viewBox="0 0 24 24" className="h-3 w-3 text-zinc-900" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              )}
+            </span>
+            <div className="flex flex-wrap items-center gap-2">
+              <span
+                className={`font-mono text-xs font-bold ${
+                  concluido || emTeste ? "text-utfpr-700 dark:text-utfpr-400" : "text-zinc-500 dark:text-zinc-400"
+                }`}
+              >
+                {m.data}
+              </span>
+              {emTeste && <Badge tom="neutro">Em teste no beta</Badge>}
+            </div>
+            <h5 className="mt-0.5 font-display text-sm font-bold tracking-tight text-zinc-900 dark:text-white">
+              {m.titulo}
+            </h5>
+            <p className="mt-1 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">{m.descricao}</p>
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
+
+/** Os próximos passos ficam à vista. O que já está no ar fica recolhido por mês. */
+function Roadmap() {
+  const planos = ROADMAP.filter((m) => m.estado !== "concluido");
+  const feitos = ROADMAP.filter((m) => m.estado === "concluido");
+  return (
+    <Card>
+      <div id={idDaParte("06", "planos")} className="scroll-mt-4">
+        <h4 className="mb-4 font-display text-base font-bold tracking-tight text-zinc-900 dark:text-white">
+          Próximos passos
+        </h4>
+        <LinhaDoTempo marcos={planos} />
+      </div>
+      <div id={idDaParte("06", "feito")} className="mt-7 scroll-mt-4">
+        <div className="mb-2 flex flex-wrap items-center gap-2">
+          <h4 className="font-display text-base font-bold tracking-tight text-zinc-900 dark:text-white">Já no ar</h4>
+          <Badge tom="neutro">{feitos.length} entregas</Badge>
+        </div>
+        <div className="divide-y divide-zinc-200/80 border-y border-zinc-200/80 dark:divide-zinc-800 dark:border-zinc-800">
+          {agruparPorMes(feitos).map(({ mes, marcos }) => (
+            <details key={mes} className="group">
+              <summary className="flex min-h-11 cursor-pointer list-none items-center gap-2 py-2 [&::-webkit-details-marker]:hidden">
+                <span className="font-display text-sm font-bold text-zinc-900 dark:text-white">{mes}</span>
+                <span className="ml-auto text-xs text-zinc-500 dark:text-zinc-400">
+                  {marcos.length === 1 ? "1 entrega" : `${marcos.length} entregas`}
+                </span>
+                <Chevron aberto={false} classe="text-zinc-500 group-open:rotate-180" />
+              </summary>
+              <div className="pb-4 pt-2">
+                <LinhaDoTempo marcos={marcos} />
+              </div>
+            </details>
+          ))}
+        </div>
+      </div>
+    </Card>
+  );
+}
+
 function Secao(props: {
   numero: string;
   titulo: string;
@@ -330,409 +464,370 @@ function LinkSocial(props: { href: string; rotulo: string; children: ReactNode }
 
 export function TelaSobre(props: { onAbrirGestaoInformacao: () => void }) {
   return (
-    <div className="space-y-10">
-      {/* Capa */}
-      <header className="rounded-xl border border-zinc-200/90 bg-white p-7 dark:border-zinc-800 dark:bg-zinc-900">
-        <Badge tom="acento">Sobre o projeto</Badge>
-        <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-zinc-900 dark:text-white">
-          <span className="text-utfpr-600 dark:text-utfpr-500">Oásis</span> UTFPR
-        </h2>
-        {/* Epígrafe de abertura: preâmbulo da descrição do projeto. */}
-        <blockquote className="mt-4 max-w-3xl">
-          <p className="text-sm italic leading-relaxed text-zinc-600 dark:text-zinc-300">
-            “Os planos do diligente conduzem à abundância, mas a pressa desmedida conduz
-            à pobreza.”
-          </p>
-          <cite className="mt-1.5 block text-xs font-medium not-italic text-zinc-500 dark:text-zinc-400">
-            Provérbios 21:5
-          </cite>
-        </blockquote>
-        <p className="mt-4 max-w-3xl text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
-          O Oásis mostra onde você está no curso, o que pode cursar e como montar o
-          próximo semestre. Sem planilha, sem print de grade, sem conversa de corredor.
-        </p>
-      </header>
-
-      <MenuSecoes
-        secoes={SECOES}
-        rotulo="Seções desta página"
-        acao={<BotaoFaleConosco compacto />}
-      />
-
-      {/* 01 — Proposta */}
-      <Secao
-        numero="01"
-        titulo="A proposta do site"
-        descricao="O problema que o Oásis resolve."
-      >
-        <Card>
-          <p className="text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
-            O Oásis é um{" "}
-            <strong className="font-bold text-zinc-900 dark:text-white">
-              Grade na Hora 2
-            </strong>
-            . Ele junta o <strong>seu histórico escolar</strong> com a{" "}
-            <strong>vivência do dia a dia</strong> para você planejar o seu curso na
-            UTFPR. A universidade não facilita o acesso a essas informações.
-          </p>
-          <p className="mt-3.5 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
-            A plataforma lê o seu histórico do Portal e cruza com a matriz curricular e
-            as turmas abertas no semestre. Daí saem as respostas que o sistema oficial não
-            dá: o que você já cumpriu, o que pode cursar agora, o que ainda falta e como
-            tudo isso cabe numa grade sem choque de horário.
-          </p>
-        </Card>
-      </Secao>
-
-      {/* 02 — Dados locais */}
-      <Secao
-        numero="02"
-        titulo="Política de dados locais"
-        descricao="O seu histórico não sai do seu computador."
-      >
-        <Card>
-          <div className="flex items-start gap-4">
-            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">
-              <IconShieldLock className="h-5.5 w-5.5" />
-            </span>
-            <div className="space-y-3 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
-              <p>
-                O Oásis é um site <strong>estático, sem servidor e sem banco de dados</strong>.
-                O seu navegador lê e interpreta o PDF{" "}
-                <strong className="text-emerald-700 dark:text-emerald-400">
-                  por conta própria
-                </strong>
-                . O arquivo nunca é enviado para lugar nenhum, porque não existe para onde
-                enviar.
-              </p>
-              <ul className="space-y-2">
-                {[
-                  ["Nada acadêmico é transmitido", "nenhum upload do histórico e nenhuma API recebe perfil, notas ou grades."],
-                  ["Fica na sua máquina", "o navegador guarda o perfil e a sua grade no armazenamento local."],
-                  ["Você pode transportar", "o savefile leva o perfil já interpretado e as grades para outro navegador, sem incluir o PDF."],
-                  ["Você apaga quando quiser", "as Configurações limpam todos os dados salvos de uma vez."],
-                  ["Nada pessoal no repositório", "o código é público e guarda apenas matrizes e turmas."],
-                ].map(([titulo, texto]) => (
-                  <li key={titulo} className="flex gap-2.5">
-                    <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500" />
-                    <span>
-                      <strong className="font-bold text-zinc-900 dark:text-white">{titulo}:</strong>{" "}
-                      {texto}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-              <p className="text-xs text-zinc-500 dark:text-zinc-400">
-                Nada é sincronizado automaticamente. Antes de limpar os dados ou trocar de
-                aparelho, baixe o savefile nas Configurações e importe-o no outro navegador.
-              </p>
-              <p className="text-xs text-zinc-500 dark:text-zinc-400">
-                Existe uma única exceção, sempre pedida por você. No reporte de erro, o site
-                só envia a cópia limpa do seu perfil se você marcar essa opção. Ela não leva
-                nome, RA, CR nem notas. O comentário e os anexos do reporte também só saem
-                quando você aperta Enviar.
-              </p>
-              <p className="text-[11px] leading-relaxed text-zinc-400 dark:text-zinc-500">
-                O GoatCounter, provedor open source de estatísticas, conta quais telas são
-                abertas, o curso em uso e se a entrada foi com histórico ou no Modo Livre, sem
-                cookies e sem identificar quem acessou. O Google Analytics só é usado se você
-                aceitar, e a resposta pode ser mudada nas Configurações. O histórico, as notas e
-                as grades não fazem parte de nenhuma das contagens.
-              </p>
-              <p>
-                <LinkPrivacidade classe="inline-flex min-h-11 items-center" />
-              </p>
-            </div>
-          </div>
-        </Card>
-      </Secao>
-
-      {/* 03 — Código aberto */}
-      <Secao
-        numero="03"
-        titulo="Projeto de código aberto"
-        descricao="Você pode conferir o código linha a linha."
-      >
-        <Card>
-          <div className="space-y-3.5 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
-            <p>
-              O Oásis é <strong>open source</strong>. O código, os dados de matriz e de
-              turmas e as ferramentas de importação estão num repositório público. Qualquer
-              pessoa pode ver como o histórico é lido, de onde vem cada informação e
-              confirmar que ela não sai do navegador.
+    <div className="lg:grid lg:grid-cols-[14rem_minmax(0,1fr)] lg:items-start lg:gap-8">
+      <SumarioLateral itens={SUMARIO} acao={<BotaoFaleConosco compacto />} />
+      <div className="min-w-0 space-y-10">
+        {/* Capa */}
+        <header className="rounded-xl border border-zinc-200/90 bg-white p-7 dark:border-zinc-800 dark:bg-zinc-900">
+          <Badge tom="acento">Sobre o projeto</Badge>
+          <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-zinc-900 dark:text-white">
+            <span className="text-utfpr-600 dark:text-utfpr-500">Oásis</span> UTFPR
+          </h2>
+          {/* Epígrafe de abertura: preâmbulo da descrição do projeto. */}
+          <blockquote className="mt-4 max-w-3xl">
+            <p className="text-sm italic leading-relaxed text-zinc-600 dark:text-zinc-300">
+              “Os planos do diligente conduzem à abundância, mas a pressa desmedida conduz
+              à pobreza.”
             </p>
-            <p>
-              Essa foi uma escolha de projeto. Quem pede o seu histórico escolar precisa
-              aceitar ser conferido. Contribuições, correções e relatos de erro são
-              bem-vindos pelo repositório.
-            </p>
-            <div className="pt-1">
-              <LinkSocial href={REPO_URL} rotulo="Repositório do Oásis UTFPR no GitHub">
-                <IconGithub className="h-4.5 w-4.5" />
-                <span>Ver o código no GitHub</span>
-              </LinkSocial>
-            </div>
-          </div>
-        </Card>
-      </Secao>
+            <cite className="mt-1.5 block text-xs font-medium not-italic text-zinc-500 dark:text-zinc-400">
+              Provérbios 21:5
+            </cite>
+          </blockquote>
+          <p className="mt-4 max-w-3xl text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+            O Oásis mostra onde você está no curso, o que pode cursar e como montar o
+            próximo semestre. Sem planilha, sem print de grade, sem conversa de corredor.
+          </p>
+        </header>
 
-      {/* 04 — Gestão da Informação */}
-      <Secao
-        numero="04"
-        titulo="Gestão da Informação do projeto"
-        descricao="Como a informação é tratada, do dado bruto até a tela."
-      >
-        <Card>
-          <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-            <div className="flex items-start gap-4">
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-utfpr-500/20 text-utfpr-700 dark:text-utfpr-400">
-                <IconBookOpen className="h-5.5 w-5.5" />
-              </span>
-              <p className="text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
-                O Oásis também é um exercício de <strong>Gestão da Informação</strong>. Uma
-                página à parte reúne o planejamento do projeto, o ciclo de vida da
-                informação e os critérios de qualidade que os dados cumprem antes de virar
-                recomendação na tela.
-              </p>
-            </div>
-            <div className="shrink-0">
-              <Botao variante="primario" onClick={props.onAbrirGestaoInformacao}>
-                <IconBookOpen className="h-4 w-4" />
-                <span>Abrir Gestão da Informação</span>
-              </Botao>
-            </div>
-          </div>
-        </Card>
-      </Secao>
+        <MenuSecoes
+          secoes={SECOES}
+          rotulo="Seções desta página"
+          acao={<BotaoFaleConosco compacto />}
+          classe="lg:hidden"
+        />
 
-      {/* 05 — Créditos */}
-      <Secao
-        numero="05"
-        titulo="Créditos"
-        descricao="Quem construiu e quem ajudou a calibrar a plataforma."
-      >
-        <div className="space-y-4">
-          {/* Criador */}
+        {/* 01 — Proposta */}
+        <Secao
+          numero="01"
+          titulo="A proposta do site"
+          descricao="O problema que o Oásis resolve."
+        >
           <Card>
-            <div className="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
-              <img
-                src="creditos/romulo.jpeg"
-                alt="Rômulo Barbosa da Silva"
-                className="h-24 w-24 shrink-0 rounded-xl object-cover ring-2 ring-utfpr-500/40"
-              />
-              <div className="min-w-0 flex-1">
-                <Badge tom="acento">Criador e desenvolvedor</Badge>
-                <h4 className="mt-2 font-display text-xl font-bold tracking-tight text-zinc-900 dark:text-white">
-                  Rômulo Barbosa da Silva
-                </h4>
-                <p className="mt-1 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-                  Concepção, desenvolvimento e curadoria dos dados do Oásis UTFPR.
+            <p className="text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
+              O Oásis é um{" "}
+              <strong className="font-bold text-zinc-900 dark:text-white">
+                Grade na Hora 2
+              </strong>
+              . Ele junta o <strong>seu histórico escolar</strong> com a{" "}
+              <strong>vivência do dia a dia</strong> para você planejar o seu curso na
+              UTFPR. A universidade não facilita o acesso a essas informações.
+            </p>
+            <p className="mt-3.5 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
+              A plataforma lê o seu histórico do Portal e cruza com a matriz curricular e
+              as turmas abertas no semestre. Daí saem as respostas que o sistema oficial não
+              dá: o que você já cumpriu, o que pode cursar agora, o que ainda falta e como
+              tudo isso cabe numa grade sem choque de horário.
+            </p>
+          </Card>
+        </Secao>
+
+        {/* 02 — Dados locais */}
+        <Secao
+          numero="02"
+          titulo="Política de dados locais"
+          descricao="O seu histórico não sai do seu computador."
+        >
+          <Card>
+            <div className="flex items-start gap-4">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">
+                <IconShieldLock className="h-5.5 w-5.5" />
+              </span>
+              <div className="space-y-3 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
+                <p>
+                  O Oásis é um site <strong>estático, sem servidor e sem banco de dados</strong>.
+                  O seu navegador lê e interpreta o PDF{" "}
+                  <strong className="text-emerald-700 dark:text-emerald-400">
+                    por conta própria
+                  </strong>
+                  . O arquivo nunca é enviado para lugar nenhum, porque não existe para onde
+                  enviar.
                 </p>
-                <div className="mt-3.5 flex flex-wrap gap-2">
-                  <LinkSocial
-                    href="https://www.linkedin.com/in/romulo-silva02/"
-                    rotulo="LinkedIn de Rômulo Barbosa da Silva"
-                  >
-                    <IconLinkedin className="h-4.5 w-4.5" />
-                    <span>LinkedIn</span>
-                  </LinkSocial>
-                  <LinkSocial
-                    href="https://github.com/bdsromulo"
-                    rotulo="GitHub de Rômulo Barbosa da Silva"
-                  >
-                    <IconGithub className="h-4.5 w-4.5" />
-                    <span>GitHub</span>
-                  </LinkSocial>
-                  <LinkSocial
-                    href="https://www.instagram.com/romulo_bds/"
-                    rotulo="Instagram de Rômulo Barbosa da Silva"
-                  >
-                    <IconInstagram className="h-4.5 w-4.5" />
-                    <span>@romulo_bds</span>
-                  </LinkSocial>
-                </div>
+                <ul className="space-y-2">
+                  {[
+                    ["Nada acadêmico é transmitido", "nenhum upload do histórico e nenhuma API recebe perfil, notas ou grades."],
+                    ["Fica na sua máquina", "o navegador guarda o perfil e a sua grade no armazenamento local."],
+                    ["Você pode transportar", "o savefile leva o perfil já interpretado e as grades para outro navegador, sem incluir o PDF."],
+                    ["Você apaga quando quiser", "as Configurações limpam todos os dados salvos de uma vez."],
+                    ["Nada pessoal no repositório", "o código é público e guarda apenas matrizes e turmas."],
+                  ].map(([titulo, texto]) => (
+                    <li key={titulo} className="flex gap-2.5">
+                      <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-emerald-500" />
+                      <span>
+                        <strong className="font-bold text-zinc-900 dark:text-white">{titulo}:</strong>{" "}
+                        {texto}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="text-xs text-zinc-500 dark:text-zinc-400">
+                  Nada é sincronizado automaticamente. Antes de limpar os dados ou trocar de
+                  aparelho, baixe o savefile nas Configurações e importe-o no outro navegador.
+                </p>
+                <p className="text-xs text-zinc-500 dark:text-zinc-400">
+                  Existe uma única exceção, sempre pedida por você. No reporte de erro, o site
+                  só envia a cópia limpa do seu perfil se você marcar essa opção. Ela não leva
+                  nome, RA, CR nem notas. O comentário e os anexos do reporte também só saem
+                  quando você aperta Enviar.
+                </p>
+                <p className="text-[11px] leading-relaxed text-zinc-400 dark:text-zinc-500">
+                  O GoatCounter, provedor open source de estatísticas, conta quais telas são
+                  abertas, o curso em uso e se a entrada foi com histórico ou no Modo Livre, sem
+                  cookies e sem identificar quem acessou. O Google Analytics só é usado se você
+                  aceitar, e a resposta pode ser mudada nas Configurações. O histórico, as notas e
+                  as grades não fazem parte de nenhuma das contagens.
+                </p>
+                <p>
+                  <LinkPrivacidade classe="inline-flex min-h-11 items-center" />
+                </p>
               </div>
             </div>
           </Card>
+        </Secao>
 
-          {/* Colaboradores */}
+        {/* 03 — Código aberto */}
+        <Secao
+          numero="03"
+          titulo="Projeto de código aberto"
+          descricao="Você pode conferir o código linha a linha."
+        >
           <Card>
-            <div className="mb-1 flex flex-wrap items-center gap-2">
-              <h4 className="font-display text-base font-bold tracking-tight text-zinc-900 dark:text-white">
-                Colaboradores
-              </h4>
-              <Badge tom="neutro">{contarPessoas(TOTAL_COLABORADORES)}</Badge>
-            </div>
-            <p className="mb-4 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-              Sem essas pessoas o Oásis serviria a um aluno só.
-            </p>
-            <section>
-              <h5 className="font-display text-sm font-bold text-zinc-900 dark:text-white">
-                Construção dos cursos
-              </h5>
-              <p className="mb-2 mt-1 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-                Enviaram o histórico ou a matriz que permitiram incluir e conferir cada curso.
+            <div className="space-y-3.5 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
+              <p>
+                O Oásis é <strong>open source</strong>. O código, os dados de matriz e de
+                turmas e as ferramentas de importação estão num repositório público. Qualquer
+                pessoa pode ver como o histórico é lido, de onde vem cada informação e
+                confirmar que ela não sai do navegador.
               </p>
-              <CreditosPorCampus />
-            </section>
-            <section className="mt-6">
-              <h5 className="font-display text-sm font-bold text-zinc-900 dark:text-white">
-                Construção do site
-              </h5>
-              <p className="mb-2 mt-1 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-                Revisaram a plataforma, apontaram erros ou sugeriram funções.
+              <p>
+                Essa foi uma escolha de projeto. Quem pede o seu histórico escolar precisa
+                aceitar ser conferido. Contribuições, correções e relatos de erro são
+                bem-vindos pelo repositório.
               </p>
-              <ul className="gap-x-6 text-sm leading-relaxed text-zinc-700 sm:columns-2 dark:text-zinc-300">
-                {creditos.site.map((nome) => (
-                  <li key={nome} className="break-inside-avoid py-0.5">{nome}</li>
-                ))}
-              </ul>
-            </section>
-            <p className="mt-5 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
-              Para entrar, corrigir ou tirar o seu nome, escreva para{" "}
-              <a href={`mailto:${EMAIL_CONTATO}`} className="font-medium underline">
-                {EMAIL_CONTATO}
-              </a>
-              .
-            </p>
-          </Card>
-
-          {/* Método de desenvolvimento */}
-          <Card>
-            <h4 className="font-display text-base font-bold tracking-tight text-zinc-900 dark:text-white">
-              Como o site foi desenvolvido
-            </h4>
-            <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-              O desenvolvimento contou com o apoio de{" "}
-              <strong className="text-zinc-800 dark:text-zinc-200">
-                LLMs (modelos de linguagem)
-              </strong>{" "}
-              para leitura de documentação e geração de código estruturado. As decisões de
-              produto, a curadoria dos dados e a conferência dos resultados contra os
-              documentos oficiais da UTFPR são de responsabilidade humana — nada entra na
-              plataforma sem passar por validação.
-            </p>
-          </Card>
-
-          {/* Inspiração */}
-          <Card>
-            <h4 className="font-display text-base font-bold tracking-tight text-zinc-900 dark:text-white">
-              Inspiração e embasamento
-            </h4>
-            <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-              O{" "}
-              <strong className="text-zinc-800 dark:text-zinc-200">
-                MatrizEngEletronicaUTFPR
-              </strong>
-              , repositório de apoio às matrizes de Engenharia Eletrônica e de
-              Controle e Automação mantido por{" "}
-              <strong className="text-zinc-800 dark:text-zinc-200">Kcaiooooo</strong>,
-              inspirou os módulos desses dois cursos. Ele serviu de base para organizar o
-              material de apoio e como referência visual independente das estruturas curriculares;
-              os dados servidos pelo Oásis continuam vindo dos documentos oficiais da UTFPR.
-            </p>
-            <div className="mt-3">
-              <LinkSocial
-                href="https://github.com/Kcaiooooo/MatrizEngEletronicaUTFPR"
-                rotulo="Repositório MatrizEngEletronicaUTFPR no GitHub"
-              >
-                <IconGithub className="h-4.5 w-4.5" />
-                <span>Kcaiooooo/MatrizEngEletronicaUTFPR</span>
-              </LinkSocial>
+              <div className="pt-1">
+                <LinkSocial href={REPO_URL} rotulo="Repositório do Oásis UTFPR no GitHub">
+                  <IconGithub className="h-4.5 w-4.5" />
+                  <span>Ver o código no GitHub</span>
+                </LinkSocial>
+              </div>
             </div>
-            <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-              O <strong className="text-zinc-800 dark:text-zinc-200">Grade na Hora</strong>{" "}
-              é a origem declarada do projeto. O Oásis continua a ideia dele, agora
-              ancorada no histórico de cada aluno.
-            </p>
           </Card>
-        </div>
-      </Secao>
+        </Secao>
 
-      {/* 06 — Roadmap */}
-      <Secao
-        numero="06"
-        titulo="Roadmap"
-        descricao="De onde o projeto veio e para onde vai. As etapas seguem a ordem de prioridade, e as ideias ainda não têm data."
-      >
-        <Card>
-          <ol className="relative space-y-6 pl-7">
-            {/* trilho vertical */}
-            <span
-              aria-hidden
-              className="absolute left-[9px] top-2 bottom-2 w-px bg-zinc-200 dark:bg-zinc-800 "
-            />
-            {ROADMAP.map((m) => {
-              const concluido = m.estado === "concluido";
-              const emTeste = m.estado === "teste";
-              return (
-                <li key={m.titulo} className="relative">
-                  <span
-                    className={`absolute -left-7 top-1 flex h-[18px] w-[18px] items-center justify-center rounded-full border-2 ${
-                      concluido
-                        ? "border-utfpr-500 bg-utfpr-500"
-                        : emTeste
-                          ? "border-utfpr-500 bg-white dark:bg-zinc-900"
-                          : "border-dashed border-zinc-400 bg-white dark:border-zinc-600 dark:bg-zinc-900"
-                    }`}
-                  >
-                    {emTeste && <span className="h-1.5 w-1.5 rounded-full bg-utfpr-500" />}
-                    {concluido && (
-                      <svg viewBox="0 0 24 24" className="h-3 w-3 text-zinc-900" fill="none" stroke="currentColor" strokeWidth="3.5" strokeLinecap="round" strokeLinejoin="round">
-                        <polyline points="20 6 9 17 4 12" />
-                      </svg>
-                    )}
-                  </span>
-                  <div className="flex flex-wrap items-center gap-2">
-                    <span
-                      className={`font-mono text-xs font-bold ${
-                        concluido || emTeste
-                          ? "text-utfpr-700 dark:text-utfpr-400"
-                          : "text-zinc-500 dark:text-zinc-400"
-                      }`}
-                    >
-                      {m.data}
-                    </span>
-                    {emTeste && <Badge tom="neutro">Em teste no beta</Badge>}
-                    {m.estado === "aberto" && m.data !== "Ideia" && <Badge tom="neutro">Planejado</Badge>}
+        {/* 04 — Gestão da Informação */}
+        <Secao
+          numero="04"
+          titulo="Gestão da Informação do projeto"
+          descricao="Como a informação é tratada, do dado bruto até a tela."
+        >
+          <Card>
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex items-start gap-4">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-utfpr-500/20 text-utfpr-700 dark:text-utfpr-400">
+                  <IconBookOpen className="h-5.5 w-5.5" />
+                </span>
+                <p className="text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
+                  O Oásis também é um exercício de <strong>Gestão da Informação</strong>. Uma
+                  página à parte reúne o planejamento do projeto, o ciclo de vida da
+                  informação e os critérios de qualidade que os dados cumprem antes de virar
+                  recomendação na tela.
+                </p>
+              </div>
+              <div className="shrink-0">
+                <Botao variante="primario" onClick={props.onAbrirGestaoInformacao}>
+                  <IconBookOpen className="h-4 w-4" />
+                  <span>Abrir Gestão da Informação</span>
+                </Botao>
+              </div>
+            </div>
+          </Card>
+        </Secao>
+
+        {/* 05 — Créditos */}
+        <Secao
+          numero="05"
+          titulo="Créditos"
+          descricao="Quem construiu e quem ajudou a calibrar a plataforma."
+        >
+          <div className="space-y-4">
+            {/* Criador */}
+            <div id={idDaParte("05", "criador")} className="scroll-mt-4">
+              <Card>
+                <div className="flex flex-col items-start gap-5 sm:flex-row sm:items-center">
+                  <img
+                    src="creditos/romulo.jpeg"
+                    alt="Rômulo Barbosa da Silva"
+                    className="h-24 w-24 shrink-0 rounded-xl object-cover ring-2 ring-utfpr-500/40"
+                  />
+                  <div className="min-w-0 flex-1">
+                    <Badge tom="acento">Criador e desenvolvedor</Badge>
+                    <h4 className="mt-2 font-display text-xl font-bold tracking-tight text-zinc-900 dark:text-white">
+                      Rômulo Barbosa da Silva
+                    </h4>
+                    <p className="mt-1 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+                      Concepção, desenvolvimento e curadoria dos dados do Oásis UTFPR.
+                    </p>
+                    <div className="mt-3.5 flex flex-wrap gap-2">
+                      <LinkSocial
+                        href="https://www.linkedin.com/in/romulo-silva02/"
+                        rotulo="LinkedIn de Rômulo Barbosa da Silva"
+                      >
+                        <IconLinkedin className="h-4.5 w-4.5" />
+                        <span>LinkedIn</span>
+                      </LinkSocial>
+                      <LinkSocial
+                        href="https://github.com/bdsromulo"
+                        rotulo="GitHub de Rômulo Barbosa da Silva"
+                      >
+                        <IconGithub className="h-4.5 w-4.5" />
+                        <span>GitHub</span>
+                      </LinkSocial>
+                      <LinkSocial
+                        href="https://www.instagram.com/romulo_bds/"
+                        rotulo="Instagram de Rômulo Barbosa da Silva"
+                      >
+                        <IconInstagram className="h-4.5 w-4.5" />
+                        <span>@romulo_bds</span>
+                      </LinkSocial>
+                    </div>
                   </div>
-                  <h4 className="mt-0.5 font-display text-sm font-bold tracking-tight text-zinc-900 dark:text-white">
-                    {m.titulo}
+                </div>
+              </Card>
+            </div>
+
+            {/* Colaboradores */}
+            <div id={idDaParte("05", "colaboradores")} className="scroll-mt-4">
+              <Card>
+                <div className="mb-1 flex flex-wrap items-center gap-2">
+                  <h4 className="font-display text-base font-bold tracking-tight text-zinc-900 dark:text-white">
+                    Colaboradores
                   </h4>
-                  <p className="mt-1 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-                    {m.descricao}
+                  <Badge tom="neutro">{contarPessoas(TOTAL_COLABORADORES)}</Badge>
+                </div>
+                <p className="mb-4 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+                  Sem essas pessoas o Oásis serviria a um aluno só.
+                </p>
+                <section>
+                  <h5 className="font-display text-sm font-bold text-zinc-900 dark:text-white">
+                    Construção dos cursos
+                  </h5>
+                  <p className="mb-2 mt-1 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+                    Enviaram o histórico ou a matriz que permitiram incluir e conferir cada curso.
                   </p>
-                </li>
-              );
-            })}
-          </ol>
+                  <CreditosPorCampus />
+                </section>
+                <section className="mt-6">
+                  <h5 className="font-display text-sm font-bold text-zinc-900 dark:text-white">
+                    Construção do site
+                  </h5>
+                  <p className="mb-2 mt-1 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+                    Revisaram a plataforma, apontaram erros ou sugeriram funções.
+                  </p>
+                  <ul className="gap-x-6 text-sm leading-relaxed text-zinc-700 sm:columns-2 dark:text-zinc-300">
+                    {creditos.site.map((nome) => (
+                      <li key={nome} className="break-inside-avoid py-0.5">{nome}</li>
+                    ))}
+                  </ul>
+                </section>
+                <p className="mt-5 text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
+                  Para entrar, corrigir ou tirar o seu nome, escreva para{" "}
+                  <a href={`mailto:${EMAIL_CONTATO}`} className="font-medium underline">
+                    {EMAIL_CONTATO}
+                  </a>
+                  .
+                </p>
+              </Card>
+            </div>
+
+            {/* Método de desenvolvimento */}
+            <div id={idDaParte("05", "metodo")} className="scroll-mt-4">
+              <Card>
+                <h4 className="font-display text-base font-bold tracking-tight text-zinc-900 dark:text-white">
+                  Como o site foi desenvolvido
+                </h4>
+                <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+                  O desenvolvimento contou com o apoio de{" "}
+                  <strong className="text-zinc-800 dark:text-zinc-200">
+                    LLMs (modelos de linguagem)
+                  </strong>{" "}
+                  para leitura de documentação e geração de código estruturado. As decisões de
+                  produto, a curadoria dos dados e a conferência dos resultados contra os
+                  documentos oficiais da UTFPR são de responsabilidade humana — nada entra na
+                  plataforma sem passar por validação.
+                </p>
+              </Card>
+            </div>
+
+            {/* Inspiração */}
+            <div id={idDaParte("05", "inspiracao")} className="scroll-mt-4">
+              <Card>
+                <h4 className="font-display text-base font-bold tracking-tight text-zinc-900 dark:text-white">
+                  Inspiração e embasamento
+                </h4>
+                <p className="mt-2 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+                  O{" "}
+                  <strong className="text-zinc-800 dark:text-zinc-200">
+                    MatrizEngEletronicaUTFPR
+                  </strong>
+                  , repositório de apoio às matrizes de Engenharia Eletrônica e de
+                  Controle e Automação mantido por{" "}
+                  <strong className="text-zinc-800 dark:text-zinc-200">Kcaiooooo</strong>,
+                  inspirou os módulos desses dois cursos. Ele serviu de base para organizar o
+                  material de apoio e como referência visual independente das estruturas curriculares;
+                  os dados servidos pelo Oásis continuam vindo dos documentos oficiais da UTFPR.
+                </p>
+                <div className="mt-3">
+                  <LinkSocial
+                    href="https://github.com/Kcaiooooo/MatrizEngEletronicaUTFPR"
+                    rotulo="Repositório MatrizEngEletronicaUTFPR no GitHub"
+                  >
+                    <IconGithub className="h-4.5 w-4.5" />
+                    <span>Kcaiooooo/MatrizEngEletronicaUTFPR</span>
+                  </LinkSocial>
+                </div>
+                <p className="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+                  O <strong className="text-zinc-800 dark:text-zinc-200">Grade na Hora</strong>{" "}
+                  é a origem declarada do projeto. O Oásis continua a ideia dele, agora
+                  ancorada no histórico de cada aluno.
+                </p>
+              </Card>
+            </div>
+          </div>
+        </Secao>
+
+        {/* 06 — Roadmap */}
+        <Secao
+          numero="06"
+          titulo="Roadmap"
+          descricao="Para onde o projeto vai e o que já está no ar. As etapas seguem a ordem de prioridade, e as ideias ainda não têm data."
+        >
+          <Roadmap />
+        </Secao>
+
+        <Card classe="!border-utfpr-500/40 !border-2 text-center">
+          <h3 className="font-display text-lg font-bold tracking-tight text-zinc-900 dark:text-white">
+            Achou um erro? Fale com a gente
+          </h3>
+          <p className="mx-auto mt-1.5 max-w-xl text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+            Dado divergente do Portal, pré-requisito que não bate com a prática, bug na grade ou
+            sugestão: o retorno de quem usa é o que corrige a plataforma. Escreva para{" "}
+            <strong className="font-mono text-zinc-800 dark:text-zinc-200">{EMAIL_CONTATO}</strong>.
+          </p>
+          <div className="mt-4 flex justify-center">
+            <BotaoFaleConosco />
+          </div>
         </Card>
-      </Secao>
 
-      <Card classe="!border-utfpr-500/40 !border-2 text-center">
-        <h3 className="font-display text-lg font-bold tracking-tight text-zinc-900 dark:text-white">
-          Achou um erro? Fale com a gente
-        </h3>
-        <p className="mx-auto mt-1.5 max-w-xl text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-          Dado divergente do Portal, pré-requisito que não bate com a prática, bug na grade ou
-          sugestão: o retorno de quem usa é o que corrige a plataforma. Escreva para{" "}
-          <strong className="font-mono text-zinc-800 dark:text-zinc-200">{EMAIL_CONTATO}</strong>.
+        {/* o respiro final fica na epígrafe, que é o último elemento da página */}
+        <p className="text-center text-xs text-zinc-400 dark:text-zinc-500">
+          Oásis UTFPR. Projeto independente, sem vínculo institucional com a UTFPR.
         </p>
-        <div className="mt-4 flex justify-center">
-          <BotaoFaleConosco />
-        </div>
-      </Card>
 
-      {/* o respiro final fica na epígrafe, que é o último elemento da página */}
-      <p className="text-center text-xs text-zinc-400 dark:text-zinc-500">
-        Oásis UTFPR. Projeto independente, sem vínculo institucional com a UTFPR.
-      </p>
-
-      {/* Fecho discreto: a origem do nome da plataforma. */}
-      <p className="pb-2 text-center text-[11px] italic leading-relaxed text-zinc-400 dark:text-zinc-500">
-        “[...] transformarei o deserto numa lagoa e a terra árida em oásis.”{" "}
-        <span className="whitespace-nowrap not-italic">Isaías 41:18</span>
-      </p>
+        {/* Fecho discreto: a origem do nome da plataforma. */}
+        <p className="pb-2 text-center text-[11px] italic leading-relaxed text-zinc-400 dark:text-zinc-500">
+          “[...] transformarei o deserto numa lagoa e a terra árida em oásis.”{" "}
+          <span className="whitespace-nowrap not-italic">Isaías 41:18</span>
+        </p>
+      </div>
     </div>
   );
 }
