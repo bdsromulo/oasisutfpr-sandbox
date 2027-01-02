@@ -1,5 +1,7 @@
 # Sobre com a ilha em ASCII, plano de implementação (TASK-125)
 
+> **Descartada pelo dono em 01/01/2027.** A ilha foi retirada do sandbox. Este documento fica só como registro.
+
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal** No beta e no computador, o Sobre vira uma ilha desenhada com caracteres, em que cada objeto abre uma seção.

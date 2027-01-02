@@ -285,7 +285,7 @@ const SECOES: ItemSecao[] = [
   { numero: "06", titulo: "Roadmap" },
 ].map((s) => ({ ...s, id: idDaSecao(s.numero) }));
 
-export function Secao(props: {
+function Secao(props: {
   numero: string;
   titulo: string;
   descricao?: string;
@@ -328,22 +328,43 @@ function LinkSocial(props: { href: string; rotulo: string; children: ReactNode }
   );
 }
 
-export interface SecaoDoSobre {
-  numero: string;
-  titulo: string;
-  descricao: string;
-  conteudo: ReactNode;
-}
+export function TelaSobre(props: { onAbrirGestaoInformacao: () => void }) {
+  return (
+    <div className="space-y-10">
+      {/* Capa */}
+      <header className="rounded-xl border border-zinc-200/90 bg-white p-7 dark:border-zinc-800 dark:bg-zinc-900">
+        <Badge tom="acento">Sobre o projeto</Badge>
+        <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-zinc-900 dark:text-white">
+          <span className="text-utfpr-600 dark:text-utfpr-500">Oásis</span> UTFPR
+        </h2>
+        {/* Epígrafe de abertura: preâmbulo da descrição do projeto. */}
+        <blockquote className="mt-4 max-w-3xl">
+          <p className="text-sm italic leading-relaxed text-zinc-600 dark:text-zinc-300">
+            “Os planos do diligente conduzem à abundância, mas a pressa desmedida conduz
+            à pobreza.”
+          </p>
+          <cite className="mt-1.5 block text-xs font-medium not-italic text-zinc-500 dark:text-zinc-400">
+            Provérbios 21:5
+          </cite>
+        </blockquote>
+        <p className="mt-4 max-w-3xl text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
+          O Oásis mostra onde você está no curso, o que pode cursar e como montar o
+          próximo semestre. Sem planilha, sem print de grade, sem conversa de corredor.
+        </p>
+      </header>
 
-/** O texto do Sobre, usado pela tela de sempre e pela ilha. */
-export function secoesDoSobre(props: { onAbrirGestaoInformacao: () => void }): SecaoDoSobre[] {
-  return [
-    // 01 — Proposta
-    {
-      numero: "01",
-      titulo: "A proposta do site",
-      descricao: "O problema que o Oásis resolve.",
-      conteudo: (
+      <MenuSecoes
+        secoes={SECOES}
+        rotulo="Seções desta página"
+        acao={<BotaoFaleConosco compacto />}
+      />
+
+      {/* 01 — Proposta */}
+      <Secao
+        numero="01"
+        titulo="A proposta do site"
+        descricao="O problema que o Oásis resolve."
+      >
         <Card>
           <p className="text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
             O Oásis é um{" "}
@@ -361,14 +382,14 @@ export function secoesDoSobre(props: { onAbrirGestaoInformacao: () => void }): S
             tudo isso cabe numa grade sem choque de horário.
           </p>
         </Card>
-      ),
-    },
-    // 02 — Dados locais
-    {
-      numero: "02",
-      titulo: "Política de dados locais",
-      descricao: "O seu histórico não sai do seu computador.",
-      conteudo: (
+      </Secao>
+
+      {/* 02 — Dados locais */}
+      <Secao
+        numero="02"
+        titulo="Política de dados locais"
+        descricao="O seu histórico não sai do seu computador."
+      >
         <Card>
           <div className="flex items-start gap-4">
             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-emerald-500/15 text-emerald-600 dark:text-emerald-400">
@@ -424,14 +445,14 @@ export function secoesDoSobre(props: { onAbrirGestaoInformacao: () => void }): S
             </div>
           </div>
         </Card>
-      ),
-    },
-    // 03 — Código aberto
-    {
-      numero: "03",
-      titulo: "Projeto de código aberto",
-      descricao: "Você pode conferir o código linha a linha.",
-      conteudo: (
+      </Secao>
+
+      {/* 03 — Código aberto */}
+      <Secao
+        numero="03"
+        titulo="Projeto de código aberto"
+        descricao="Você pode conferir o código linha a linha."
+      >
         <Card>
           <div className="space-y-3.5 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
             <p>
@@ -453,14 +474,14 @@ export function secoesDoSobre(props: { onAbrirGestaoInformacao: () => void }): S
             </div>
           </div>
         </Card>
-      ),
-    },
-    // 04 — Gestão da Informação
-    {
-      numero: "04",
-      titulo: "Gestão da Informação do projeto",
-      descricao: "Como a informação é tratada, do dado bruto até a tela.",
-      conteudo: (
+      </Secao>
+
+      {/* 04 — Gestão da Informação */}
+      <Secao
+        numero="04"
+        titulo="Gestão da Informação do projeto"
+        descricao="Como a informação é tratada, do dado bruto até a tela."
+      >
         <Card>
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
             <div className="flex items-start gap-4">
@@ -482,14 +503,14 @@ export function secoesDoSobre(props: { onAbrirGestaoInformacao: () => void }): S
             </div>
           </div>
         </Card>
-      ),
-    },
-    // 05 — Créditos
-    {
-      numero: "05",
-      titulo: "Créditos",
-      descricao: "Quem construiu e quem ajudou a calibrar a plataforma.",
-      conteudo: (
+      </Secao>
+
+      {/* 05 — Créditos */}
+      <Secao
+        numero="05"
+        titulo="Créditos"
+        descricao="Quem construiu e quem ajudou a calibrar a plataforma."
+      >
         <div className="space-y-4">
           {/* Criador */}
           <Card>
@@ -626,14 +647,14 @@ export function secoesDoSobre(props: { onAbrirGestaoInformacao: () => void }): S
             </p>
           </Card>
         </div>
-      ),
-    },
-    // 06 — Roadmap
-    {
-      numero: "06",
-      titulo: "Roadmap",
-      descricao: "De onde o projeto veio e para onde vai. As etapas seguem a ordem de prioridade, e as ideias ainda não têm data.",
-      conteudo: (
+      </Secao>
+
+      {/* 06 — Roadmap */}
+      <Secao
+        numero="06"
+        titulo="Roadmap"
+        descricao="De onde o projeto veio e para onde vai. As etapas seguem a ordem de prioridade, e as ideias ainda não têm data."
+      >
         <Card>
           <ol className="relative space-y-6 pl-7">
             {/* trilho vertical */}
@@ -686,88 +707,22 @@ export function secoesDoSobre(props: { onAbrirGestaoInformacao: () => void }): S
             })}
           </ol>
         </Card>
-      ),
-    },
-  ];
-}
+      </Secao>
 
-/**
- * Abertura da página. Na versão `compacta`, usada sobre a ilha, o selo sai e a
- * epígrafe vai para o lado do título e do texto, para sobrar altura para o desenho.
- */
-export function CapaDoSobre(props: { compacta?: boolean }) {
-  const { compacta } = props;
-  const titulo = (
-    <h2
-      className={`${compacta ? "" : "mt-3 "}font-display ${compacta ? "text-2xl" : "text-3xl"} font-bold tracking-tight text-zinc-900 dark:text-white`}
-    >
-      <span className="text-utfpr-600 dark:text-utfpr-500">Oásis</span> UTFPR
-    </h2>
-  );
-  const resumo = (
-    <p className={`${compacta ? "mt-1" : "mt-4"} max-w-3xl text-sm leading-relaxed text-zinc-600 dark:text-zinc-300`}>
-      O Oásis mostra onde você está no curso, o que pode cursar e como montar o
-      próximo semestre. Sem planilha, sem print de grade, sem conversa de corredor.
-    </p>
-  );
-  /* Epígrafe de abertura: preâmbulo da descrição do projeto. */
-  const epigrafe = (
-    <blockquote className={compacta ? "max-w-sm shrink-0" : "mt-4 max-w-3xl"}>
-      <p className="text-sm italic leading-relaxed text-zinc-600 dark:text-zinc-300">
-        “Os planos do diligente conduzem à abundância, mas a pressa desmedida conduz
-        à pobreza.”
-      </p>
-      <cite className="mt-1.5 block text-xs font-medium not-italic text-zinc-500 dark:text-zinc-400">
-        Provérbios 21:5
-      </cite>
-    </blockquote>
-  );
-  return (
-    <header
-      className={`rounded-xl border border-zinc-200/90 bg-white ${compacta ? "p-4" : "p-7"} dark:border-zinc-800 dark:bg-zinc-900`}
-    >
-      {compacta ? (
-        <div className="flex items-center justify-between gap-6">
-          <div className="min-w-0">
-            {titulo}
-            {resumo}
-          </div>
-          {epigrafe}
+      <Card classe="!border-utfpr-500/40 !border-2 text-center">
+        <h3 className="font-display text-lg font-bold tracking-tight text-zinc-900 dark:text-white">
+          Achou um erro? Fale com a gente
+        </h3>
+        <p className="mx-auto mt-1.5 max-w-xl text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+          Dado divergente do Portal, pré-requisito que não bate com a prática, bug na grade ou
+          sugestão: o retorno de quem usa é o que corrige a plataforma. Escreva para{" "}
+          <strong className="font-mono text-zinc-800 dark:text-zinc-200">{EMAIL_CONTATO}</strong>.
+        </p>
+        <div className="mt-4 flex justify-center">
+          <BotaoFaleConosco />
         </div>
-      ) : (
-        <>
-          <Badge tom="acento">Sobre o projeto</Badge>
-          {titulo}
-          {epigrafe}
-          {resumo}
-        </>
-      )}
-    </header>
-  );
-}
+      </Card>
 
-export function CartaoDeContato() {
-  return (
-    <Card classe="!border-utfpr-500/40 !border-2 text-center">
-      <h3 className="font-display text-lg font-bold tracking-tight text-zinc-900 dark:text-white">
-        Achou um erro? Fale com a gente
-      </h3>
-      <p className="mx-auto mt-1.5 max-w-xl text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-        Dado divergente do Portal, pré-requisito que não bate com a prática, bug na grade ou
-        sugestão: o retorno de quem usa é o que corrige a plataforma. Escreva para{" "}
-        <strong className="font-mono text-zinc-800 dark:text-zinc-200">{EMAIL_CONTATO}</strong>.
-      </p>
-      <div className="mt-4 flex justify-center">
-        <BotaoFaleConosco />
-      </div>
-    </Card>
-  );
-}
-
-/** Aviso de projeto independente e a epígrafe que fecha a página. */
-export function Fecho() {
-  return (
-    <>
       {/* o respiro final fica na epígrafe, que é o último elemento da página */}
       <p className="text-center text-xs text-zinc-400 dark:text-zinc-500">
         Oásis UTFPR. Projeto independente, sem vínculo institucional com a UTFPR.
@@ -778,30 +733,6 @@ export function Fecho() {
         “[...] transformarei o deserto numa lagoa e a terra árida em oásis.”{" "}
         <span className="whitespace-nowrap not-italic">Isaías 41:18</span>
       </p>
-    </>
-  );
-}
-
-export function TelaSobre(props: { onAbrirGestaoInformacao: () => void }) {
-  return (
-    <div className="space-y-10">
-      <CapaDoSobre />
-
-      <MenuSecoes
-        secoes={SECOES}
-        rotulo="Seções desta página"
-        acao={<BotaoFaleConosco compacto />}
-      />
-
-      {secoesDoSobre(props).map(({ numero, titulo, descricao, conteudo }) => (
-        <Secao key={numero} numero={numero} titulo={titulo} descricao={descricao}>
-          {conteudo}
-        </Secao>
-      ))}
-
-      <CartaoDeContato />
-
-      <Fecho />
     </div>
   );
 }
